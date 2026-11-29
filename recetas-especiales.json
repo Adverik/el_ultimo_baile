@@ -1,5 +1,5 @@
 {
-  "actualizado": "2026-11-28",
+  "actualizado": "2026-11-29",
   "recetas": [
     {
       "id": 54409,
@@ -1828,6 +1828,10 @@
         {
           "n": "Coloso Tempestad",
           "clase": "warrior"
+        },
+        {
+          "n": "Españoleitor Españoleitor",
+          "clase": "warrior"
         }
       ]
     },
@@ -3162,6 +3166,56 @@
       ]
     },
     {
+      "id": 55047,
+      "n": "Guanteletes de malla de ensalmador",
+      "q": "rare",
+      "ico": "132959",
+      "reac": [
+        [
+          "Cuero grueso",
+          16
+        ],
+        [
+          "Pellejo grueso curado",
+          2
+        ],
+        [
+          "Perla iridiscente",
+          4
+        ]
+      ],
+      "obj": {
+        "arm": "205 armadura",
+        "id": 252587,
+        "ilvl": 55,
+        "lig": "Se liga al recogerlo",
+        "n": "Guanteletes de malla de ensalmador",
+        "q": "rare",
+        "ranura": "Manos",
+        "req": 50,
+        "stats": [
+          "+9 intelecto",
+          "+6 aguante",
+          "+10 Daño con hechizos",
+          "+31 Sanación con hechizos",
+          "+9 espíritu"
+        ],
+        "sub": "Mallas",
+        "venta": [
+          "1",
+          "16",
+          "15"
+        ]
+      },
+      "profesion": "Peletería",
+      "personajes": [
+        {
+          "n": "Aurelio Amador",
+          "clase": "rogue"
+        }
+      ]
+    },
+    {
       "id": 55191,
       "n": "Guantes de cuero de camorrista",
       "q": "rare",
@@ -3901,6 +3955,55 @@
         {
           "n": "Lyriana Shadowsoul",
           "clase": "rogue"
+        }
+      ]
+    },
+    {
+      "id": 55123,
+      "n": "Zapatos de cuero de celador",
+      "q": "rare",
+      "ico": "132577",
+      "reac": [
+        [
+          "Cuero pesado",
+          8
+        ],
+        [
+          "Pellejo medio curado",
+          2
+        ],
+        [
+          "Elemental de tierra",
+          2
+        ]
+      ],
+      "obj": {
+        "arm": "92 armadura",
+        "id": 252466,
+        "ilvl": 45,
+        "lig": "Se liga al recogerlo",
+        "n": "Zapatos de cuero de celador",
+        "q": "rare",
+        "ranura": "Pies",
+        "req": 40,
+        "stats": [
+          "+7 agilidad",
+          "+7 fuerza",
+          "+11 aguante",
+          "+49 bonus de armadura"
+        ],
+        "sub": "Cuero",
+        "venta": [
+          "0",
+          "70",
+          "63"
+        ]
+      },
+      "profesion": "Peletería",
+      "personajes": [
+        {
+          "n": "Memas Tour",
+          "clase": "shaman"
         }
       ]
     },
@@ -6508,6 +6611,10 @@
         },
         {
           "n": "Archi Amnesia",
+          "clase": "priest"
+        },
+        {
+          "n": "Nimassus Pater",
           "clase": "priest"
         },
         {

@@ -63,7 +63,7 @@
       "personaje": "Genethika Brisaveloz",
       "clase": "hunter",
       "raider": false,
-      "nivel": 202,
+      "nivel": 205,
       "max": 225,
       "pct": 33
     },
@@ -71,7 +71,7 @@
       "personaje": "Reaper Dead",
       "clase": "paladin",
       "raider": false,
-      "nivel": 153,
+      "nivel": 158,
       "max": 225,
       "pct": 33
     },

@@ -1,5 +1,5 @@
 {
-  "actualizado": "2026-11-28",
+  "actualizado": "2026-11-29",
   "artesanos": [
     {
       "personaje": "Aeloria Shadowsoul",
@@ -158,7 +158,7 @@
         },
         {
           "nombre": "Desuello",
-          "nivel": 291,
+          "nivel": 292,
           "max": 300
         },
         {
@@ -168,7 +168,7 @@
         },
         {
           "nombre": "Primeros auxilios",
-          "nivel": 293,
+          "nivel": 300,
           "max": 300
         }
       ]
@@ -384,7 +384,7 @@
         },
         {
           "nombre": "Encantamiento",
-          "nivel": 151,
+          "nivel": 152,
           "max": 225
         },
         {
@@ -394,7 +394,7 @@
         },
         {
           "nombre": "Pesca",
-          "nivel": 245,
+          "nivel": 256,
           "max": 300
         },
         {
@@ -797,7 +797,7 @@
       "profesiones": [
         {
           "nombre": "Sastrería",
-          "nivel": 265,
+          "nivel": 269,
           "max": 300
         },
         {
@@ -915,7 +915,7 @@
         },
         {
           "nombre": "Herboristería",
-          "nivel": 202,
+          "nivel": 205,
           "max": 225
         },
         {
@@ -1136,7 +1136,7 @@
       "profesiones": [
         {
           "nombre": "Minería",
-          "nivel": 289,
+          "nivel": 293,
           "max": 300
         },
         {
@@ -1173,7 +1173,7 @@
         },
         {
           "nombre": "Desuello",
-          "nivel": 268,
+          "nivel": 271,
           "max": 300
         },
         {
@@ -1188,7 +1188,7 @@
         },
         {
           "nombre": "Primeros auxilios",
-          "nivel": 156,
+          "nivel": 184,
           "max": 225
         }
       ]
@@ -1361,11 +1361,11 @@
         {
           "nombre": "Peletería",
           "nivel": 225,
-          "max": 225
+          "max": 300
         },
         {
           "nombre": "Desuello",
-          "nivel": 273,
+          "nivel": 278,
           "max": 300
         },
         {
@@ -1434,13 +1434,13 @@
         },
         {
           "nombre": "Cocina",
-          "nivel": 241,
+          "nivel": 270,
           "max": 300
         },
         {
           "nombre": "Pesca",
           "nivel": 225,
-          "max": 225
+          "max": 300
         },
         {
           "nombre": "Primeros auxilios",
@@ -1471,7 +1471,7 @@
         },
         {
           "nombre": "Pesca",
-          "nivel": 134,
+          "nivel": 135,
           "max": 150
         }
       ]
@@ -1520,7 +1520,7 @@
         },
         {
           "nombre": "Desuello",
-          "nivel": 235,
+          "nivel": 238,
           "max": 300
         },
         {
@@ -1535,7 +1535,7 @@
         },
         {
           "nombre": "Primeros auxilios",
-          "nivel": 220,
+          "nivel": 225,
           "max": 225
         }
       ]
@@ -1547,12 +1547,12 @@
       "profesiones": [
         {
           "nombre": "Desuello",
-          "nivel": 258,
+          "nivel": 266,
           "max": 300
         },
         {
           "nombre": "Herboristería",
-          "nivel": 153,
+          "nivel": 158,
           "max": 225
         },
         {
@@ -1601,7 +1601,7 @@
         },
         {
           "nombre": "Desuello",
-          "nivel": 294,
+          "nivel": 297,
           "max": 300
         },
         {
@@ -1611,7 +1611,7 @@
         },
         {
           "nombre": "Primeros auxilios",
-          "nivel": 283,
+          "nivel": 287,
           "max": 300
         }
       ]
@@ -3919,6 +3919,7 @@
         "Khyoraku Shunsui",
         "Layrela Rondanit",
         "Manelhon Gargon",
+        "Memas Tour",
         "Runa Ruina",
         "Shiryoku Moonfury",
         "Sugar Papy"
@@ -4006,6 +4007,7 @@
       "personajes": [
         "Edoras Duskranger",
         "Flexita Shadowsoul",
+        "Kroketa Torreja",
         "Layrela Rondanit",
         "Manelhon Gargon"
       ]
@@ -4105,7 +4107,8 @@
         "Edoras Duskranger",
         "Finn Felagund",
         "Kroketa Torreja",
-        "Layrela Rondanit"
+        "Layrela Rondanit",
+        "Memas Tour"
       ]
     },
     {
@@ -4615,6 +4618,7 @@
       "profesion": "Cocina",
       "calidad": "common",
       "personajes": [
+        "Dum Bo",
         "Edoras Duskranger",
         "Finn Felagund"
       ]
@@ -5140,6 +5144,7 @@
       "profesion": "Encantamiento",
       "calidad": "common",
       "personajes": [
+        "Christoph Crestanegra",
         "Dum Bo"
       ]
     },
@@ -5359,6 +5364,14 @@
         "Dum Bo",
         "Finn Felagund",
         "Sr Byron"
+      ]
+    },
+    {
+      "nombre": "Enchant Bracer - Deflection",
+      "profesion": "Encantamiento",
+      "calidad": "common",
+      "personajes": [
+        "Dum Bo"
       ]
     },
     {
@@ -5984,6 +5997,14 @@
       ]
     },
     {
+      "nombre": "Enchant Shield - Frost Resistance",
+      "profesion": "Encantamiento",
+      "calidad": "common",
+      "personajes": [
+        "Dum Bo"
+      ]
+    },
+    {
       "nombre": "Enchant Shield - Greater Spirit",
       "profesion": "Encantamiento",
       "calidad": "common",
@@ -6363,6 +6384,7 @@
       "calidad": "common",
       "personajes": [
         "Bartolo Tololo",
+        "Christoph Crestanegra",
         "Dum Bo",
         "Elfa Vorable",
         "Finn Felagund",
@@ -8312,7 +8334,8 @@
       "profesion": "Herrería",
       "calidad": "rare",
       "personajes": [
-        "Coloso Tempestad"
+        "Coloso Tempestad",
+        "Españoleitor Españoleitor"
       ]
     },
     {
@@ -9752,7 +9775,8 @@
       "profesion": "Peletería",
       "calidad": "common",
       "personajes": [
-        "Aurelio Amador"
+        "Aurelio Amador",
+        "Memas Tour"
       ]
     },
     {
@@ -10231,6 +10255,7 @@
       "personajes": [
         "Edoras Duskranger",
         "Manelhon Gargon",
+        "Memas Tour",
         "Palmira Natblida"
       ]
     },
@@ -10713,6 +10738,14 @@
       ]
     },
     {
+      "nombre": "Mender's Mail Gauntlets",
+      "profesion": "Peletería",
+      "calidad": "rare",
+      "personajes": [
+        "Aurelio Amador"
+      ]
+    },
+    {
       "nombre": "Moonglow Boots",
       "profesion": "Peletería",
       "calidad": "rare",
@@ -10830,7 +10863,8 @@
       "calidad": "uncommon",
       "personajes": [
         "Aurelio Amador",
-        "Manelhon Gargon"
+        "Manelhon Gargon",
+        "Memas Tour"
       ]
     },
     {
@@ -10853,7 +10887,8 @@
       "calidad": "uncommon",
       "personajes": [
         "Aurelio Amador",
-        "Manelhon Gargon"
+        "Manelhon Gargon",
+        "Memas Tour"
       ]
     },
     {
@@ -10861,7 +10896,8 @@
       "profesion": "Peletería",
       "calidad": "uncommon",
       "personajes": [
-        "Manelhon Gargon"
+        "Manelhon Gargon",
+        "Memas Tour"
       ]
     },
     {
@@ -10929,7 +10965,8 @@
       "profesion": "Peletería",
       "calidad": "common",
       "personajes": [
-        "Aurelio Amador"
+        "Aurelio Amador",
+        "Memas Tour"
       ]
     },
     {
@@ -10937,7 +10974,8 @@
       "profesion": "Peletería",
       "calidad": "common",
       "personajes": [
-        "Aurelio Amador"
+        "Aurelio Amador",
+        "Memas Tour"
       ]
     },
     {
@@ -11305,6 +11343,7 @@
       "calidad": "uncommon",
       "personajes": [
         "Manelhon Gargon",
+        "Memas Tour",
         "Runa Ruina"
       ]
     },
@@ -11313,7 +11352,8 @@
       "profesion": "Peletería",
       "calidad": "uncommon",
       "personajes": [
-        "Manelhon Gargon"
+        "Manelhon Gargon",
+        "Memas Tour"
       ]
     },
     {
@@ -11321,7 +11361,8 @@
       "profesion": "Peletería",
       "calidad": "uncommon",
       "personajes": [
-        "Manelhon Gargon"
+        "Manelhon Gargon",
+        "Memas Tour"
       ]
     },
     {
@@ -11334,6 +11375,14 @@
         "Memas Tour",
         "Palmira Natblida",
         "Tankesito Khrih"
+      ]
+    },
+    {
+      "nombre": "Warden's Leather Shoes",
+      "profesion": "Peletería",
+      "calidad": "rare",
+      "personajes": [
+        "Memas Tour"
       ]
     },
     {
@@ -11440,6 +11489,7 @@
         "Coloso Tempestad",
         "Dum Bo",
         "Finn Felagund",
+        "Mosu Warryn",
         "Shiryoku Moonfury"
       ]
     },
@@ -11455,7 +11505,6 @@
         "Espartaco Gladiador",
         "Jonaver Legends",
         "Memas Tour",
-        "Mosu Warryn",
         "Palmira Natblida",
         "Tankesito Khrih",
         "Tanki Llo"
@@ -12916,6 +12965,22 @@
       ]
     },
     {
+      "nombre": "Earthenweave Crown",
+      "profesion": "Sastrería",
+      "calidad": "uncommon",
+      "personajes": [
+        "Finn Felagund"
+      ]
+    },
+    {
+      "nombre": "Earthenweave Cuffs",
+      "profesion": "Sastrería",
+      "calidad": "uncommon",
+      "personajes": [
+        "Finn Felagund"
+      ]
+    },
+    {
       "nombre": "Enchanted Mageweave Pouch",
       "profesion": "Sastrería",
       "calidad": "uncommon",
@@ -13206,6 +13271,7 @@
         "Dum Bo",
         "Elfa Vorable",
         "Finn Felagund",
+        "Nimassus Pater",
         "Señor Ollivander",
         "Sr Byron"
       ]
@@ -13680,6 +13746,7 @@
       "calidad": "common",
       "personajes": [
         "Christoph Crestanegra",
+        "Dum Bo",
         "Finn Felagund"
       ]
     },
@@ -14061,6 +14128,15 @@
       "calidad": "uncommon",
       "personajes": [
         "Christoph Crestanegra",
+        "Dum Bo",
+        "Finn Felagund"
+      ]
+    },
+    {
+      "nombre": "Runecloth Headband",
+      "profesion": "Sastrería",
+      "calidad": "uncommon",
+      "personajes": [
         "Finn Felagund"
       ]
     },

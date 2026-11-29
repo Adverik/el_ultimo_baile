@@ -12,18 +12,18 @@
       "pct": 67
     },
     {
-      "personaje": "Shiryoku Moonfury",
-      "clase": "warrior",
+      "personaje": "Christoph Crestanegra",
+      "clase": "mage",
       "raider": false,
-      "nivel": 250,
+      "nivel": 256,
       "max": 300,
       "pct": 33
     },
     {
-      "personaje": "Christoph Crestanegra",
-      "clase": "mage",
+      "personaje": "Shiryoku Moonfury",
+      "clase": "warrior",
       "raider": false,
-      "nivel": 245,
+      "nivel": 250,
       "max": 300,
       "pct": 33
     },
@@ -48,7 +48,7 @@
       "clase": "warrior",
       "raider": false,
       "nivel": 225,
-      "max": 225,
+      "max": 300,
       "pct": 33
     },
     {
@@ -132,6 +132,14 @@
       "pct": 33
     },
     {
+      "personaje": "Nimassus Pater",
+      "clase": "priest",
+      "raider": true,
+      "nivel": 135,
+      "max": 150,
+      "pct": 33
+    },
+    {
       "personaje": "Tankesito Khrih",
       "clase": "druid",
       "raider": false,
@@ -144,14 +152,6 @@
       "clase": "paladin",
       "raider": false,
       "nivel": 135,
-      "max": 150,
-      "pct": 33
-    },
-    {
-      "personaje": "Nimassus Pater",
-      "clase": "priest",
-      "raider": true,
-      "nivel": 134,
       "max": 150,
       "pct": 33
     },
