@@ -124,6 +124,14 @@
       "pct": 33
     },
     {
+      "personaje": "Dio Hotmetal",
+      "clase": "hunter",
+      "raider": false,
+      "nivel": 139,
+      "max": 150,
+      "pct": 33
+    },
+    {
       "personaje": "Diana Flechaveloz",
       "clase": "hunter",
       "raider": false,
@@ -161,14 +169,6 @@
       "raider": true,
       "nivel": 131,
       "max": 225,
-      "pct": 33
-    },
-    {
-      "personaje": "Dio Hotmetal",
-      "clase": "hunter",
-      "raider": false,
-      "nivel": 131,
-      "max": 150,
       "pct": 33
     },
     {
@@ -446,6 +446,14 @@
     {
       "personaje": "Tio Richard",
       "clase": "paladin",
+      "raider": false,
+      "nivel": 1,
+      "max": 75,
+      "pct": 0
+    },
+    {
+      "personaje": "Tommy Durum",
+      "clase": "druid",
       "raider": false,
       "nivel": 1,
       "max": 75,

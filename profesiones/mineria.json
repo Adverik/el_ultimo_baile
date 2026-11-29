@@ -39,7 +39,7 @@
       "personaje": "La Pety",
       "clase": "rogue",
       "raider": false,
-      "nivel": 279,
+      "nivel": 291,
       "max": 300,
       "pct": 71
     },
@@ -100,20 +100,20 @@
       "pct": 41
     },
     {
+      "personaje": "Tommy Durum",
+      "clase": "druid",
+      "raider": false,
+      "nivel": 156,
+      "max": 225,
+      "pct": 12
+    },
+    {
       "personaje": "Mosu Warryn",
       "clase": "warrior",
       "raider": false,
       "nivel": 155,
       "max": 225,
       "pct": 35
-    },
-    {
-      "personaje": "Tommy Durum",
-      "clase": "druid",
-      "raider": false,
-      "nivel": 153,
-      "max": 225,
-      "pct": 12
     },
     {
       "personaje": "Arthas Yevon",
@@ -176,8 +176,8 @@
       "clase": "paladin",
       "raider": false,
       "nivel": 75,
-      "max": 75,
-      "pct": 12
+      "max": 150,
+      "pct": 29
     },
     {
       "personaje": "Grimmjow Jaegerjakez",
@@ -229,14 +229,15 @@
             9,
             10,
             11,
-            12,
+            13,
             14,
             15,
             16,
             17,
             18,
             19,
-            20
+            20,
+            21
           ]
         },
         {
@@ -281,14 +282,15 @@
             9,
             10,
             11,
-            12,
+            13,
             14,
             15,
             16,
             17,
             18,
             19,
-            20
+            20,
+            21
           ]
         },
         {
@@ -365,7 +367,7 @@
             9,
             10,
             11,
-            12,
+            13,
             14,
             15,
             16,
@@ -409,14 +411,15 @@
             9,
             10,
             11,
-            12,
+            13,
             14,
             15,
             16,
             17,
             18,
             19,
-            20
+            20,
+            21
           ]
         },
         {

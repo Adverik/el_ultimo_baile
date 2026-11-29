@@ -12,8 +12,8 @@
       "pct": 33
     },
     {
-      "personaje": "Sugar Papy",
-      "clase": "druid",
+      "personaje": "Dio Hotmetal",
+      "clase": "hunter",
       "raider": false,
       "nivel": 300,
       "max": 300,
@@ -23,15 +23,23 @@
       "personaje": "Fran Furion",
       "clase": "druid",
       "raider": true,
-      "nivel": 298,
+      "nivel": 300,
       "max": 300,
       "pct": 33
     },
     {
-      "personaje": "Dio Hotmetal",
-      "clase": "hunter",
+      "personaje": "Sugar Papy",
+      "clase": "druid",
       "raider": false,
-      "nivel": 296,
+      "nivel": 300,
+      "max": 300,
+      "pct": 33
+    },
+    {
+      "personaje": "Tommy Durum",
+      "clase": "druid",
+      "raider": false,
+      "nivel": 266,
       "max": 300,
       "pct": 33
     },
@@ -44,11 +52,11 @@
       "pct": 33
     },
     {
-      "personaje": "Tommy Durum",
-      "clase": "druid",
+      "personaje": "Genethika Brisaveloz",
+      "clase": "hunter",
       "raider": false,
-      "nivel": 259,
-      "max": 300,
+      "nivel": 208,
+      "max": 225,
       "pct": 33
     },
     {
@@ -57,14 +65,6 @@
       "raider": false,
       "nivel": 206,
       "max": 300,
-      "pct": 33
-    },
-    {
-      "personaje": "Genethika Brisaveloz",
-      "clase": "hunter",
-      "raider": false,
-      "nivel": 205,
-      "max": 225,
       "pct": 33
     },
     {

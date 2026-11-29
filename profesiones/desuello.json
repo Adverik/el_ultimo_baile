@@ -12,20 +12,20 @@
       "pct": 100
     },
     {
-      "personaje": "Runa Ruina",
-      "clase": "shaman",
-      "raider": false,
-      "nivel": 297,
-      "max": 300,
-      "pct": 33
-    },
-    {
       "personaje": "Manelhon Gargon",
       "clase": "shaman",
       "raider": true,
-      "nivel": 294,
+      "nivel": 300,
       "max": 300,
       "pct": 67
+    },
+    {
+      "personaje": "Runa Ruina",
+      "clase": "shaman",
+      "raider": false,
+      "nivel": 300,
+      "max": 300,
+      "pct": 33
     },
     {
       "personaje": "Aurelio Amador",
@@ -55,7 +55,7 @@
       "personaje": "Ildaren Belisar",
       "clase": "rogue",
       "raider": false,
-      "nivel": 268,
+      "nivel": 270,
       "max": 300,
       "pct": 33
     },
@@ -63,7 +63,7 @@
       "personaje": "Reaper Dead",
       "clase": "paladin",
       "raider": false,
-      "nivel": 266,
+      "nivel": 267,
       "max": 300,
       "pct": 33
     },
@@ -248,7 +248,7 @@
           },
           "quien": [
             0,
-            2
+            1
           ]
         },
         {

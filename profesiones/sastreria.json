@@ -39,7 +39,7 @@
       "personaje": "Señor Ollivander",
       "clase": "mage",
       "raider": false,
-      "nivel": 211,
+      "nivel": 215,
       "max": 225,
       "pct": 17
     },
@@ -2415,7 +2415,9 @@
               "99"
             ]
           },
-          "quien": []
+          "quien": [
+            4
+          ]
         },
         {
           "id": 6599,

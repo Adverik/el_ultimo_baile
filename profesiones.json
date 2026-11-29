@@ -512,7 +512,7 @@
         },
         {
           "nombre": "Herboristería",
-          "nivel": 296,
+          "nivel": 300,
           "max": 300
         },
         {
@@ -522,7 +522,7 @@
         },
         {
           "nombre": "Pesca",
-          "nivel": 131,
+          "nivel": 139,
           "max": 150
         },
         {
@@ -802,7 +802,7 @@
         },
         {
           "nombre": "Encantamiento",
-          "nivel": 285,
+          "nivel": 291,
           "max": 300
         },
         {
@@ -883,12 +883,12 @@
       "profesiones": [
         {
           "nombre": "Alquimia",
-          "nivel": 265,
+          "nivel": 276,
           "max": 300
         },
         {
           "nombre": "Herboristería",
-          "nivel": 298,
+          "nivel": 300,
           "max": 300
         },
         {
@@ -915,7 +915,7 @@
         },
         {
           "nombre": "Herboristería",
-          "nivel": 205,
+          "nivel": 208,
           "max": 225
         },
         {
@@ -1033,12 +1033,12 @@
         },
         {
           "nombre": "Desuello",
-          "nivel": 268,
+          "nivel": 270,
           "max": 300
         },
         {
           "nombre": "Cocina",
-          "nivel": 177,
+          "nivel": 183,
           "max": 225
         },
         {
@@ -1200,7 +1200,7 @@
       "profesiones": [
         {
           "nombre": "Minería",
-          "nivel": 279,
+          "nivel": 291,
           "max": 300
         },
         {
@@ -1333,7 +1333,7 @@
         },
         {
           "nombre": "Desuello",
-          "nivel": 294,
+          "nivel": 300,
           "max": 300
         },
         {
@@ -1547,7 +1547,7 @@
       "profesiones": [
         {
           "nombre": "Desuello",
-          "nivel": 266,
+          "nivel": 267,
           "max": 300
         },
         {
@@ -1601,7 +1601,7 @@
         },
         {
           "nombre": "Desuello",
-          "nivel": 297,
+          "nivel": 300,
           "max": 300
         },
         {
@@ -1687,7 +1687,7 @@
       "profesiones": [
         {
           "nombre": "Sastrería",
-          "nivel": 211,
+          "nivel": 215,
           "max": 225
         },
         {
@@ -1971,7 +1971,7 @@
         {
           "nombre": "Minería",
           "nivel": 75,
-          "max": 75
+          "max": 150
         },
         {
           "nombre": "Cocina",
@@ -2024,17 +2024,22 @@
       "profesiones": [
         {
           "nombre": "Minería",
-          "nivel": 153,
+          "nivel": 156,
           "max": 225
         },
         {
           "nombre": "Herboristería",
-          "nivel": 259,
+          "nivel": 266,
           "max": 300
         },
         {
           "nombre": "Cocina",
           "nivel": 56,
+          "max": 75
+        },
+        {
+          "nombre": "Pesca",
+          "nivel": 1,
           "max": 75
         }
       ]
@@ -2285,6 +2290,7 @@
       "profesion": "Alquimia",
       "calidad": "common",
       "personajes": [
+        "Fran Furion",
         "Sugar Papy"
       ]
     },
@@ -2475,6 +2481,14 @@
       "calidad": "common",
       "personajes": [
         "Sugar Papy"
+      ]
+    },
+    {
+      "nombre": "Fermenter",
+      "profesion": "Alquimia",
+      "calidad": "common",
+      "personajes": [
+        "Dio Hotmetal"
       ]
     },
     {
@@ -3077,6 +3091,7 @@
       "personajes": [
         "Betadine Pervinox",
         "Dio Hotmetal",
+        "Fran Furion",
         "Sugar Papy"
       ]
     },
@@ -3714,6 +3729,7 @@
         "Althez Sendagris",
         "Archi Amnesia",
         "Arthas Yevon",
+        "Bartolo Tololo",
         "Chaca Choochoo",
         "Diana Flechaveloz",
         "Dum Bo",
@@ -3762,6 +3778,7 @@
       "personajes": [
         "Althez Sendagris",
         "Arthas Yevon",
+        "Bartolo Tololo",
         "Breezy Reaver",
         "Chaca Choochoo",
         "Diana Flechaveloz",
@@ -4128,6 +4145,7 @@
         "Edoras Duskranger",
         "Espartaco Gladiador",
         "Flexita Shadowsoul",
+        "Ildaren Belisar",
         "Layrela Rondanit",
         "Manelhon Gargon",
         "Shiryoku Moonfury"
@@ -4453,6 +4471,7 @@
         "Espartaco Gladiador",
         "Finn Felagund",
         "Flexita Shadowsoul",
+        "Ildaren Belisar",
         "Kroketa Torreja",
         "Layrela Rondanit",
         "Manelhon Gargon",
@@ -4953,6 +4972,7 @@
       "personajes": [
         "Archi Amnesia",
         "Aynita Again",
+        "Bartolo Tololo",
         "Breezy Reaver",
         "Chaca Choochoo",
         "Dio Hotmetal",
@@ -5203,6 +5223,14 @@
       ]
     },
     {
+      "nombre": "Enchant 2H Weapon - Agility",
+      "profesion": "Encantamiento",
+      "calidad": "common",
+      "personajes": [
+        "Finn Felagund"
+      ]
+    },
+    {
       "nombre": "Enchant 2H Weapon - Greater Impact",
       "profesion": "Encantamiento",
       "calidad": "common",
@@ -5268,6 +5296,14 @@
         "Kadeharz Apsus",
         "Nimassus Pater",
         "Saint Peligroxa",
+        "Sr Byron"
+      ]
+    },
+    {
+      "nombre": "Enchant 2H Weapon - Strength",
+      "profesion": "Encantamiento",
+      "calidad": "common",
+      "personajes": [
         "Sr Byron"
       ]
     },
@@ -5354,6 +5390,14 @@
         "Nimassus Pater",
         "Saint Peligroxa",
         "Sr Byron"
+      ]
+    },
+    {
+      "nombre": "Enchant Boots - Spirit",
+      "profesion": "Encantamiento",
+      "calidad": "common",
+      "personajes": [
+        "Finn Felagund"
       ]
     },
     {
@@ -5930,6 +5974,14 @@
       ]
     },
     {
+      "nombre": "Enchant Gloves - Advanced Herbalism",
+      "profesion": "Encantamiento",
+      "calidad": "common",
+      "personajes": [
+        "Elfa Vorable"
+      ]
+    },
+    {
       "nombre": "Enchant Gloves - Advanced Mining",
       "profesion": "Encantamiento",
       "calidad": "common",
@@ -5955,6 +6007,14 @@
         "Bartolo Tololo",
         "Christoph Crestanegra",
         "Dum Bo",
+        "Finn Felagund"
+      ]
+    },
+    {
+      "nombre": "Enchant Gloves - Greater Agility",
+      "profesion": "Encantamiento",
+      "calidad": "common",
+      "personajes": [
         "Finn Felagund"
       ]
     },
@@ -6089,6 +6149,7 @@
       "profesion": "Encantamiento",
       "calidad": "common",
       "personajes": [
+        "Finn Felagund",
         "Sr Byron"
       ]
     },
@@ -6353,6 +6414,14 @@
         "Thundrik Volgrim",
         "Tio Richard",
         "Vaporeta Pizpireta"
+      ]
+    },
+    {
+      "nombre": "Runed Arcanite Rod",
+      "profesion": "Encantamiento",
+      "calidad": "common",
+      "personajes": [
+        "Finn Felagund"
       ]
     },
     {
@@ -9250,6 +9319,7 @@
         "Shiryoku Moonfury",
         "Tanki Llo",
         "Tharindel Magnaluz",
+        "Tio Richard",
         "Tommy Durum"
       ]
     },
@@ -9275,8 +9345,7 @@
       "profesion": "Minería",
       "calidad": "common",
       "personajes": [
-        "Grimmjow Jaegerjakez",
-        "Tio Richard"
+        "Grimmjow Jaegerjakez"
       ]
     },
     {
@@ -9336,7 +9405,8 @@
         "Samael Thallanor",
         "Shiryoku Moonfury",
         "Tanki Llo",
-        "Tharindel Magnaluz"
+        "Tharindel Magnaluz",
+        "Tio Richard"
       ]
     },
     {
@@ -9452,7 +9522,8 @@
         "Samael Thallanor",
         "Shiryoku Moonfury",
         "Tanki Llo",
-        "Tharindel Magnaluz"
+        "Tharindel Magnaluz",
+        "Tio Richard"
       ]
     },
     {
@@ -9508,7 +9579,8 @@
         "Samael Thallanor",
         "Shiryoku Moonfury",
         "Tanki Llo",
-        "Tharindel Magnaluz"
+        "Tharindel Magnaluz",
+        "Tio Richard"
       ]
     },
     {
@@ -11561,6 +11633,7 @@
         "Señor Ollivander",
         "Thundrik Volgrim",
         "Tio Richard",
+        "Tommy Durum",
         "Vaporeta Pizpireta"
       ]
     },
@@ -13986,6 +14059,14 @@
       "calidad": "uncommon",
       "personajes": [
         "Sr Byron"
+      ]
+    },
+    {
+      "nombre": "Red Mageweave Vest",
+      "profesion": "Sastrería",
+      "calidad": "uncommon",
+      "personajes": [
+        "Señor Ollivander"
       ]
     },
     {

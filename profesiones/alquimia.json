@@ -31,9 +31,9 @@
       "personaje": "Fran Furion",
       "clase": "druid",
       "raider": true,
-      "nivel": 265,
+      "nivel": 276,
       "max": 300,
-      "pct": 29
+      "pct": 30
     },
     {
       "personaje": "Layrela Rondanit",
@@ -1141,7 +1141,8 @@
             ]
           },
           "quien": [
-            1
+            1,
+            3
           ]
         },
         {
@@ -6532,7 +6533,8 @@
           "quien": [
             0,
             1,
-            2
+            2,
+            3
           ]
         },
         {
@@ -7402,7 +7404,9 @@
             "q": "common",
             "sub": "Otros"
           },
-          "quien": []
+          "quien": [
+            0
+          ]
         },
         {
           "id": 57031,

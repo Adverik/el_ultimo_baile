@@ -15,9 +15,9 @@
       "personaje": "Finn Felagund",
       "clase": "priest",
       "raider": false,
-      "nivel": 285,
+      "nivel": 291,
       "max": 300,
-      "pct": 34
+      "pct": 35
     },
     {
       "personaje": "Dum Bo",
@@ -1495,7 +1495,9 @@
               "50"
             ]
           },
-          "quien": []
+          "quien": [
+            1
+          ]
         }
       ]
     },
@@ -2089,7 +2091,8 @@
           ],
           "desc": "Encanta de forma permanente un arma cuerpo a cuerpo para que cause a menudo 40 p. de daño de Fuego extra.",
           "quien": [
-            0
+            0,
+            1
           ]
         },
         {
@@ -2743,7 +2746,9 @@
             ]
           ],
           "desc": "Encanta de forma permanente un arma cuerpo a cuerpo de dos manos para que proporcione +25 p. de agilidad.",
-          "quien": []
+          "quien": [
+            1
+          ]
         },
         {
           "id": 51804,
@@ -2908,7 +2913,9 @@
             ]
           ],
           "desc": "Encanta de forma permanente un arma cuerpo a cuerpo de dos manos para otorgar +25 p. de fuerza.",
-          "quien": []
+          "quien": [
+            0
+          ]
         }
       ]
     },
@@ -3110,7 +3117,9 @@
             ]
           ],
           "desc": "Encanta de forma permanente unas botas para que proporcionen +5 p. de espíritu.",
-          "quien": []
+          "quien": [
+            1
+          ]
         },
         {
           "id": 11387,
@@ -3572,7 +3581,9 @@
             ]
           ],
           "desc": "Encanta de forma permanente unos guantes para que concedan +5 de botánica.",
-          "quien": []
+          "quien": [
+            3
+          ]
         },
         {
           "id": 7668,
@@ -3652,7 +3663,9 @@
             ]
           ],
           "desc": "Encanta de forma permanente unos guantes para que proporcionen +10 p. de agilidad.",
-          "quien": []
+          "quien": [
+            1
+          ]
         },
         {
           "id": 11386,
