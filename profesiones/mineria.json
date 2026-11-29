@@ -20,20 +20,20 @@
       "pct": 71
     },
     {
+      "personaje": "Khyoraku Shunsui",
+      "clase": "warrior",
+      "raider": true,
+      "nivel": 300,
+      "max": 300,
+      "pct": 53
+    },
+    {
       "personaje": "Shiryoku Moonfury",
       "clase": "warrior",
       "raider": false,
       "nivel": 300,
       "max": 300,
       "pct": 71
-    },
-    {
-      "personaje": "Khyoraku Shunsui",
-      "clase": "warrior",
-      "raider": true,
-      "nivel": 293,
-      "max": 300,
-      "pct": 53
     },
     {
       "personaje": "La Pety",
@@ -47,7 +47,7 @@
       "personaje": "Althez Sendagris",
       "clase": "paladin",
       "raider": false,
-      "nivel": 257,
+      "nivel": 262,
       "max": 300,
       "pct": 53
     },
@@ -71,7 +71,7 @@
       "personaje": "Llamas Xx",
       "clase": "warrior",
       "raider": false,
-      "nivel": 232,
+      "nivel": 233,
       "max": 300,
       "pct": 53
     },
@@ -92,6 +92,22 @@
       "pct": 53
     },
     {
+      "personaje": "Tommy Durum",
+      "clase": "druid",
+      "raider": false,
+      "nivel": 162,
+      "max": 225,
+      "pct": 12
+    },
+    {
+      "personaje": "Mosu Warryn",
+      "clase": "warrior",
+      "raider": false,
+      "nivel": 159,
+      "max": 225,
+      "pct": 35
+    },
+    {
       "personaje": "Españoleitor Españoleitor",
       "clase": "warrior",
       "raider": false,
@@ -100,31 +116,15 @@
       "pct": 41
     },
     {
-      "personaje": "Tommy Durum",
-      "clase": "druid",
+      "personaje": "Hugo Forjaluz",
+      "clase": "paladin",
       "raider": false,
-      "nivel": 156,
-      "max": 225,
-      "pct": 12
-    },
-    {
-      "personaje": "Mosu Warryn",
-      "clase": "warrior",
-      "raider": false,
-      "nivel": 155,
+      "nivel": 138,
       "max": 225,
       "pct": 35
     },
     {
       "personaje": "Arthas Yevon",
-      "clase": "paladin",
-      "raider": false,
-      "nivel": 137,
-      "max": 225,
-      "pct": 35
-    },
-    {
-      "personaje": "Hugo Forjaluz",
       "clase": "paladin",
       "raider": false,
       "nivel": 137,
@@ -159,7 +159,7 @@
       "personaje": "Tanki Llo",
       "clase": "warlock",
       "raider": false,
-      "nivel": 120,
+      "nivel": 122,
       "max": 150,
       "pct": 24
     },
@@ -228,7 +228,7 @@
             8,
             9,
             10,
-            11,
+            12,
             13,
             14,
             15,
@@ -281,7 +281,7 @@
             8,
             9,
             10,
-            11,
+            12,
             13,
             14,
             15,
@@ -327,7 +327,7 @@
             8,
             9,
             10,
-            11
+            13
           ]
         },
         {
@@ -366,7 +366,7 @@
             8,
             9,
             10,
-            11,
+            12,
             13,
             14,
             15,
@@ -410,7 +410,7 @@
             8,
             9,
             10,
-            11,
+            12,
             13,
             14,
             15,
@@ -539,7 +539,7 @@
           },
           "quien": [
             1,
-            2,
+            3,
             4,
             6,
             7
@@ -634,7 +634,7 @@
           },
           "quien": [
             1,
-            2,
+            3,
             4,
             6,
             7
@@ -727,7 +727,7 @@
           },
           "quien": [
             1,
-            2,
+            3,
             4
           ]
         }

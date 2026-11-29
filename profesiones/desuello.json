@@ -31,7 +31,7 @@
       "personaje": "Aurelio Amador",
       "clase": "rogue",
       "raider": false,
-      "nivel": 292,
+      "nivel": 297,
       "max": 300,
       "pct": 33
     },
@@ -47,7 +47,7 @@
       "personaje": "Kroketa Torreja",
       "clase": "druid",
       "raider": false,
-      "nivel": 271,
+      "nivel": 272,
       "max": 300,
       "pct": 33
     },
@@ -63,7 +63,7 @@
       "personaje": "Reaper Dead",
       "clase": "paladin",
       "raider": false,
-      "nivel": 267,
+      "nivel": 268,
       "max": 300,
       "pct": 33
     },
@@ -71,7 +71,7 @@
       "personaje": "Tankesito Khrih",
       "clase": "druid",
       "raider": false,
-      "nivel": 253,
+      "nivel": 262,
       "max": 300,
       "pct": 33
     },
@@ -128,7 +128,7 @@
       "clase": "rogue",
       "raider": false,
       "nivel": 150,
-      "max": 150,
+      "max": 225,
       "pct": 33
     },
     {

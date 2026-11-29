@@ -39,7 +39,7 @@
       "personaje": "Tommy Durum",
       "clase": "druid",
       "raider": false,
-      "nivel": 266,
+      "nivel": 271,
       "max": 300,
       "pct": 33
     },
@@ -71,7 +71,7 @@
       "personaje": "Reaper Dead",
       "clase": "paladin",
       "raider": false,
-      "nivel": 158,
+      "nivel": 159,
       "max": 225,
       "pct": 33
     },
@@ -84,18 +84,18 @@
       "pct": 33
     },
     {
-      "personaje": "Tanki Llo",
-      "clase": "warlock",
+      "personaje": "Ibu Profenus",
+      "clase": "shaman",
       "raider": false,
-      "nivel": 92,
+      "nivel": 101,
       "max": 150,
       "pct": 33
     },
     {
-      "personaje": "Ibu Profenus",
-      "clase": "shaman",
+      "personaje": "Tanki Llo",
+      "clase": "warlock",
       "raider": false,
-      "nivel": 91,
+      "nivel": 94,
       "max": 150,
       "pct": 33
     },

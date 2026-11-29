@@ -12,14 +12,6 @@
       "pct": 67
     },
     {
-      "personaje": "Christoph Crestanegra",
-      "clase": "mage",
-      "raider": false,
-      "nivel": 256,
-      "max": 300,
-      "pct": 33
-    },
-    {
       "personaje": "Shiryoku Moonfury",
       "clase": "warrior",
       "raider": false,
@@ -52,6 +44,14 @@
       "pct": 33
     },
     {
+      "personaje": "Espartaco Gladiador",
+      "clase": "warrior",
+      "raider": false,
+      "nivel": 221,
+      "max": 225,
+      "pct": 33
+    },
+    {
       "personaje": "Palmira Natblida",
       "clase": "rogue",
       "raider": true,
@@ -60,18 +60,10 @@
       "pct": 33
     },
     {
-      "personaje": "Espartaco Gladiador",
-      "clase": "warrior",
-      "raider": false,
-      "nivel": 212,
-      "max": 225,
-      "pct": 33
-    },
-    {
       "personaje": "Tanki Llo",
       "clase": "warlock",
       "raider": false,
-      "nivel": 192,
+      "nivel": 194,
       "max": 225,
       "pct": 0
     },
@@ -87,7 +79,7 @@
       "personaje": "Memas Tour",
       "clase": "shaman",
       "raider": false,
-      "nivel": 183,
+      "nivel": 184,
       "max": 225,
       "pct": 33
     },
@@ -124,6 +116,14 @@
       "pct": 33
     },
     {
+      "personaje": "Tankesito Khrih",
+      "clase": "druid",
+      "raider": false,
+      "nivel": 141,
+      "max": 225,
+      "pct": 33
+    },
+    {
       "personaje": "Dio Hotmetal",
       "clase": "hunter",
       "raider": false,
@@ -145,14 +145,6 @@
       "raider": true,
       "nivel": 135,
       "max": 150,
-      "pct": 33
-    },
-    {
-      "personaje": "Tankesito Khrih",
-      "clase": "druid",
-      "raider": false,
-      "nivel": 135,
-      "max": 225,
       "pct": 33
     },
     {
@@ -248,6 +240,14 @@
       "clase": "shaman",
       "raider": false,
       "nivel": 78,
+      "max": 150,
+      "pct": 33
+    },
+    {
+      "personaje": "Ibu Profenus",
+      "clase": "shaman",
+      "raider": false,
+      "nivel": 77,
       "max": 150,
       "pct": 33
     },
@@ -352,14 +352,6 @@
       "clase": "druid",
       "raider": false,
       "nivel": 8,
-      "max": 75,
-      "pct": 0
-    },
-    {
-      "personaje": "Ibu Profenus",
-      "clase": "shaman",
-      "raider": false,
-      "nivel": 3,
       "max": 75,
       "pct": 0
     },
@@ -498,7 +490,7 @@
             4,
             5,
             6,
-            7,
+            8,
             9,
             10,
             11,

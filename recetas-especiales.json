@@ -2,68 +2,6 @@
   "actualizado": "2026-11-29",
   "recetas": [
     {
-      "id": 54409,
-      "n": "Bastón de luz trémula",
-      "q": "rare",
-      "ico": "135156",
-      "reac": [
-        [
-          "Fragmento con luz trémula grande",
-          4
-        ],
-        [
-          "Fragmento de luz trémula pequeño",
-          2
-        ],
-        [
-          "Madera de estrella",
-          4
-        ],
-        [
-          "Esencia astral superior",
-          1
-        ],
-        [
-          "Polvo extraño",
-          5
-        ],
-        [
-          "Pirita",
-          3
-        ]
-      ],
-      "desc": "Crea un bastón de luz trémula.",
-      "obj": {
-        "dano": "32 - 49 Daño",
-        "dps": "(18,4 daño por segundo)",
-        "id": 249392,
-        "ilvl": 30,
-        "lig": "Se liga al recogerlo",
-        "n": "Bastón de luz trémula",
-        "q": "rare",
-        "ranura": "Dos manos",
-        "req": 25,
-        "stats": [
-          "+11 intelecto",
-          "+11 aguante"
-        ],
-        "sub": "Bastón",
-        "vel": "Velocidad 2,20",
-        "venta": [
-          "0",
-          "6",
-          "1"
-        ]
-      },
-      "profesion": "Encantamiento",
-      "personajes": [
-        {
-          "n": "Christoph Crestanegra",
-          "clase": "mage"
-        }
-      ]
-    },
-    {
       "id": 54403,
       "n": "Champiñón místico",
       "q": "rare",
@@ -704,6 +642,54 @@
         {
           "n": "Españoleitor Españoleitor",
           "clase": "warrior"
+        }
+      ]
+    },
+    {
+      "id": 54702,
+      "n": "Camisa de anillas de protector",
+      "q": "rare",
+      "ico": "132629",
+      "reac": [
+        [
+          "Lingote de bronce",
+          4
+        ],
+        [
+          "Piedra de pulir férrea",
+          2
+        ],
+        [
+          "Ojo de tigre",
+          2
+        ]
+      ],
+      "obj": {
+        "arm": "184 armadura",
+        "id": 250490,
+        "ilvl": 20,
+        "lig": "Se liga al recogerlo",
+        "n": "Camisa de anillas de protector",
+        "q": "rare",
+        "ranura": "Pecho",
+        "req": 15,
+        "stats": [
+          "+7 aguante",
+          "+3 Defensa",
+          "+5 poder con hechizos"
+        ],
+        "sub": "Mallas",
+        "venta": [
+          "0",
+          "4",
+          "88"
+        ]
+      },
+      "profesion": "Herrería",
+      "personajes": [
+        {
+          "n": "Hugo Forjaluz",
+          "clase": "paladin"
         }
       ]
     },
@@ -2191,11 +2177,11 @@
           "clase": "shaman"
         },
         {
-          "n": "Runa Ruina",
+          "n": "Manelhon Gargon",
           "clase": "shaman"
         },
         {
-          "n": "Manelhon Gargon",
+          "n": "Runa Ruina",
           "clase": "shaman"
         },
         {
@@ -2211,16 +2197,16 @@
           "clase": "druid"
         },
         {
+          "n": "Ildaren Belisar",
+          "clase": "rogue"
+        },
+        {
           "n": "Diana Flechaveloz",
           "clase": "hunter"
         },
         {
           "n": "Kroketa Torreja",
           "clase": "druid"
-        },
-        {
-          "n": "Ildaren Belisar",
-          "clase": "rogue"
         },
         {
           "n": "Tom Kha",
@@ -2429,11 +2415,11 @@
           "clase": "shaman"
         },
         {
-          "n": "Runa Ruina",
+          "n": "Manelhon Gargon",
           "clase": "shaman"
         },
         {
-          "n": "Manelhon Gargon",
+          "n": "Runa Ruina",
           "clase": "shaman"
         },
         {
@@ -2445,12 +2431,12 @@
           "clase": "druid"
         },
         {
-          "n": "Kroketa Torreja",
-          "clase": "druid"
-        },
-        {
           "n": "Ildaren Belisar",
           "clase": "rogue"
+        },
+        {
+          "n": "Kroketa Torreja",
+          "clase": "druid"
         },
         {
           "n": "Tom Kha",
@@ -2641,6 +2627,10 @@
           "clase": "druid"
         },
         {
+          "n": "Ildaren Belisar",
+          "clase": "rogue"
+        },
+        {
           "n": "Kroketa Torreja",
           "clase": "druid"
         }
@@ -2762,12 +2752,12 @@
           "clase": "druid"
         },
         {
-          "n": "Kroketa Torreja",
-          "clase": "druid"
-        },
-        {
           "n": "Ildaren Belisar",
           "clase": "rogue"
+        },
+        {
+          "n": "Kroketa Torreja",
+          "clase": "druid"
         }
       ]
     },
@@ -3092,16 +3082,16 @@
           "clase": "druid"
         },
         {
+          "n": "Ildaren Belisar",
+          "clase": "rogue"
+        },
+        {
           "n": "Diana Flechaveloz",
           "clase": "hunter"
         },
         {
           "n": "Kroketa Torreja",
           "clase": "druid"
-        },
-        {
-          "n": "Ildaren Belisar",
-          "clase": "rogue"
         }
       ]
     },
@@ -3162,6 +3152,63 @@
         {
           "n": "Tom Kha",
           "clase": "shaman"
+        }
+      ]
+    },
+    {
+      "id": 55146,
+      "n": "Falda de cuero de defensor",
+      "q": "rare",
+      "ico": "443367",
+      "reac": [
+        [
+          "Cuero medio",
+          12
+        ],
+        [
+          "Pellejo medio curado",
+          4
+        ],
+        [
+          "Cuero prístino",
+          8
+        ],
+        [
+          "Hilo refinado",
+          3
+        ],
+        [
+          "Elixir de entereza menor",
+          8
+        ]
+      ],
+      "obj": {
+        "arm": "90 armadura",
+        "id": 252457,
+        "ilvl": 30,
+        "lig": "Se liga al recogerlo",
+        "n": "Falda de cuero de defensor",
+        "q": "rare",
+        "ranura": "Piernas",
+        "req": 25,
+        "stats": [
+          "+7 agilidad",
+          "+7 fuerza",
+          "+9 aguante",
+          "+58 bonus de armadura"
+        ],
+        "sub": "Cuero",
+        "venta": [
+          "0",
+          "27",
+          "85"
+        ]
+      },
+      "profesion": "Peletería",
+      "personajes": [
+        {
+          "n": "Tankesito Khrih",
+          "clase": "druid"
         }
       ]
     },
@@ -3921,11 +3968,11 @@
           "clase": "shaman"
         },
         {
-          "n": "Runa Ruina",
+          "n": "Manelhon Gargon",
           "clase": "shaman"
         },
         {
-          "n": "Manelhon Gargon",
+          "n": "Runa Ruina",
           "clase": "shaman"
         },
         {
@@ -3937,12 +3984,12 @@
           "clase": "druid"
         },
         {
-          "n": "Kroketa Torreja",
-          "clase": "druid"
-        },
-        {
           "n": "Ildaren Belisar",
           "clase": "rogue"
+        },
+        {
+          "n": "Kroketa Torreja",
+          "clase": "druid"
         },
         {
           "n": "Tom Kha",
@@ -4106,11 +4153,11 @@
           "clase": "shaman"
         },
         {
-          "n": "Runa Ruina",
+          "n": "Manelhon Gargon",
           "clase": "shaman"
         },
         {
-          "n": "Manelhon Gargon",
+          "n": "Runa Ruina",
           "clase": "shaman"
         },
         {
@@ -4122,12 +4169,12 @@
           "clase": "druid"
         },
         {
-          "n": "Kroketa Torreja",
-          "clase": "druid"
-        },
-        {
           "n": "Ildaren Belisar",
           "clase": "rogue"
+        },
+        {
+          "n": "Kroketa Torreja",
+          "clase": "druid"
         },
         {
           "n": "Tom Kha",
@@ -4699,10 +4746,6 @@
       "profesion": "Sastrería",
       "personajes": [
         {
-          "n": "Christoph Crestanegra",
-          "clase": "mage"
-        },
-        {
           "n": "Sr Byron",
           "clase": "warlock"
         },
@@ -4892,57 +4935,6 @@
       ]
     },
     {
-      "id": 55469,
-      "n": "Diadema sedosa de filigrana",
-      "q": "rare",
-      "ico": "132767",
-      "reac": [
-        [
-          "Madeja de paño de seda",
-          8
-        ],
-        [
-          "Hilo refinado",
-          4
-        ],
-        [
-          "Tinte cerúleo",
-          2
-        ],
-        [
-          "Seda de araña",
-          6
-        ]
-      ],
-      "obj": {
-        "arm": "38 armadura",
-        "id": 253977,
-        "ilvl": 30,
-        "lig": "Se liga al recogerlo",
-        "n": "Diadema sedosa de filigrana",
-        "q": "rare",
-        "ranura": "Cabeza",
-        "req": 25,
-        "stats": [
-          "+12 aguante",
-          "+14 Daño de Escarcha"
-        ],
-        "sub": "Tela",
-        "venta": [
-          "0",
-          "16",
-          "16"
-        ]
-      },
-      "profesion": "Sastrería",
-      "personajes": [
-        {
-          "n": "Christoph Crestanegra",
-          "clase": "mage"
-        }
-      ]
-    },
-    {
       "id": 55423,
       "n": "Fajín de arcanista novicio",
       "q": "rare",
@@ -4987,10 +4979,6 @@
         {
           "n": "Finn Felagund",
           "clase": "priest"
-        },
-        {
-          "n": "Christoph Crestanegra",
-          "clase": "mage"
         },
         {
           "n": "Sr Byron",
@@ -5152,59 +5140,6 @@
       ]
     },
     {
-      "id": 55436,
-      "n": "Gonela brillante de filigrana",
-      "q": "rare",
-      "ico": "132667",
-      "reac": [
-        [
-          "Madeja de paño de lana",
-          8
-        ],
-        [
-          "Hilo refinado",
-          4
-        ],
-        [
-          "Tinte cerúleo",
-          2
-        ],
-        [
-          "Pirita",
-          2
-        ]
-      ],
-      "obj": {
-        "arm": "37 armadura",
-        "id": 253911,
-        "ilvl": 20,
-        "lig": "Se liga al recogerlo",
-        "n": "Gonela brillante de filigrana",
-        "q": "rare",
-        "ranura": "Pecho",
-        "req": 15,
-        "stats": [
-          "+5 intelecto",
-          "+4 aguante",
-          "+3 espíritu",
-          "+9 Daño Sagrado"
-        ],
-        "sub": "Tela",
-        "venta": [
-          "0",
-          "6",
-          "50"
-        ]
-      },
-      "profesion": "Sastrería",
-      "personajes": [
-        {
-          "n": "Christoph Crestanegra",
-          "clase": "mage"
-        }
-      ]
-    },
-    {
       "id": 55464,
       "n": "Gonela de las Sombras",
       "q": "rare",
@@ -5317,64 +5252,7 @@
           "clase": "priest"
         },
         {
-          "n": "Christoph Crestanegra",
-          "clase": "mage"
-        },
-        {
           "n": "Dum Bo",
-          "clase": "mage"
-        }
-      ]
-    },
-    {
-      "id": 55435,
-      "n": "Gonela nacarada de filigrana",
-      "q": "rare",
-      "ico": "132692",
-      "reac": [
-        [
-          "Madeja de paño de lana",
-          8
-        ],
-        [
-          "Hilo refinado",
-          4
-        ],
-        [
-          "Tinte cerúleo",
-          2
-        ],
-        [
-          "Perla lustrosa pequeña",
-          2
-        ]
-      ],
-      "obj": {
-        "arm": "37 armadura",
-        "id": 253909,
-        "ilvl": 20,
-        "lig": "Se liga al recogerlo",
-        "n": "Gonela nacarada de filigrana",
-        "q": "rare",
-        "ranura": "Pecho",
-        "req": 15,
-        "stats": [
-          "+5 intelecto",
-          "+4 aguante",
-          "+3 espíritu",
-          "+9 Daño Arcano"
-        ],
-        "sub": "Tela",
-        "venta": [
-          "0",
-          "7",
-          "13"
-        ]
-      },
-      "profesion": "Sastrería",
-      "personajes": [
-        {
-          "n": "Christoph Crestanegra",
           "clase": "mage"
         }
       ]
@@ -5491,10 +5369,6 @@
         {
           "n": "Finn Felagund",
           "clase": "priest"
-        },
-        {
-          "n": "Christoph Crestanegra",
-          "clase": "mage"
         },
         {
           "n": "Micro Bolas",
@@ -5921,59 +5795,6 @@
       ]
     },
     {
-      "id": 55451,
-      "n": "Leotardos de llamas de filigrana",
-      "q": "rare",
-      "ico": "134586",
-      "reac": [
-        [
-          "Madeja de paño de seda",
-          8
-        ],
-        [
-          "Hilo refinado",
-          4
-        ],
-        [
-          "Tinte cerúleo",
-          2
-        ],
-        [
-          "Aceite de fuego",
-          4
-        ]
-      ],
-      "obj": {
-        "arm": "37 armadura",
-        "id": 253941,
-        "ilvl": 25,
-        "lig": "Se liga al recogerlo",
-        "n": "Leotardos de llamas de filigrana",
-        "q": "rare",
-        "ranura": "Piernas",
-        "req": 20,
-        "stats": [
-          "+6 intelecto",
-          "+5 aguante",
-          "+4 espíritu",
-          "+11 Daño de Fuego"
-        ],
-        "sub": "Tela",
-        "venta": [
-          "0",
-          "13",
-          "22"
-        ]
-      },
-      "profesion": "Sastrería",
-      "personajes": [
-        {
-          "n": "Christoph Crestanegra",
-          "clase": "mage"
-        }
-      ]
-    },
-    {
       "id": 55453,
       "n": "Leotardos nacarados de filigrana",
       "q": "rare",
@@ -6077,59 +5898,6 @@
         {
           "n": "Nimassus Pater",
           "clase": "priest"
-        }
-      ]
-    },
-    {
-      "id": 55450,
-      "n": "Leotardos sedosos de filigrana",
-      "q": "rare",
-      "ico": "134588",
-      "reac": [
-        [
-          "Madeja de paño de seda",
-          8
-        ],
-        [
-          "Hilo refinado",
-          4
-        ],
-        [
-          "Tinte cerúleo",
-          2
-        ],
-        [
-          "Seda de araña",
-          4
-        ]
-      ],
-      "obj": {
-        "arm": "37 armadura",
-        "id": 253939,
-        "ilvl": 25,
-        "lig": "Se liga al recogerlo",
-        "n": "Leotardos sedosos de filigrana",
-        "q": "rare",
-        "ranura": "Piernas",
-        "req": 20,
-        "stats": [
-          "+6 intelecto",
-          "+5 aguante",
-          "+4 espíritu",
-          "+11 Daño de Escarcha"
-        ],
-        "sub": "Tela",
-        "venta": [
-          "0",
-          "13",
-          "12"
-        ]
-      },
-      "profesion": "Sastrería",
-      "personajes": [
-        {
-          "n": "Christoph Crestanegra",
-          "clase": "mage"
         }
       ]
     },
@@ -6287,6 +6055,10 @@
         {
           "n": "Aeloria Shadowsoul",
           "clase": "priest"
+        },
+        {
+          "n": "Bartolo Tololo",
+          "clase": "priest"
         }
       ]
     },
@@ -6368,6 +6140,10 @@
         {
           "n": "Aeloria Shadowsoul",
           "clase": "priest"
+        },
+        {
+          "n": "Bartolo Tololo",
+          "clase": "priest"
         }
       ]
     },
@@ -6423,10 +6199,6 @@
       "profesion": "Sastrería",
       "personajes": [
         {
-          "n": "Christoph Crestanegra",
-          "clase": "mage"
-        },
-        {
           "n": "Sr Byron",
           "clase": "warlock"
         },
@@ -6448,6 +6220,10 @@
         },
         {
           "n": "Aeloria Shadowsoul",
+          "clase": "priest"
+        },
+        {
+          "n": "Bartolo Tololo",
           "clase": "priest"
         }
       ]
@@ -6530,6 +6306,10 @@
         {
           "n": "Aeloria Shadowsoul",
           "clase": "priest"
+        },
+        {
+          "n": "Bartolo Tololo",
+          "clase": "priest"
         }
       ]
     },
@@ -6590,10 +6370,6 @@
           "clase": "priest"
         },
         {
-          "n": "Christoph Crestanegra",
-          "clase": "mage"
-        },
-        {
           "n": "Sr Byron",
           "clase": "warlock"
         },
@@ -6619,6 +6395,10 @@
         },
         {
           "n": "Aeloria Shadowsoul",
+          "clase": "priest"
+        },
+        {
+          "n": "Bartolo Tololo",
           "clase": "priest"
         }
       ]
@@ -6696,6 +6476,10 @@
         },
         {
           "n": "Aeloria Shadowsoul",
+          "clase": "priest"
+        },
+        {
+          "n": "Bartolo Tololo",
           "clase": "priest"
         }
       ]

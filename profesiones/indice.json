@@ -10,7 +10,7 @@
     "slug": "cocina",
     "nombre": "Cocina",
     "ico": "133971",
-    "artesanos": 70,
+    "artesanos": 69,
     "total": 132
   },
   {
@@ -24,7 +24,7 @@
     "slug": "encantamiento",
     "nombre": "Encantamiento",
     "ico": "136244",
-    "artesanos": 16,
+    "artesanos": 15,
     "total": 262
   },
   {
@@ -66,21 +66,21 @@
     "slug": "pesca",
     "nombre": "Pesca",
     "ico": "136245",
-    "artesanos": 57,
+    "artesanos": 56,
     "total": 3
   },
   {
     "slug": "primeros-auxilios",
     "nombre": "Primeros auxilios",
     "ico": "135966",
-    "artesanos": 52,
+    "artesanos": 51,
     "total": 32
   },
   {
     "slug": "sastreria",
     "nombre": "Sastrería",
     "ico": "136249",
-    "artesanos": 19,
+    "artesanos": 18,
     "total": 471
   }
 ]
