@@ -1,5 +1,5 @@
 {
-  "actualizado": "2026-11-29",
+  "actualizado": "2026-11-30",
   "artesanos": [
     {
       "personaje": "Aeloria Shadowsoul",
@@ -158,7 +158,7 @@
         },
         {
           "nombre": "Desuello",
-          "nivel": 297,
+          "nivel": 300,
           "max": 300
         },
         {
@@ -320,7 +320,7 @@
         },
         {
           "nombre": "Desuello",
-          "nivel": 215,
+          "nivel": 221,
           "max": 225
         },
         {
@@ -330,7 +330,7 @@
         },
         {
           "nombre": "Pesca",
-          "nivel": 105,
+          "nivel": 107,
           "max": 150
         },
         {
@@ -411,7 +411,7 @@
       "profesiones": [
         {
           "nombre": "Minería",
-          "nivel": 254,
+          "nivel": 270,
           "max": 300
         },
         {
@@ -587,33 +587,6 @@
       ]
     },
     {
-      "personaje": "Elfa Vorable",
-      "clase": "druid",
-      "raider": false,
-      "profesiones": [
-        {
-          "nombre": "Sastrería",
-          "nivel": 167,
-          "max": 225
-        },
-        {
-          "nombre": "Encantamiento",
-          "nivel": 225,
-          "max": 225
-        },
-        {
-          "nombre": "Cocina",
-          "nivel": 225,
-          "max": 225
-        },
-        {
-          "nombre": "Pesca",
-          "nivel": 175,
-          "max": 225
-        }
-      ]
-    },
-    {
       "personaje": "Espartaco Gladiador",
       "clase": "warrior",
       "raider": false,
@@ -672,8 +645,8 @@
         },
         {
           "nombre": "Primeros auxilios",
-          "nivel": 216,
-          "max": 225
+          "nivel": 228,
+          "max": 300
         }
       ]
     },
@@ -851,7 +824,7 @@
       "profesiones": [
         {
           "nombre": "Alquimia",
-          "nivel": 276,
+          "nivel": 285,
           "max": 300
         },
         {
@@ -883,7 +856,7 @@
         },
         {
           "nombre": "Herboristería",
-          "nivel": 208,
+          "nivel": 213,
           "max": 225
         },
         {
@@ -974,17 +947,17 @@
         },
         {
           "nombre": "Herboristería",
-          "nivel": 101,
+          "nivel": 118,
           "max": 150
         },
         {
           "nombre": "Cocina",
-          "nivel": 12,
+          "nivel": 17,
           "max": 75
         },
         {
           "nombre": "Pesca",
-          "nivel": 77,
+          "nivel": 83,
           "max": 150
         }
       ]
@@ -1001,7 +974,7 @@
         },
         {
           "nombre": "Desuello",
-          "nivel": 270,
+          "nivel": 272,
           "max": 300
         },
         {
@@ -1016,7 +989,7 @@
         },
         {
           "nombre": "Primeros auxilios",
-          "nivel": 221,
+          "nivel": 225,
           "max": 225
         }
       ]
@@ -1168,7 +1141,7 @@
       "profesiones": [
         {
           "nombre": "Minería",
-          "nivel": 291,
+          "nivel": 298,
           "max": 300
         },
         {
@@ -1232,27 +1205,27 @@
       "profesiones": [
         {
           "nombre": "Minería",
-          "nivel": 233,
+          "nivel": 236,
           "max": 300
         },
         {
           "nombre": "Herrería",
-          "nivel": 181,
+          "nivel": 185,
           "max": 225
         },
         {
           "nombre": "Cocina",
-          "nivel": 44,
+          "nivel": 70,
           "max": 75
         },
         {
           "nombre": "Pesca",
-          "nivel": 20,
-          "max": 75
+          "nivel": 85,
+          "max": 150
         },
         {
           "nombre": "Primeros auxilios",
-          "nivel": 276,
+          "nivel": 280,
           "max": 300
         }
       ]
@@ -1316,7 +1289,7 @@
         },
         {
           "nombre": "Primeros auxilios",
-          "nivel": 225,
+          "nivel": 237,
           "max": 300
         }
       ]
@@ -1333,7 +1306,7 @@
         },
         {
           "nombre": "Desuello",
-          "nivel": 278,
+          "nivel": 280,
           "max": 300
         },
         {
@@ -1343,7 +1316,7 @@
         },
         {
           "nombre": "Pesca",
-          "nivel": 184,
+          "nivel": 186,
           "max": 225
         },
         {
@@ -1392,12 +1365,12 @@
       "profesiones": [
         {
           "nombre": "Minería",
-          "nivel": 159,
+          "nivel": 168,
           "max": 225
         },
         {
           "nombre": "Herrería",
-          "nivel": 146,
+          "nivel": 159,
           "max": 225
         },
         {
@@ -1412,7 +1385,7 @@
         },
         {
           "nombre": "Primeros auxilios",
-          "nivel": 177,
+          "nivel": 186,
           "max": 225
         }
       ]
@@ -1488,7 +1461,7 @@
         },
         {
           "nombre": "Desuello",
-          "nivel": 238,
+          "nivel": 249,
           "max": 300
         },
         {
@@ -1520,7 +1493,7 @@
         },
         {
           "nombre": "Herboristería",
-          "nivel": 159,
+          "nivel": 161,
           "max": 225
         },
         {
@@ -1825,7 +1798,7 @@
         },
         {
           "nombre": "Pesca",
-          "nivel": 141,
+          "nivel": 143,
           "max": 225
         },
         {
@@ -1842,8 +1815,8 @@
       "profesiones": [
         {
           "nombre": "Minería",
-          "nivel": 122,
-          "max": 150
+          "nivel": 140,
+          "max": 225
         },
         {
           "nombre": "Herboristería",
@@ -1953,7 +1926,7 @@
         },
         {
           "nombre": "Primeros auxilios",
-          "nivel": 225,
+          "nivel": 238,
           "max": 300
         }
       ]
@@ -1992,7 +1965,7 @@
       "profesiones": [
         {
           "nombre": "Minería",
-          "nivel": 162,
+          "nivel": 168,
           "max": 225
         },
         {
@@ -2286,7 +2259,8 @@
       "calidad": "common",
       "personajes": [
         "Betadine Pervinox",
-        "Dio Hotmetal"
+        "Dio Hotmetal",
+        "Fran Furion"
       ]
     },
     {
@@ -2662,6 +2636,7 @@
       "calidad": "common",
       "personajes": [
         "Betadine Pervinox",
+        "Fran Furion",
         "Sugar Papy"
       ]
     },
@@ -2930,7 +2905,8 @@
       "profesion": "Alquimia",
       "calidad": "common",
       "personajes": [
-        "Betadine Pervinox"
+        "Betadine Pervinox",
+        "Fran Furion"
       ]
     },
     {
@@ -3145,7 +3121,6 @@
         "Diana Flechaveloz",
         "Dum Bo",
         "Edoras Duskranger",
-        "Elfa Vorable",
         "Flexita Shadowsoul",
         "Khyoraku Shunsui",
         "Kroketa Torreja",
@@ -3182,7 +3157,6 @@
         "Don Josechu",
         "Dum Bo",
         "Edoras Duskranger",
-        "Elfa Vorable",
         "Espartaco Gladiador",
         "Españoleitor Españoleitor",
         "Farhan Ironbeard",
@@ -3295,6 +3269,7 @@
         "Khyoraku Shunsui",
         "Kroketa Torreja",
         "Layrela Rondanit",
+        "Llamas Xx",
         "Manelhon Gargon",
         "Memas Tour",
         "Micro Bolas",
@@ -3324,7 +3299,6 @@
         "Dio Hotmetal",
         "Dum Bo",
         "Edoras Duskranger",
-        "Elfa Vorable",
         "Espartaco Gladiador",
         "Finn Felagund",
         "Flexita Shadowsoul",
@@ -3350,6 +3324,7 @@
         "Sr Byron",
         "Sugar Papy",
         "Tankesito Khrih",
+        "Tanki Llo",
         "Tharindel Magnaluz",
         "Tom Kha"
       ]
@@ -3365,7 +3340,6 @@
         "Coloso Tempestad",
         "Diana Flechaveloz",
         "Dio Hotmetal",
-        "Elfa Vorable",
         "Flexita Shadowsoul",
         "Hugo Forjaluz",
         "Ildaren Belisar",
@@ -3388,7 +3362,6 @@
         "Diana Flechaveloz",
         "Dum Bo",
         "Edoras Duskranger",
-        "Elfa Vorable",
         "Espartaco Gladiador",
         "Finn Felagund",
         "Flexita Shadowsoul",
@@ -3425,7 +3398,6 @@
         "Cuzcu Aker",
         "Dum Bo",
         "Edoras Duskranger",
-        "Elfa Vorable",
         "Espartaco Gladiador",
         "Finn Felagund",
         "Khyoraku Shunsui",
@@ -3450,7 +3422,6 @@
         "Diana Flechaveloz",
         "Dum Bo",
         "Edoras Duskranger",
-        "Elfa Vorable",
         "Finn Felagund",
         "Ildaren Belisar",
         "Jonaver Legends",
@@ -3498,7 +3469,6 @@
         "Don Josechu",
         "Dum Bo",
         "Edoras Duskranger",
-        "Elfa Vorable",
         "Espartaco Gladiador",
         "Españoleitor Españoleitor",
         "Farhan Ironbeard",
@@ -3623,7 +3593,6 @@
         "Dio Hotmetal",
         "Dum Bo",
         "Edoras Duskranger",
-        "Elfa Vorable",
         "Espartaco Gladiador",
         "Finn Felagund",
         "Flexita Shadowsoul",
@@ -3669,7 +3638,6 @@
         "Dio Hotmetal",
         "Dum Bo",
         "Edoras Duskranger",
-        "Elfa Vorable",
         "Espartaco Gladiador",
         "Finn Felagund",
         "Flexita Shadowsoul",
@@ -3710,7 +3678,6 @@
         "Diana Flechaveloz",
         "Dum Bo",
         "Edoras Duskranger",
-        "Elfa Vorable",
         "Espartaco Gladiador",
         "Finn Felagund",
         "Flexita Shadowsoul",
@@ -3760,7 +3727,6 @@
         "Diana Flechaveloz",
         "Dum Bo",
         "Edoras Duskranger",
-        "Elfa Vorable",
         "Espartaco Gladiador",
         "Flexita Shadowsoul",
         "Kroketa Torreja",
@@ -3789,7 +3755,6 @@
         "Dio Hotmetal",
         "Dum Bo",
         "Edoras Duskranger",
-        "Elfa Vorable",
         "Espartaco Gladiador",
         "Finn Felagund",
         "Flexita Shadowsoul",
@@ -3858,7 +3823,6 @@
       "profesion": "Cocina",
       "calidad": "common",
       "personajes": [
-        "Elfa Vorable",
         "Kroketa Torreja",
         "Manelhon Gargon"
       ]
@@ -3878,7 +3842,6 @@
         "Diana Flechaveloz",
         "Dum Bo",
         "Edoras Duskranger",
-        "Elfa Vorable",
         "Espartaco Gladiador",
         "Finn Felagund",
         "Flexita Shadowsoul",
@@ -3934,7 +3897,6 @@
         "Diana Flechaveloz",
         "Dum Bo",
         "Edoras Duskranger",
-        "Elfa Vorable",
         "Espartaco Gladiador",
         "Finn Felagund",
         "Flexita Shadowsoul",
@@ -3964,13 +3926,13 @@
         "Coloso Tempestad",
         "Dum Bo",
         "Edoras Duskranger",
-        "Elfa Vorable",
         "Flexita Shadowsoul",
         "Grimmjow Jaegerjakez",
         "Jonaver Legends",
         "Khyoraku Shunsui",
         "Kroketa Torreja",
         "La Pety",
+        "Llamas Xx",
         "Manelhon Gargon",
         "Memas Tour",
         "Mosu Warryn",
@@ -4031,7 +3993,6 @@
         "Don Josechu",
         "Dum Bo",
         "Edoras Duskranger",
-        "Elfa Vorable",
         "Espartaco Gladiador",
         "Españoleitor Españoleitor",
         "Farhan Ironbeard",
@@ -4192,7 +4153,6 @@
         "Cuzcu Aker",
         "Dum Bo",
         "Edoras Duskranger",
-        "Elfa Vorable",
         "Espartaco Gladiador",
         "Finn Felagund",
         "Flexita Shadowsoul",
@@ -4219,7 +4179,6 @@
         "Diana Flechaveloz",
         "Dum Bo",
         "Edoras Duskranger",
-        "Elfa Vorable",
         "Espartaco Gladiador",
         "Finn Felagund",
         "Ildaren Belisar",
@@ -4264,7 +4223,6 @@
         "Diana Flechaveloz",
         "Dio Hotmetal",
         "Dum Bo",
-        "Elfa Vorable",
         "Espartaco Gladiador",
         "Finn Felagund",
         "Flexita Shadowsoul",
@@ -4292,7 +4250,6 @@
       "personajes": [
         "Dum Bo",
         "Edoras Duskranger",
-        "Elfa Vorable",
         "Espartaco Gladiador",
         "Finn Felagund",
         "Kroketa Torreja",
@@ -4333,7 +4290,6 @@
         "Diana Flechaveloz",
         "Dum Bo",
         "Edoras Duskranger",
-        "Elfa Vorable",
         "Grimmjow Jaegerjakez",
         "Kadeharz Apsus",
         "Khyoraku Shunsui",
@@ -4385,7 +4341,6 @@
         "Dio Hotmetal",
         "Dum Bo",
         "Edoras Duskranger",
-        "Elfa Vorable",
         "Espartaco Gladiador",
         "Finn Felagund",
         "Ildaren Belisar",
@@ -4422,7 +4377,6 @@
         "Diana Flechaveloz",
         "Dio Hotmetal",
         "Dum Bo",
-        "Elfa Vorable",
         "Flexita Shadowsoul",
         "Jonaver Legends",
         "Khyoraku Shunsui",
@@ -4444,7 +4398,6 @@
       "personajes": [
         "Dum Bo",
         "Edoras Duskranger",
-        "Elfa Vorable",
         "Espartaco Gladiador",
         "Finn Felagund",
         "Flexita Shadowsoul",
@@ -4481,7 +4434,6 @@
         "Don Josechu",
         "Dum Bo",
         "Edoras Duskranger",
-        "Elfa Vorable",
         "Espartaco Gladiador",
         "Españoleitor Españoleitor",
         "Farhan Ironbeard",
@@ -4543,7 +4495,6 @@
         "Diana Flechaveloz",
         "Dum Bo",
         "Edoras Duskranger",
-        "Elfa Vorable",
         "Espartaco Gladiador",
         "Finn Felagund",
         "Ildaren Belisar",
@@ -4562,7 +4513,6 @@
         "Coloso Tempestad",
         "Cuzcu Aker",
         "Edoras Duskranger",
-        "Elfa Vorable",
         "Jonaver Legends",
         "Kroketa Torreja",
         "Layrela Rondanit",
@@ -4595,7 +4545,6 @@
         "Cuzcu Aker",
         "Dum Bo",
         "Edoras Duskranger",
-        "Elfa Vorable",
         "Finn Felagund",
         "Ildaren Belisar",
         "Jonaver Legends",
@@ -4623,7 +4572,6 @@
       "profesion": "Cocina",
       "calidad": "common",
       "personajes": [
-        "Elfa Vorable",
         "Hugo Forjaluz"
       ]
     },
@@ -4643,7 +4591,6 @@
         "Diana Flechaveloz",
         "Dum Bo",
         "Edoras Duskranger",
-        "Elfa Vorable",
         "Espartaco Gladiador",
         "Finn Felagund",
         "Flexita Shadowsoul",
@@ -4671,7 +4618,6 @@
         "Diana Flechaveloz",
         "Dum Bo",
         "Edoras Duskranger",
-        "Elfa Vorable",
         "Grimmjow Jaegerjakez",
         "Kadeharz Apsus",
         "Khyoraku Shunsui",
@@ -4689,7 +4635,6 @@
         "Diana Flechaveloz",
         "Dum Bo",
         "Edoras Duskranger",
-        "Elfa Vorable",
         "Finn Felagund",
         "Fitipaldi Sendaumbria",
         "Flexita Shadowsoul",
@@ -4744,7 +4689,6 @@
         "Dio Hotmetal",
         "Dum Bo",
         "Edoras Duskranger",
-        "Elfa Vorable",
         "Espartaco Gladiador",
         "Finn Felagund",
         "Flexita Shadowsoul",
@@ -4779,7 +4723,6 @@
         "Diana Flechaveloz",
         "Dum Bo",
         "Edoras Duskranger",
-        "Elfa Vorable",
         "Finn Felagund",
         "Ildaren Belisar",
         "Khyoraku Shunsui",
@@ -4810,7 +4753,6 @@
         "Dio Hotmetal",
         "Dum Bo",
         "Edoras Duskranger",
-        "Elfa Vorable",
         "Espartaco Gladiador",
         "Filps Pachamamamon",
         "Finn Felagund",
@@ -4857,7 +4799,6 @@
         "Coloso Tempestad",
         "Dum Bo",
         "Edoras Duskranger",
-        "Elfa Vorable",
         "Espartaco Gladiador",
         "Finn Felagund",
         "Flexita Shadowsoul",
@@ -4884,6 +4825,14 @@
         "Runa Ruina",
         "Shiryoku Moonfury",
         "Sugar Papy"
+      ]
+    },
+    {
+      "nombre": "Steaming Stag Steak",
+      "profesion": "Cocina",
+      "calidad": "common",
+      "personajes": [
+        "Shiryoku Moonfury"
       ]
     },
     {
@@ -4926,7 +4875,6 @@
         "Diana Flechaveloz",
         "Dum Bo",
         "Edoras Duskranger",
-        "Elfa Vorable",
         "Espartaco Gladiador",
         "Finn Felagund",
         "Flexita Shadowsoul",
@@ -5002,6 +4950,7 @@
       "profesion": "Cocina",
       "calidad": "common",
       "personajes": [
+        "Mosu Warryn",
         "Sugar Papy"
       ]
     },
@@ -5013,7 +4962,6 @@
         "Chaca Choochoo",
         "Coloso Tempestad",
         "Dum Bo",
-        "Elfa Vorable",
         "Espartaco Gladiador",
         "Flexita Shadowsoul",
         "Layrela Rondanit",
@@ -5035,7 +4983,6 @@
         "Cuzcu Aker",
         "Dum Bo",
         "Edoras Duskranger",
-        "Elfa Vorable",
         "Flexita Shadowsoul",
         "Grimmjow Jaegerjakez",
         "Jonaver Legends",
@@ -5155,7 +5102,6 @@
         "Archi Amnesia",
         "Bartolo Tololo",
         "Dum Bo",
-        "Elfa Vorable",
         "Finn Felagund",
         "Kadeharz Apsus",
         "Micro Bolas",
@@ -5185,7 +5131,6 @@
         "Archi Amnesia",
         "Bartolo Tololo",
         "Dum Bo",
-        "Elfa Vorable",
         "Finn Felagund",
         "Kadeharz Apsus",
         "Micro Bolas",
@@ -5222,7 +5167,6 @@
       "calidad": "common",
       "personajes": [
         "Dum Bo",
-        "Elfa Vorable",
         "Finn Felagund",
         "Sr Byron"
       ]
@@ -5234,7 +5178,6 @@
       "personajes": [
         "Bartolo Tololo",
         "Dum Bo",
-        "Elfa Vorable",
         "Finn Felagund",
         "Kadeharz Apsus",
         "Sr Byron"
@@ -5245,8 +5188,7 @@
       "profesion": "Encantamiento",
       "calidad": "common",
       "personajes": [
-        "Dum Bo",
-        "Elfa Vorable"
+        "Dum Bo"
       ]
     },
     {
@@ -5267,7 +5209,6 @@
       "personajes": [
         "Bartolo Tololo",
         "Dum Bo",
-        "Elfa Vorable",
         "Finn Felagund",
         "Kadeharz Apsus",
         "Nimassus Pater",
@@ -5307,7 +5248,6 @@
       "calidad": "common",
       "personajes": [
         "Dum Bo",
-        "Elfa Vorable",
         "Finn Felagund",
         "Sr Byron"
       ]
@@ -5326,7 +5266,6 @@
       "calidad": "common",
       "personajes": [
         "Dum Bo",
-        "Elfa Vorable",
         "Finn Felagund",
         "Sr Byron"
       ]
@@ -5337,7 +5276,6 @@
       "calidad": "common",
       "personajes": [
         "Dum Bo",
-        "Elfa Vorable",
         "Finn Felagund",
         "Nimassus Pater"
       ]
@@ -5359,7 +5297,6 @@
       "personajes": [
         "Bartolo Tololo",
         "Dum Bo",
-        "Elfa Vorable",
         "Finn Felagund",
         "Kadeharz Apsus",
         "Nimassus Pater",
@@ -5420,7 +5357,6 @@
         "Archi Amnesia",
         "Bartolo Tololo",
         "Dum Bo",
-        "Elfa Vorable",
         "Finn Felagund",
         "Kadeharz Apsus",
         "Micro Bolas",
@@ -5444,21 +5380,12 @@
       ]
     },
     {
-      "nombre": "Enchant Bracer - Lesser Healing Power",
-      "profesion": "Encantamiento",
-      "calidad": "common",
-      "personajes": [
-        "Elfa Vorable"
-      ]
-    },
-    {
       "nombre": "Enchant Bracer - Lesser Intellect",
       "profesion": "Encantamiento",
       "calidad": "common",
       "personajes": [
         "Bartolo Tololo",
         "Dum Bo",
-        "Elfa Vorable",
         "Finn Felagund",
         "Kadeharz Apsus",
         "Sr Byron"
@@ -5470,7 +5397,6 @@
       "calidad": "common",
       "personajes": [
         "Dum Bo",
-        "Elfa Vorable",
         "Nimassus Pater"
       ]
     },
@@ -5481,19 +5407,10 @@
       "personajes": [
         "Bartolo Tololo",
         "Dum Bo",
-        "Elfa Vorable",
         "Finn Felagund",
         "Kadeharz Apsus",
         "Saint Peligroxa",
         "Sr Byron"
-      ]
-    },
-    {
-      "nombre": "Enchant Bracer - Lesser Strength",
-      "profesion": "Encantamiento",
-      "calidad": "common",
-      "personajes": [
-        "Elfa Vorable"
       ]
     },
     {
@@ -5512,7 +5429,6 @@
         "Aeloria Shadowsoul",
         "Bartolo Tololo",
         "Dum Bo",
-        "Elfa Vorable",
         "Finn Felagund",
         "Kadeharz Apsus",
         "Nimassus Pater",
@@ -5528,7 +5444,6 @@
         "Archi Amnesia",
         "Bartolo Tololo",
         "Dum Bo",
-        "Elfa Vorable",
         "Finn Felagund",
         "Kadeharz Apsus",
         "Micro Bolas",
@@ -5546,8 +5461,7 @@
       "profesion": "Encantamiento",
       "calidad": "common",
       "personajes": [
-        "Dum Bo",
-        "Elfa Vorable"
+        "Dum Bo"
       ]
     },
     {
@@ -5558,7 +5472,6 @@
         "Aeloria Shadowsoul",
         "Bartolo Tololo",
         "Dum Bo",
-        "Elfa Vorable",
         "Finn Felagund",
         "Kadeharz Apsus",
         "Nimassus Pater",
@@ -5582,7 +5495,6 @@
       "calidad": "common",
       "personajes": [
         "Dum Bo",
-        "Elfa Vorable",
         "Finn Felagund",
         "Sr Byron"
       ]
@@ -5593,7 +5505,6 @@
       "calidad": "common",
       "personajes": [
         "Dum Bo",
-        "Elfa Vorable",
         "Finn Felagund",
         "Sr Byron"
       ]
@@ -5604,7 +5515,6 @@
       "calidad": "common",
       "personajes": [
         "Dum Bo",
-        "Elfa Vorable",
         "Finn Felagund",
         "Sr Byron"
       ]
@@ -5623,7 +5533,6 @@
       "calidad": "common",
       "personajes": [
         "Dum Bo",
-        "Elfa Vorable",
         "Finn Felagund",
         "Sr Byron"
       ]
@@ -5634,7 +5543,6 @@
       "calidad": "common",
       "personajes": [
         "Dum Bo",
-        "Elfa Vorable",
         "Finn Felagund",
         "Sr Byron"
       ]
@@ -5647,7 +5555,6 @@
         "Aeloria Shadowsoul",
         "Bartolo Tololo",
         "Dum Bo",
-        "Elfa Vorable",
         "Finn Felagund",
         "Kadeharz Apsus",
         "Micro Bolas",
@@ -5666,7 +5573,6 @@
       "personajes": [
         "Bartolo Tololo",
         "Dum Bo",
-        "Elfa Vorable",
         "Finn Felagund",
         "Kadeharz Apsus",
         "Sr Byron"
@@ -5679,7 +5585,6 @@
       "personajes": [
         "Bartolo Tololo",
         "Dum Bo",
-        "Elfa Vorable",
         "Finn Felagund",
         "Kadeharz Apsus",
         "Sr Byron"
@@ -5693,7 +5598,6 @@
         "Aeloria Shadowsoul",
         "Bartolo Tololo",
         "Dum Bo",
-        "Elfa Vorable",
         "Finn Felagund",
         "Kadeharz Apsus",
         "Nimassus Pater",
@@ -5707,7 +5611,6 @@
       "calidad": "common",
       "personajes": [
         "Dum Bo",
-        "Elfa Vorable",
         "Finn Felagund",
         "Sr Byron"
       ]
@@ -5720,7 +5623,6 @@
         "Aeloria Shadowsoul",
         "Bartolo Tololo",
         "Dum Bo",
-        "Elfa Vorable",
         "Finn Felagund",
         "Kadeharz Apsus",
         "Micro Bolas",
@@ -5738,7 +5640,6 @@
         "Aeloria Shadowsoul",
         "Bartolo Tololo",
         "Dum Bo",
-        "Elfa Vorable",
         "Finn Felagund",
         "Kadeharz Apsus",
         "Nimassus Pater",
@@ -5755,7 +5656,6 @@
       "personajes": [
         "Bartolo Tololo",
         "Dum Bo",
-        "Elfa Vorable",
         "Finn Felagund",
         "Kadeharz Apsus",
         "Sr Byron"
@@ -5768,7 +5668,6 @@
       "personajes": [
         "Bartolo Tololo",
         "Dum Bo",
-        "Elfa Vorable",
         "Finn Felagund",
         "Kadeharz Apsus",
         "Nimassus Pater",
@@ -5812,7 +5711,6 @@
       "calidad": "common",
       "personajes": [
         "Dum Bo",
-        "Elfa Vorable",
         "Finn Felagund",
         "Sr Byron"
       ]
@@ -5823,7 +5721,6 @@
       "calidad": "common",
       "personajes": [
         "Dum Bo",
-        "Elfa Vorable",
         "Finn Felagund",
         "Sr Byron"
       ]
@@ -5834,7 +5731,6 @@
       "calidad": "common",
       "personajes": [
         "Dum Bo",
-        "Elfa Vorable",
         "Finn Felagund",
         "Sr Byron"
       ]
@@ -5862,7 +5758,6 @@
       "personajes": [
         "Bartolo Tololo",
         "Dum Bo",
-        "Elfa Vorable",
         "Finn Felagund",
         "Kadeharz Apsus",
         "Nimassus Pater",
@@ -5876,7 +5771,6 @@
       "personajes": [
         "Bartolo Tololo",
         "Dum Bo",
-        "Elfa Vorable",
         "Finn Felagund",
         "Kadeharz Apsus",
         "Nimassus Pater",
@@ -5898,8 +5792,7 @@
       "profesion": "Encantamiento",
       "calidad": "common",
       "personajes": [
-        "Dum Bo",
-        "Elfa Vorable"
+        "Dum Bo"
       ]
     },
     {
@@ -5910,7 +5803,6 @@
         "Aeloria Shadowsoul",
         "Bartolo Tololo",
         "Dum Bo",
-        "Elfa Vorable",
         "Finn Felagund",
         "Kadeharz Apsus",
         "Nimassus Pater",
@@ -5925,7 +5817,6 @@
         "Aeloria Shadowsoul",
         "Bartolo Tololo",
         "Dum Bo",
-        "Elfa Vorable",
         "Finn Felagund",
         "Kadeharz Apsus",
         "Nimassus Pater",
@@ -5940,17 +5831,8 @@
       "calidad": "common",
       "personajes": [
         "Dum Bo",
-        "Elfa Vorable",
         "Finn Felagund",
         "Sr Byron"
-      ]
-    },
-    {
-      "nombre": "Enchant Gloves - Advanced Herbalism",
-      "profesion": "Encantamiento",
-      "calidad": "common",
-      "personajes": [
-        "Elfa Vorable"
       ]
     },
     {
@@ -6063,7 +5945,6 @@
       "personajes": [
         "Bartolo Tololo",
         "Dum Bo",
-        "Elfa Vorable",
         "Finn Felagund",
         "Kadeharz Apsus",
         "Sr Byron"
@@ -6075,7 +5956,6 @@
       "calidad": "common",
       "personajes": [
         "Dum Bo",
-        "Elfa Vorable",
         "Finn Felagund",
         "Sr Byron"
       ]
@@ -6087,7 +5967,6 @@
       "personajes": [
         "Bartolo Tololo",
         "Dum Bo",
-        "Elfa Vorable",
         "Finn Felagund",
         "Kadeharz Apsus",
         "Nimassus Pater",
@@ -6101,7 +5980,6 @@
       "calidad": "common",
       "personajes": [
         "Dum Bo",
-        "Elfa Vorable",
         "Finn Felagund",
         "Sr Byron"
       ]
@@ -6149,7 +6027,6 @@
       "personajes": [
         "Bartolo Tololo",
         "Dum Bo",
-        "Elfa Vorable",
         "Finn Felagund",
         "Kadeharz Apsus",
         "Sr Byron"
@@ -6172,7 +6049,6 @@
         "Aeloria Shadowsoul",
         "Bartolo Tololo",
         "Dum Bo",
-        "Elfa Vorable",
         "Finn Felagund",
         "Kadeharz Apsus",
         "Nimassus Pater",
@@ -6203,7 +6079,6 @@
       "calidad": "common",
       "personajes": [
         "Dum Bo",
-        "Elfa Vorable",
         "Finn Felagund",
         "Sr Byron"
       ]
@@ -6226,7 +6101,6 @@
         "Aeloria Shadowsoul",
         "Bartolo Tololo",
         "Dum Bo",
-        "Elfa Vorable",
         "Finn Felagund",
         "Kadeharz Apsus",
         "Micro Bolas",
@@ -6256,7 +6130,6 @@
         "Aeloria Shadowsoul",
         "Bartolo Tololo",
         "Dum Bo",
-        "Elfa Vorable",
         "Finn Felagund",
         "Kadeharz Apsus",
         "Micro Bolas",
@@ -6271,7 +6144,6 @@
       "calidad": "uncommon",
       "personajes": [
         "Dum Bo",
-        "Elfa Vorable",
         "Finn Felagund",
         "Sr Byron"
       ]
@@ -6284,7 +6156,6 @@
         "Aeloria Shadowsoul",
         "Bartolo Tololo",
         "Dum Bo",
-        "Elfa Vorable",
         "Finn Felagund",
         "Kadeharz Apsus",
         "Micro Bolas",
@@ -6303,7 +6174,6 @@
       "calidad": "uncommon",
       "personajes": [
         "Dum Bo",
-        "Elfa Vorable",
         "Finn Felagund",
         "Sr Byron"
       ]
@@ -6313,7 +6183,6 @@
       "profesion": "Encantamiento",
       "calidad": "common",
       "personajes": [
-        "Elfa Vorable",
         "Finn Felagund",
         "Sr Byron"
       ]
@@ -6324,7 +6193,6 @@
       "calidad": "common",
       "personajes": [
         "Dum Bo",
-        "Elfa Vorable",
         "Finn Felagund",
         "Sr Byron"
       ]
@@ -6337,20 +6205,11 @@
         "Aeloria Shadowsoul",
         "Bartolo Tololo",
         "Dum Bo",
-        "Elfa Vorable",
         "Finn Felagund",
         "Kadeharz Apsus",
         "Sr Byron",
         "Thundrik Volgrim",
         "Tio Richard"
-      ]
-    },
-    {
-      "nombre": "Mystic Mushroom",
-      "profesion": "Encantamiento",
-      "calidad": "rare",
-      "personajes": [
-        "Elfa Vorable"
       ]
     },
     {
@@ -6362,7 +6221,6 @@
         "Archi Amnesia",
         "Bartolo Tololo",
         "Dum Bo",
-        "Elfa Vorable",
         "Finn Felagund",
         "Kadeharz Apsus",
         "Micro Bolas",
@@ -6392,7 +6250,6 @@
         "Archi Amnesia",
         "Bartolo Tololo",
         "Dum Bo",
-        "Elfa Vorable",
         "Finn Felagund",
         "Kadeharz Apsus",
         "Micro Bolas",
@@ -6412,7 +6269,6 @@
       "personajes": [
         "Bartolo Tololo",
         "Dum Bo",
-        "Elfa Vorable",
         "Finn Felagund",
         "Kadeharz Apsus",
         "Sr Byron"
@@ -6425,7 +6281,6 @@
       "personajes": [
         "Bartolo Tololo",
         "Dum Bo",
-        "Elfa Vorable",
         "Finn Felagund",
         "Kadeharz Apsus",
         "Micro Bolas",
@@ -6440,7 +6295,6 @@
       "calidad": "common",
       "personajes": [
         "Dum Bo",
-        "Elfa Vorable",
         "Finn Felagund",
         "Sr Byron"
       ]
@@ -7000,6 +6854,14 @@
       ]
     },
     {
+      "nombre": "Crusader's Chain Helm",
+      "profesion": "Herrería",
+      "calidad": "rare",
+      "personajes": [
+        "Españoleitor Españoleitor"
+      ]
+    },
+    {
       "nombre": "Crusader's Chain Shirt",
       "profesion": "Herrería",
       "calidad": "rare",
@@ -7387,6 +7249,7 @@
       "personajes": [
         "Althez Sendagris",
         "Coloso Tempestad",
+        "Llamas Xx",
         "Shiryoku Moonfury"
       ]
     },
@@ -7416,6 +7279,7 @@
       "personajes": [
         "Coloso Tempestad",
         "Espartaco Gladiador",
+        "Llamas Xx",
         "Shiryoku Moonfury"
       ]
     },
@@ -7613,6 +7477,7 @@
       "personajes": [
         "Coloso Tempestad",
         "Espartaco Gladiador",
+        "Llamas Xx",
         "Shiryoku Moonfury"
       ]
     },
@@ -7640,6 +7505,7 @@
         "Althez Sendagris",
         "Coloso Tempestad",
         "Khyoraku Shunsui",
+        "Llamas Xx",
         "Shiryoku Moonfury"
       ]
     },
@@ -8030,6 +7896,7 @@
         "Coloso Tempestad",
         "Espartaco Gladiador",
         "Llamas Xx",
+        "Mosu Warryn",
         "Shiryoku Moonfury"
       ]
     },
@@ -8257,6 +8124,7 @@
       "personajes": [
         "Coloso Tempestad",
         "Khyoraku Shunsui",
+        "Llamas Xx",
         "Shiryoku Moonfury"
       ]
     },
@@ -9334,6 +9202,7 @@
         "Hugo Forjaluz",
         "Jonaver Legends",
         "Mosu Warryn",
+        "Tanki Llo",
         "Tharindel Magnaluz",
         "Tommy Durum"
       ]
@@ -9453,6 +9322,7 @@
         "Llamas Xx",
         "Mosu Warryn",
         "Shiryoku Moonfury",
+        "Tanki Llo",
         "Tharindel Magnaluz"
       ]
     },
@@ -11162,7 +11032,8 @@
       "profesion": "Peletería",
       "calidad": "rare",
       "personajes": [
-        "Manelhon Gargon"
+        "Manelhon Gargon",
+        "Memas Tour"
       ]
     },
     {
@@ -11509,7 +11380,6 @@
         "Dio Hotmetal",
         "Dum Bo",
         "Edoras Duskranger",
-        "Elfa Vorable",
         "Espartaco Gladiador",
         "Finn Felagund",
         "Flexita Shadowsoul",
@@ -11560,7 +11430,6 @@
         "Betadine Pervinox",
         "Cuzcu Aker",
         "Edoras Duskranger",
-        "Elfa Vorable",
         "Espartaco Gladiador",
         "Jonaver Legends",
         "Memas Tour",
@@ -11583,6 +11452,7 @@
         "Ibu Profenus",
         "Kroketa Torreja",
         "Layrela Rondanit",
+        "Llamas Xx",
         "Manelhon Gargon",
         "Micro Bolas",
         "Nimassus Pater",
@@ -11612,7 +11482,6 @@
         "Joaquin Bollos",
         "Khyoraku Shunsui",
         "La Pety",
-        "Llamas Xx",
         "Lyriana Shadowsoul",
         "Nindalf Pizpireta",
         "Reaper Dead",
@@ -11867,6 +11736,7 @@
         "Layrela Rondanit",
         "Llamas Xx",
         "Manelhon Gargon",
+        "Mosu Warryn",
         "Palmira Natblida",
         "Runa Ruina",
         "Shiryoku Moonfury",
@@ -11921,7 +11791,8 @@
         "Flexita Shadowsoul",
         "Layrela Rondanit",
         "Palmira Natblida",
-        "Tankesito Khrih"
+        "Tankesito Khrih",
+        "Tio Richard"
       ]
     },
     {
@@ -12035,6 +11906,7 @@
         "Dum Bo",
         "Edoras Duskranger",
         "Espartaco Gladiador",
+        "Españoleitor Españoleitor",
         "Flexita Shadowsoul",
         "Genethika Brisaveloz",
         "Ildaren Belisar",
@@ -12328,7 +12200,6 @@
         "Aeloria Shadowsoul",
         "Archi Amnesia",
         "Dum Bo",
-        "Elfa Vorable",
         "Finn Felagund",
         "Rhyomen Sukuna",
         "Señor Ollivander",
@@ -12352,7 +12223,6 @@
         "Archi Amnesia",
         "Bartolo Tololo",
         "Dum Bo",
-        "Elfa Vorable",
         "Finn Felagund",
         "Kadeharz Apsus",
         "Micro Bolas",
@@ -12371,7 +12241,6 @@
         "Archi Amnesia",
         "Bartolo Tololo",
         "Dum Bo",
-        "Elfa Vorable",
         "Finn Felagund",
         "Nimassus Pater",
         "Rhyomen Sukuna",
@@ -12388,7 +12257,6 @@
         "Archi Amnesia",
         "Bartolo Tololo",
         "Dum Bo",
-        "Elfa Vorable",
         "Finn Felagund",
         "Kadeharz Apsus",
         "Nimassus Pater",
@@ -12407,7 +12275,6 @@
         "Bartolo Tololo",
         "Blind Minds",
         "Dum Bo",
-        "Elfa Vorable",
         "Finn Felagund",
         "Nimassus Pater",
         "Rhyomen Sukuna",
@@ -12510,7 +12377,6 @@
         "Archi Amnesia",
         "Bartolo Tololo",
         "Dum Bo",
-        "Elfa Vorable",
         "Finn Felagund",
         "Señor Ollivander",
         "Sr Byron"
@@ -12534,7 +12400,6 @@
         "Archi Amnesia",
         "Bartolo Tololo",
         "Dum Bo",
-        "Elfa Vorable",
         "Finn Felagund",
         "Kadeharz Apsus",
         "Rhyomen Sukuna",
@@ -12561,7 +12426,6 @@
         "Archi Amnesia",
         "Bartolo Tololo",
         "Dum Bo",
-        "Elfa Vorable",
         "Finn Felagund"
       ]
     },
@@ -12576,7 +12440,6 @@
         "Bartolo Tololo",
         "Blind Minds",
         "Dum Bo",
-        "Elfa Vorable",
         "Finn Felagund",
         "Joaquin Bollos",
         "Kadeharz Apsus",
@@ -12598,7 +12461,6 @@
         "Aeloria Shadowsoul",
         "Archi Amnesia",
         "Dum Bo",
-        "Elfa Vorable",
         "Finn Felagund",
         "Kadeharz Apsus",
         "Nimassus Pater",
@@ -12626,7 +12488,6 @@
         "Archi Amnesia",
         "Bartolo Tololo",
         "Dum Bo",
-        "Elfa Vorable",
         "Finn Felagund",
         "Kadeharz Apsus",
         "Micro Bolas",
@@ -12646,7 +12507,6 @@
         "Archi Amnesia",
         "Bartolo Tololo",
         "Dum Bo",
-        "Elfa Vorable",
         "Finn Felagund",
         "Kadeharz Apsus",
         "Micro Bolas",
@@ -12701,7 +12561,6 @@
         "Bartolo Tololo",
         "Blind Minds",
         "Dum Bo",
-        "Elfa Vorable",
         "Finn Felagund",
         "Kadeharz Apsus",
         "Rhyomen Sukuna",
@@ -12721,7 +12580,6 @@
         "Bartolo Tololo",
         "Blind Minds",
         "Dum Bo",
-        "Elfa Vorable",
         "Finn Felagund",
         "Kadeharz Apsus",
         "Rhyomen Sukuna",
@@ -12742,7 +12600,6 @@
         "Bartolo Tololo",
         "Blind Minds",
         "Dum Bo",
-        "Elfa Vorable",
         "Finn Felagund",
         "Joaquin Bollos",
         "Kadeharz Apsus",
@@ -12765,7 +12622,6 @@
         "Archi Amnesia",
         "Bartolo Tololo",
         "Dum Bo",
-        "Elfa Vorable",
         "Finn Felagund",
         "Kadeharz Apsus",
         "Rhyomen Sukuna",
@@ -12832,7 +12688,6 @@
         "Aeloria Shadowsoul",
         "Archi Amnesia",
         "Dum Bo",
-        "Elfa Vorable",
         "Finn Felagund",
         "Micro Bolas",
         "Rhyomen Sukuna",
@@ -12867,7 +12722,6 @@
       "personajes": [
         "Archi Amnesia",
         "Dum Bo",
-        "Elfa Vorable",
         "Finn Felagund",
         "Rhyomen Sukuna",
         "Señor Ollivander",
@@ -12899,7 +12753,6 @@
         "Aeloria Shadowsoul",
         "Archi Amnesia",
         "Dum Bo",
-        "Elfa Vorable",
         "Finn Felagund",
         "Kadeharz Apsus",
         "Rhyomen Sukuna",
@@ -12925,7 +12778,6 @@
         "Archi Amnesia",
         "Bartolo Tololo",
         "Dum Bo",
-        "Elfa Vorable",
         "Finn Felagund",
         "Micro Bolas",
         "Nimassus Pater",
@@ -12991,7 +12843,6 @@
         "Aeloria Shadowsoul",
         "Archi Amnesia",
         "Dum Bo",
-        "Elfa Vorable",
         "Finn Felagund",
         "Rhyomen Sukuna",
         "Señor Ollivander",
@@ -13049,7 +12900,6 @@
         "Bartolo Tololo",
         "Blind Minds",
         "Dum Bo",
-        "Elfa Vorable",
         "Finn Felagund",
         "Kadeharz Apsus",
         "Micro Bolas",
@@ -13103,7 +12953,6 @@
         "Archi Amnesia",
         "Bartolo Tololo",
         "Dum Bo",
-        "Elfa Vorable",
         "Señor Ollivander",
         "Sr Byron"
       ]
@@ -13148,7 +12997,6 @@
       "profesion": "Sastrería",
       "calidad": "rare",
       "personajes": [
-        "Elfa Vorable",
         "Micro Bolas",
         "Nimassus Pater"
       ]
@@ -13203,7 +13051,6 @@
         "Aeloria Shadowsoul",
         "Archi Amnesia",
         "Dum Bo",
-        "Elfa Vorable",
         "Finn Felagund",
         "Micro Bolas",
         "Rhyomen Sukuna",
@@ -13238,7 +13085,6 @@
         "Archi Amnesia",
         "Bartolo Tololo",
         "Dum Bo",
-        "Elfa Vorable",
         "Señor Ollivander",
         "Sr Byron"
       ]
@@ -13268,7 +13114,6 @@
         "Archi Amnesia",
         "Bartolo Tololo",
         "Dum Bo",
-        "Elfa Vorable",
         "Finn Felagund",
         "Nimassus Pater",
         "Señor Ollivander",
@@ -13284,7 +13129,6 @@
         "Archi Amnesia",
         "Bartolo Tololo",
         "Dum Bo",
-        "Elfa Vorable",
         "Finn Felagund",
         "Kadeharz Apsus",
         "Nimassus Pater",
@@ -13303,7 +13147,6 @@
         "Archi Amnesia",
         "Bartolo Tololo",
         "Dum Bo",
-        "Elfa Vorable",
         "Señor Ollivander",
         "Sr Byron"
       ]
@@ -13325,7 +13168,6 @@
         "Archi Amnesia",
         "Bartolo Tololo",
         "Dum Bo",
-        "Elfa Vorable",
         "Finn Felagund",
         "Rhyomen Sukuna",
         "Saint Peligroxa",
@@ -13355,7 +13197,6 @@
         "Bartolo Tololo",
         "Blind Minds",
         "Dum Bo",
-        "Elfa Vorable",
         "Finn Felagund",
         "Kadeharz Apsus",
         "Nimassus Pater",
@@ -13375,7 +13216,6 @@
         "Archi Amnesia",
         "Bartolo Tololo",
         "Dum Bo",
-        "Elfa Vorable",
         "Finn Felagund",
         "Rhyomen Sukuna",
         "Saint Peligroxa",
@@ -13408,7 +13248,6 @@
         "Aeloria Shadowsoul",
         "Archi Amnesia",
         "Dum Bo",
-        "Elfa Vorable",
         "Finn Felagund",
         "Rhyomen Sukuna",
         "Señor Ollivander",
@@ -13436,7 +13275,6 @@
         "Archi Amnesia",
         "Bartolo Tololo",
         "Dum Bo",
-        "Elfa Vorable",
         "Finn Felagund",
         "Micro Bolas",
         "Rhyomen Sukuna",
@@ -13463,7 +13301,6 @@
         "Archi Amnesia",
         "Bartolo Tololo",
         "Dum Bo",
-        "Elfa Vorable",
         "Finn Felagund",
         "Kadeharz Apsus",
         "Nimassus Pater",
@@ -13484,7 +13321,6 @@
         "Bartolo Tololo",
         "Blind Minds",
         "Dum Bo",
-        "Elfa Vorable",
         "Finn Felagund",
         "Kadeharz Apsus",
         "Nimassus Pater",
@@ -13515,7 +13351,6 @@
         "Archi Amnesia",
         "Bartolo Tololo",
         "Dum Bo",
-        "Elfa Vorable",
         "Finn Felagund",
         "Kadeharz Apsus",
         "Micro Bolas",
@@ -13534,7 +13369,6 @@
         "Archi Amnesia",
         "Bartolo Tololo",
         "Dum Bo",
-        "Elfa Vorable",
         "Finn Felagund",
         "Nimassus Pater",
         "Rhyomen Sukuna",
@@ -13570,7 +13404,6 @@
         "Archi Amnesia",
         "Bartolo Tololo",
         "Dum Bo",
-        "Elfa Vorable",
         "Finn Felagund",
         "Kadeharz Apsus",
         "Micro Bolas",
@@ -13592,7 +13425,6 @@
         "Bartolo Tololo",
         "Blind Minds",
         "Dum Bo",
-        "Elfa Vorable",
         "Finn Felagund",
         "Joaquin Bollos",
         "Kadeharz Apsus",
@@ -13616,7 +13448,6 @@
         "Bartolo Tololo",
         "Blind Minds",
         "Dum Bo",
-        "Elfa Vorable",
         "Finn Felagund",
         "Kadeharz Apsus",
         "Micro Bolas",
@@ -13637,7 +13468,6 @@
         "Bartolo Tololo",
         "Blind Minds",
         "Dum Bo",
-        "Elfa Vorable",
         "Finn Felagund",
         "Nimassus Pater",
         "Rhyomen Sukuna",
@@ -13658,7 +13488,6 @@
         "Bartolo Tololo",
         "Blind Minds",
         "Dum Bo",
-        "Elfa Vorable",
         "Finn Felagund",
         "Joaquin Bollos",
         "Kadeharz Apsus",
@@ -13682,7 +13511,6 @@
         "Bartolo Tololo",
         "Blind Minds",
         "Dum Bo",
-        "Elfa Vorable",
         "Finn Felagund",
         "Kadeharz Apsus",
         "Micro Bolas",
@@ -13699,7 +13527,6 @@
         "Aeloria Shadowsoul",
         "Archi Amnesia",
         "Dum Bo",
-        "Elfa Vorable",
         "Finn Felagund",
         "Rhyomen Sukuna",
         "Señor Ollivander",
@@ -13753,7 +13580,6 @@
         "Bartolo Tololo",
         "Blind Minds",
         "Dum Bo",
-        "Elfa Vorable",
         "Finn Felagund",
         "Kadeharz Apsus",
         "Micro Bolas",
@@ -13774,7 +13600,6 @@
         "Archi Amnesia",
         "Bartolo Tololo",
         "Dum Bo",
-        "Elfa Vorable",
         "Finn Felagund",
         "Kadeharz Apsus",
         "Nimassus Pater",
@@ -13816,7 +13641,6 @@
         "Archi Amnesia",
         "Bartolo Tololo",
         "Dum Bo",
-        "Elfa Vorable",
         "Finn Felagund",
         "Micro Bolas",
         "Rhyomen Sukuna",
@@ -13869,7 +13693,6 @@
         "Archi Amnesia",
         "Bartolo Tololo",
         "Dum Bo",
-        "Elfa Vorable",
         "Finn Felagund",
         "Señor Ollivander",
         "Sr Byron"
@@ -13883,7 +13706,6 @@
         "Archi Amnesia",
         "Bartolo Tololo",
         "Dum Bo",
-        "Elfa Vorable",
         "Kadeharz Apsus",
         "Nimassus Pater",
         "Rhyomen Sukuna"
@@ -13907,7 +13729,6 @@
         "Archi Amnesia",
         "Bartolo Tololo",
         "Dum Bo",
-        "Elfa Vorable",
         "Finn Felagund",
         "Kadeharz Apsus",
         "Rhyomen Sukuna",
@@ -13984,7 +13805,6 @@
         "Aeloria Shadowsoul",
         "Archi Amnesia",
         "Dum Bo",
-        "Elfa Vorable",
         "Finn Felagund",
         "Rhyomen Sukuna",
         "Señor Ollivander",
@@ -13998,7 +13818,6 @@
       "personajes": [
         "Archi Amnesia",
         "Dum Bo",
-        "Elfa Vorable",
         "Finn Felagund",
         "Kadeharz Apsus",
         "Micro Bolas",
@@ -14025,7 +13844,6 @@
         "Bartolo Tololo",
         "Blind Minds",
         "Dum Bo",
-        "Elfa Vorable",
         "Finn Felagund",
         "Kadeharz Apsus",
         "Nimassus Pater",
@@ -14054,7 +13872,6 @@
       "personajes": [
         "Archi Amnesia",
         "Dum Bo",
-        "Elfa Vorable",
         "Finn Felagund",
         "Señor Ollivander",
         "Sr Byron"
@@ -14188,7 +14005,6 @@
         "Aeloria Shadowsoul",
         "Archi Amnesia",
         "Dum Bo",
-        "Elfa Vorable",
         "Finn Felagund",
         "Kadeharz Apsus",
         "Rhyomen Sukuna",
@@ -14215,7 +14031,6 @@
         "Archi Amnesia",
         "Bartolo Tololo",
         "Dum Bo",
-        "Elfa Vorable",
         "Finn Felagund",
         "Kadeharz Apsus",
         "Rhyomen Sukuna",
@@ -14234,7 +14049,6 @@
         "Archi Amnesia",
         "Bartolo Tololo",
         "Dum Bo",
-        "Elfa Vorable",
         "Finn Felagund",
         "Nimassus Pater",
         "Rhyomen Sukuna",
@@ -14253,7 +14067,6 @@
         "Archi Amnesia",
         "Bartolo Tololo",
         "Dum Bo",
-        "Elfa Vorable",
         "Finn Felagund",
         "Kadeharz Apsus",
         "Rhyomen Sukuna",
@@ -14274,7 +14087,6 @@
         "Bartolo Tololo",
         "Blind Minds",
         "Dum Bo",
-        "Elfa Vorable",
         "Finn Felagund",
         "Joaquin Bollos",
         "Kadeharz Apsus",
@@ -14297,7 +14109,6 @@
         "Archi Amnesia",
         "Bartolo Tololo",
         "Dum Bo",
-        "Elfa Vorable",
         "Finn Felagund",
         "Kadeharz Apsus",
         "Nimassus Pater",
@@ -14315,7 +14126,6 @@
         "Archi Amnesia",
         "Bartolo Tololo",
         "Dum Bo",
-        "Elfa Vorable",
         "Finn Felagund",
         "Rhyomen Sukuna",
         "Señor Ollivander",
@@ -14358,7 +14168,6 @@
         "Archi Amnesia",
         "Bartolo Tololo",
         "Dum Bo",
-        "Elfa Vorable",
         "Finn Felagund",
         "Micro Bolas",
         "Nimassus Pater",
@@ -14408,7 +14217,6 @@
         "Archi Amnesia",
         "Bartolo Tololo",
         "Dum Bo",
-        "Elfa Vorable",
         "Finn Felagund",
         "Rhyomen Sukuna",
         "Señor Ollivander",
@@ -14451,7 +14259,6 @@
         "Bartolo Tololo",
         "Blind Minds",
         "Dum Bo",
-        "Elfa Vorable",
         "Finn Felagund",
         "Kadeharz Apsus",
         "Rhyomen Sukuna",
@@ -14470,7 +14277,6 @@
         "Archi Amnesia",
         "Bartolo Tololo",
         "Dum Bo",
-        "Elfa Vorable",
         "Finn Felagund",
         "Joaquin Bollos",
         "Kadeharz Apsus",
@@ -14489,7 +14295,6 @@
         "Aeloria Shadowsoul",
         "Archi Amnesia",
         "Dum Bo",
-        "Elfa Vorable",
         "Finn Felagund",
         "Kadeharz Apsus",
         "Rhyomen Sukuna",
@@ -14504,7 +14309,6 @@
       "personajes": [
         "Archi Amnesia",
         "Dum Bo",
-        "Elfa Vorable",
         "Finn Felagund"
       ]
     },
@@ -14517,7 +14321,6 @@
         "Archi Amnesia",
         "Bartolo Tololo",
         "Dum Bo",
-        "Elfa Vorable",
         "Finn Felagund",
         "Rhyomen Sukuna",
         "Saint Peligroxa",
@@ -14534,7 +14337,6 @@
         "Archi Amnesia",
         "Bartolo Tololo",
         "Dum Bo",
-        "Elfa Vorable",
         "Finn Felagund",
         "Kadeharz Apsus",
         "Rhyomen Sukuna",
@@ -14552,7 +14354,6 @@
         "Archi Amnesia",
         "Bartolo Tololo",
         "Dum Bo",
-        "Elfa Vorable",
         "Finn Felagund",
         "Kadeharz Apsus",
         "Micro Bolas",
@@ -14571,7 +14372,6 @@
         "Archi Amnesia",
         "Bartolo Tololo",
         "Dum Bo",
-        "Elfa Vorable",
         "Finn Felagund",
         "Kadeharz Apsus",
         "Micro Bolas",
@@ -14592,7 +14392,6 @@
         "Archi Amnesia",
         "Bartolo Tololo",
         "Dum Bo",
-        "Elfa Vorable",
         "Finn Felagund",
         "Kadeharz Apsus",
         "Micro Bolas",

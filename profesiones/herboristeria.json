@@ -55,7 +55,7 @@
       "personaje": "Genethika Brisaveloz",
       "clase": "hunter",
       "raider": false,
-      "nivel": 208,
+      "nivel": 213,
       "max": 225,
       "pct": 33
     },
@@ -71,8 +71,16 @@
       "personaje": "Reaper Dead",
       "clase": "paladin",
       "raider": false,
-      "nivel": 159,
+      "nivel": 161,
       "max": 225,
+      "pct": 33
+    },
+    {
+      "personaje": "Ibu Profenus",
+      "clase": "shaman",
+      "raider": false,
+      "nivel": 118,
+      "max": 150,
       "pct": 33
     },
     {
@@ -80,14 +88,6 @@
       "clase": "druid",
       "raider": false,
       "nivel": 102,
-      "max": 150,
-      "pct": 33
-    },
-    {
-      "personaje": "Ibu Profenus",
-      "clase": "shaman",
-      "raider": false,
-      "nivel": 101,
       "max": 150,
       "pct": 33
     },

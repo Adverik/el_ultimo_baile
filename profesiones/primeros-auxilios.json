@@ -63,7 +63,7 @@
       "personaje": "Llamas Xx",
       "clase": "warrior",
       "raider": false,
-      "nivel": 276,
+      "nivel": 280,
       "max": 300,
       "pct": 47
     },
@@ -92,20 +92,44 @@
       "pct": 53
     },
     {
+      "personaje": "Tio Richard",
+      "clase": "paladin",
+      "raider": false,
+      "nivel": 238,
+      "max": 300,
+      "pct": 50
+    },
+    {
+      "personaje": "Manelhon Gargon",
+      "clase": "shaman",
+      "raider": true,
+      "nivel": 237,
+      "max": 300,
+      "pct": 47
+    },
+    {
+      "personaje": "Españoleitor Españoleitor",
+      "clase": "warrior",
+      "raider": false,
+      "nivel": 228,
+      "max": 300,
+      "pct": 47
+    },
+    {
+      "personaje": "Ildaren Belisar",
+      "clase": "rogue",
+      "raider": false,
+      "nivel": 225,
+      "max": 225,
+      "pct": 47
+    },
+    {
       "personaje": "Jonaver Legends",
       "clase": "mage",
       "raider": false,
       "nivel": 225,
       "max": 225,
       "pct": 44
-    },
-    {
-      "personaje": "Manelhon Gargon",
-      "clase": "shaman",
-      "raider": true,
-      "nivel": 225,
-      "max": 300,
-      "pct": 47
     },
     {
       "personaje": "Palmira Natblida",
@@ -124,14 +148,6 @@
       "pct": 47
     },
     {
-      "personaje": "Tio Richard",
-      "clase": "paladin",
-      "raider": false,
-      "nivel": 225,
-      "max": 300,
-      "pct": 47
-    },
-    {
       "personaje": "Espartaco Gladiador",
       "clase": "warrior",
       "raider": false,
@@ -140,20 +156,12 @@
       "pct": 25
     },
     {
-      "personaje": "Ildaren Belisar",
-      "clase": "rogue",
-      "raider": false,
-      "nivel": 221,
-      "max": 225,
-      "pct": 47
-    },
-    {
-      "personaje": "Españoleitor Españoleitor",
+      "personaje": "Mosu Warryn",
       "clase": "warrior",
       "raider": false,
-      "nivel": 216,
+      "nivel": 186,
       "max": 225,
-      "pct": 44
+      "pct": 41
     },
     {
       "personaje": "Kroketa Torreja",
@@ -162,14 +170,6 @@
       "nivel": 184,
       "max": 225,
       "pct": 41
-    },
-    {
-      "personaje": "Mosu Warryn",
-      "clase": "warrior",
-      "raider": false,
-      "nivel": 177,
-      "max": 225,
-      "pct": 38
     },
     {
       "personaje": "Arthas Yevon",
@@ -783,7 +783,8 @@
             15,
             16,
             17,
-            18
+            18,
+            19
           ]
         },
         {
@@ -830,7 +831,8 @@
             14,
             15,
             16,
-            17
+            17,
+            18
           ]
         },
         {
@@ -1048,8 +1050,8 @@
             13,
             14,
             15,
+            16,
             17,
-            18,
             19,
             20,
             21,
@@ -1094,7 +1096,7 @@
             5,
             6,
             8,
-            18
+            13
           ]
         },
         {
@@ -1199,8 +1201,9 @@
             3,
             8,
             10,
-            13,
-            14
+            11,
+            16,
+            17
           ]
         },
         {
@@ -1250,8 +1253,8 @@
             13,
             14,
             15,
+            16,
             17,
-            18,
             19,
             20,
             21,
@@ -1431,8 +1434,8 @@
             13,
             14,
             15,
+            16,
             17,
-            18,
             19,
             20,
             21,
@@ -1680,8 +1683,8 @@
             13,
             14,
             15,
+            16,
             17,
-            18,
             19,
             20,
             21,
@@ -1764,8 +1767,8 @@
             13,
             14,
             15,
+            16,
             17,
-            18,
             19,
             20,
             21,
@@ -1836,8 +1839,8 @@
             13,
             14,
             15,
+            16,
             17,
-            18,
             19,
             20,
             21,
@@ -1888,9 +1891,9 @@
             1,
             8,
             9,
-            15,
-            17,
-            19
+            11,
+            14,
+            20
           ]
         },
         {

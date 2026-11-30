@@ -79,15 +79,7 @@
       "personaje": "Memas Tour",
       "clase": "shaman",
       "raider": false,
-      "nivel": 184,
-      "max": 225,
-      "pct": 33
-    },
-    {
-      "personaje": "Elfa Vorable",
-      "clase": "druid",
-      "raider": false,
-      "nivel": 175,
+      "nivel": 186,
       "max": 225,
       "pct": 33
     },
@@ -119,7 +111,7 @@
       "personaje": "Tankesito Khrih",
       "clase": "druid",
       "raider": false,
-      "nivel": 141,
+      "nivel": 143,
       "max": 225,
       "pct": 33
     },
@@ -215,7 +207,7 @@
       "personaje": "Breezy Reaver",
       "clase": "shaman",
       "raider": false,
-      "nivel": 105,
+      "nivel": 107,
       "max": 150,
       "pct": 33
     },
@@ -236,10 +228,10 @@
       "pct": 33
     },
     {
-      "personaje": "Tom Kha",
-      "clase": "shaman",
+      "personaje": "Llamas Xx",
+      "clase": "warrior",
       "raider": false,
-      "nivel": 78,
+      "nivel": 85,
       "max": 150,
       "pct": 33
     },
@@ -247,7 +239,15 @@
       "personaje": "Ibu Profenus",
       "clase": "shaman",
       "raider": false,
-      "nivel": 77,
+      "nivel": 83,
+      "max": 150,
+      "pct": 33
+    },
+    {
+      "personaje": "Tom Kha",
+      "clase": "shaman",
+      "raider": false,
+      "nivel": 78,
       "max": 150,
       "pct": 33
     },
@@ -318,14 +318,6 @@
     {
       "personaje": "La Pety",
       "clase": "rogue",
-      "raider": false,
-      "nivel": 20,
-      "max": 75,
-      "pct": 33
-    },
-    {
-      "personaje": "Llamas Xx",
-      "clase": "warrior",
       "raider": false,
       "nivel": 20,
       "max": 75,
@@ -521,8 +513,7 @@
             36,
             37,
             38,
-            39,
-            40
+            39
           ]
         },
         {
