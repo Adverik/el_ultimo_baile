@@ -7,7 +7,7 @@
       "personaje": "Finn Felagund",
       "clase": "priest",
       "raider": false,
-      "nivel": 269,
+      "nivel": 279,
       "max": 300,
       "pct": 27
     },
@@ -15,9 +15,9 @@
       "personaje": "Sr Byron",
       "clase": "warlock",
       "raider": false,
-      "nivel": 247,
+      "nivel": 258,
       "max": 300,
-      "pct": 24
+      "pct": 25
     },
     {
       "personaje": "Dum Bo",
@@ -353,6 +353,7 @@
           },
           "quien": [
             0,
+            1,
             2
           ]
         }
@@ -8277,6 +8278,7 @@
           },
           "quien": [
             0,
+            1,
             2
           ]
         },
@@ -17912,7 +17914,8 @@
             ]
           },
           "quien": [
-            0
+            0,
+            1
           ]
         },
         {

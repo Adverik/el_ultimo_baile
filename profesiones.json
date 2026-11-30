@@ -40,7 +40,7 @@
       "profesiones": [
         {
           "nombre": "Minería",
-          "nivel": 262,
+          "nivel": 271,
           "max": 300
         },
         {
@@ -738,17 +738,17 @@
       "profesiones": [
         {
           "nombre": "Sastrería",
-          "nivel": 269,
+          "nivel": 279,
           "max": 300
         },
         {
           "nombre": "Encantamiento",
-          "nivel": 291,
+          "nivel": 295,
           "max": 300
         },
         {
           "nombre": "Cocina",
-          "nivel": 261,
+          "nivel": 270,
           "max": 300
         },
         {
@@ -792,7 +792,7 @@
       "profesiones": [
         {
           "nombre": "Minería",
-          "nivel": 257,
+          "nivel": 258,
           "max": 300
         },
         {
@@ -807,7 +807,7 @@
         },
         {
           "nombre": "Pesca",
-          "nivel": 116,
+          "nivel": 120,
           "max": 150
         },
         {
@@ -974,7 +974,7 @@
         },
         {
           "nombre": "Desuello",
-          "nivel": 272,
+          "nivel": 274,
           "max": 300
         },
         {
@@ -1114,7 +1114,7 @@
         },
         {
           "nombre": "Desuello",
-          "nivel": 272,
+          "nivel": 274,
           "max": 300
         },
         {
@@ -1141,7 +1141,7 @@
       "profesiones": [
         {
           "nombre": "Minería",
-          "nivel": 298,
+          "nivel": 300,
           "max": 300
         },
         {
@@ -1692,12 +1692,12 @@
       "profesiones": [
         {
           "nombre": "Sastrería",
-          "nivel": 247,
+          "nivel": 258,
           "max": 300
         },
         {
           "nombre": "Encantamiento",
-          "nivel": 294,
+          "nivel": 300,
           "max": 300
         },
         {
@@ -1788,7 +1788,7 @@
         },
         {
           "nombre": "Desuello",
-          "nivel": 262,
+          "nivel": 267,
           "max": 300
         },
         {
@@ -1798,7 +1798,7 @@
         },
         {
           "nombre": "Pesca",
-          "nivel": 143,
+          "nivel": 148,
           "max": 225
         },
         {
@@ -1815,7 +1815,7 @@
       "profesiones": [
         {
           "nombre": "Minería",
-          "nivel": 140,
+          "nivel": 142,
           "max": 225
         },
         {
@@ -5235,6 +5235,14 @@
       ]
     },
     {
+      "nombre": "Enchant Boots - Greater Agility",
+      "profesion": "Encantamiento",
+      "calidad": "common",
+      "personajes": [
+        "Finn Felagund"
+      ]
+    },
+    {
       "nombre": "Enchant Boots - Greater Stamina",
       "profesion": "Encantamiento",
       "calidad": "common",
@@ -5872,6 +5880,14 @@
       ]
     },
     {
+      "nombre": "Enchant Gloves - Greater Strength",
+      "profesion": "Encantamiento",
+      "calidad": "common",
+      "personajes": [
+        "Finn Felagund"
+      ]
+    },
+    {
       "nombre": "Enchant Gloves - Mining",
       "profesion": "Encantamiento",
       "calidad": "common",
@@ -6017,7 +6033,8 @@
       "profesion": "Encantamiento",
       "calidad": "common",
       "personajes": [
-        "Finn Felagund"
+        "Finn Felagund",
+        "Sr Byron"
       ]
     },
     {
@@ -9393,6 +9410,7 @@
       "profesion": "Minería",
       "calidad": "common",
       "personajes": [
+        "Althez Sendagris",
         "Coloso Tempestad",
         "Cuzcu Aker",
         "Flexita Shadowsoul",
@@ -9433,6 +9451,7 @@
       "profesion": "Minería",
       "calidad": "uncommon",
       "personajes": [
+        "Althez Sendagris",
         "Coloso Tempestad",
         "Cuzcu Aker",
         "Flexita Shadowsoul",
@@ -11491,6 +11510,14 @@
         "Tio Richard",
         "Tommy Durum",
         "Vaporeta Pizpireta"
+      ]
+    },
+    {
+      "nombre": "Fishing Hut",
+      "profesion": "Pesca",
+      "calidad": "common",
+      "personajes": [
+        "Dum Bo"
       ]
     },
     {
@@ -13559,7 +13586,8 @@
       "calidad": "common",
       "personajes": [
         "Dum Bo",
-        "Finn Felagund"
+        "Finn Felagund",
+        "Sr Byron"
       ]
     },
     {
@@ -13567,7 +13595,8 @@
       "profesion": "Sastrería",
       "calidad": "uncommon",
       "personajes": [
-        "Finn Felagund"
+        "Finn Felagund",
+        "Sr Byron"
       ]
     },
     {
@@ -13928,7 +13957,8 @@
       "calidad": "uncommon",
       "personajes": [
         "Dum Bo",
-        "Finn Felagund"
+        "Finn Felagund",
+        "Sr Byron"
       ]
     },
     {

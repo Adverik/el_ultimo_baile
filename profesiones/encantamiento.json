@@ -7,7 +7,7 @@
       "personaje": "Sr Byron",
       "clase": "warlock",
       "raider": false,
-      "nivel": 294,
+      "nivel": 300,
       "max": 300,
       "pct": 31
     },
@@ -15,9 +15,9 @@
       "personaje": "Finn Felagund",
       "clase": "priest",
       "raider": false,
-      "nivel": 291,
+      "nivel": 295,
       "max": 300,
-      "pct": 36
+      "pct": 37
     },
     {
       "personaje": "Dum Bo",
@@ -2386,6 +2386,7 @@
           ],
           "desc": "Encanta de forma permanente un arma cuerpo a cuerpo para que otorgue Perspicacia al lanzar un hechizo, que aumenta el espíritu un 100% durante 10 s.",
           "quien": [
+            0,
             1
           ]
         },
@@ -3054,7 +3055,9 @@
             ]
           ],
           "desc": "Encanta de forma permanente unas botas para que proporcionen +7 p. de agilidad.",
-          "quien": []
+          "quien": [
+            1
+          ]
         },
         {
           "id": 59890,
@@ -3597,7 +3600,9 @@
             ]
           ],
           "desc": "Encanta de forma permanente unos guantes para que proporcionen +10 p. de fuerza.",
-          "quien": []
+          "quien": [
+            1
+          ]
         },
         {
           "id": 13121,

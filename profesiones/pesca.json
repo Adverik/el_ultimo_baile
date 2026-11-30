@@ -9,7 +9,7 @@
       "raider": false,
       "nivel": 300,
       "max": 300,
-      "pct": 67
+      "pct": 100
     },
     {
       "personaje": "Shiryoku Moonfury",
@@ -111,7 +111,7 @@
       "personaje": "Tankesito Khrih",
       "clase": "druid",
       "raider": false,
-      "nivel": 143,
+      "nivel": 148,
       "max": 225,
       "pct": 33
     },
@@ -175,7 +175,7 @@
       "personaje": "Flexita Shadowsoul",
       "clase": "hunter",
       "raider": false,
-      "nivel": 116,
+      "nivel": 120,
       "max": 150,
       "pct": 33
     },
@@ -580,7 +580,9 @@
             "q": "common",
             "sub": "Otros"
           },
-          "quien": []
+          "quien": [
+            0
+          ]
         }
       ]
     }
