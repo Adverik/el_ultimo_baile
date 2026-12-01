@@ -47,7 +47,7 @@
       "personaje": "Cuzcu Aker",
       "clase": "paladin",
       "raider": true,
-      "nivel": 294,
+      "nivel": 295,
       "max": 300,
       "pct": 65
     },
@@ -55,7 +55,7 @@
       "personaje": "Althez Sendagris",
       "clase": "paladin",
       "raider": false,
-      "nivel": 271,
+      "nivel": 281,
       "max": 300,
       "pct": 65
     },
@@ -63,7 +63,7 @@
       "personaje": "Flexita Shadowsoul",
       "clase": "hunter",
       "raider": false,
-      "nivel": 264,
+      "nivel": 266,
       "max": 300,
       "pct": 65
     },
@@ -71,7 +71,7 @@
       "personaje": "Llamas Xx",
       "clase": "warrior",
       "raider": false,
-      "nivel": 252,
+      "nivel": 262,
       "max": 300,
       "pct": 65
     },
@@ -111,7 +111,7 @@
       "personaje": "Españoleitor Españoleitor",
       "clase": "warrior",
       "raider": false,
-      "nivel": 158,
+      "nivel": 162,
       "max": 225,
       "pct": 41
     },
@@ -119,23 +119,23 @@
       "personaje": "Tanki Llo",
       "clase": "warlock",
       "raider": false,
-      "nivel": 157,
+      "nivel": 162,
       "max": 225,
       "pct": 29
+    },
+    {
+      "personaje": "Arthas Yevon",
+      "clase": "paladin",
+      "raider": false,
+      "nivel": 146,
+      "max": 225,
+      "pct": 35
     },
     {
       "personaje": "Hugo Forjaluz",
       "clase": "paladin",
       "raider": false,
       "nivel": 138,
-      "max": 225,
-      "pct": 35
-    },
-    {
-      "personaje": "Arthas Yevon",
-      "clase": "paladin",
-      "raider": false,
-      "nivel": 137,
       "max": 225,
       "pct": 35
     },

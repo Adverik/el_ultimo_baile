@@ -9,7 +9,7 @@
       "raider": false,
       "nivel": 260,
       "max": 300,
-      "pct": 26
+      "pct": 27
     },
     {
       "personaje": "Cuzcu Aker",
@@ -4294,6 +4294,7 @@
             ]
           },
           "quien": [
+            0,
             1
           ]
         },
@@ -4991,7 +4992,9 @@
               "50"
             ]
           },
-          "quien": []
+          "quien": [
+            0
+          ]
         }
       ]
     },

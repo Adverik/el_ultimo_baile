@@ -40,7 +40,7 @@
       "profesiones": [
         {
           "nombre": "Minería",
-          "nivel": 271,
+          "nivel": 281,
           "max": 300
         },
         {
@@ -121,12 +121,12 @@
       "profesiones": [
         {
           "nombre": "Desuello",
-          "nivel": 211,
+          "nivel": 215,
           "max": 300
         },
         {
           "nombre": "Minería",
-          "nivel": 137,
+          "nivel": 146,
           "max": 225
         },
         {
@@ -411,7 +411,7 @@
       "profesiones": [
         {
           "nombre": "Minería",
-          "nivel": 294,
+          "nivel": 295,
           "max": 300
         },
         {
@@ -529,12 +529,12 @@
       "profesiones": [
         {
           "nombre": "Sastrería",
-          "nivel": 241,
+          "nivel": 252,
           "max": 300
         },
         {
           "nombre": "Encantamiento",
-          "nivel": 260,
+          "nivel": 300,
           "max": 300
         },
         {
@@ -549,7 +549,7 @@
         },
         {
           "nombre": "Primeros auxilios",
-          "nivel": 269,
+          "nivel": 300,
           "max": 300
         }
       ]
@@ -657,7 +657,7 @@
       "profesiones": [
         {
           "nombre": "Minería",
-          "nivel": 158,
+          "nivel": 162,
           "max": 225
         },
         {
@@ -770,12 +770,12 @@
       "profesiones": [
         {
           "nombre": "Sastrería",
-          "nivel": 279,
+          "nivel": 284,
           "max": 300
         },
         {
           "nombre": "Encantamiento",
-          "nivel": 295,
+          "nivel": 300,
           "max": 300
         },
         {
@@ -824,7 +824,7 @@
       "profesiones": [
         {
           "nombre": "Minería",
-          "nivel": 264,
+          "nivel": 266,
           "max": 300
         },
         {
@@ -856,7 +856,7 @@
       "profesiones": [
         {
           "nombre": "Alquimia",
-          "nivel": 285,
+          "nivel": 286,
           "max": 300
         },
         {
@@ -888,7 +888,7 @@
         },
         {
           "nombre": "Herboristería",
-          "nivel": 213,
+          "nivel": 220,
           "max": 225
         },
         {
@@ -974,22 +974,22 @@
       "profesiones": [
         {
           "nombre": "Alquimia",
-          "nivel": 150,
-          "max": 150
+          "nivel": 175,
+          "max": 225
         },
         {
           "nombre": "Herboristería",
-          "nivel": 128,
-          "max": 150
+          "nivel": 150,
+          "max": 225
         },
         {
           "nombre": "Cocina",
-          "nivel": 138,
-          "max": 150
+          "nivel": 202,
+          "max": 225
         },
         {
           "nombre": "Pesca",
-          "nivel": 83,
+          "nivel": 103,
           "max": 150
         }
       ]
@@ -1006,7 +1006,7 @@
         },
         {
           "nombre": "Desuello",
-          "nivel": 275,
+          "nivel": 276,
           "max": 300
         },
         {
@@ -1205,27 +1205,27 @@
       "profesiones": [
         {
           "nombre": "Alquimia",
-          "nivel": 252,
-          "max": 300
-        },
-        {
-          "nombre": "Herboristería",
           "nivel": 272,
           "max": 300
         },
         {
+          "nombre": "Herboristería",
+          "nivel": 288,
+          "max": 300
+        },
+        {
           "nombre": "Cocina",
-          "nivel": 246,
+          "nivel": 264,
           "max": 300
         },
         {
           "nombre": "Pesca",
-          "nivel": 114,
+          "nivel": 120,
           "max": 150
         },
         {
           "nombre": "Primeros auxilios",
-          "nivel": 238,
+          "nivel": 247,
           "max": 300
         }
       ]
@@ -1237,27 +1237,27 @@
       "profesiones": [
         {
           "nombre": "Minería",
-          "nivel": 252,
+          "nivel": 262,
           "max": 300
         },
         {
           "nombre": "Herrería",
-          "nivel": 193,
+          "nivel": 195,
           "max": 225
         },
         {
           "nombre": "Cocina",
-          "nivel": 248,
+          "nivel": 267,
           "max": 300
         },
         {
           "nombre": "Pesca",
-          "nivel": 120,
+          "nivel": 123,
           "max": 150
         },
         {
           "nombre": "Primeros auxilios",
-          "nivel": 287,
+          "nivel": 289,
           "max": 300
         }
       ]
@@ -1321,7 +1321,7 @@
         },
         {
           "nombre": "Primeros auxilios",
-          "nivel": 241,
+          "nivel": 258,
           "max": 300
         }
       ]
@@ -1348,8 +1348,8 @@
         },
         {
           "nombre": "Pesca",
-          "nivel": 186,
-          "max": 225
+          "nivel": 242,
+          "max": 300
         },
         {
           "nombre": "Primeros auxilios",
@@ -1429,7 +1429,7 @@
       "profesiones": [
         {
           "nombre": "Sastrería",
-          "nivel": 153,
+          "nivel": 163,
           "max": 225
         },
         {
@@ -1488,12 +1488,12 @@
       "profesiones": [
         {
           "nombre": "Peletería",
-          "nivel": 161,
+          "nivel": 180,
           "max": 225
         },
         {
           "nombre": "Desuello",
-          "nivel": 283,
+          "nivel": 285,
           "max": 300
         },
         {
@@ -1504,7 +1504,7 @@
         {
           "nombre": "Pesca",
           "nivel": 75,
-          "max": 75
+          "max": 150
         },
         {
           "nombre": "Primeros auxilios",
@@ -1520,12 +1520,12 @@
       "profesiones": [
         {
           "nombre": "Peletería",
-          "nivel": 205,
+          "nivel": 210,
           "max": 225
         },
         {
           "nombre": "Desuello",
-          "nivel": 254,
+          "nivel": 259,
           "max": 300
         },
         {
@@ -1584,7 +1584,7 @@
         },
         {
           "nombre": "Encantamiento",
-          "nivel": 46,
+          "nivel": 57,
           "max": 75
         },
         {
@@ -1601,7 +1601,7 @@
       "profesiones": [
         {
           "nombre": "Peletería",
-          "nivel": 215,
+          "nivel": 222,
           "max": 225
         },
         {
@@ -1616,7 +1616,7 @@
         },
         {
           "nombre": "Primeros auxilios",
-          "nivel": 287,
+          "nivel": 290,
           "max": 300
         }
       ]
@@ -1879,7 +1879,7 @@
       "profesiones": [
         {
           "nombre": "Minería",
-          "nivel": 157,
+          "nivel": 162,
           "max": 225
         },
         {
@@ -2353,7 +2353,8 @@
       "profesion": "Alquimia",
       "calidad": "common",
       "personajes": [
-        "Fran Furion"
+        "Fran Furion",
+        "Layrela Rondanit"
       ]
     },
     {
@@ -2363,7 +2364,8 @@
       "personajes": [
         "Betadine Pervinox",
         "Dio Hotmetal",
-        "Fran Furion"
+        "Fran Furion",
+        "Layrela Rondanit"
       ]
     },
     {
@@ -2574,6 +2576,7 @@
         "Dio Hotmetal",
         "Fran Furion",
         "Genethika Brisaveloz",
+        "Ibu Profenus",
         "Layrela Rondanit",
         "Sugar Papy"
       ]
@@ -2615,6 +2618,7 @@
       "profesion": "Alquimia",
       "calidad": "common",
       "personajes": [
+        "Layrela Rondanit",
         "Sugar Papy"
       ]
     },
@@ -2664,6 +2668,14 @@
         "Fran Furion",
         "Layrela Rondanit",
         "Sugar Papy"
+      ]
+    },
+    {
+      "nombre": "Greater Mender's Potion",
+      "profesion": "Alquimia",
+      "calidad": "common",
+      "personajes": [
+        "Layrela Rondanit"
       ]
     },
     {
@@ -2720,6 +2732,7 @@
         "Don Josechu",
         "Fran Furion",
         "Genethika Brisaveloz",
+        "Ibu Profenus",
         "Layrela Rondanit",
         "Sugar Papy"
       ]
@@ -2835,6 +2848,7 @@
         "Don Josechu",
         "Fran Furion",
         "Genethika Brisaveloz",
+        "Ibu Profenus",
         "Layrela Rondanit",
         "Sugar Papy"
       ]
@@ -3117,6 +3131,7 @@
       "calidad": "common",
       "personajes": [
         "Dio Hotmetal",
+        "Layrela Rondanit",
         "Sugar Papy"
       ]
     },
@@ -3817,6 +3832,7 @@
         "Espartaco Gladiador",
         "Finn Felagund",
         "Flexita Shadowsoul",
+        "Ibu Profenus",
         "Jonaver Legends",
         "Khyoraku Shunsui",
         "Kroketa Torreja",
@@ -3865,6 +3881,7 @@
         "Edoras Duskranger",
         "Espartaco Gladiador",
         "Flexita Shadowsoul",
+        "Ibu Profenus",
         "Kroketa Torreja",
         "La Pety",
         "Mosu Warryn",
@@ -4669,6 +4686,7 @@
       "calidad": "common",
       "personajes": [
         "Althez Sendagris",
+        "Bartolo Tololo",
         "Betadine Pervinox",
         "Coloso Tempestad",
         "Cuzcu Aker",
@@ -4855,6 +4873,7 @@
         "Espartaco Gladiador",
         "Finn Felagund",
         "Flexita Shadowsoul",
+        "Ibu Profenus",
         "Ildaren Belisar",
         "Jonaver Legends",
         "Kadeharz Apsus",
@@ -4887,6 +4906,7 @@
         "Dum Bo",
         "Edoras Duskranger",
         "Finn Felagund",
+        "Ibu Profenus",
         "Ildaren Belisar",
         "Khyoraku Shunsui",
         "Kroketa Torreja",
@@ -5027,7 +5047,16 @@
         "Cuzcu Aker",
         "Dum Bo",
         "Espartaco Gladiador",
+        "Ibu Profenus",
         "Kroketa Torreja"
+      ]
+    },
+    {
+      "nombre": "Sunny Tea",
+      "profesion": "Cocina",
+      "calidad": "common",
+      "personajes": [
+        "Runa Ruina"
       ]
     },
     {
@@ -5098,6 +5127,7 @@
         "Finn Felagund",
         "Flexita Shadowsoul",
         "Layrela Rondanit",
+        "Llamas Xx",
         "Manelhon Gargon",
         "Runa Ruina",
         "Sugar Papy"
@@ -5258,6 +5288,14 @@
       ]
     },
     {
+      "nombre": "Arcane Forge",
+      "profesion": "Encantamiento",
+      "calidad": "common",
+      "personajes": [
+        "Dum Bo"
+      ]
+    },
+    {
       "nombre": "Arcane Salvager",
       "profesion": "Encantamiento",
       "calidad": "common",
@@ -5360,7 +5398,8 @@
       "profesion": "Encantamiento",
       "calidad": "common",
       "personajes": [
-        "Dum Bo"
+        "Dum Bo",
+        "Nimassus Pater"
       ]
     },
     {
@@ -5411,6 +5450,7 @@
       "profesion": "Encantamiento",
       "calidad": "common",
       "personajes": [
+        "Dum Bo",
         "Finn Felagund"
       ]
     },
@@ -5437,6 +5477,7 @@
       "profesion": "Encantamiento",
       "calidad": "common",
       "personajes": [
+        "Kadeharz Apsus",
         "Sr Byron"
       ]
     },
@@ -5489,6 +5530,7 @@
       "profesion": "Encantamiento",
       "calidad": "common",
       "personajes": [
+        "Dum Bo",
         "Finn Felagund"
       ]
     },
@@ -5519,6 +5561,14 @@
       ]
     },
     {
+      "nombre": "Enchant Bracer - Greater Stamina",
+      "profesion": "Encantamiento",
+      "calidad": "common",
+      "personajes": [
+        "Dum Bo"
+      ]
+    },
+    {
       "nombre": "Enchant Bracer - Greater Strength",
       "profesion": "Encantamiento",
       "calidad": "common",
@@ -5526,6 +5576,14 @@
         "Dum Bo",
         "Finn Felagund",
         "Sr Byron"
+      ]
+    },
+    {
+      "nombre": "Enchant Bracer - Healing Power",
+      "profesion": "Encantamiento",
+      "calidad": "common",
+      "personajes": [
+        "Finn Felagund"
       ]
     },
     {
@@ -5701,7 +5759,23 @@
       ]
     },
     {
+      "nombre": "Enchant Bracer - Superior Agility",
+      "profesion": "Encantamiento",
+      "calidad": "common",
+      "personajes": [
+        "Finn Felagund"
+      ]
+    },
+    {
       "nombre": "Enchant Bracer - Superior Spirit",
+      "profesion": "Encantamiento",
+      "calidad": "common",
+      "personajes": [
+        "Finn Felagund"
+      ]
+    },
+    {
+      "nombre": "Enchant Bracer - Superior Stamina",
       "profesion": "Encantamiento",
       "calidad": "common",
       "personajes": [
@@ -5965,6 +6039,7 @@
       "calidad": "common",
       "personajes": [
         "Dum Bo",
+        "Nimassus Pater",
         "Sr Byron"
       ]
     },
@@ -6017,10 +6092,19 @@
       ]
     },
     {
+      "nombre": "Enchant Gloves - Advanced Herbalism",
+      "profesion": "Encantamiento",
+      "calidad": "common",
+      "personajes": [
+        "Dum Bo"
+      ]
+    },
+    {
       "nombre": "Enchant Gloves - Advanced Mining",
       "profesion": "Encantamiento",
       "calidad": "common",
       "personajes": [
+        "Dum Bo",
         "Finn Felagund"
       ]
     },
@@ -6041,7 +6125,8 @@
       "personajes": [
         "Bartolo Tololo",
         "Dum Bo",
-        "Finn Felagund"
+        "Finn Felagund",
+        "Nimassus Pater"
       ]
     },
     {
@@ -6079,6 +6164,14 @@
         "Dum Bo",
         "Finn Felagund",
         "Sr Byron"
+      ]
+    },
+    {
+      "nombre": "Enchant Gloves - Skinning",
+      "profesion": "Encantamiento",
+      "calidad": "common",
+      "personajes": [
+        "Dum Bo"
       ]
     },
     {
@@ -6181,6 +6274,30 @@
       "personajes": [
         "Dum Bo",
         "Finn Felagund"
+      ]
+    },
+    {
+      "nombre": "Enchant Weapon - Agility",
+      "profesion": "Encantamiento",
+      "calidad": "common",
+      "personajes": [
+        "Finn Felagund"
+      ]
+    },
+    {
+      "nombre": "Enchant Weapon - Crusader",
+      "profesion": "Encantamiento",
+      "calidad": "common",
+      "personajes": [
+        "Finn Felagund"
+      ]
+    },
+    {
+      "nombre": "Enchant Weapon - Demonslaying",
+      "profesion": "Encantamiento",
+      "calidad": "common",
+      "personajes": [
+        "Dum Bo"
       ]
     },
     {
@@ -6360,6 +6477,14 @@
       ]
     },
     {
+      "nombre": "Lesser Mana Oil",
+      "profesion": "Encantamiento",
+      "calidad": "common",
+      "personajes": [
+        "Dum Bo"
+      ]
+    },
+    {
       "nombre": "Lesser Mystic Wand",
       "profesion": "Encantamiento",
       "calidad": "uncommon",
@@ -6499,6 +6624,7 @@
       "profesion": "Encantamiento",
       "calidad": "common",
       "personajes": [
+        "Dum Bo",
         "Finn Felagund",
         "Sr Byron"
       ]
@@ -6508,6 +6634,7 @@
       "profesion": "Encantamiento",
       "calidad": "common",
       "personajes": [
+        "Dum Bo",
         "Sr Byron"
       ]
     },
@@ -6566,7 +6693,6 @@
       "calidad": "common",
       "personajes": [
         "Grimmjow Jaegerjakez",
-        "Ibu Profenus",
         "Takkaao Valengri",
         "Tanki Llo",
         "Vamagu Xysy"
@@ -6600,6 +6726,7 @@
       "calidad": "common",
       "personajes": [
         "Genethika Brisaveloz",
+        "Ibu Profenus",
         "Reaper Dead"
       ]
     },
@@ -6609,6 +6736,7 @@
       "calidad": "common",
       "personajes": [
         "Genethika Brisaveloz",
+        "Ibu Profenus",
         "Reaper Dead"
       ]
     },
@@ -7212,7 +7340,8 @@
       "personajes": [
         "Coloso Tempestad",
         "Espartaco Gladiador",
-        "Khyoraku Shunsui"
+        "Khyoraku Shunsui",
+        "Llamas Xx"
       ]
     },
     {
@@ -7509,6 +7638,7 @@
       "personajes": [
         "Coloso Tempestad",
         "Espartaco Gladiador",
+        "Llamas Xx",
         "Shiryoku Moonfury"
       ]
     },
@@ -8344,6 +8474,7 @@
       "personajes": [
         "Coloso Tempestad",
         "Espartaco Gladiador",
+        "Llamas Xx",
         "Shiryoku Moonfury"
       ]
     },
@@ -8732,7 +8863,8 @@
       "profesion": "Ingeniería",
       "calidad": "common",
       "personajes": [
-        "Cuzcu Aker"
+        "Cuzcu Aker",
+        "Flexita Shadowsoul"
       ]
     },
     {
@@ -9298,6 +9430,14 @@
       ]
     },
     {
+      "nombre": "Tranquil Mechanical Yeti",
+      "profesion": "Ingeniería",
+      "calidad": "common",
+      "personajes": [
+        "Flexita Shadowsoul"
+      ]
+    },
+    {
       "nombre": "Truesilver Transformer",
       "profesion": "Ingeniería",
       "calidad": "common",
@@ -9692,6 +9832,7 @@
         "Edoras Duskranger",
         "Kroketa Torreja",
         "Memas Tour",
+        "Norte Bayas",
         "Palmira Natblida",
         "Tankesito Khrih"
       ]
@@ -9707,6 +9848,7 @@
         "Kroketa Torreja",
         "Manelhon Gargon",
         "Memas Tour",
+        "Norte Bayas",
         "Palmira Natblida",
         "Runa Ruina"
       ]
@@ -9956,6 +10098,7 @@
         "Edoras Duskranger",
         "Manelhon Gargon",
         "Memas Tour",
+        "Norte Bayas",
         "Palmira Natblida",
         "Runa Ruina",
         "Tankesito Khrih"
@@ -10122,6 +10265,7 @@
         "Edoras Duskranger",
         "Kroketa Torreja",
         "Memas Tour",
+        "Norte Bayas",
         "Palmira Natblida",
         "Tankesito Khrih"
       ]
@@ -10135,6 +10279,7 @@
         "Edoras Duskranger",
         "Kroketa Torreja",
         "Memas Tour",
+        "Norte Bayas",
         "Palmira Natblida",
         "Tankesito Khrih"
       ]
@@ -10392,6 +10537,7 @@
         "Edoras Duskranger",
         "Kroketa Torreja",
         "Memas Tour",
+        "Norte Bayas",
         "Palmira Natblida",
         "Tankesito Khrih"
       ]
@@ -10446,6 +10592,7 @@
         "Kroketa Torreja",
         "Manelhon Gargon",
         "Memas Tour",
+        "Norte Bayas",
         "Palmira Natblida",
         "Tankesito Khrih"
       ]
@@ -10481,6 +10628,7 @@
         "Kroketa Torreja",
         "Manelhon Gargon",
         "Memas Tour",
+        "Norte Bayas",
         "Palmira Natblida",
         "Runa Ruina",
         "Tankesito Khrih"
@@ -11116,6 +11264,7 @@
         "Ildaren Belisar",
         "Manelhon Gargon",
         "Memas Tour",
+        "Norte Bayas",
         "Palmira Natblida",
         "Runa Ruina",
         "Tankesito Khrih"
@@ -11150,6 +11299,7 @@
         "Edoras Duskranger",
         "Manelhon Gargon",
         "Memas Tour",
+        "Norte Bayas",
         "Palmira Natblida",
         "Runa Ruina",
         "Tankesito Khrih"
@@ -11403,6 +11553,7 @@
         "Ildaren Belisar",
         "Manelhon Gargon",
         "Memas Tour",
+        "Norte Bayas",
         "Palmira Natblida",
         "Runa Ruina",
         "Tankesito Khrih"
@@ -11418,6 +11569,7 @@
         "Edoras Duskranger",
         "Manelhon Gargon",
         "Memas Tour",
+        "Norte Bayas",
         "Palmira Natblida",
         "Runa Ruina",
         "Tankesito Khrih"
@@ -11612,6 +11764,7 @@
       "personajes": [
         "Manelhon Gargon",
         "Memas Tour",
+        "Palmira Natblida",
         "Runa Ruina",
         "Tankesito Khrih"
       ]
@@ -11760,6 +11913,7 @@
         "Coloso Tempestad",
         "Dum Bo",
         "Finn Felagund",
+        "Memas Tour",
         "Mosu Warryn",
         "Shiryoku Moonfury"
       ]
@@ -11774,7 +11928,6 @@
         "Edoras Duskranger",
         "Espartaco Gladiador",
         "Jonaver Legends",
-        "Memas Tour",
         "Palmira Natblida",
         "Tankesito Khrih",
         "Tanki Llo"
@@ -11798,6 +11951,7 @@
         "Manelhon Gargon",
         "Micro Bolas",
         "Nimassus Pater",
+        "Norte Bayas",
         "Samael Thallanor",
         "Sr Byron",
         "Sugar Papy",
@@ -11827,7 +11981,6 @@
         "La Pety",
         "Lyriana Shadowsoul",
         "Nindalf Pizpireta",
-        "Norte Bayas",
         "Reaper Dead",
         "Saint Peligroxa",
         "Señor Ollivander",
@@ -12058,10 +12211,12 @@
       "personajes": [
         "Aurelio Amador",
         "Coloso Tempestad",
+        "Dum Bo",
         "Edoras Duskranger",
         "Flexita Shadowsoul",
         "La Pety",
         "Llamas Xx",
+        "Manelhon Gargon",
         "Palmira Natblida",
         "Runa Ruina",
         "Shiryoku Moonfury"
@@ -12347,6 +12502,14 @@
       ]
     },
     {
+      "nombre": "Plague Doctor's Laboratory",
+      "profesion": "Primeros auxilios",
+      "calidad": "common",
+      "personajes": [
+        "Dum Bo"
+      ]
+    },
+    {
       "nombre": "Potent Anti-Venom",
       "profesion": "Primeros auxilios",
       "calidad": "common",
@@ -12357,12 +12520,21 @@
       ]
     },
     {
+      "nombre": "Powerful Poultice",
+      "profesion": "Primeros auxilios",
+      "calidad": "common",
+      "personajes": [
+        "Shiryoku Moonfury"
+      ]
+    },
+    {
       "nombre": "Runecloth Bandage",
       "profesion": "Primeros auxilios",
       "calidad": "common",
       "personajes": [
         "Aurelio Amador",
         "Coloso Tempestad",
+        "Dum Bo",
         "Edoras Duskranger",
         "Flexita Shadowsoul",
         "La Pety",
@@ -12468,6 +12640,14 @@
       ]
     },
     {
+      "nombre": "Surgical Tourniquet",
+      "profesion": "Primeros auxilios",
+      "calidad": "common",
+      "personajes": [
+        "Dum Bo"
+      ]
+    },
+    {
       "nombre": "Toxin Study",
       "profesion": "Primeros auxilios",
       "calidad": "common",
@@ -12556,6 +12736,14 @@
       "calidad": "uncommon",
       "personajes": [
         "Sr Byron"
+      ]
+    },
+    {
+      "nombre": "Argent Boots",
+      "profesion": "Sastrería",
+      "calidad": "rare",
+      "personajes": [
+        "Finn Felagund"
       ]
     },
     {
@@ -12740,6 +12928,7 @@
       "profesion": "Sastrería",
       "calidad": "common",
       "personajes": [
+        "Finn Felagund",
         "Señor Ollivander"
       ]
     },
@@ -12753,6 +12942,7 @@
         "Bartolo Tololo",
         "Dum Bo",
         "Finn Felagund",
+        "Nimassus Pater",
         "Señor Ollivander",
         "Sr Byron"
       ]
@@ -13255,6 +13445,14 @@
       "personajes": [
         "Dum Bo",
         "Sr Byron"
+      ]
+    },
+    {
+      "nombre": "Enchanted Runecloth Bag",
+      "profesion": "Sastrería",
+      "calidad": "uncommon",
+      "personajes": [
+        "Dum Bo"
       ]
     },
     {
@@ -14269,6 +14467,7 @@
       "profesion": "Sastrería",
       "calidad": "common",
       "personajes": [
+        "Dum Bo",
         "Finn Felagund",
         "Sr Byron"
       ]
@@ -14705,6 +14904,14 @@
         "Saint Peligroxa",
         "Señor Ollivander",
         "Sr Byron"
+      ]
+    },
+    {
+      "nombre": "Wisdom of the Timbermaw",
+      "profesion": "Sastrería",
+      "calidad": "rare",
+      "personajes": [
+        "Finn Felagund"
       ]
     },
     {

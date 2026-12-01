@@ -28,6 +28,14 @@
       "pct": 33
     },
     {
+      "personaje": "Memas Tour",
+      "clase": "shaman",
+      "raider": false,
+      "nivel": 242,
+      "max": 300,
+      "pct": 33
+    },
+    {
       "personaje": "Coloso Tempestad",
       "clase": "warrior",
       "raider": false,
@@ -72,14 +80,6 @@
       "clase": "mage",
       "raider": false,
       "nivel": 191,
-      "max": 225,
-      "pct": 33
-    },
-    {
-      "personaje": "Memas Tour",
-      "clase": "shaman",
-      "raider": false,
-      "nivel": 186,
       "max": 225,
       "pct": 33
     },
@@ -183,7 +183,7 @@
       "personaje": "Llamas Xx",
       "clase": "warrior",
       "raider": false,
-      "nivel": 120,
+      "nivel": 123,
       "max": 150,
       "pct": 33
     },
@@ -191,7 +191,7 @@
       "personaje": "Layrela Rondanit",
       "clase": "druid",
       "raider": true,
-      "nivel": 114,
+      "nivel": 120,
       "max": 150,
       "pct": 33
     },
@@ -220,6 +220,14 @@
       "pct": 33
     },
     {
+      "personaje": "Ibu Profenus",
+      "clase": "shaman",
+      "raider": false,
+      "nivel": 103,
+      "max": 150,
+      "pct": 33
+    },
+    {
       "personaje": "Arthas Yevon",
       "clase": "paladin",
       "raider": false,
@@ -232,14 +240,6 @@
       "clase": "shaman",
       "raider": true,
       "nivel": 86,
-      "max": 150,
-      "pct": 33
-    },
-    {
-      "personaje": "Ibu Profenus",
-      "clase": "shaman",
-      "raider": false,
-      "nivel": 83,
       "max": 150,
       "pct": 33
     },
@@ -264,7 +264,7 @@
       "clase": "druid",
       "raider": false,
       "nivel": 75,
-      "max": 75,
+      "max": 150,
       "pct": 33
     },
     {
@@ -506,7 +506,7 @@
             4,
             5,
             6,
-            8,
+            7,
             9,
             10,
             11,

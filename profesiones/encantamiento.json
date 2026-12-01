@@ -4,28 +4,28 @@
   "total": 262,
   "artesanos": [
     {
+      "personaje": "Dum Bo",
+      "clase": "mage",
+      "raider": false,
+      "nivel": 300,
+      "max": 300,
+      "pct": 37
+    },
+    {
+      "personaje": "Finn Felagund",
+      "clase": "priest",
+      "raider": false,
+      "nivel": 300,
+      "max": 300,
+      "pct": 39
+    },
+    {
       "personaje": "Sr Byron",
       "clase": "warlock",
       "raider": false,
       "nivel": 300,
       "max": 300,
       "pct": 31
-    },
-    {
-      "personaje": "Finn Felagund",
-      "clase": "priest",
-      "raider": false,
-      "nivel": 295,
-      "max": 300,
-      "pct": 37
-    },
-    {
-      "personaje": "Dum Bo",
-      "clase": "mage",
-      "raider": false,
-      "nivel": 260,
-      "max": 300,
-      "pct": 33
     },
     {
       "personaje": "Kadeharz Apsus",
@@ -41,7 +41,7 @@
       "raider": true,
       "nivel": 157,
       "max": 225,
-      "pct": 13
+      "pct": 14
     },
     {
       "personaje": "Bartolo Tololo",
@@ -76,20 +76,20 @@
       "pct": 7
     },
     {
+      "personaje": "Rhyomen Sukuna",
+      "clase": "warlock",
+      "raider": false,
+      "nivel": 57,
+      "max": 75,
+      "pct": 3
+    },
+    {
       "personaje": "Vaporeta Pizpireta",
       "clase": "mage",
       "raider": false,
       "nivel": 54,
       "max": 75,
       "pct": 5
-    },
-    {
-      "personaje": "Rhyomen Sukuna",
-      "clase": "warlock",
-      "raider": false,
-      "nivel": 46,
-      "max": 75,
-      "pct": 3
     },
     {
       "personaje": "Tio Richard",
@@ -198,7 +198,7 @@
             4,
             5,
             8,
-            9
+            10
           ]
         },
         {
@@ -214,7 +214,7 @@
           ],
           "desc": "Encanta de forma permanente unos brazales para que aumenten 3 p. el espíritu del portador.",
           "quien": [
-            2
+            0
           ]
         },
         {
@@ -256,8 +256,8 @@
           ],
           "desc": "Encanta de forma permanente unos brazales para que aumenten 3 p. la fuerza del portador.",
           "quien": [
+            0,
             1,
-            2,
             3
           ]
         },
@@ -274,7 +274,7 @@
           ],
           "desc": "Encanta de forma permanente un brazal para que aumente 4 p. el espíritu del portador.",
           "quien": [
-            2,
+            0,
             4
           ]
         },
@@ -461,7 +461,7 @@
           ],
           "desc": "Encanta de forma permanente unos brazales para que proporcionen +7 p. de defensa.",
           "quien": [
-            2
+            0
           ]
         },
         {
@@ -498,7 +498,9 @@
             ]
           ],
           "desc": "Encanta de forma permanente unos brazales para que proporcionen +7 p. de aguante.",
-          "quien": []
+          "quien": [
+            0
+          ]
         },
         {
           "id": 11373,
@@ -564,7 +566,9 @@
             ]
           ],
           "desc": "Encanta de forma permanente unos brazales para que proporcionen +9 p. de aguante.",
-          "quien": []
+          "quien": [
+            1
+          ]
         },
         {
           "id": 12719,
@@ -614,7 +618,9 @@
             ]
           ],
           "desc": "Encanta de forma permanente unos brazales para aumentar hasta 24 p. los efectos de tus hechizos de sanación y hasta 8 p. los efectos de tus hechizos de daño.",
-          "quien": []
+          "quien": [
+            1
+          ]
         },
         {
           "id": 51807,
@@ -723,7 +729,9 @@
             ]
           ],
           "desc": "Encanta de forma permanente unos brazales para que proporcionen +9 p. de agilidad.",
-          "quien": []
+          "quien": [
+            1
+          ]
         },
         {
           "id": 54448,
@@ -836,7 +844,7 @@
             6,
             7,
             8,
-            9
+            10
           ]
         },
         {
@@ -860,7 +868,7 @@
             5,
             6,
             8,
-            9,
+            10,
             11
           ]
         },
@@ -1475,7 +1483,7 @@
             5,
             6,
             8,
-            9
+            10
           ]
         },
         {
@@ -1538,7 +1546,7 @@
           ],
           "desc": "Encanta de forma permanente una capa para que proporcione +3 p. de agilidad.",
           "quien": [
-            2
+            0
           ]
         },
         {
@@ -1585,7 +1593,8 @@
           "desc": "Encanta de forma permanente una capa para que aumente la resistencia a las Sombras en 10 p.",
           "quien": [
             0,
-            2
+            2,
+            4
           ]
         },
         {
@@ -1717,7 +1726,7 @@
           ],
           "desc": "Encanta de forma permanente una capa para que proporcione 5 p. de resistencia a todo.",
           "quien": [
-            0
+            2
           ]
         },
         {
@@ -1889,8 +1898,8 @@
           ],
           "desc": "Encanta de forma permanente un arma cuerpo a cuerpo para que cause 2 p. de daño a las bestias.",
           "quien": [
-            1,
-            2
+            0,
+            1
           ]
         },
         {
@@ -2023,8 +2032,8 @@
           ],
           "desc": "Encanta de forma permanente un arma cuerpo a cuerpo para que cause a menudo 40 p. de daño de Fuego extra.",
           "quien": [
-            0,
-            1
+            1,
+            2
           ]
         },
         {
@@ -2047,7 +2056,9 @@
             ]
           ],
           "desc": "Encanta de forma permanente un arma cuerpo a cuerpo para ofrecer la probabilidad de aturdir y causar un gran daño a los demonios.",
-          "quien": []
+          "quien": [
+            0
+          ]
         },
         {
           "id": 7682,
@@ -2149,7 +2160,9 @@
             ]
           ],
           "desc": "Encanta de forma permanente un arma cuerpo a cuerpo para que, cuando se ataque cuerpo a cuerpo, cure a menudo 75 a 125 p. y aumente la fuerza en 100 p. durante 15 s.",
-          "quien": []
+          "quien": [
+            1
+          ]
         },
         {
           "id": 11396,
@@ -2313,7 +2326,9 @@
             ]
           ],
           "desc": "Encanta de forma permanente un arma cuerpo a cuerpo para que proporcione +15 p. de agilidad.",
-          "quien": []
+          "quien": [
+            1
+          ]
         },
         {
           "id": 12721,
@@ -2388,8 +2403,8 @@
           ],
           "desc": "Encanta de forma permanente un arma cuerpo a cuerpo para que otorgue Perspicacia al lanzar un hechizo, que aumenta el espíritu un 100% durante 10 s.",
           "quien": [
-            0,
-            1
+            1,
+            2
           ]
         },
         {
@@ -2422,7 +2437,7 @@
           "cant": 10.0,
           "desc": "Encanta de forma permanente un arma cuerpo a cuerpo para que active una recuperación cuando esquiven o paren tus ataques, lo que te sanará un 5% de tu salud máxima. No puede ocurrir más de una vez cada 10 s.",
           "quien": [
-            0
+            2
           ]
         },
         {
@@ -2503,7 +2518,8 @@
           ],
           "desc": "Encanta de forma permanente un arma cuerpo a cuerpo de dos manos para añadir 5 p. de intelecto.",
           "quien": [
-            2
+            0,
+            4
           ]
         },
         {
@@ -2523,8 +2539,8 @@
           ],
           "desc": "Encanta de forma permanente un arma cuerpo a cuerpo de dos manos para añadir 5 p. de espíritu.",
           "quien": [
+            0,
             1,
-            2,
             4,
             5
           ]
@@ -2843,7 +2859,7 @@
           ],
           "desc": "Encanta de forma permanente un arma cuerpo a cuerpo de dos manos para otorgar +25 p. de fuerza.",
           "quien": [
-            0
+            2
           ]
         }
       ]
@@ -2890,8 +2906,8 @@
           ],
           "desc": "Encanta de forma permanente un par de botas para que aumenten 3 p. la agilidad del portador.",
           "quien": [
+            0,
             1,
-            2,
             4
           ]
         },
@@ -2944,7 +2960,8 @@
           ],
           "desc": "Encanta de forma permanente unas botas para que proporcionen +4 p. de espíritu.",
           "quien": [
-            0
+            2,
+            3
           ]
         },
         {
@@ -3042,6 +3059,7 @@
           ],
           "desc": "Encanta de forma permanente unas botas para que proporcionen +5 p. de espíritu.",
           "quien": [
+            0,
             1
           ]
         },
@@ -3058,6 +3076,7 @@
           ],
           "desc": "Encanta de forma permanente unas botas para que proporcionen +7 p. de agilidad.",
           "quien": [
+            0,
             1
           ]
         },
@@ -3135,8 +3154,8 @@
           ],
           "desc": "Encanta de forma permanente un escudo para aumentar su armadura en 30 p.",
           "quien": [
+            0,
             1,
-            2,
             4
           ]
         },
@@ -3240,8 +3259,8 @@
           ],
           "desc": "Encanta de forma permanente un escudo para que proporcione +7 p. de aguante.",
           "quien": [
-            1,
-            2
+            0,
+            1
           ]
         },
         {
@@ -3283,7 +3302,7 @@
           ],
           "desc": "Encanta de forma permanente un escudo para que proporcione +8 p. de resistencia a la Escarcha.",
           "quien": [
-            2
+            0
           ]
         },
         {
@@ -3385,8 +3404,8 @@
           ],
           "desc": "Encanta de forma permanente unos guantes para que concedan +2 de minería.",
           "quien": [
-            0,
             1,
+            2,
             3,
             5
           ]
@@ -3426,8 +3445,9 @@
           ],
           "desc": "Encanta de forma permanente unos guantes para que concedan +2 de pesca.",
           "quien": [
+            0,
             1,
-            2,
+            4,
             5
           ]
         },
@@ -3447,7 +3467,9 @@
             ]
           ],
           "desc": "Encanta de forma permanente unos guantes para que concedan +5 de desollar.",
-          "quien": []
+          "quien": [
+            0
+          ]
         },
         {
           "id": 7659,
@@ -3484,6 +3506,7 @@
           ],
           "desc": "Encanta de forma permanente unos guantes para que concedan +5 de minería.",
           "quien": [
+            0,
             1
           ]
         },
@@ -3503,7 +3526,9 @@
             ]
           ],
           "desc": "Encanta de forma permanente unos guantes para que concedan +5 de botánica.",
-          "quien": []
+          "quien": [
+            0
+          ]
         },
         {
           "id": 7668,
@@ -4416,7 +4441,8 @@
           ],
           "quien": [
             0,
-            1
+            1,
+            2
           ]
         },
         {
@@ -4840,7 +4866,9 @@
               "0"
             ]
           },
-          "quien": []
+          "quien": [
+            0
+          ]
         },
         {
           "id": 13141,
@@ -4879,7 +4907,8 @@
             ]
           },
           "quien": [
-            0
+            0,
+            2
           ]
         },
         {
@@ -6123,7 +6152,7 @@
             "sub": "Otros"
           },
           "quien": [
-            2
+            0
           ]
         },
         {
@@ -6156,7 +6185,9 @@
             "q": "common",
             "sub": "Otros"
           },
-          "quien": []
+          "quien": [
+            0
+          ]
         }
       ]
     },

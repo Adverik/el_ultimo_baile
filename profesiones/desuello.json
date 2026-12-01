@@ -47,7 +47,7 @@
       "personaje": "Norte Bayas",
       "clase": "druid",
       "raider": false,
-      "nivel": 283,
+      "nivel": 285,
       "max": 300,
       "pct": 33
     },
@@ -55,7 +55,7 @@
       "personaje": "Ildaren Belisar",
       "clase": "rogue",
       "raider": false,
-      "nivel": 275,
+      "nivel": 276,
       "max": 300,
       "pct": 33
     },
@@ -87,7 +87,7 @@
       "personaje": "Palmira Natblida",
       "clase": "rogue",
       "raider": true,
-      "nivel": 254,
+      "nivel": 259,
       "max": 300,
       "pct": 33
     },
@@ -111,7 +111,7 @@
       "personaje": "Arthas Yevon",
       "clase": "paladin",
       "raider": false,
-      "nivel": 211,
+      "nivel": 215,
       "max": 300,
       "pct": 33
     },

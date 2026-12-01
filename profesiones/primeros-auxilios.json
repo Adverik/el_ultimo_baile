@@ -20,6 +20,14 @@
       "pct": 62
     },
     {
+      "personaje": "Dum Bo",
+      "clase": "mage",
+      "raider": false,
+      "nivel": 300,
+      "max": 300,
+      "pct": 81
+    },
+    {
       "personaje": "Edoras Duskranger",
       "clase": "hunter",
       "raider": true,
@@ -49,39 +57,39 @@
       "raider": false,
       "nivel": 300,
       "max": 300,
-      "pct": 59
-    },
-    {
-      "personaje": "Llamas Xx",
-      "clase": "warrior",
-      "raider": false,
-      "nivel": 287,
-      "max": 300,
-      "pct": 50
+      "pct": 62
     },
     {
       "personaje": "Runa Ruina",
       "clase": "shaman",
       "raider": false,
-      "nivel": 287,
+      "nivel": 290,
       "max": 300,
       "pct": 53
     },
     {
-      "personaje": "Dum Bo",
-      "clase": "mage",
+      "personaje": "Llamas Xx",
+      "clase": "warrior",
       "raider": false,
-      "nivel": 269,
+      "nivel": 289,
       "max": 300,
-      "pct": 69
+      "pct": 50
     },
     {
       "personaje": "Manelhon Gargon",
       "clase": "shaman",
       "raider": true,
-      "nivel": 241,
+      "nivel": 258,
       "max": 300,
-      "pct": 47
+      "pct": 50
+    },
+    {
+      "personaje": "Layrela Rondanit",
+      "clase": "druid",
+      "raider": true,
+      "nivel": 247,
+      "max": 300,
+      "pct": 53
     },
     {
       "personaje": "Genethika Brisaveloz",
@@ -98,14 +106,6 @@
       "nivel": 240,
       "max": 300,
       "pct": 50
-    },
-    {
-      "personaje": "Layrela Rondanit",
-      "clase": "druid",
-      "raider": true,
-      "nivel": 238,
-      "max": 300,
-      "pct": 53
     },
     {
       "personaje": "Tio Richard",
@@ -902,7 +902,9 @@
             5,
             6,
             7,
-            11
+            8,
+            9,
+            12
           ]
         },
         {
@@ -939,7 +941,8 @@
             4,
             5,
             6,
-            7
+            7,
+            8
           ]
         },
         {
@@ -971,9 +974,9 @@
           "quien": [
             0,
             1,
-            2,
             3,
-            5
+            4,
+            6
           ]
         },
         {
@@ -1073,7 +1076,7 @@
             1,
             2,
             3,
-            5,
+            4,
             6,
             7,
             8,
@@ -1128,9 +1131,9 @@
             ]
           },
           "quien": [
-            5,
+            2,
+            6,
             7,
-            8,
             14
           ]
         },
@@ -1199,7 +1202,9 @@
               "0"
             ]
           },
-          "quien": []
+          "quien": [
+            2
+          ]
         },
         {
           "id": 55742,
@@ -1233,9 +1238,9 @@
             ]
           },
           "quien": [
-            3,
-            8,
-            11,
+            2,
+            4,
+            10,
             12,
             13,
             17
@@ -1277,7 +1282,7 @@
             1,
             2,
             3,
-            5,
+            4,
             6,
             7,
             8,
@@ -1337,7 +1342,9 @@
               "0"
             ]
           },
-          "quien": []
+          "quien": [
+            6
+          ]
         },
         {
           "id": 55745,
@@ -1375,8 +1382,8 @@
             ]
           },
           "quien": [
-            3,
-            8
+            2,
+            4
           ]
         },
         {
@@ -1415,9 +1422,9 @@
             ]
           },
           "quien": [
-            3,
-            8,
-            12
+            2,
+            4,
+            10
           ]
         },
         {
@@ -1459,7 +1466,7 @@
             1,
             2,
             3,
-            5,
+            4,
             6,
             7,
             8,
@@ -1514,7 +1521,7 @@
           },
           "quien": [
             1,
-            8,
+            2,
             9
           ]
         }
@@ -1630,8 +1637,8 @@
             "sub": "Otros"
           },
           "quien": [
-            5,
-            8
+            2,
+            6
           ]
         },
         {
@@ -1664,7 +1671,9 @@
             "q": "common",
             "sub": "Otros"
           },
-          "quien": []
+          "quien": [
+            2
+          ]
         }
       ]
     },
@@ -1873,7 +1882,7 @@
             1,
             2,
             3,
-            5,
+            4,
             6,
             7,
             8,
@@ -1935,8 +1944,8 @@
           },
           "quien": [
             1,
-            8,
-            10,
+            2,
+            11,
             13,
             15,
             20
@@ -1980,8 +1989,8 @@
           "quien": [
             0,
             1,
-            8,
-            12
+            2,
+            10
           ]
         },
         {

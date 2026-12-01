@@ -39,9 +39,9 @@
       "personaje": "Llamas Xx",
       "clase": "warrior",
       "raider": false,
-      "nivel": 193,
+      "nivel": 195,
       "max": 225,
-      "pct": 14
+      "pct": 15
     },
     {
       "personaje": "Khyoraku Shunsui",
@@ -11322,6 +11322,7 @@
           "quien": [
             0,
             3,
+            4,
             5
           ]
         },
@@ -12646,7 +12647,8 @@
           "quien": [
             0,
             1,
-            3
+            3,
+            4
           ]
         },
         {
@@ -15252,7 +15254,8 @@
           "quien": [
             0,
             1,
-            3
+            3,
+            4
           ]
         },
         {

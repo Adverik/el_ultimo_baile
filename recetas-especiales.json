@@ -2191,12 +2191,12 @@
           "clase": "shaman"
         },
         {
-          "n": "Tankesito Khrih",
-          "clase": "druid"
-        },
-        {
           "n": "Palmira Natblida",
           "clase": "rogue"
+        },
+        {
+          "n": "Tankesito Khrih",
+          "clase": "druid"
         },
         {
           "n": "Edoras Duskranger",
@@ -2487,12 +2487,12 @@
           "clase": "shaman"
         },
         {
-          "n": "Tankesito Khrih",
-          "clase": "druid"
-        },
-        {
           "n": "Palmira Natblida",
           "clase": "rogue"
+        },
+        {
+          "n": "Tankesito Khrih",
+          "clase": "druid"
         },
         {
           "n": "Ildaren Belisar",
@@ -2738,12 +2738,12 @@
           "clase": "shaman"
         },
         {
-          "n": "Tankesito Khrih",
-          "clase": "druid"
-        },
-        {
           "n": "Palmira Natblida",
           "clase": "rogue"
+        },
+        {
+          "n": "Tankesito Khrih",
+          "clase": "druid"
         },
         {
           "n": "Edoras Duskranger",
@@ -2871,12 +2871,12 @@
           "clase": "shaman"
         },
         {
-          "n": "Tankesito Khrih",
-          "clase": "druid"
-        },
-        {
           "n": "Palmira Natblida",
           "clase": "rogue"
+        },
+        {
+          "n": "Tankesito Khrih",
+          "clase": "druid"
         },
         {
           "n": "Ildaren Belisar",
@@ -2940,12 +2940,12 @@
           "clase": "shaman"
         },
         {
-          "n": "Tankesito Khrih",
-          "clase": "druid"
-        },
-        {
           "n": "Palmira Natblida",
           "clase": "rogue"
+        },
+        {
+          "n": "Tankesito Khrih",
+          "clase": "druid"
         },
         {
           "n": "Kroketa Torreja",
@@ -3010,12 +3010,12 @@
           "clase": "shaman"
         },
         {
-          "n": "Tankesito Khrih",
-          "clase": "druid"
-        },
-        {
           "n": "Palmira Natblida",
           "clase": "rogue"
+        },
+        {
+          "n": "Tankesito Khrih",
+          "clase": "druid"
         },
         {
           "n": "Kroketa Torreja",
@@ -3079,12 +3079,12 @@
           "clase": "shaman"
         },
         {
-          "n": "Tankesito Khrih",
-          "clase": "druid"
-        },
-        {
           "n": "Palmira Natblida",
           "clase": "rogue"
+        },
+        {
+          "n": "Tankesito Khrih",
+          "clase": "druid"
         },
         {
           "n": "Kroketa Torreja",
@@ -3148,12 +3148,12 @@
           "clase": "shaman"
         },
         {
-          "n": "Tankesito Khrih",
-          "clase": "druid"
-        },
-        {
           "n": "Palmira Natblida",
           "clase": "rogue"
+        },
+        {
+          "n": "Tankesito Khrih",
+          "clase": "druid"
         },
         {
           "n": "Kroketa Torreja",
@@ -3217,12 +3217,12 @@
           "clase": "shaman"
         },
         {
-          "n": "Tankesito Khrih",
-          "clase": "druid"
-        },
-        {
           "n": "Palmira Natblida",
           "clase": "rogue"
+        },
+        {
+          "n": "Tankesito Khrih",
+          "clase": "druid"
         },
         {
           "n": "Edoras Duskranger",
@@ -3536,12 +3536,12 @@
           "clase": "shaman"
         },
         {
-          "n": "Tankesito Khrih",
-          "clase": "druid"
-        },
-        {
           "n": "Palmira Natblida",
           "clase": "rogue"
+        },
+        {
+          "n": "Tankesito Khrih",
+          "clase": "druid"
         },
         {
           "n": "Edoras Duskranger",
@@ -3973,12 +3973,12 @@
       "profesion": "Peletería",
       "personajes": [
         {
-          "n": "Tankesito Khrih",
-          "clase": "druid"
-        },
-        {
           "n": "Palmira Natblida",
           "clase": "rogue"
+        },
+        {
+          "n": "Tankesito Khrih",
+          "clase": "druid"
         }
       ]
     },
@@ -4135,12 +4135,12 @@
           "clase": "shaman"
         },
         {
-          "n": "Tankesito Khrih",
-          "clase": "druid"
-        },
-        {
           "n": "Palmira Natblida",
           "clase": "rogue"
+        },
+        {
+          "n": "Tankesito Khrih",
+          "clase": "druid"
         },
         {
           "n": "Ildaren Belisar",
@@ -4324,12 +4324,12 @@
           "clase": "shaman"
         },
         {
-          "n": "Tankesito Khrih",
-          "clase": "druid"
-        },
-        {
           "n": "Palmira Natblida",
           "clase": "rogue"
+        },
+        {
+          "n": "Tankesito Khrih",
+          "clase": "druid"
         },
         {
           "n": "Ildaren Belisar",
@@ -4426,6 +4426,62 @@
       ]
     },
     {
+      "id": 12689,
+      "n": "Botas Argenta",
+      "q": "rare",
+      "ico": "132560",
+      "reac": [
+        [
+          "Madeja de paño rúnico",
+          6
+        ],
+        [
+          "Cuero encantado",
+          4
+        ],
+        [
+          "Perla de oro",
+          2
+        ],
+        [
+          "Piedra guardián",
+          2
+        ],
+        [
+          "Seda de araña Tejehierro",
+          2
+        ]
+      ],
+      "obj": {
+        "arm": "57 armadura",
+        "id": 19056,
+        "ilvl": 58,
+        "lig": "Se liga al equiparlo",
+        "n": "Botas Argenta",
+        "q": "rare",
+        "ranura": "Pies",
+        "req": 53,
+        "stats": [
+          "+21 aguante",
+          "+8 poder con hechizos",
+          "+4 resistencia a Sombras"
+        ],
+        "sub": "Tela",
+        "venta": [
+          "1",
+          "29",
+          "41"
+        ]
+      },
+      "profesion": "Sastrería",
+      "personajes": [
+        {
+          "n": "Finn Felagund",
+          "clase": "priest"
+        }
+      ]
+    },
+    {
       "id": 2391,
       "n": "Botas de sedarácnida",
       "q": "rare",
@@ -4492,11 +4548,11 @@
           "clase": "warlock"
         },
         {
-          "n": "Archi Amnesia",
+          "n": "Nimassus Pater",
           "clase": "priest"
         },
         {
-          "n": "Nimassus Pater",
+          "n": "Archi Amnesia",
           "clase": "priest"
         },
         {
@@ -5257,15 +5313,15 @@
           "clase": "warlock"
         },
         {
+          "n": "Nimassus Pater",
+          "clase": "priest"
+        },
+        {
           "n": "Kadeharz Apsus",
           "clase": "mage"
         },
         {
           "n": "Archi Amnesia",
-          "clase": "priest"
-        },
-        {
-          "n": "Nimassus Pater",
           "clase": "priest"
         },
         {
@@ -6053,6 +6109,59 @@
       ]
     },
     {
+      "id": 12688,
+      "n": "Sabiduría de los Fauces de Madera",
+      "q": "rare",
+      "ico": "132498",
+      "reac": [
+        [
+          "Madeja de paño rúnico",
+          8
+        ],
+        [
+          "Esencia de tierra",
+          3
+        ],
+        [
+          "Esencia viva",
+          3
+        ],
+        [
+          "Seda de araña Tejehierro",
+          2
+        ]
+      ],
+      "obj": {
+        "arm": "46 armadura",
+        "id": 19047,
+        "ilvl": 58,
+        "lig": "Se liga al equiparlo",
+        "n": "Sabiduría de los Fauce de Madera",
+        "q": "rare",
+        "ranura": "Cintura",
+        "req": 53,
+        "stats": [
+          "+14 intelecto",
+          "+11 Daño con hechizos",
+          "+31 Sanación con hechizos",
+          "+9 espíritu"
+        ],
+        "sub": "Tela",
+        "venta": [
+          "0",
+          "92",
+          "32"
+        ]
+      },
+      "profesion": "Sastrería",
+      "personajes": [
+        {
+          "n": "Finn Felagund",
+          "clase": "priest"
+        }
+      ]
+    },
+    {
       "id": 4854,
       "n": "Toga de poder",
       "q": "rare",
@@ -6271,6 +6380,10 @@
         {
           "n": "Señor Ollivander",
           "clase": "mage"
+        },
+        {
+          "n": "Nimassus Pater",
+          "clase": "priest"
         },
         {
           "n": "Archi Amnesia",
@@ -6513,11 +6626,11 @@
           "clase": "mage"
         },
         {
-          "n": "Archi Amnesia",
+          "n": "Nimassus Pater",
           "clase": "priest"
         },
         {
-          "n": "Nimassus Pater",
+          "n": "Archi Amnesia",
           "clase": "priest"
         },
         {
