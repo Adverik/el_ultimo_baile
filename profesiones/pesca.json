@@ -15,7 +15,7 @@
       "personaje": "Shiryoku Moonfury",
       "clase": "warrior",
       "raider": false,
-      "nivel": 250,
+      "nivel": 257,
       "max": 300,
       "pct": 33
     },
@@ -63,7 +63,7 @@
       "personaje": "Tanki Llo",
       "clase": "warlock",
       "raider": false,
-      "nivel": 194,
+      "nivel": 199,
       "max": 225,
       "pct": 0
     },
@@ -164,6 +164,14 @@
       "pct": 33
     },
     {
+      "personaje": "Flexita Shadowsoul",
+      "clase": "hunter",
+      "raider": false,
+      "nivel": 130,
+      "max": 150,
+      "pct": 33
+    },
+    {
       "personaje": "Kroketa Torreja",
       "clase": "druid",
       "raider": false,
@@ -172,10 +180,18 @@
       "pct": 33
     },
     {
-      "personaje": "Flexita Shadowsoul",
-      "clase": "hunter",
+      "personaje": "Llamas Xx",
+      "clase": "warrior",
       "raider": false,
       "nivel": 120,
+      "max": 150,
+      "pct": 33
+    },
+    {
+      "personaje": "Layrela Rondanit",
+      "clase": "druid",
+      "raider": true,
+      "nivel": 114,
       "max": 150,
       "pct": 33
     },
@@ -184,14 +200,6 @@
       "clase": "warlock",
       "raider": false,
       "nivel": 114,
-      "max": 150,
-      "pct": 33
-    },
-    {
-      "personaje": "Layrela Rondanit",
-      "clase": "druid",
-      "raider": true,
-      "nivel": 112,
       "max": 150,
       "pct": 33
     },
@@ -228,14 +236,6 @@
       "pct": 33
     },
     {
-      "personaje": "Llamas Xx",
-      "clase": "warrior",
-      "raider": false,
-      "nivel": 85,
-      "max": 150,
-      "pct": 33
-    },
-    {
       "personaje": "Ibu Profenus",
       "clase": "shaman",
       "raider": false,
@@ -257,6 +257,14 @@
       "raider": false,
       "nivel": 75,
       "max": 150,
+      "pct": 33
+    },
+    {
+      "personaje": "Norte Bayas",
+      "clase": "druid",
+      "raider": false,
+      "nivel": 75,
+      "max": 75,
       "pct": 33
     },
     {
@@ -316,8 +324,24 @@
       "pct": 33
     },
     {
+      "personaje": "Dwalin Malaguista",
+      "clase": "hunter",
+      "raider": false,
+      "nivel": 20,
+      "max": 75,
+      "pct": 33
+    },
+    {
       "personaje": "La Pety",
       "clase": "rogue",
+      "raider": false,
+      "nivel": 20,
+      "max": 75,
+      "pct": 33
+    },
+    {
+      "personaje": "Vamagu Xysy",
+      "clase": "paladin",
       "raider": false,
       "nivel": 20,
       "max": 75,
@@ -513,7 +537,10 @@
             36,
             37,
             38,
-            39
+            39,
+            40,
+            41,
+            42
           ]
         },
         {

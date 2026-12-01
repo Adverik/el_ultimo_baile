@@ -39,7 +39,15 @@
       "personaje": "Memas Tour",
       "clase": "shaman",
       "raider": false,
-      "nivel": 280,
+      "nivel": 285,
+      "max": 300,
+      "pct": 33
+    },
+    {
+      "personaje": "Norte Bayas",
+      "clase": "druid",
+      "raider": false,
+      "nivel": 283,
       "max": 300,
       "pct": 33
     },
@@ -47,7 +55,7 @@
       "personaje": "Ildaren Belisar",
       "clase": "rogue",
       "raider": false,
-      "nivel": 274,
+      "nivel": 275,
       "max": 300,
       "pct": 33
     },
@@ -55,7 +63,7 @@
       "personaje": "Kroketa Torreja",
       "clase": "druid",
       "raider": false,
-      "nivel": 274,
+      "nivel": 275,
       "max": 300,
       "pct": 33
     },
@@ -63,7 +71,7 @@
       "personaje": "Reaper Dead",
       "clase": "paladin",
       "raider": false,
-      "nivel": 268,
+      "nivel": 271,
       "max": 300,
       "pct": 33
     },
@@ -79,7 +87,7 @@
       "personaje": "Palmira Natblida",
       "clase": "rogue",
       "raider": true,
-      "nivel": 249,
+      "nivel": 254,
       "max": 300,
       "pct": 33
     },
@@ -103,8 +111,8 @@
       "personaje": "Arthas Yevon",
       "clase": "paladin",
       "raider": false,
-      "nivel": 209,
-      "max": 225,
+      "nivel": 211,
+      "max": 300,
       "pct": 33
     },
     {
@@ -127,7 +135,7 @@
       "personaje": "Fitipaldi Sendaumbria",
       "clase": "rogue",
       "raider": false,
-      "nivel": 150,
+      "nivel": 157,
       "max": 225,
       "pct": 33
     },
@@ -146,6 +154,14 @@
       "nivel": 114,
       "max": 150,
       "pct": 0
+    },
+    {
+      "personaje": "Dwalin Malaguista",
+      "clase": "hunter",
+      "raider": false,
+      "nivel": 104,
+      "max": 150,
+      "pct": 33
     },
     {
       "personaje": "Filps Pachamamamon",
@@ -212,8 +228,10 @@
             14,
             15,
             16,
-            18,
-            19
+            17,
+            19,
+            20,
+            21
           ]
         },
         {

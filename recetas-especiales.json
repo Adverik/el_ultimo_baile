@@ -1,5 +1,5 @@
 {
-  "actualizado": "2026-11-30",
+  "actualizado": "2026-12-01",
   "recetas": [
     {
       "id": 54437,
@@ -162,11 +162,11 @@
           "clase": "warrior"
         },
         {
-          "n": "Khyoraku Shunsui",
+          "n": "Llamas Xx",
           "clase": "warrior"
         },
         {
-          "n": "Llamas Xx",
+          "n": "Khyoraku Shunsui",
           "clase": "warrior"
         },
         {
@@ -245,11 +245,11 @@
           "clase": "warrior"
         },
         {
-          "n": "Khyoraku Shunsui",
+          "n": "Llamas Xx",
           "clase": "warrior"
         },
         {
-          "n": "Llamas Xx",
+          "n": "Khyoraku Shunsui",
           "clase": "warrior"
         },
         {
@@ -325,11 +325,11 @@
           "clase": "warrior"
         },
         {
-          "n": "Khyoraku Shunsui",
+          "n": "Llamas Xx",
           "clase": "warrior"
         },
         {
-          "n": "Llamas Xx",
+          "n": "Khyoraku Shunsui",
           "clase": "warrior"
         },
         {
@@ -1043,11 +1043,11 @@
           "clase": "paladin"
         },
         {
-          "n": "Khyoraku Shunsui",
+          "n": "Llamas Xx",
           "clase": "warrior"
         },
         {
-          "n": "Llamas Xx",
+          "n": "Khyoraku Shunsui",
           "clase": "warrior"
         }
       ]
@@ -1430,11 +1430,11 @@
           "clase": "paladin"
         },
         {
-          "n": "Khyoraku Shunsui",
+          "n": "Llamas Xx",
           "clase": "warrior"
         },
         {
-          "n": "Llamas Xx",
+          "n": "Khyoraku Shunsui",
           "clase": "warrior"
         },
         {
@@ -1617,11 +1617,11 @@
           "clase": "warrior"
         },
         {
-          "n": "Khyoraku Shunsui",
+          "n": "Llamas Xx",
           "clase": "warrior"
         },
         {
-          "n": "Llamas Xx",
+          "n": "Khyoraku Shunsui",
           "clase": "warrior"
         },
         {
@@ -2191,16 +2191,16 @@
           "clase": "shaman"
         },
         {
+          "n": "Tankesito Khrih",
+          "clase": "druid"
+        },
+        {
           "n": "Palmira Natblida",
           "clase": "rogue"
         },
         {
           "n": "Edoras Duskranger",
           "clase": "hunter"
-        },
-        {
-          "n": "Tankesito Khrih",
-          "clase": "druid"
         },
         {
           "n": "Ildaren Belisar",
@@ -2212,6 +2212,10 @@
         },
         {
           "n": "Kroketa Torreja",
+          "clase": "druid"
+        },
+        {
+          "n": "Norte Bayas",
           "clase": "druid"
         },
         {
@@ -2331,6 +2335,56 @@
       ]
     },
     {
+      "id": 55069,
+      "n": "Botas de malla de ensalmador",
+      "q": "rare",
+      "ico": "132548",
+      "reac": [
+        [
+          "Cuero pesado",
+          8
+        ],
+        [
+          "Pellejo medio curado",
+          2
+        ],
+        [
+          "Perla iridiscente",
+          2
+        ]
+      ],
+      "obj": {
+        "arm": "188 armadura",
+        "id": 252565,
+        "ilvl": 45,
+        "lig": "Se liga al recogerlo",
+        "n": "Botas de malla de ensalmador",
+        "q": "rare",
+        "ranura": "Pies",
+        "req": 40,
+        "stats": [
+          "+7 intelecto",
+          "+5 aguante",
+          "+8 Daño con hechizos",
+          "+24 Sanación con hechizos",
+          "+7 espíritu"
+        ],
+        "sub": "Mallas",
+        "venta": [
+          "0",
+          "86",
+          "86"
+        ]
+      },
+      "profesion": "Peletería",
+      "personajes": [
+        {
+          "n": "Tankesito Khrih",
+          "clase": "druid"
+        }
+      ]
+    },
+    {
       "id": 55070,
       "n": "Botas de malla de hostigador",
       "q": "rare",
@@ -2433,12 +2487,12 @@
           "clase": "shaman"
         },
         {
-          "n": "Palmira Natblida",
-          "clase": "rogue"
-        },
-        {
           "n": "Tankesito Khrih",
           "clase": "druid"
+        },
+        {
+          "n": "Palmira Natblida",
+          "clase": "rogue"
         },
         {
           "n": "Ildaren Belisar",
@@ -2446,6 +2500,10 @@
         },
         {
           "n": "Kroketa Torreja",
+          "clase": "druid"
+        },
+        {
+          "n": "Norte Bayas",
           "clase": "druid"
         },
         {
@@ -2518,6 +2576,61 @@
         {
           "n": "Edoras Duskranger",
           "clase": "hunter"
+        }
+      ]
+    },
+    {
+      "id": 55168,
+      "n": "Caperuza de cuero de defensor",
+      "q": "rare",
+      "ico": "133150",
+      "reac": [
+        [
+          "Cuero medio",
+          8
+        ],
+        [
+          "Pellejo medio curado",
+          2
+        ],
+        [
+          "Cuero prístino",
+          4
+        ],
+        [
+          "Hilo refinado",
+          2
+        ],
+        [
+          "Elixir de entereza menor",
+          4
+        ]
+      ],
+      "obj": {
+        "arm": "76 armadura",
+        "id": 252447,
+        "ilvl": 25,
+        "lig": "Se liga al recogerlo",
+        "n": "Caperuza de cuero de defensor",
+        "q": "rare",
+        "ranura": "Cabeza",
+        "req": 20,
+        "stats": [
+          "+8 fuerza",
+          "+10 aguante"
+        ],
+        "sub": "Cuero",
+        "venta": [
+          "0",
+          "11",
+          "88"
+        ]
+      },
+      "profesion": "Peletería",
+      "personajes": [
+        {
+          "n": "Norte Bayas",
+          "clase": "druid"
         }
       ]
     },
@@ -2625,6 +2738,10 @@
           "clase": "shaman"
         },
         {
+          "n": "Tankesito Khrih",
+          "clase": "druid"
+        },
+        {
           "n": "Palmira Natblida",
           "clase": "rogue"
         },
@@ -2633,15 +2750,15 @@
           "clase": "hunter"
         },
         {
-          "n": "Tankesito Khrih",
-          "clase": "druid"
-        },
-        {
           "n": "Ildaren Belisar",
           "clase": "rogue"
         },
         {
           "n": "Kroketa Torreja",
+          "clase": "druid"
+        },
+        {
+          "n": "Norte Bayas",
           "clase": "druid"
         }
       ]
@@ -2754,12 +2871,12 @@
           "clase": "shaman"
         },
         {
-          "n": "Palmira Natblida",
-          "clase": "rogue"
-        },
-        {
           "n": "Tankesito Khrih",
           "clase": "druid"
+        },
+        {
+          "n": "Palmira Natblida",
+          "clase": "rogue"
         },
         {
           "n": "Ildaren Belisar",
@@ -2767,6 +2884,10 @@
         },
         {
           "n": "Kroketa Torreja",
+          "clase": "druid"
+        },
+        {
+          "n": "Norte Bayas",
           "clase": "druid"
         }
       ]
@@ -2819,15 +2940,19 @@
           "clase": "shaman"
         },
         {
-          "n": "Palmira Natblida",
-          "clase": "rogue"
-        },
-        {
           "n": "Tankesito Khrih",
           "clase": "druid"
         },
         {
+          "n": "Palmira Natblida",
+          "clase": "rogue"
+        },
+        {
           "n": "Kroketa Torreja",
+          "clase": "druid"
+        },
+        {
+          "n": "Norte Bayas",
           "clase": "druid"
         }
       ]
@@ -2885,15 +3010,19 @@
           "clase": "shaman"
         },
         {
-          "n": "Palmira Natblida",
-          "clase": "rogue"
-        },
-        {
           "n": "Tankesito Khrih",
           "clase": "druid"
         },
         {
+          "n": "Palmira Natblida",
+          "clase": "rogue"
+        },
+        {
           "n": "Kroketa Torreja",
+          "clase": "druid"
+        },
+        {
+          "n": "Norte Bayas",
           "clase": "druid"
         }
       ]
@@ -2950,15 +3079,19 @@
           "clase": "shaman"
         },
         {
-          "n": "Palmira Natblida",
-          "clase": "rogue"
-        },
-        {
           "n": "Tankesito Khrih",
           "clase": "druid"
         },
         {
+          "n": "Palmira Natblida",
+          "clase": "rogue"
+        },
+        {
           "n": "Kroketa Torreja",
+          "clase": "druid"
+        },
+        {
+          "n": "Norte Bayas",
           "clase": "druid"
         }
       ]
@@ -3015,15 +3148,19 @@
           "clase": "shaman"
         },
         {
-          "n": "Palmira Natblida",
-          "clase": "rogue"
-        },
-        {
           "n": "Tankesito Khrih",
           "clase": "druid"
         },
         {
+          "n": "Palmira Natblida",
+          "clase": "rogue"
+        },
+        {
           "n": "Kroketa Torreja",
+          "clase": "druid"
+        },
+        {
+          "n": "Norte Bayas",
           "clase": "druid"
         }
       ]
@@ -3080,16 +3217,16 @@
           "clase": "shaman"
         },
         {
+          "n": "Tankesito Khrih",
+          "clase": "druid"
+        },
+        {
           "n": "Palmira Natblida",
           "clase": "rogue"
         },
         {
           "n": "Edoras Duskranger",
           "clase": "hunter"
-        },
-        {
-          "n": "Tankesito Khrih",
-          "clase": "druid"
         },
         {
           "n": "Ildaren Belisar",
@@ -3101,6 +3238,10 @@
         },
         {
           "n": "Kroketa Torreja",
+          "clase": "druid"
+        },
+        {
+          "n": "Norte Bayas",
           "clase": "druid"
         }
       ]
@@ -3395,6 +3536,10 @@
           "clase": "shaman"
         },
         {
+          "n": "Tankesito Khrih",
+          "clase": "druid"
+        },
+        {
           "n": "Palmira Natblida",
           "clase": "rogue"
         },
@@ -3403,15 +3548,15 @@
           "clase": "hunter"
         },
         {
-          "n": "Tankesito Khrih",
-          "clase": "druid"
-        },
-        {
           "n": "Diana Flechaveloz",
           "clase": "hunter"
         },
         {
           "n": "Kroketa Torreja",
+          "clase": "druid"
+        },
+        {
+          "n": "Norte Bayas",
           "clase": "druid"
         }
       ]
@@ -3626,6 +3771,10 @@
         {
           "n": "Edoras Duskranger",
           "clase": "hunter"
+        },
+        {
+          "n": "Norte Bayas",
+          "clase": "druid"
         }
       ]
     },
@@ -3824,12 +3973,12 @@
       "profesion": "Peletería",
       "personajes": [
         {
-          "n": "Palmira Natblida",
-          "clase": "rogue"
-        },
-        {
           "n": "Tankesito Khrih",
           "clase": "druid"
+        },
+        {
+          "n": "Palmira Natblida",
+          "clase": "rogue"
         }
       ]
     },
@@ -3986,12 +4135,12 @@
           "clase": "shaman"
         },
         {
-          "n": "Palmira Natblida",
-          "clase": "rogue"
-        },
-        {
           "n": "Tankesito Khrih",
           "clase": "druid"
+        },
+        {
+          "n": "Palmira Natblida",
+          "clase": "rogue"
         },
         {
           "n": "Ildaren Belisar",
@@ -3999,6 +4148,10 @@
         },
         {
           "n": "Kroketa Torreja",
+          "clase": "druid"
+        },
+        {
+          "n": "Norte Bayas",
           "clase": "druid"
         },
         {
@@ -4171,12 +4324,12 @@
           "clase": "shaman"
         },
         {
-          "n": "Palmira Natblida",
-          "clase": "rogue"
-        },
-        {
           "n": "Tankesito Khrih",
           "clase": "druid"
+        },
+        {
+          "n": "Palmira Natblida",
+          "clase": "rogue"
         },
         {
           "n": "Ildaren Belisar",
@@ -4184,6 +4337,10 @@
         },
         {
           "n": "Kroketa Torreja",
+          "clase": "druid"
+        },
+        {
+          "n": "Norte Bayas",
           "clase": "druid"
         },
         {
