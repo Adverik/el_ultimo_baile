@@ -6,7 +6,7 @@
     {
       "personaje": "Dum Bo",
       "clase": "mage",
-      "raider": false,
+      "raider": true,
       "nivel": 300,
       "max": 300,
       "pct": 37
@@ -14,7 +14,7 @@
     {
       "personaje": "Finn Felagund",
       "clase": "priest",
-      "raider": false,
+      "raider": true,
       "nivel": 300,
       "max": 300,
       "pct": 39
@@ -25,7 +25,7 @@
       "raider": false,
       "nivel": 300,
       "max": 300,
-      "pct": 31
+      "pct": 32
     },
     {
       "personaje": "Kadeharz Apsus",
@@ -36,19 +36,19 @@
       "pct": 14
     },
     {
+      "personaje": "Bartolo Tololo",
+      "clase": "priest",
+      "raider": false,
+      "nivel": 161,
+      "max": 225,
+      "pct": 16
+    },
+    {
       "personaje": "Nimassus Pater",
       "clase": "priest",
       "raider": true,
       "nivel": 157,
       "max": 225,
-      "pct": 14
-    },
-    {
-      "personaje": "Bartolo Tololo",
-      "clase": "priest",
-      "raider": false,
-      "nivel": 150,
-      "max": 150,
       "pct": 14
     },
     {
@@ -275,7 +275,7 @@
           "desc": "Encanta de forma permanente un brazal para que aumente 4 p. el espíritu del portador.",
           "quien": [
             0,
-            4
+            5
           ]
         },
         {
@@ -331,7 +331,7 @@
             1,
             2,
             3,
-            5
+            4
           ]
         },
         {
@@ -591,7 +591,8 @@
           ],
           "desc": "Encanta permanentemente unos brazales para que restauren 4 de maná cada 5 s.",
           "quien": [
-            1
+            1,
+            2
           ]
         },
         {
@@ -730,7 +731,8 @@
           ],
           "desc": "Encanta de forma permanente unos brazales para que proporcionen +9 p. de agilidad.",
           "quien": [
-            1
+            1,
+            2
           ]
         },
         {
@@ -964,7 +966,7 @@
             1,
             2,
             3,
-            5
+            4
           ]
         },
         {
@@ -984,7 +986,7 @@
             1,
             2,
             3,
-            5
+            4
           ]
         },
         {
@@ -1012,7 +1014,7 @@
             1,
             2,
             3,
-            5
+            4
           ]
         },
         {
@@ -1594,7 +1596,7 @@
           "quien": [
             0,
             2,
-            4
+            5
           ]
         },
         {
@@ -1616,7 +1618,8 @@
           "quien": [
             0,
             1,
-            2
+            2,
+            4
           ]
         },
         {
@@ -1954,7 +1957,7 @@
             1,
             2,
             3,
-            5
+            4
           ]
         },
         {
@@ -2161,7 +2164,8 @@
           ],
           "desc": "Encanta de forma permanente un arma cuerpo a cuerpo para que, cuando se ataque cuerpo a cuerpo, cure a menudo 75 a 125 p. y aumente la fuerza en 100 p. durante 15 s.",
           "quien": [
-            1
+            1,
+            2
           ]
         },
         {
@@ -2519,7 +2523,7 @@
           "desc": "Encanta de forma permanente un arma cuerpo a cuerpo de dos manos para añadir 5 p. de intelecto.",
           "quien": [
             0,
-            4
+            5
           ]
         },
         {
@@ -2566,7 +2570,7 @@
             1,
             2,
             3,
-            5
+            4
           ]
         },
         {
@@ -2908,7 +2912,7 @@
           "quien": [
             0,
             1,
-            4
+            5
           ]
         },
         {
@@ -3156,7 +3160,7 @@
           "quien": [
             0,
             1,
-            4
+            5
           ]
         },
         {
@@ -3199,7 +3203,8 @@
           "quien": [
             0,
             1,
-            2
+            2,
+            4
           ]
         },
         {
@@ -3407,7 +3412,7 @@
             1,
             2,
             3,
-            5
+            4
           ]
         },
         {
@@ -4047,7 +4052,8 @@
           "quien": [
             0,
             1,
-            2
+            2,
+            4
           ]
         },
         {
@@ -4785,7 +4791,8 @@
             0,
             1,
             2,
-            4
+            4,
+            5
           ]
         },
         {

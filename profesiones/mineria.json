@@ -47,7 +47,7 @@
       "personaje": "Cuzcu Aker",
       "clase": "paladin",
       "raider": true,
-      "nivel": 295,
+      "nivel": 296,
       "max": 300,
       "pct": 65
     },
@@ -55,7 +55,7 @@
       "personaje": "Althez Sendagris",
       "clase": "paladin",
       "raider": false,
-      "nivel": 281,
+      "nivel": 292,
       "max": 300,
       "pct": 65
     },
@@ -63,7 +63,7 @@
       "personaje": "Flexita Shadowsoul",
       "clase": "hunter",
       "raider": false,
-      "nivel": 266,
+      "nivel": 273,
       "max": 300,
       "pct": 65
     },
@@ -71,7 +71,7 @@
       "personaje": "Llamas Xx",
       "clase": "warrior",
       "raider": false,
-      "nivel": 262,
+      "nivel": 269,
       "max": 300,
       "pct": 65
     },
@@ -92,6 +92,22 @@
       "pct": 53
     },
     {
+      "personaje": "Tanki Llo",
+      "clase": "warlock",
+      "raider": false,
+      "nivel": 172,
+      "max": 225,
+      "pct": 29
+    },
+    {
+      "personaje": "Tommy Durum",
+      "clase": "druid",
+      "raider": false,
+      "nivel": 171,
+      "max": 225,
+      "pct": 12
+    },
+    {
       "personaje": "Mosu Warryn",
       "clase": "warrior",
       "raider": false,
@@ -100,28 +116,12 @@
       "pct": 35
     },
     {
-      "personaje": "Tommy Durum",
-      "clase": "druid",
-      "raider": false,
-      "nivel": 168,
-      "max": 225,
-      "pct": 12
-    },
-    {
       "personaje": "Españoleitor Españoleitor",
       "clase": "warrior",
       "raider": false,
       "nivel": 162,
       "max": 225,
       "pct": 41
-    },
-    {
-      "personaje": "Tanki Llo",
-      "clase": "warlock",
-      "raider": false,
-      "nivel": 162,
-      "max": 225,
-      "pct": 29
     },
     {
       "personaje": "Arthas Yevon",
@@ -148,20 +148,20 @@
       "pct": 35
     },
     {
+      "personaje": "Samael Thallanor",
+      "clase": "hunter",
+      "raider": true,
+      "nivel": 130,
+      "max": 150,
+      "pct": 29
+    },
+    {
       "personaje": "Armando Buya",
       "clase": "paladin",
       "raider": false,
       "nivel": 129,
       "max": 225,
       "pct": 35
-    },
-    {
-      "personaje": "Samael Thallanor",
-      "clase": "hunter",
-      "raider": false,
-      "nivel": 127,
-      "max": 150,
-      "pct": 29
     },
     {
       "personaje": "Farhan Ironbeard",
@@ -336,7 +336,7 @@
             8,
             9,
             10,
-            13
+            14
           ]
         },
         {
@@ -381,7 +381,7 @@
             15,
             16,
             17,
-            18
+            19
           ]
         },
         {
@@ -790,9 +790,9 @@
             8,
             9,
             10,
-            11,
             12,
             13,
+            14,
             15,
             16,
             17,

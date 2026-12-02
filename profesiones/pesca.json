@@ -6,32 +6,32 @@
     {
       "personaje": "Dum Bo",
       "clase": "mage",
-      "raider": false,
+      "raider": true,
       "nivel": 300,
       "max": 300,
       "pct": 100
     },
     {
-      "personaje": "Shiryoku Moonfury",
-      "clase": "warrior",
+      "personaje": "Memas Tour",
+      "clase": "shaman",
       "raider": false,
-      "nivel": 257,
+      "nivel": 300,
       "max": 300,
       "pct": 33
     },
     {
       "personaje": "Finn Felagund",
       "clase": "priest",
-      "raider": false,
-      "nivel": 243,
+      "raider": true,
+      "nivel": 260,
       "max": 300,
       "pct": 33
     },
     {
-      "personaje": "Memas Tour",
-      "clase": "shaman",
+      "personaje": "Shiryoku Moonfury",
+      "clase": "warrior",
       "raider": false,
-      "nivel": 242,
+      "nivel": 257,
       "max": 300,
       "pct": 33
     },
@@ -102,7 +102,7 @@
     {
       "personaje": "Samael Thallanor",
       "clase": "hunter",
-      "raider": false,
+      "raider": true,
       "nivel": 150,
       "max": 150,
       "pct": 33
@@ -124,18 +124,18 @@
       "pct": 33
     },
     {
-      "personaje": "Diana Flechaveloz",
-      "clase": "hunter",
-      "raider": false,
-      "nivel": 137,
+      "personaje": "Nimassus Pater",
+      "clase": "priest",
+      "raider": true,
+      "nivel": 138,
       "max": 150,
       "pct": 33
     },
     {
-      "personaje": "Nimassus Pater",
-      "clase": "priest",
-      "raider": true,
-      "nivel": 135,
+      "personaje": "Diana Flechaveloz",
+      "clase": "hunter",
+      "raider": false,
+      "nivel": 137,
       "max": 150,
       "pct": 33
     },
@@ -212,18 +212,18 @@
       "pct": 33
     },
     {
-      "personaje": "Breezy Reaver",
+      "personaje": "Ibu Profenus",
       "clase": "shaman",
       "raider": false,
-      "nivel": 107,
+      "nivel": 108,
       "max": 150,
       "pct": 33
     },
     {
-      "personaje": "Ibu Profenus",
+      "personaje": "Breezy Reaver",
       "clase": "shaman",
       "raider": false,
-      "nivel": 103,
+      "nivel": 107,
       "max": 150,
       "pct": 33
     },
@@ -350,7 +350,7 @@
     {
       "personaje": "Blind Minds",
       "clase": "priest",
-      "raider": false,
+      "raider": true,
       "nivel": 13,
       "max": 75,
       "pct": 0
@@ -438,7 +438,7 @@
     {
       "personaje": "Señor Ollivander",
       "clase": "mage",
-      "raider": false,
+      "raider": true,
       "nivel": 1,
       "max": 75,
       "pct": 0

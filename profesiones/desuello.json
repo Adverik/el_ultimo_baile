@@ -52,18 +52,18 @@
       "pct": 33
     },
     {
-      "personaje": "Ildaren Belisar",
-      "clase": "rogue",
+      "personaje": "Kroketa Torreja",
+      "clase": "druid",
       "raider": false,
-      "nivel": 276,
+      "nivel": 279,
       "max": 300,
       "pct": 33
     },
     {
-      "personaje": "Kroketa Torreja",
-      "clase": "druid",
+      "personaje": "Ildaren Belisar",
+      "clase": "rogue",
       "raider": false,
-      "nivel": 275,
+      "nivel": 276,
       "max": 300,
       "pct": 33
     },
@@ -87,7 +87,7 @@
       "personaje": "Palmira Natblida",
       "clase": "rogue",
       "raider": true,
-      "nivel": 259,
+      "nivel": 263,
       "max": 300,
       "pct": 33
     },
@@ -103,7 +103,7 @@
       "personaje": "Breezy Reaver",
       "clase": "shaman",
       "raider": false,
-      "nivel": 221,
+      "nivel": 222,
       "max": 225,
       "pct": 33
     },
@@ -111,15 +111,23 @@
       "personaje": "Arthas Yevon",
       "clase": "paladin",
       "raider": false,
-      "nivel": 215,
+      "nivel": 217,
       "max": 300,
       "pct": 33
     },
     {
       "personaje": "Samael Thallanor",
       "clase": "hunter",
-      "raider": false,
-      "nivel": 193,
+      "raider": true,
+      "nivel": 203,
+      "max": 225,
+      "pct": 33
+    },
+    {
+      "personaje": "Fitipaldi Sendaumbria",
+      "clase": "rogue",
+      "raider": true,
+      "nivel": 186,
       "max": 225,
       "pct": 33
     },
@@ -128,14 +136,6 @@
       "clase": "shaman",
       "raider": false,
       "nivel": 186,
-      "max": 225,
-      "pct": 33
-    },
-    {
-      "personaje": "Fitipaldi Sendaumbria",
-      "clase": "rogue",
-      "raider": false,
-      "nivel": 157,
       "max": 225,
       "pct": 33
     },

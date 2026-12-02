@@ -1,5 +1,5 @@
 {
-  "actualizado": "2026-12-01",
+  "actualizado": "2026-12-02",
   "recetas": [
     {
       "id": 54437,
@@ -146,11 +146,11 @@
       "profesion": "Herrería",
       "personajes": [
         {
-          "n": "Coloso Tempestad",
+          "n": "Shiryoku Moonfury",
           "clase": "warrior"
         },
         {
-          "n": "Shiryoku Moonfury",
+          "n": "Coloso Tempestad",
           "clase": "warrior"
         },
         {
@@ -237,11 +237,11 @@
       "profesion": "Herrería",
       "personajes": [
         {
-          "n": "Coloso Tempestad",
+          "n": "Shiryoku Moonfury",
           "clase": "warrior"
         },
         {
-          "n": "Shiryoku Moonfury",
+          "n": "Coloso Tempestad",
           "clase": "warrior"
         },
         {
@@ -317,11 +317,11 @@
       "profesion": "Herrería",
       "personajes": [
         {
-          "n": "Coloso Tempestad",
+          "n": "Shiryoku Moonfury",
           "clase": "warrior"
         },
         {
-          "n": "Shiryoku Moonfury",
+          "n": "Coloso Tempestad",
           "clase": "warrior"
         },
         {
@@ -747,11 +747,11 @@
       "profesion": "Herrería",
       "personajes": [
         {
-          "n": "Coloso Tempestad",
+          "n": "Shiryoku Moonfury",
           "clase": "warrior"
         },
         {
-          "n": "Shiryoku Moonfury",
+          "n": "Coloso Tempestad",
           "clase": "warrior"
         },
         {
@@ -859,11 +859,11 @@
       "profesion": "Herrería",
       "personajes": [
         {
-          "n": "Coloso Tempestad",
+          "n": "Shiryoku Moonfury",
           "clase": "warrior"
         },
         {
-          "n": "Shiryoku Moonfury",
+          "n": "Coloso Tempestad",
           "clase": "warrior"
         },
         {
@@ -923,11 +923,11 @@
       "profesion": "Herrería",
       "personajes": [
         {
-          "n": "Coloso Tempestad",
+          "n": "Shiryoku Moonfury",
           "clase": "warrior"
         },
         {
-          "n": "Shiryoku Moonfury",
+          "n": "Coloso Tempestad",
           "clase": "warrior"
         },
         {
@@ -979,11 +979,11 @@
       "profesion": "Herrería",
       "personajes": [
         {
-          "n": "Coloso Tempestad",
+          "n": "Shiryoku Moonfury",
           "clase": "warrior"
         },
         {
-          "n": "Shiryoku Moonfury",
+          "n": "Coloso Tempestad",
           "clase": "warrior"
         }
       ]
@@ -1031,11 +1031,11 @@
       "profesion": "Herrería",
       "personajes": [
         {
-          "n": "Coloso Tempestad",
+          "n": "Shiryoku Moonfury",
           "clase": "warrior"
         },
         {
-          "n": "Shiryoku Moonfury",
+          "n": "Coloso Tempestad",
           "clase": "warrior"
         },
         {
@@ -1096,11 +1096,11 @@
       "profesion": "Herrería",
       "personajes": [
         {
-          "n": "Coloso Tempestad",
+          "n": "Shiryoku Moonfury",
           "clase": "warrior"
         },
         {
-          "n": "Shiryoku Moonfury",
+          "n": "Coloso Tempestad",
           "clase": "warrior"
         }
       ]
@@ -1418,11 +1418,11 @@
       "profesion": "Herrería",
       "personajes": [
         {
-          "n": "Coloso Tempestad",
+          "n": "Shiryoku Moonfury",
           "clase": "warrior"
         },
         {
-          "n": "Shiryoku Moonfury",
+          "n": "Coloso Tempestad",
           "clase": "warrior"
         },
         {
@@ -3364,6 +3364,105 @@
       ]
     },
     {
+      "id": 55097,
+      "n": "Guanteletes de cuero de ensalmador",
+      "q": "rare",
+      "ico": "132963",
+      "reac": [
+        [
+          "Cuero grueso",
+          16
+        ],
+        [
+          "Pellejo grueso curado",
+          2
+        ],
+        [
+          "Perla iridiscente",
+          4
+        ]
+      ],
+      "obj": {
+        "arm": "99 armadura",
+        "id": 252551,
+        "ilvl": 55,
+        "lig": "Se liga al recogerlo",
+        "n": "Guanteletes de cuero de ensalmador",
+        "q": "rare",
+        "ranura": "Manos",
+        "req": 50,
+        "stats": [
+          "+9 intelecto",
+          "+6 aguante",
+          "+10 Daño con hechizos",
+          "+31 Sanación con hechizos",
+          "+9 espíritu"
+        ],
+        "sub": "Cuero",
+        "venta": [
+          "0",
+          "99",
+          "0"
+        ]
+      },
+      "profesion": "Peletería",
+      "personajes": [
+        {
+          "n": "Memas Tour",
+          "clase": "shaman"
+        }
+      ]
+    },
+    {
+      "id": 55049,
+      "n": "Guanteletes de malla de clamacielos",
+      "q": "rare",
+      "ico": "132964",
+      "reac": [
+        [
+          "Cuero grueso",
+          16
+        ],
+        [
+          "Pellejo grueso curado",
+          2
+        ],
+        [
+          "Elemental de agua",
+          4
+        ]
+      ],
+      "obj": {
+        "arm": "205 armadura",
+        "id": 252585,
+        "ilvl": 55,
+        "lig": "Se liga al recogerlo",
+        "n": "Guanteletes de malla de clamacielos",
+        "q": "rare",
+        "ranura": "Manos",
+        "req": 50,
+        "stats": [
+          "+9 intelecto",
+          "+9 aguante",
+          "+16 poder con hechizos",
+          "+6 espíritu"
+        ],
+        "sub": "Mallas",
+        "venta": [
+          "1",
+          "15",
+          "32"
+        ]
+      },
+      "profesion": "Peletería",
+      "personajes": [
+        {
+          "n": "Memas Tour",
+          "clase": "shaman"
+        }
+      ]
+    },
+    {
       "id": 55047,
       "n": "Guanteletes de malla de ensalmador",
       "q": "rare",
@@ -3410,6 +3509,59 @@
         {
           "n": "Aurelio Amador",
           "clase": "rogue"
+        },
+        {
+          "n": "Memas Tour",
+          "clase": "shaman"
+        }
+      ]
+    },
+    {
+      "id": 55048,
+      "n": "Guanteletes de malla de hostigador",
+      "q": "rare",
+      "ico": "136235",
+      "reac": [
+        [
+          "Cuero grueso",
+          16
+        ],
+        [
+          "Pellejo grueso curado",
+          2
+        ],
+        [
+          "Citrino",
+          4
+        ]
+      ],
+      "obj": {
+        "arm": "205 armadura",
+        "id": 252586,
+        "ilvl": 55,
+        "lig": "Se liga al recogerlo",
+        "n": "Guanteletes de malla de hostigador",
+        "q": "rare",
+        "ranura": "Manos",
+        "req": 50,
+        "stats": [
+          "+6 intelecto",
+          "+14 fuerza",
+          "+9 aguante",
+          "+11 poder con hechizos"
+        ],
+        "sub": "Mallas",
+        "venta": [
+          "1",
+          "15",
+          "74"
+        ]
+      },
+      "profesion": "Peletería",
+      "personajes": [
+        {
+          "n": "Memas Tour",
+          "clase": "shaman"
         }
       ]
     },
@@ -4478,6 +4630,10 @@
         {
           "n": "Finn Felagund",
           "clase": "priest"
+        },
+        {
+          "n": "Sr Byron",
+          "clase": "warlock"
         }
       ]
     },
@@ -4548,6 +4704,10 @@
           "clase": "warlock"
         },
         {
+          "n": "Bartolo Tololo",
+          "clase": "priest"
+        },
+        {
           "n": "Nimassus Pater",
           "clase": "priest"
         },
@@ -4557,10 +4717,6 @@
         },
         {
           "n": "Aeloria Shadowsoul",
-          "clase": "priest"
-        },
-        {
-          "n": "Bartolo Tololo",
           "clase": "priest"
         },
         {
@@ -4628,6 +4784,58 @@
         {
           "n": "Sr Byron",
           "clase": "warlock"
+        }
+      ]
+    },
+    {
+      "id": 2398,
+      "n": "Capa gélida",
+      "q": "rare",
+      "ico": "133756",
+      "reac": [
+        [
+          "Madeja de tejido mágico",
+          3
+        ],
+        [
+          "Hilo de seda",
+          2
+        ],
+        [
+          "Aceite escarchado",
+          1
+        ],
+        [
+          "Seda de araña espesa",
+          2
+        ]
+      ],
+      "obj": {
+        "arm": "29 armadura",
+        "id": 4327,
+        "ilvl": 40,
+        "lig": "Se liga al equiparlo",
+        "n": "Capa helada",
+        "q": "rare",
+        "ranura": "Espalda",
+        "req": 35,
+        "stats": [
+          "+7 poder con hechizos",
+          "+8 resistencia a Escarcha",
+          "+6 espíritu"
+        ],
+        "sub": "Tela",
+        "venta": [
+          "0",
+          "37",
+          "88"
+        ]
+      },
+      "profesion": "Sastrería",
+      "personajes": [
+        {
+          "n": "Dum Bo",
+          "clase": "mage"
         }
       ]
     },
@@ -5212,6 +5420,10 @@
           "clase": "warlock"
         },
         {
+          "n": "Bartolo Tololo",
+          "clase": "priest"
+        },
+        {
           "n": "Kadeharz Apsus",
           "clase": "mage"
         },
@@ -5221,10 +5433,6 @@
         },
         {
           "n": "Aeloria Shadowsoul",
-          "clase": "priest"
-        },
-        {
-          "n": "Bartolo Tololo",
           "clase": "priest"
         },
         {
@@ -5313,6 +5521,10 @@
           "clase": "warlock"
         },
         {
+          "n": "Bartolo Tololo",
+          "clase": "priest"
+        },
+        {
           "n": "Nimassus Pater",
           "clase": "priest"
         },
@@ -5326,10 +5538,6 @@
         },
         {
           "n": "Aeloria Shadowsoul",
-          "clase": "priest"
-        },
-        {
-          "n": "Bartolo Tololo",
           "clase": "priest"
         },
         {
@@ -5820,6 +6028,10 @@
         {
           "n": "Sr Byron",
           "clase": "warlock"
+        },
+        {
+          "n": "Dum Bo",
+          "clase": "mage"
         }
       ]
     },
@@ -6232,6 +6444,14 @@
           "clase": "mage"
         },
         {
+          "n": "Bartolo Tololo",
+          "clase": "priest"
+        },
+        {
+          "n": "Nimassus Pater",
+          "clase": "priest"
+        },
+        {
           "n": "Archi Amnesia",
           "clase": "priest"
         }
@@ -6301,15 +6521,15 @@
           "clase": "mage"
         },
         {
+          "n": "Bartolo Tololo",
+          "clase": "priest"
+        },
+        {
           "n": "Archi Amnesia",
           "clase": "priest"
         },
         {
           "n": "Aeloria Shadowsoul",
-          "clase": "priest"
-        },
-        {
-          "n": "Bartolo Tololo",
           "clase": "priest"
         }
       ]
@@ -6382,6 +6602,10 @@
           "clase": "mage"
         },
         {
+          "n": "Bartolo Tololo",
+          "clase": "priest"
+        },
+        {
           "n": "Nimassus Pater",
           "clase": "priest"
         },
@@ -6391,10 +6615,6 @@
         },
         {
           "n": "Aeloria Shadowsoul",
-          "clase": "priest"
-        },
-        {
-          "n": "Bartolo Tololo",
           "clase": "priest"
         }
       ]
@@ -6463,15 +6683,15 @@
           "clase": "mage"
         },
         {
+          "n": "Bartolo Tololo",
+          "clase": "priest"
+        },
+        {
           "n": "Archi Amnesia",
           "clase": "priest"
         },
         {
           "n": "Aeloria Shadowsoul",
-          "clase": "priest"
-        },
-        {
-          "n": "Bartolo Tololo",
           "clase": "priest"
         }
       ]
@@ -6544,15 +6764,15 @@
           "clase": "mage"
         },
         {
+          "n": "Bartolo Tololo",
+          "clase": "priest"
+        },
+        {
           "n": "Archi Amnesia",
           "clase": "priest"
         },
         {
           "n": "Aeloria Shadowsoul",
-          "clase": "priest"
-        },
-        {
-          "n": "Bartolo Tololo",
           "clase": "priest"
         }
       ]
@@ -6626,6 +6846,10 @@
           "clase": "mage"
         },
         {
+          "n": "Bartolo Tololo",
+          "clase": "priest"
+        },
+        {
           "n": "Nimassus Pater",
           "clase": "priest"
         },
@@ -6635,10 +6859,6 @@
         },
         {
           "n": "Aeloria Shadowsoul",
-          "clase": "priest"
-        },
-        {
-          "n": "Bartolo Tololo",
           "clase": "priest"
         }
       ]
@@ -6707,15 +6927,15 @@
           "clase": "mage"
         },
         {
+          "n": "Bartolo Tololo",
+          "clase": "priest"
+        },
+        {
           "n": "Archi Amnesia",
           "clase": "priest"
         },
         {
           "n": "Aeloria Shadowsoul",
-          "clase": "priest"
-        },
-        {
-          "n": "Bartolo Tololo",
           "clase": "priest"
         }
       ]

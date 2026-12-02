@@ -1,13 +1,33 @@
 [
   {
+    "name": "Blind",
+    "class": "Priest",
+    "role": "Heal"
+  },
+  {
     "name": "Cuzcu",
     "class": "Paladin",
     "role": "Heal"
   },
   {
+    "name": "Dum",
+    "class": "Mage",
+    "role": "Ranged"
+  },
+  {
     "name": "Edoras",
     "class": "Hunter",
     "role": "Ranged"
+  },
+  {
+    "name": "Finn",
+    "class": "Priest",
+    "role": "Heal"
+  },
+  {
+    "name": "Fitipaldi",
+    "class": "Rogue",
+    "role": "Melee"
   },
   {
     "name": "Fran",
@@ -38,5 +58,15 @@
     "name": "Palmira",
     "class": "Rogue",
     "role": "Melee"
+  },
+  {
+    "name": "Samael",
+    "class": "Hunter",
+    "role": "Ranged"
+  },
+  {
+    "name": "Señor",
+    "class": "Mage",
+    "role": "Ranged"
   }
 ]

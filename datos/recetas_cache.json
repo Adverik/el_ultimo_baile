@@ -495,6 +495,10 @@
     "calidad": "uncommon",
     "objeto": true
   },
+  "1999": {
+    "calidad": "uncommon",
+    "objeto": true
+  },
   "2000": {
     "calidad": "rare",
     "objeto": true
@@ -753,6 +757,10 @@
   },
   "2397": {
     "calidad": "uncommon",
+    "objeto": true
+  },
+  "2398": {
+    "calidad": "rare",
     "objeto": true
   },
   "2399": {
@@ -1831,6 +1839,10 @@
     "calidad": "uncommon",
     "objeto": true
   },
+  "5681": {
+    "calidad": "uncommon",
+    "objeto": true
+  },
   "5682": {
     "calidad": "uncommon",
     "objeto": true
@@ -2619,11 +2631,27 @@
     "calidad": "common",
     "objeto": true
   },
+  "10247": {
+    "calidad": "common",
+    "objeto": true
+  },
   "10248": {
     "calidad": "common",
     "objeto": true
   },
   "10249": {
+    "calidad": "common",
+    "objeto": true
+  },
+  "10250": {
+    "calidad": "common",
+    "objeto": true
+  },
+  "10251": {
+    "calidad": "common",
+    "objeto": true
+  },
+  "10252": {
     "calidad": "common",
     "objeto": true
   },
@@ -2743,6 +2771,10 @@
     "calidad": "uncommon",
     "objeto": true
   },
+  "11186": {
+    "calidad": "uncommon",
+    "objeto": true
+  },
   "11228": {
     "calidad": "common",
     "objeto": true
@@ -2790,6 +2822,10 @@
   "11394": {
     "calidad": "common",
     "objeto": false
+  },
+  "11480": {
+    "calidad": "common",
+    "objeto": true
   },
   "11740": {
     "calidad": "common",
@@ -3239,6 +3275,10 @@
     "calidad": "common",
     "objeto": true
   },
+  "54671": {
+    "calidad": "common",
+    "objeto": true
+  },
   "54672": {
     "calidad": "common",
     "objeto": true
@@ -3399,6 +3439,14 @@
     "calidad": "rare",
     "objeto": true
   },
+  "55048": {
+    "calidad": "rare",
+    "objeto": true
+  },
+  "55049": {
+    "calidad": "rare",
+    "objeto": true
+  },
   "55069": {
     "calidad": "rare",
     "objeto": true
@@ -3412,6 +3460,10 @@
     "objeto": true
   },
   "55072": {
+    "calidad": "rare",
+    "objeto": true
+  },
+  "55097": {
     "calidad": "rare",
     "objeto": true
   },

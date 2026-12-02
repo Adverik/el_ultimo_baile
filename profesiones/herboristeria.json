@@ -28,6 +28,14 @@
       "pct": 33
     },
     {
+      "personaje": "Layrela Rondanit",
+      "clase": "druid",
+      "raider": true,
+      "nivel": 300,
+      "max": 300,
+      "pct": 33
+    },
+    {
       "personaje": "Sugar Papy",
       "clase": "druid",
       "raider": false,
@@ -36,18 +44,10 @@
       "pct": 33
     },
     {
-      "personaje": "Layrela Rondanit",
-      "clase": "druid",
-      "raider": true,
-      "nivel": 288,
-      "max": 300,
-      "pct": 33
-    },
-    {
       "personaje": "Tommy Durum",
       "clase": "druid",
       "raider": false,
-      "nivel": 271,
+      "nivel": 275,
       "max": 300,
       "pct": 33
     },
@@ -55,7 +55,7 @@
       "personaje": "Genethika Brisaveloz",
       "clase": "hunter",
       "raider": false,
-      "nivel": 220,
+      "nivel": 225,
       "max": 225,
       "pct": 33
     },
@@ -79,7 +79,7 @@
       "personaje": "Ibu Profenus",
       "clase": "shaman",
       "raider": false,
-      "nivel": 150,
+      "nivel": 155,
       "max": 225,
       "pct": 33
     },
@@ -126,7 +126,7 @@
     {
       "personaje": "Blind Minds",
       "clase": "priest",
-      "raider": false,
+      "raider": true,
       "nivel": 26,
       "max": 75,
       "pct": 0
@@ -134,7 +134,7 @@
     {
       "personaje": "Fitipaldi Sendaumbria",
       "clase": "rogue",
-      "raider": false,
+      "raider": true,
       "nivel": 16,
       "max": 75,
       "pct": 0

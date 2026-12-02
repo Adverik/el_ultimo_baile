@@ -1,5 +1,5 @@
 {
-  "actualizado": "2026-12-01",
+  "actualizado": "2026-12-02",
   "artesanos": [
     {
       "personaje": "Aeloria Shadowsoul",
@@ -40,7 +40,7 @@
       "profesiones": [
         {
           "nombre": "Minería",
-          "nivel": 281,
+          "nivel": 292,
           "max": 300
         },
         {
@@ -50,7 +50,7 @@
         },
         {
           "nombre": "Cocina",
-          "nivel": 293,
+          "nivel": 300,
           "max": 300
         },
         {
@@ -121,7 +121,7 @@
       "profesiones": [
         {
           "nombre": "Desuello",
-          "nivel": 215,
+          "nivel": 217,
           "max": 300
         },
         {
@@ -207,13 +207,13 @@
       "profesiones": [
         {
           "nombre": "Sastrería",
-          "nivel": 150,
-          "max": 150
+          "nivel": 167,
+          "max": 225
         },
         {
           "nombre": "Encantamiento",
-          "nivel": 150,
-          "max": 150
+          "nivel": 161,
+          "max": 225
         },
         {
           "nombre": "Cocina",
@@ -279,7 +279,7 @@
     {
       "personaje": "Blind Minds",
       "clase": "priest",
-      "raider": false,
+      "raider": true,
       "profesiones": [
         {
           "nombre": "Sastrería",
@@ -320,7 +320,7 @@
         },
         {
           "nombre": "Desuello",
-          "nivel": 221,
+          "nivel": 222,
           "max": 225
         },
         {
@@ -411,7 +411,7 @@
       "profesiones": [
         {
           "nombre": "Minería",
-          "nivel": 295,
+          "nivel": 296,
           "max": 300
         },
         {
@@ -525,7 +525,7 @@
     {
       "personaje": "Dum Bo",
       "clase": "mage",
-      "raider": false,
+      "raider": true,
       "profesiones": [
         {
           "nombre": "Sastrería",
@@ -677,7 +677,7 @@
         },
         {
           "nombre": "Primeros auxilios",
-          "nivel": 233,
+          "nivel": 237,
           "max": 300
         }
       ]
@@ -766,11 +766,11 @@
     {
       "personaje": "Finn Felagund",
       "clase": "priest",
-      "raider": false,
+      "raider": true,
       "profesiones": [
         {
           "nombre": "Sastrería",
-          "nivel": 284,
+          "nivel": 286,
           "max": 300
         },
         {
@@ -785,7 +785,7 @@
         },
         {
           "nombre": "Pesca",
-          "nivel": 243,
+          "nivel": 260,
           "max": 300
         }
       ]
@@ -793,11 +793,11 @@
     {
       "personaje": "Fitipaldi Sendaumbria",
       "clase": "rogue",
-      "raider": false,
+      "raider": true,
       "profesiones": [
         {
           "nombre": "Desuello",
-          "nivel": 157,
+          "nivel": 186,
           "max": 225
         },
         {
@@ -812,7 +812,7 @@
         },
         {
           "nombre": "Primeros auxilios",
-          "nivel": 144,
+          "nivel": 146,
           "max": 150
         }
       ]
@@ -824,7 +824,7 @@
       "profesiones": [
         {
           "nombre": "Minería",
-          "nivel": 266,
+          "nivel": 273,
           "max": 300
         },
         {
@@ -888,7 +888,7 @@
         },
         {
           "nombre": "Herboristería",
-          "nivel": 220,
+          "nivel": 225,
           "max": 225
         },
         {
@@ -974,12 +974,12 @@
       "profesiones": [
         {
           "nombre": "Alquimia",
-          "nivel": 175,
+          "nivel": 176,
           "max": 225
         },
         {
           "nombre": "Herboristería",
-          "nivel": 150,
+          "nivel": 155,
           "max": 225
         },
         {
@@ -989,7 +989,7 @@
         },
         {
           "nombre": "Pesca",
-          "nivel": 103,
+          "nivel": 108,
           "max": 150
         }
       ]
@@ -1141,12 +1141,12 @@
       "profesiones": [
         {
           "nombre": "Peletería",
-          "nivel": 180,
+          "nivel": 186,
           "max": 225
         },
         {
           "nombre": "Desuello",
-          "nivel": 275,
+          "nivel": 279,
           "max": 300
         },
         {
@@ -1205,12 +1205,12 @@
       "profesiones": [
         {
           "nombre": "Alquimia",
-          "nivel": 272,
+          "nivel": 275,
           "max": 300
         },
         {
           "nombre": "Herboristería",
-          "nivel": 288,
+          "nivel": 300,
           "max": 300
         },
         {
@@ -1237,7 +1237,7 @@
       "profesiones": [
         {
           "nombre": "Minería",
-          "nivel": 262,
+          "nivel": 269,
           "max": 300
         },
         {
@@ -1257,7 +1257,7 @@
         },
         {
           "nombre": "Primeros auxilios",
-          "nivel": 289,
+          "nivel": 294,
           "max": 300
         }
       ]
@@ -1343,12 +1343,12 @@
         },
         {
           "nombre": "Cocina",
-          "nivel": 225,
+          "nivel": 300,
           "max": 300
         },
         {
           "nombre": "Pesca",
-          "nivel": 242,
+          "nivel": 300,
           "max": 300
         },
         {
@@ -1402,7 +1402,7 @@
         },
         {
           "nombre": "Herrería",
-          "nivel": 160,
+          "nivel": 161,
           "max": 225
         },
         {
@@ -1417,7 +1417,7 @@
         },
         {
           "nombre": "Primeros auxilios",
-          "nivel": 195,
+          "nivel": 204,
           "max": 225
         }
       ]
@@ -1429,7 +1429,7 @@
       "profesiones": [
         {
           "nombre": "Sastrería",
-          "nivel": 163,
+          "nivel": 167,
           "max": 225
         },
         {
@@ -1444,7 +1444,7 @@
         },
         {
           "nombre": "Pesca",
-          "nivel": 135,
+          "nivel": 138,
           "max": 150
         }
       ]
@@ -1525,7 +1525,7 @@
         },
         {
           "nombre": "Desuello",
-          "nivel": 259,
+          "nivel": 263,
           "max": 300
         },
         {
@@ -1656,16 +1656,16 @@
     {
       "personaje": "Samael Thallanor",
       "clase": "hunter",
-      "raider": false,
+      "raider": true,
       "profesiones": [
         {
           "nombre": "Desuello",
-          "nivel": 193,
+          "nivel": 203,
           "max": 225
         },
         {
           "nombre": "Minería",
-          "nivel": 127,
+          "nivel": 130,
           "max": 150
         },
         {
@@ -1688,7 +1688,7 @@
     {
       "personaje": "Señor Ollivander",
       "clase": "mage",
-      "raider": false,
+      "raider": true,
       "profesiones": [
         {
           "nombre": "Sastrería",
@@ -1729,7 +1729,7 @@
         },
         {
           "nombre": "Herrería",
-          "nivel": 240,
+          "nivel": 250,
           "max": 300
         },
         {
@@ -1879,7 +1879,7 @@
       "profesiones": [
         {
           "nombre": "Minería",
-          "nivel": 162,
+          "nivel": 172,
           "max": 225
         },
         {
@@ -2029,12 +2029,12 @@
       "profesiones": [
         {
           "nombre": "Minería",
-          "nivel": 168,
+          "nivel": 171,
           "max": 225
         },
         {
           "nombre": "Herboristería",
-          "nivel": 271,
+          "nivel": 275,
           "max": 300
         },
         {
@@ -3035,6 +3035,7 @@
       "calidad": "common",
       "personajes": [
         "Betadine Pervinox",
+        "Dio Hotmetal",
         "Fran Furion"
       ]
     },
@@ -3136,6 +3137,14 @@
       ]
     },
     {
+      "nombre": "Superior Mender's Potion",
+      "profesion": "Alquimia",
+      "calidad": "common",
+      "personajes": [
+        "Fran Furion"
+      ]
+    },
+    {
       "nombre": "Swiftness Potion",
       "profesion": "Alquimia",
       "calidad": "common",
@@ -3168,6 +3177,7 @@
         "Betadine Pervinox",
         "Dio Hotmetal",
         "Fran Furion",
+        "Layrela Rondanit",
         "Sugar Papy"
       ]
     },
@@ -3244,6 +3254,14 @@
         "Betadine Pervinox",
         "Dio Hotmetal",
         "Fran Furion"
+      ]
+    },
+    {
+      "nombre": "Baked Salmon",
+      "profesion": "Cocina",
+      "calidad": "common",
+      "personajes": [
+        "Memas Tour"
       ]
     },
     {
@@ -3712,7 +3730,8 @@
       "profesion": "Cocina",
       "calidad": "common",
       "personajes": [
-        "Espartaco Gladiador"
+        "Espartaco Gladiador",
+        "Memas Tour"
       ]
     },
     {
@@ -3942,6 +3961,7 @@
       "calidad": "common",
       "personajes": [
         "Dum Bo",
+        "Memas Tour",
         "Shiryoku Moonfury",
         "Sugar Papy"
       ]
@@ -4215,6 +4235,14 @@
       ]
     },
     {
+      "nombre": "Hot Smoked Bass",
+      "profesion": "Cocina",
+      "calidad": "common",
+      "personajes": [
+        "Memas Tour"
+      ]
+    },
+    {
       "nombre": "Hot Wolf Ribs",
       "profesion": "Cocina",
       "calidad": "common",
@@ -4292,6 +4320,14 @@
       ]
     },
     {
+      "nombre": "Lobster Stew",
+      "profesion": "Cocina",
+      "calidad": "common",
+      "personajes": [
+        "Memas Tour"
+      ]
+    },
+    {
       "nombre": "Loch Frenzy Delight",
       "profesion": "Cocina",
       "calidad": "common",
@@ -4329,6 +4365,14 @@
         "Reaper Dead",
         "Tankesito Khrih",
         "Tharindel Magnaluz"
+      ]
+    },
+    {
+      "nombre": "Mightfish Steak",
+      "profesion": "Cocina",
+      "calidad": "common",
+      "personajes": [
+        "Memas Tour"
       ]
     },
     {
@@ -4390,6 +4434,7 @@
         "Finn Felagund",
         "Flexita Shadowsoul",
         "Hugo Forjaluz",
+        "Ibu Profenus",
         "Ildaren Belisar",
         "Jonaver Legends",
         "Khyoraku Shunsui",
@@ -4483,6 +4528,7 @@
       "profesion": "Cocina",
       "calidad": "common",
       "personajes": [
+        "Althez Sendagris",
         "Coloso Tempestad",
         "Edoras Duskranger",
         "Finn Felagund",
@@ -5003,6 +5049,7 @@
       "profesion": "Cocina",
       "calidad": "common",
       "personajes": [
+        "Althez Sendagris",
         "Coloso Tempestad",
         "Edoras Duskranger",
         "Espartaco Gladiador",
@@ -5075,6 +5122,7 @@
         "Espartaco Gladiador",
         "Finn Felagund",
         "Flexita Shadowsoul",
+        "Ibu Profenus",
         "Ildaren Belisar",
         "Jonaver Legends",
         "Khyoraku Shunsui",
@@ -5260,11 +5308,11 @@
       "profesion": "Desuello",
       "calidad": "common",
       "personajes": [
-        "Breezy Reaver",
-        "Diana Flechaveloz",
-        "Fitipaldi Sendaumbria",
-        "Samael Thallanor",
-        "Tom Kha"
+        "Dwalin Malaguista",
+        "Fifi Fififran",
+        "Filps Pachamamamon",
+        "Lyriana Shadowsoul",
+        "Nindalf Pizpireta"
       ]
     },
     {
@@ -5272,11 +5320,11 @@
       "profesion": "Desuello",
       "calidad": "common",
       "personajes": [
-        "Dwalin Malaguista",
-        "Fifi Fififran",
-        "Filps Pachamamamon",
-        "Lyriana Shadowsoul",
-        "Nindalf Pizpireta"
+        "Breezy Reaver",
+        "Diana Flechaveloz",
+        "Fitipaldi Sendaumbria",
+        "Samael Thallanor",
+        "Tom Kha"
       ]
     },
     {
@@ -5657,7 +5705,8 @@
       "profesion": "Encantamiento",
       "calidad": "common",
       "personajes": [
-        "Finn Felagund"
+        "Finn Felagund",
+        "Sr Byron"
       ]
     },
     {
@@ -5763,7 +5812,8 @@
       "profesion": "Encantamiento",
       "calidad": "common",
       "personajes": [
-        "Finn Felagund"
+        "Finn Felagund",
+        "Sr Byron"
       ]
     },
     {
@@ -5965,6 +6015,7 @@
       "profesion": "Encantamiento",
       "calidad": "common",
       "personajes": [
+        "Bartolo Tololo",
         "Dum Bo",
         "Finn Felagund",
         "Sr Byron"
@@ -6238,6 +6289,7 @@
       "profesion": "Encantamiento",
       "calidad": "common",
       "personajes": [
+        "Bartolo Tololo",
         "Dum Bo",
         "Finn Felagund",
         "Sr Byron"
@@ -6289,7 +6341,8 @@
       "profesion": "Encantamiento",
       "calidad": "common",
       "personajes": [
-        "Finn Felagund"
+        "Finn Felagund",
+        "Sr Byron"
       ]
     },
     {
@@ -6489,6 +6542,7 @@
       "profesion": "Encantamiento",
       "calidad": "uncommon",
       "personajes": [
+        "Bartolo Tololo",
         "Dum Bo",
         "Finn Felagund",
         "Sr Byron"
@@ -6509,6 +6563,7 @@
       "profesion": "Encantamiento",
       "calidad": "common",
       "personajes": [
+        "Bartolo Tololo",
         "Dum Bo",
         "Finn Felagund",
         "Nimassus Pater",
@@ -6782,6 +6837,22 @@
       "nombre": "Anvil",
       "profesion": "Herrería",
       "calidad": "common",
+      "personajes": [
+        "Shiryoku Moonfury"
+      ]
+    },
+    {
+      "nombre": "Arcanite Rod",
+      "profesion": "Herrería",
+      "calidad": "common",
+      "personajes": [
+        "Shiryoku Moonfury"
+      ]
+    },
+    {
+      "nombre": "Arcanite Skeleton Key",
+      "profesion": "Herrería",
+      "calidad": "uncommon",
       "personajes": [
         "Shiryoku Moonfury"
       ]
@@ -7360,6 +7431,14 @@
         "Coloso Tempestad",
         "Espartaco Gladiador",
         "Shiryoku Moonfury"
+      ]
+    },
+    {
+      "nombre": "Golden Scale Leggings",
+      "profesion": "Herrería",
+      "calidad": "uncommon",
+      "personajes": [
+        "Coloso Tempestad"
       ]
     },
     {
@@ -11111,6 +11190,14 @@
       ]
     },
     {
+      "nombre": "Mender's Leather Gauntlets",
+      "profesion": "Peletería",
+      "calidad": "rare",
+      "personajes": [
+        "Memas Tour"
+      ]
+    },
+    {
       "nombre": "Mender's Mail Boots",
       "profesion": "Peletería",
       "calidad": "rare",
@@ -11123,7 +11210,8 @@
       "profesion": "Peletería",
       "calidad": "rare",
       "personajes": [
-        "Aurelio Amador"
+        "Aurelio Amador",
+        "Memas Tour"
       ]
     },
     {
@@ -11419,6 +11507,14 @@
       ]
     },
     {
+      "nombre": "Skirmisher's Mail Gauntlets",
+      "profesion": "Peletería",
+      "calidad": "rare",
+      "personajes": [
+        "Memas Tour"
+      ]
+    },
+    {
       "nombre": "Skulker's Leather Belt",
       "profesion": "Peletería",
       "calidad": "rare",
@@ -11465,6 +11561,14 @@
     },
     {
       "nombre": "Skycaller's Mail Boots",
+      "profesion": "Peletería",
+      "calidad": "rare",
+      "personajes": [
+        "Memas Tour"
+      ]
+    },
+    {
+      "nombre": "Skycaller's Mail Gauntlets",
       "profesion": "Peletería",
       "calidad": "rare",
       "personajes": [
@@ -11672,7 +11776,8 @@
       "profesion": "Peletería",
       "calidad": "uncommon",
       "personajes": [
-        "Aurelio Amador"
+        "Aurelio Amador",
+        "Runa Ruina"
       ]
     },
     {
@@ -11829,6 +11934,7 @@
       "profesion": "Peletería",
       "calidad": "uncommon",
       "personajes": [
+        "Palmira Natblida",
         "Runa Ruina"
       ]
     },
@@ -11837,7 +11943,16 @@
       "profesion": "Peletería",
       "calidad": "uncommon",
       "personajes": [
+        "Palmira Natblida",
         "Runa Ruina"
+      ]
+    },
+    {
+      "nombre": "Wild Leather Vest",
+      "profesion": "Peletería",
+      "calidad": "uncommon",
+      "personajes": [
+        "Palmira Natblida"
       ]
     },
     {
@@ -11923,21 +12038,6 @@
       "profesion": "Pesca",
       "calidad": "common",
       "personajes": [
-        "Betadine Pervinox",
-        "Cuzcu Aker",
-        "Edoras Duskranger",
-        "Espartaco Gladiador",
-        "Jonaver Legends",
-        "Palmira Natblida",
-        "Tankesito Khrih",
-        "Tanki Llo"
-      ]
-    },
-    {
-      "nombre": "Fishing",
-      "profesion": "Pesca",
-      "calidad": "common",
-      "personajes": [
         "Arthas Yevon",
         "Breezy Reaver",
         "Diana Flechaveloz",
@@ -11957,6 +12057,21 @@
         "Sugar Papy",
         "Tharindel Magnaluz",
         "Tom Kha"
+      ]
+    },
+    {
+      "nombre": "Fishing",
+      "profesion": "Pesca",
+      "calidad": "common",
+      "personajes": [
+        "Betadine Pervinox",
+        "Cuzcu Aker",
+        "Edoras Duskranger",
+        "Espartaco Gladiador",
+        "Jonaver Legends",
+        "Palmira Natblida",
+        "Tankesito Khrih",
+        "Tanki Llo"
       ]
     },
     {
@@ -12117,6 +12232,7 @@
         "Genethika Brisaveloz",
         "Ildaren Belisar",
         "Kroketa Torreja",
+        "Mosu Warryn",
         "Tio Richard"
       ]
     },
@@ -12627,6 +12743,7 @@
         "Aurelio Amador",
         "Coloso Tempestad",
         "Dum Bo",
+        "Genethika Brisaveloz",
         "Layrela Rondanit"
       ]
     },
@@ -12636,7 +12753,8 @@
       "calidad": "common",
       "personajes": [
         "Dum Bo",
-        "Flexita Shadowsoul"
+        "Flexita Shadowsoul",
+        "Ildaren Belisar"
       ]
     },
     {
@@ -12743,7 +12861,8 @@
       "profesion": "Sastrería",
       "calidad": "rare",
       "personajes": [
-        "Finn Felagund"
+        "Finn Felagund",
+        "Sr Byron"
       ]
     },
     {
@@ -12762,6 +12881,7 @@
       "personajes": [
         "Aeloria Shadowsoul",
         "Archi Amnesia",
+        "Bartolo Tololo",
         "Dum Bo",
         "Finn Felagund",
         "Rhyomen Sukuna",
@@ -12774,6 +12894,7 @@
       "profesion": "Sastrería",
       "calidad": "uncommon",
       "personajes": [
+        "Archi Amnesia",
         "Finn Felagund"
       ]
     },
@@ -13025,6 +13146,7 @@
       "personajes": [
         "Aeloria Shadowsoul",
         "Archi Amnesia",
+        "Bartolo Tololo",
         "Dum Bo",
         "Finn Felagund",
         "Kadeharz Apsus",
@@ -13252,6 +13374,7 @@
       "personajes": [
         "Aeloria Shadowsoul",
         "Archi Amnesia",
+        "Bartolo Tololo",
         "Dum Bo",
         "Finn Felagund",
         "Micro Bolas",
@@ -13286,6 +13409,7 @@
       "calidad": "uncommon",
       "personajes": [
         "Archi Amnesia",
+        "Bartolo Tololo",
         "Dum Bo",
         "Finn Felagund",
         "Rhyomen Sukuna",
@@ -13307,7 +13431,8 @@
       "profesion": "Sastrería",
       "calidad": "uncommon",
       "personajes": [
-        "Dum Bo"
+        "Dum Bo",
+        "Nimassus Pater"
       ]
     },
     {
@@ -13317,9 +13442,11 @@
       "personajes": [
         "Aeloria Shadowsoul",
         "Archi Amnesia",
+        "Bartolo Tololo",
         "Dum Bo",
         "Finn Felagund",
         "Kadeharz Apsus",
+        "Nimassus Pater",
         "Rhyomen Sukuna",
         "Señor Ollivander",
         "Sr Byron"
@@ -13397,7 +13524,8 @@
       "profesion": "Sastrería",
       "calidad": "uncommon",
       "personajes": [
-        "Dum Bo"
+        "Dum Bo",
+        "Nimassus Pater"
       ]
     },
     {
@@ -13407,6 +13535,7 @@
       "personajes": [
         "Aeloria Shadowsoul",
         "Archi Amnesia",
+        "Bartolo Tololo",
         "Dum Bo",
         "Finn Felagund",
         "Rhyomen Sukuna",
@@ -13514,6 +13643,7 @@
       "profesion": "Sastrería",
       "calidad": "rare",
       "personajes": [
+        "Dum Bo",
         "Finn Felagund",
         "Sr Byron"
       ]
@@ -13624,6 +13754,7 @@
       "personajes": [
         "Aeloria Shadowsoul",
         "Archi Amnesia",
+        "Bartolo Tololo",
         "Dum Bo",
         "Finn Felagund",
         "Micro Bolas",
@@ -13821,6 +13952,7 @@
       "personajes": [
         "Aeloria Shadowsoul",
         "Archi Amnesia",
+        "Bartolo Tololo",
         "Dum Bo",
         "Finn Felagund",
         "Rhyomen Sukuna",
@@ -13952,6 +14084,14 @@
       ]
     },
     {
+      "nombre": "Icy Cloak",
+      "profesion": "Sastrería",
+      "calidad": "rare",
+      "personajes": [
+        "Dum Bo"
+      ]
+    },
+    {
       "nombre": "Invoker's Cord",
       "profesion": "Sastrería",
       "calidad": "uncommon",
@@ -13965,6 +14105,7 @@
       "profesion": "Sastrería",
       "calidad": "uncommon",
       "personajes": [
+        "Bartolo Tololo",
         "Kadeharz Apsus",
         "Nimassus Pater"
       ]
@@ -14100,6 +14241,7 @@
       "personajes": [
         "Aeloria Shadowsoul",
         "Archi Amnesia",
+        "Bartolo Tololo",
         "Dum Bo",
         "Finn Felagund",
         "Rhyomen Sukuna",
@@ -14380,6 +14522,7 @@
       "personajes": [
         "Aeloria Shadowsoul",
         "Archi Amnesia",
+        "Bartolo Tololo",
         "Dum Bo",
         "Finn Felagund",
         "Rhyomen Sukuna",
@@ -14447,8 +14590,10 @@
       "calidad": "rare",
       "personajes": [
         "Archi Amnesia",
+        "Bartolo Tololo",
         "Dum Bo",
         "Finn Felagund",
+        "Nimassus Pater",
         "Señor Ollivander",
         "Sr Byron"
       ]
@@ -14582,6 +14727,7 @@
       "personajes": [
         "Aeloria Shadowsoul",
         "Archi Amnesia",
+        "Bartolo Tololo",
         "Dum Bo",
         "Finn Felagund",
         "Kadeharz Apsus",
@@ -14872,6 +15018,7 @@
       "personajes": [
         "Aeloria Shadowsoul",
         "Archi Amnesia",
+        "Bartolo Tololo",
         "Dum Bo",
         "Finn Felagund",
         "Kadeharz Apsus",
