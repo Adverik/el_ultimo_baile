@@ -25,7 +25,7 @@
       "raider": false,
       "nivel": 300,
       "max": 300,
-      "pct": 32
+      "pct": 41
     },
     {
       "personaje": "Kadeharz Apsus",
@@ -567,7 +567,8 @@
           ],
           "desc": "Encanta de forma permanente unos brazales para que proporcionen +9 p. de aguante.",
           "quien": [
-            1
+            1,
+            2
           ]
         },
         {
@@ -648,7 +649,9 @@
           ],
           "cant": 16.0,
           "desc": "Encanta de forma permanente unos brazales para añadirles 16 p. de poder con hechizos.",
-          "quien": []
+          "quien": [
+            2
+          ]
         },
         {
           "id": 54401,
@@ -747,7 +750,9 @@
             ]
           ],
           "desc": "Encanta de forma permanente unos brazales para que proporcionen +9 p. de intelecto.",
-          "quien": []
+          "quien": [
+            2
+          ]
         },
         {
           "id": 54449,
@@ -761,7 +766,9 @@
             ]
           ],
           "desc": "Encanta de forma permanente unos brazales para otorgar +9 p. a la habilidad en defensa.",
-          "quien": []
+          "quien": [
+            2
+          ]
         },
         {
           "id": 54450,
@@ -1219,7 +1226,9 @@
             ]
           ],
           "desc": "Encanta una armadura de torso para obtener un 25% de probabilidad por golpe de conseguir 50 p. de absorción de daño. Solo puede suceder una vez cada 5 s.",
-          "quien": []
+          "quien": [
+            2
+          ]
         }
       ]
     },
@@ -1452,7 +1461,8 @@
             ]
           },
           "quien": [
-            1
+            1,
+            2
           ]
         }
       ]
@@ -1877,7 +1887,9 @@
           ],
           "cant": 5.0,
           "desc": "Encanta de forma permanente una capa para añadir 5 p. de agilidad.",
-          "quien": []
+          "quien": [
+            2
+          ]
         }
       ]
     },
@@ -2724,7 +2736,9 @@
           ],
           "cant": 65.0,
           "desc": "Encanta de forma permanente un arma de 2 manos para añadir 65 p. de poder con hechizos.",
-          "quien": []
+          "quien": [
+            2
+          ]
         },
         {
           "id": 54429,
@@ -2802,7 +2816,9 @@
             ]
           ],
           "desc": "Encanta de forma permanente un arma de combate cuerpo a cuerpo de dos manos para aumentar hasta 55 p. el daño y la sanación.",
-          "quien": []
+          "quien": [
+            2
+          ]
         },
         {
           "id": 54442,
@@ -2836,7 +2852,9 @@
             ]
           ],
           "desc": "Encanta de forma permanente un arma de combate cuerpo a cuerpo de dos manos para aumentar hasta 100 p. la sanación y hasta 34 p. el daño.",
-          "quien": []
+          "quien": [
+            2
+          ]
         },
         {
           "id": 59138,
@@ -3108,7 +3126,9 @@
             ]
           ],
           "desc": "Encanta de forma permanente unas botas para aumentar un 8% la velocidad de movimiento.",
-          "quien": []
+          "quien": [
+            2
+          ]
         }
       ]
     },
@@ -3614,7 +3634,8 @@
           ],
           "desc": "Encanta de forma permanente unos guantes para que proporcionen +10 p. de agilidad.",
           "quien": [
-            1
+            1,
+            2
           ]
         },
         {
@@ -3793,7 +3814,9 @@
             ]
           ],
           "desc": "Encanta de forma permanente unos guantes para aumentar el daño Sagrado hasta 20 p.",
-          "quien": []
+          "quien": [
+            2
+          ]
         },
         {
           "id": 51697,
@@ -3815,7 +3838,9 @@
             ]
           ],
           "desc": "Encanta de forma permanente unos guantes para aumentar el daño Arcano hasta 20 p.",
-          "quien": []
+          "quien": [
+            2
+          ]
         },
         {
           "id": 54434,
@@ -3855,7 +3880,9 @@
             ]
           ],
           "desc": "Encanta de forma permanente unos guantes para aumentar hasta 20 p. el daño de Naturaleza.",
-          "quien": []
+          "quien": [
+            2
+          ]
         },
         {
           "id": 54452,
@@ -3877,7 +3904,9 @@
             ]
           ],
           "desc": "Encanta de forma permanente unos guantes para otorgar +15 p. de fuerza.",
-          "quien": []
+          "quien": [
+            2
+          ]
         },
         {
           "id": 58428,
@@ -6084,7 +6113,9 @@
           ],
           "cant": 6.0,
           "desc": "Encanta de forma permanente un arma de mano izquierda para añadir 6 p. de intelecto y 5 p. de espíritu.",
-          "quien": []
+          "quien": [
+            2
+          ]
         }
       ]
     },
@@ -7325,7 +7356,9 @@
             ]
           ],
           "desc": "Encanta de forma permanente un collar para otorgar +5 p. de fuerza.",
-          "quien": []
+          "quien": [
+            2
+          ]
         },
         {
           "id": 54419,
@@ -7355,7 +7388,9 @@
             ]
           ],
           "desc": "Encanta de forma permanente un collar para aumentar hasta 6 p. el daño con hechizos y la sanación.",
-          "quien": []
+          "quien": [
+            2
+          ]
         },
         {
           "id": 54420,
@@ -7386,7 +7421,8 @@
           ],
           "desc": "Encanta de forma permanente un collar para aumentar hasta 11 p. la sanación y hasta 4 p. el daño con hechizos.",
           "quien": [
-            1
+            1,
+            2
           ]
         },
         {
@@ -7417,7 +7453,9 @@
             ]
           ],
           "desc": "Encanta de forma permanente un collar para otorgar +5 p. de agilidad.",
-          "quien": []
+          "quien": [
+            2
+          ]
         },
         {
           "id": 54423,
@@ -7447,7 +7485,9 @@
             ]
           ],
           "desc": "Encanta de forma permanente un collar para otorgar +5 p. a la habilidad en defensa.",
-          "quien": []
+          "quien": [
+            2
+          ]
         }
       ]
     }

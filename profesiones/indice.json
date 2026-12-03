@@ -3,21 +3,21 @@
     "slug": "alquimia",
     "nombre": "Alquimia",
     "ico": "136240",
-    "artesanos": 11,
+    "artesanos": 10,
     "total": 196
   },
   {
     "slug": "cocina",
     "nombre": "Cocina",
     "ico": "133971",
-    "artesanos": 71,
+    "artesanos": 69,
     "total": 132
   },
   {
     "slug": "desuello",
     "nombre": "Desuello",
     "ico": "134366",
-    "artesanos": 22,
+    "artesanos": 21,
     "total": 3
   },
   {
@@ -31,7 +31,7 @@
     "slug": "herboristeria",
     "nombre": "Herboristería",
     "ico": "136246",
-    "artesanos": 18,
+    "artesanos": 16,
     "total": 3
   },
   {
@@ -45,14 +45,14 @@
     "slug": "ingenieria",
     "nombre": "Ingeniería",
     "ico": "136243",
-    "artesanos": 5,
+    "artesanos": 6,
     "total": 275
   },
   {
     "slug": "mineria",
     "nombre": "Minería",
     "ico": "136248",
-    "artesanos": 24,
+    "artesanos": 23,
     "total": 17
   },
   {
@@ -66,14 +66,14 @@
     "slug": "pesca",
     "nombre": "Pesca",
     "ico": "136245",
-    "artesanos": 58,
+    "artesanos": 56,
     "total": 3
   },
   {
     "slug": "primeros-auxilios",
     "nombre": "Primeros auxilios",
     "ico": "135966",
-    "artesanos": 54,
+    "artesanos": 53,
     "total": 32
   },
   {

@@ -1,12 +1,19 @@
 {
   "proxima_raid": {
-    "fecha": "2026-12-02",
+    "fecha": "2026-12-03",
     "titulo": "Event",
     "instancia": "",
     "dificultad": "",
     "apuntados": 14
   },
   "ultimas_raids": [
+    {
+      "fecha": "2026-12-02",
+      "titulo": "Event",
+      "instancia": "",
+      "dificultad": "",
+      "apuntados": 14
+    },
     {
       "fecha": "2026-11-26",
       "titulo": "Event",
@@ -20,13 +27,6 @@
       "instancia": "",
       "dificultad": "",
       "apuntados": 8
-    },
-    {
-      "fecha": "2026-11-19",
-      "titulo": "Event",
-      "instancia": "",
-      "dificultad": "",
-      "apuntados": 13
     }
   ],
   "botin": []

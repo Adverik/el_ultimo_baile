@@ -17,13 +17,13 @@
       "raider": false,
       "nivel": 300,
       "max": 300,
-      "pct": 37
+      "pct": 38
     },
     {
       "personaje": "Fran Furion",
       "clase": "druid",
       "raider": true,
-      "nivel": 286,
+      "nivel": 287,
       "max": 300,
       "pct": 32
     },
@@ -39,9 +39,9 @@
       "personaje": "Layrela Rondanit",
       "clase": "druid",
       "raider": true,
-      "nivel": 275,
+      "nivel": 282,
       "max": 300,
-      "pct": 32
+      "pct": 33
     },
     {
       "personaje": "Don Josechu",
@@ -63,7 +63,7 @@
       "personaje": "Ibu Profenus",
       "clase": "shaman",
       "raider": false,
-      "nivel": 176,
+      "nivel": 181,
       "max": 225,
       "pct": 13
     },
@@ -72,8 +72,8 @@
       "clase": "mage",
       "raider": true,
       "nivel": 150,
-      "max": 150,
-      "pct": 11
+      "max": 225,
+      "pct": 12
     },
     {
       "personaje": "Takkaao Valengri",
@@ -82,14 +82,6 @@
       "nivel": 52,
       "max": 75,
       "pct": 6
-    },
-    {
-      "personaje": "Vamagu Xysy",
-      "clase": "paladin",
-      "raider": false,
-      "nivel": 15,
-      "max": 75,
-      "pct": 3
     }
   ],
   "categorias": [
@@ -141,8 +133,7 @@
             6,
             7,
             8,
-            9,
-            10
+            9
           ]
         },
         {
@@ -493,8 +484,7 @@
             6,
             7,
             8,
-            9,
-            10
+            9
           ]
         },
         {
@@ -668,8 +658,7 @@
             6,
             7,
             8,
-            9,
-            10
+            9
           ]
         },
         {
@@ -1543,8 +1532,7 @@
             6,
             7,
             8,
-            9,
-            10
+            9
           ]
         },
         {
@@ -1588,8 +1576,7 @@
             6,
             7,
             8,
-            9,
-            10
+            9
           ]
         },
         {
@@ -3992,7 +3979,9 @@
               "0"
             ]
           },
-          "quien": []
+          "quien": [
+            1
+          ]
         },
         {
           "id": 9951,
@@ -5239,7 +5228,8 @@
           "quien": [
             0,
             2,
-            3
+            3,
+            4
           ]
         }
       ]
@@ -7454,7 +7444,8 @@
             "sub": "Otros"
           },
           "quien": [
-            0
+            0,
+            8
           ]
         },
         {

@@ -7,7 +7,7 @@
       "personaje": "Shiryoku Moonfury",
       "clase": "warrior",
       "raider": false,
-      "nivel": 250,
+      "nivel": 251,
       "max": 300,
       "pct": 22
     },
@@ -39,7 +39,7 @@
       "personaje": "Llamas Xx",
       "clase": "warrior",
       "raider": false,
-      "nivel": 195,
+      "nivel": 198,
       "max": 225,
       "pct": 15
     },
@@ -4333,6 +4333,7 @@
             ]
           },
           "quien": [
+            1,
             4
           ]
         },
@@ -5555,7 +5556,8 @@
           "quien": [
             0,
             1,
-            5
+            5,
+            7
           ]
         },
         {

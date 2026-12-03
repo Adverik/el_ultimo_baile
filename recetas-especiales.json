@@ -1,5 +1,5 @@
 {
-  "actualizado": "2026-12-02",
+  "actualizado": "2026-12-03",
   "recetas": [
     {
       "id": 54437,
@@ -4574,6 +4574,10 @@
         {
           "n": "Dum Bo",
           "clase": "mage"
+        },
+        {
+          "n": "Señor Ollivander",
+          "clase": "mage"
         }
       ]
     },
@@ -5424,12 +5428,12 @@
           "clase": "priest"
         },
         {
-          "n": "Kadeharz Apsus",
-          "clase": "mage"
-        },
-        {
           "n": "Archi Amnesia",
           "clase": "priest"
+        },
+        {
+          "n": "Kadeharz Apsus",
+          "clase": "mage"
         },
         {
           "n": "Aeloria Shadowsoul",
@@ -5529,12 +5533,12 @@
           "clase": "priest"
         },
         {
-          "n": "Kadeharz Apsus",
-          "clase": "mage"
-        },
-        {
           "n": "Archi Amnesia",
           "clase": "priest"
+        },
+        {
+          "n": "Kadeharz Apsus",
+          "clase": "mage"
         },
         {
           "n": "Aeloria Shadowsoul",

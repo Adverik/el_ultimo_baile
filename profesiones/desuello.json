@@ -28,6 +28,14 @@
       "pct": 67
     },
     {
+      "personaje": "Norte Bayas",
+      "clase": "druid",
+      "raider": false,
+      "nivel": 300,
+      "max": 300,
+      "pct": 33
+    },
+    {
       "personaje": "Runa Ruina",
       "clase": "shaman",
       "raider": false,
@@ -39,15 +47,7 @@
       "personaje": "Memas Tour",
       "clase": "shaman",
       "raider": false,
-      "nivel": 285,
-      "max": 300,
-      "pct": 33
-    },
-    {
-      "personaje": "Norte Bayas",
-      "clase": "druid",
-      "raider": false,
-      "nivel": 285,
+      "nivel": 286,
       "max": 300,
       "pct": 33
     },
@@ -55,7 +55,15 @@
       "personaje": "Kroketa Torreja",
       "clase": "druid",
       "raider": false,
-      "nivel": 279,
+      "nivel": 281,
+      "max": 300,
+      "pct": 33
+    },
+    {
+      "personaje": "Palmira Natblida",
+      "clase": "rogue",
+      "raider": true,
+      "nivel": 280,
       "max": 300,
       "pct": 33
     },
@@ -79,15 +87,7 @@
       "personaje": "Tankesito Khrih",
       "clase": "druid",
       "raider": false,
-      "nivel": 267,
-      "max": 300,
-      "pct": 33
-    },
-    {
-      "personaje": "Palmira Natblida",
-      "clase": "rogue",
-      "raider": true,
-      "nivel": 263,
+      "nivel": 268,
       "max": 300,
       "pct": 33
     },
@@ -111,7 +111,7 @@
       "personaje": "Arthas Yevon",
       "clase": "paladin",
       "raider": false,
-      "nivel": 217,
+      "nivel": 220,
       "max": 300,
       "pct": 33
     },
@@ -119,7 +119,7 @@
       "personaje": "Samael Thallanor",
       "clase": "hunter",
       "raider": true,
-      "nivel": 203,
+      "nivel": 210,
       "max": 225,
       "pct": 33
     },
@@ -154,14 +154,6 @@
       "nivel": 114,
       "max": 150,
       "pct": 0
-    },
-    {
-      "personaje": "Dwalin Malaguista",
-      "clase": "hunter",
-      "raider": false,
-      "nivel": 104,
-      "max": 150,
-      "pct": 33
     },
     {
       "personaje": "Filps Pachamamamon",
@@ -230,8 +222,7 @@
             16,
             17,
             19,
-            20,
-            21
+            20
           ]
         },
         {
