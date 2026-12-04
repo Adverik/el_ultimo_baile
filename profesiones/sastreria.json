@@ -15,7 +15,7 @@
       "personaje": "Sr Byron",
       "clase": "warlock",
       "raider": false,
-      "nivel": 258,
+      "nivel": 259,
       "max": 300,
       "pct": 25
     },
@@ -55,9 +55,9 @@
       "personaje": "Bartolo Tololo",
       "clase": "priest",
       "raider": false,
-      "nivel": 167,
+      "nivel": 180,
       "max": 225,
-      "pct": 16
+      "pct": 17
     },
     {
       "personaje": "Nimassus Pater",
@@ -134,7 +134,7 @@
     {
       "personaje": "Joaquin Bollos",
       "clase": "warlock",
-      "raider": false,
+      "raider": true,
       "nivel": 13,
       "max": 75,
       "pct": 1
@@ -2289,7 +2289,8 @@
             2,
             3,
             4,
-            5
+            5,
+            6
           ]
         },
         {
@@ -2332,7 +2333,8 @@
             1,
             2,
             3,
-            5
+            5,
+            6
           ]
         },
         {
@@ -4123,7 +4125,9 @@
               "62"
             ]
           },
-          "quien": []
+          "quien": [
+            2
+          ]
         },
         {
           "id": 58751,
@@ -7936,7 +7940,8 @@
             1,
             2,
             3,
-            5
+            5,
+            6
           ]
         },
         {
@@ -7978,7 +7983,8 @@
             1,
             2,
             3,
-            5
+            5,
+            6
           ]
         },
         {
@@ -10945,6 +10951,7 @@
             4,
             5,
             6,
+            7,
             8
           ]
         },
@@ -11137,7 +11144,8 @@
             2,
             3,
             4,
-            5
+            5,
+            6
           ]
         },
         {
@@ -11518,7 +11526,8 @@
             ]
           },
           "quien": [
-            0
+            0,
+            2
           ]
         },
         {
@@ -14647,7 +14656,8 @@
             ]
           },
           "quien": [
-            0
+            0,
+            2
           ]
         },
         {

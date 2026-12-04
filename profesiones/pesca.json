@@ -20,18 +20,18 @@
       "pct": 33
     },
     {
-      "personaje": "Finn Felagund",
-      "clase": "priest",
-      "raider": true,
-      "nivel": 260,
+      "personaje": "Shiryoku Moonfury",
+      "clase": "warrior",
+      "raider": false,
+      "nivel": 267,
       "max": 300,
       "pct": 33
     },
     {
-      "personaje": "Shiryoku Moonfury",
-      "clase": "warrior",
-      "raider": false,
-      "nivel": 257,
+      "personaje": "Finn Felagund",
+      "clase": "priest",
+      "raider": true,
+      "nivel": 260,
       "max": 300,
       "pct": 33
     },
@@ -70,7 +70,7 @@
     {
       "personaje": "Tanki Llo",
       "clase": "warlock",
-      "raider": false,
+      "raider": true,
       "nivel": 199,
       "max": 225,
       "pct": 0
@@ -80,6 +80,14 @@
       "clase": "mage",
       "raider": false,
       "nivel": 191,
+      "max": 225,
+      "pct": 33
+    },
+    {
+      "personaje": "Layrela Rondanit",
+      "clase": "druid",
+      "raider": true,
+      "nivel": 160,
       "max": 225,
       "pct": 33
     },
@@ -96,14 +104,6 @@
       "clase": "hunter",
       "raider": true,
       "nivel": 158,
-      "max": 225,
-      "pct": 33
-    },
-    {
-      "personaje": "Layrela Rondanit",
-      "clase": "druid",
-      "raider": true,
-      "nivel": 155,
       "max": 225,
       "pct": 33
     },
@@ -156,6 +156,14 @@
       "pct": 33
     },
     {
+      "personaje": "Ibu Profenus",
+      "clase": "shaman",
+      "raider": false,
+      "nivel": 134,
+      "max": 150,
+      "pct": 33
+    },
+    {
       "personaje": "Flexita Shadowsoul",
       "clase": "hunter",
       "raider": false,
@@ -192,14 +200,6 @@
       "clase": "druid",
       "raider": false,
       "nivel": 129,
-      "max": 150,
-      "pct": 33
-    },
-    {
-      "personaje": "Ibu Profenus",
-      "clase": "shaman",
-      "raider": false,
-      "nivel": 128,
       "max": 150,
       "pct": 33
     },
@@ -318,7 +318,7 @@
     {
       "personaje": "Ildaren Belisar",
       "clase": "rogue",
-      "raider": false,
+      "raider": true,
       "nivel": 25,
       "max": 75,
       "pct": 33
@@ -342,6 +342,22 @@
     {
       "personaje": "La Pety",
       "clase": "rogue",
+      "raider": false,
+      "nivel": 20,
+      "max": 75,
+      "pct": 33
+    },
+    {
+      "personaje": "Rosaleda Malaguista",
+      "clase": "hunter",
+      "raider": false,
+      "nivel": 20,
+      "max": 75,
+      "pct": 33
+    },
+    {
+      "personaje": "Vamagu Xysy",
+      "clase": "druid",
       "raider": false,
       "nivel": 20,
       "max": 75,
@@ -430,7 +446,7 @@
     {
       "personaje": "Joaquin Bollos",
       "clase": "warlock",
-      "raider": false,
+      "raider": true,
       "nivel": 1,
       "max": 75,
       "pct": 0
@@ -540,7 +556,9 @@
             39,
             40,
             41,
-            42
+            42,
+            43,
+            44
           ]
         },
         {

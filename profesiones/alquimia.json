@@ -31,9 +31,9 @@
       "personaje": "Layrela Rondanit",
       "clase": "druid",
       "raider": true,
-      "nivel": 285,
+      "nivel": 287,
       "max": 300,
-      "pct": 33
+      "pct": 34
     },
     {
       "personaje": "Betadine Pervinox",
@@ -82,6 +82,14 @@
       "nivel": 52,
       "max": 75,
       "pct": 6
+    },
+    {
+      "personaje": "Vamagu Xysy",
+      "clase": "druid",
+      "raider": false,
+      "nivel": 12,
+      "max": 75,
+      "pct": 2
     }
   ],
   "categorias": [
@@ -658,7 +666,8 @@
             6,
             7,
             8,
-            9
+            9,
+            10
           ]
         },
         {
@@ -1071,7 +1080,8 @@
             ]
           },
           "quien": [
-            0
+            0,
+            3
           ]
         },
         {
@@ -1532,7 +1542,8 @@
             6,
             7,
             8,
-            9
+            9,
+            10
           ]
         },
         {
@@ -1576,7 +1587,8 @@
             6,
             7,
             8,
-            9
+            9,
+            10
           ]
         },
         {
@@ -3981,7 +3993,8 @@
             ]
           },
           "quien": [
-            1
+            1,
+            2
           ]
         },
         {

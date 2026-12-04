@@ -84,20 +84,20 @@
       "pct": 59
     },
     {
+      "personaje": "Tanki Llo",
+      "clase": "warlock",
+      "raider": true,
+      "nivel": 211,
+      "max": 300,
+      "pct": 41
+    },
+    {
       "personaje": "Miakkes Shadowbow",
       "clase": "hunter",
       "raider": false,
       "nivel": 204,
       "max": 225,
       "pct": 53
-    },
-    {
-      "personaje": "Tanki Llo",
-      "clase": "warlock",
-      "raider": false,
-      "nivel": 204,
-      "max": 225,
-      "pct": 35
     },
     {
       "personaje": "Jonaver Legends",
@@ -111,7 +111,7 @@
       "personaje": "Españoleitor Españoleitor",
       "clase": "warrior",
       "raider": false,
-      "nivel": 175,
+      "nivel": 179,
       "max": 225,
       "pct": 53
     },
@@ -151,7 +151,7 @@
       "personaje": "Hugo Forjaluz",
       "clase": "paladin",
       "raider": false,
-      "nivel": 140,
+      "nivel": 144,
       "max": 225,
       "pct": 35
     },
@@ -336,7 +336,7 @@
             7,
             8,
             9,
-            10,
+            11,
             12,
             13,
             14
@@ -477,6 +477,7 @@
             8,
             9,
             10,
+            11,
             12,
             13,
             14
@@ -800,7 +801,7 @@
             7,
             8,
             9,
-            10,
+            11,
             12,
             13,
             14,

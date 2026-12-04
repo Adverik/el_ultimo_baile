@@ -88,8 +88,8 @@
       "clase": "paladin",
       "raider": false,
       "nivel": 134,
-      "max": 150,
-      "pct": 11
+      "max": 225,
+      "pct": 12
     },
     {
       "personaje": "Farhan Ironbeard",
@@ -1491,7 +1491,8 @@
             3,
             4,
             5,
-            8
+            8,
+            10
           ]
         },
         {
@@ -15368,7 +15369,9 @@
               "90"
             ]
           },
-          "quien": []
+          "quien": [
+            0
+          ]
         },
         {
           "id": 5337,

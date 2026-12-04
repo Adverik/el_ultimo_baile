@@ -28,6 +28,14 @@
       "pct": 67
     },
     {
+      "personaje": "Memas Tour",
+      "clase": "shaman",
+      "raider": false,
+      "nivel": 300,
+      "max": 300,
+      "pct": 33
+    },
+    {
       "personaje": "Norte Bayas",
       "clase": "druid",
       "raider": false,
@@ -40,14 +48,6 @@
       "clase": "shaman",
       "raider": false,
       "nivel": 300,
-      "max": 300,
-      "pct": 33
-    },
-    {
-      "personaje": "Memas Tour",
-      "clase": "shaman",
-      "raider": false,
-      "nivel": 292,
       "max": 300,
       "pct": 33
     },
@@ -70,8 +70,8 @@
     {
       "personaje": "Ildaren Belisar",
       "clase": "rogue",
-      "raider": false,
-      "nivel": 276,
+      "raider": true,
+      "nivel": 280,
       "max": 300,
       "pct": 33
     },
@@ -162,6 +162,14 @@
       "nivel": 77,
       "max": 150,
       "pct": 33
+    },
+    {
+      "personaje": "Rosaleda Malaguista",
+      "clase": "hunter",
+      "raider": false,
+      "nivel": 75,
+      "max": 75,
+      "pct": 33
     }
   ],
   "categorias": [
@@ -213,7 +221,8 @@
             15,
             16,
             18,
-            19
+            19,
+            20
           ]
         },
         {

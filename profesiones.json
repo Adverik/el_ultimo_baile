@@ -207,18 +207,18 @@
       "profesiones": [
         {
           "nombre": "Sastrería",
-          "nivel": 167,
+          "nivel": 180,
           "max": 225
         },
         {
           "nombre": "Encantamiento",
-          "nivel": 166,
+          "nivel": 213,
           "max": 225
         },
         {
           "nombre": "Cocina",
-          "nivel": 141,
-          "max": 150
+          "nivel": 202,
+          "max": 225
         },
         {
           "nombre": "Pesca",
@@ -227,8 +227,8 @@
         },
         {
           "nombre": "Primeros auxilios",
-          "nivel": 40,
-          "max": 75
+          "nivel": 135,
+          "max": 150
         }
       ]
     },
@@ -625,7 +625,7 @@
       "profesiones": [
         {
           "nombre": "Minería",
-          "nivel": 175,
+          "nivel": 179,
           "max": 225
         },
         {
@@ -645,7 +645,7 @@
         },
         {
           "nombre": "Primeros auxilios",
-          "nivel": 240,
+          "nivel": 241,
           "max": 300
         }
       ]
@@ -910,13 +910,13 @@
       "profesiones": [
         {
           "nombre": "Minería",
-          "nivel": 140,
+          "nivel": 144,
           "max": 225
         },
         {
           "nombre": "Herrería",
           "nivel": 134,
-          "max": 150
+          "max": 225
         },
         {
           "nombre": "Cocina",
@@ -947,7 +947,7 @@
         },
         {
           "nombre": "Herboristería",
-          "nivel": 165,
+          "nivel": 167,
           "max": 225
         },
         {
@@ -957,7 +957,7 @@
         },
         {
           "nombre": "Pesca",
-          "nivel": 128,
+          "nivel": 134,
           "max": 150
         }
       ]
@@ -965,7 +965,7 @@
     {
       "personaje": "Ildaren Belisar",
       "clase": "rogue",
-      "raider": false,
+      "raider": true,
       "profesiones": [
         {
           "nombre": "Peletería",
@@ -974,7 +974,7 @@
         },
         {
           "nombre": "Desuello",
-          "nivel": 276,
+          "nivel": 280,
           "max": 300
         },
         {
@@ -997,7 +997,7 @@
     {
       "personaje": "Joaquin Bollos",
       "clase": "warlock",
-      "raider": false,
+      "raider": true,
       "profesiones": [
         {
           "nombre": "Sastrería",
@@ -1173,7 +1173,7 @@
       "profesiones": [
         {
           "nombre": "Alquimia",
-          "nivel": 285,
+          "nivel": 287,
           "max": 300
         },
         {
@@ -1183,17 +1183,17 @@
         },
         {
           "nombre": "Cocina",
-          "nivel": 276,
+          "nivel": 289,
           "max": 300
         },
         {
           "nombre": "Pesca",
-          "nivel": 155,
+          "nivel": 160,
           "max": 225
         },
         {
           "nombre": "Primeros auxilios",
-          "nivel": 255,
+          "nivel": 262,
           "max": 300
         }
       ]
@@ -1215,7 +1215,7 @@
         },
         {
           "nombre": "Cocina",
-          "nivel": 267,
+          "nivel": 300,
           "max": 300
         },
         {
@@ -1306,7 +1306,7 @@
         },
         {
           "nombre": "Desuello",
-          "nivel": 292,
+          "nivel": 300,
           "max": 300
         },
         {
@@ -1607,6 +1607,38 @@
       ]
     },
     {
+      "personaje": "Rosaleda Malaguista",
+      "clase": "hunter",
+      "raider": false,
+      "profesiones": [
+        {
+          "nombre": "Peletería",
+          "nivel": 45,
+          "max": 75
+        },
+        {
+          "nombre": "Desuello",
+          "nivel": 75,
+          "max": 75
+        },
+        {
+          "nombre": "Cocina",
+          "nivel": 5,
+          "max": 75
+        },
+        {
+          "nombre": "Pesca",
+          "nivel": 20,
+          "max": 75
+        },
+        {
+          "nombre": "Primeros auxilios",
+          "nivel": 47,
+          "max": 75
+        }
+      ]
+    },
+    {
       "personaje": "Runa Ruina",
       "clase": "shaman",
       "raider": false,
@@ -1751,7 +1783,7 @@
         },
         {
           "nombre": "Pesca",
-          "nivel": 257,
+          "nivel": 267,
           "max": 300
         },
         {
@@ -1768,7 +1800,7 @@
       "profesiones": [
         {
           "nombre": "Sastrería",
-          "nivel": 258,
+          "nivel": 259,
           "max": 300
         },
         {
@@ -1887,16 +1919,16 @@
     {
       "personaje": "Tanki Llo",
       "clase": "warlock",
-      "raider": false,
+      "raider": true,
       "profesiones": [
         {
           "nombre": "Minería",
-          "nivel": 204,
-          "max": 225
+          "nivel": 211,
+          "max": 300
         },
         {
           "nombre": "Ingeniería",
-          "nivel": 234,
+          "nivel": 264,
           "max": 300
         },
         {
@@ -2057,6 +2089,38 @@
         {
           "nombre": "Pesca",
           "nivel": 1,
+          "max": 75
+        }
+      ]
+    },
+    {
+      "personaje": "Vamagu Xysy",
+      "clase": "druid",
+      "raider": false,
+      "profesiones": [
+        {
+          "nombre": "Alquimia",
+          "nivel": 12,
+          "max": 75
+        },
+        {
+          "nombre": "Herboristería",
+          "nivel": 51,
+          "max": 75
+        },
+        {
+          "nombre": "Cocina",
+          "nivel": 5,
+          "max": 75
+        },
+        {
+          "nombre": "Pesca",
+          "nivel": 20,
+          "max": 75
+        },
+        {
+          "nombre": "Primeros auxilios",
+          "nivel": 20,
           "max": 75
         }
       ]
@@ -2432,7 +2496,8 @@
         "Layrela Rondanit",
         "Señor Ollivander",
         "Sugar Papy",
-        "Takkaao Valengri"
+        "Takkaao Valengri",
+        "Vamagu Xysy"
       ]
     },
     {
@@ -2449,7 +2514,8 @@
         "Layrela Rondanit",
         "Señor Ollivander",
         "Sugar Papy",
-        "Takkaao Valengri"
+        "Takkaao Valengri",
+        "Vamagu Xysy"
       ]
     },
     {
@@ -2500,7 +2566,8 @@
       "profesion": "Alquimia",
       "calidad": "common",
       "personajes": [
-        "Dio Hotmetal"
+        "Dio Hotmetal",
+        "Layrela Rondanit"
       ]
     },
     {
@@ -2886,6 +2953,7 @@
       "profesion": "Alquimia",
       "calidad": "common",
       "personajes": [
+        "Fran Furion",
         "Sugar Papy"
       ]
     },
@@ -2903,7 +2971,8 @@
         "Layrela Rondanit",
         "Señor Ollivander",
         "Sugar Papy",
-        "Takkaao Valengri"
+        "Takkaao Valengri",
+        "Vamagu Xysy"
       ]
     },
     {
@@ -3365,6 +3434,7 @@
         "Palmira Natblida",
         "Reaper Dead",
         "Rhyomen Sukuna",
+        "Rosaleda Malaguista",
         "Runa Ruina",
         "Saint Peligroxa",
         "Samael Thallanor",
@@ -3380,6 +3450,7 @@
         "Tio Richard",
         "Tom Kha",
         "Tommy Durum",
+        "Vamagu Xysy",
         "Vaporeta Pizpireta",
         "Vichyssoise Velon"
       ]
@@ -3588,6 +3659,7 @@
         "Edoras Duskranger",
         "Espartaco Gladiador",
         "Finn Felagund",
+        "Ildaren Belisar",
         "Khyoraku Shunsui",
         "Kroketa Torreja",
         "La Pety",
@@ -3699,6 +3771,7 @@
         "Palmira Natblida",
         "Reaper Dead",
         "Rhyomen Sukuna",
+        "Rosaleda Malaguista",
         "Runa Ruina",
         "Saint Peligroxa",
         "Samael Thallanor",
@@ -3714,6 +3787,7 @@
         "Tio Richard",
         "Tom Kha",
         "Tommy Durum",
+        "Vamagu Xysy",
         "Vaporeta Pizpireta",
         "Vichyssoise Velon"
       ]
@@ -4278,6 +4352,7 @@
         "Palmira Natblida",
         "Reaper Dead",
         "Rhyomen Sukuna",
+        "Rosaleda Malaguista",
         "Runa Ruina",
         "Saint Peligroxa",
         "Samael Thallanor",
@@ -4293,6 +4368,7 @@
         "Tio Richard",
         "Tom Kha",
         "Tommy Durum",
+        "Vamagu Xysy",
         "Vaporeta Pizpireta",
         "Vichyssoise Velon"
       ]
@@ -4470,6 +4546,7 @@
         "Edoras Duskranger",
         "Espartaco Gladiador",
         "Finn Felagund",
+        "Ibu Profenus",
         "Ildaren Belisar",
         "Layrela Rondanit",
         "Miakkes Shadowbow",
@@ -4651,6 +4728,7 @@
         "Espartaco Gladiador",
         "Finn Felagund",
         "Hugo Forjaluz",
+        "Ibu Profenus",
         "Ildaren Belisar",
         "Jonaver Legends",
         "Kadeharz Apsus",
@@ -4782,6 +4860,7 @@
         "Palmira Natblida",
         "Reaper Dead",
         "Rhyomen Sukuna",
+        "Rosaleda Malaguista",
         "Runa Ruina",
         "Saint Peligroxa",
         "Samael Thallanor",
@@ -4797,6 +4876,7 @@
         "Tio Richard",
         "Tom Kha",
         "Tommy Durum",
+        "Vamagu Xysy",
         "Vaporeta Pizpireta",
         "Vichyssoise Velon"
       ]
@@ -4814,6 +4894,7 @@
         "Edoras Duskranger",
         "Espartaco Gladiador",
         "Finn Felagund",
+        "Ibu Profenus",
         "Ildaren Belisar",
         "Layrela Rondanit",
         "Llamas Xx",
@@ -5052,6 +5133,7 @@
       "personajes": [
         "Althez Sendagris",
         "Archi Amnesia",
+        "Bartolo Tololo",
         "Betadine Pervinox",
         "Chaca Choochoo",
         "Coloso Tempestad",
@@ -5139,6 +5221,7 @@
       "personajes": [
         "Althez Sendagris",
         "Archi Amnesia",
+        "Bartolo Tololo",
         "Coloso Tempestad",
         "Dum Bo",
         "Edoras Duskranger",
@@ -5168,6 +5251,7 @@
         "Espartaco Gladiador",
         "Finn Felagund",
         "Layrela Rondanit",
+        "Llamas Xx",
         "Manelhon Gargon",
         "Mosu Warryn",
         "Runa Ruina",
@@ -5228,6 +5312,7 @@
       "personajes": [
         "Althez Sendagris",
         "Archi Amnesia",
+        "Bartolo Tololo",
         "Betadine Pervinox",
         "Chaca Choochoo",
         "Coloso Tempestad",
@@ -5394,6 +5479,7 @@
         "Norte Bayas",
         "Palmira Natblida",
         "Reaper Dead",
+        "Rosaleda Malaguista",
         "Runa Ruina",
         "Samael Thallanor",
         "Tankesito Khrih",
@@ -5448,6 +5534,14 @@
         "Fitipaldi Sendaumbria",
         "Samael Thallanor",
         "Tom Kha"
+      ]
+    },
+    {
+      "nombre": "Skinning",
+      "profesion": "Desuello",
+      "calidad": "common",
+      "personajes": [
+        "Rosaleda Malaguista"
       ]
     },
     {
@@ -5550,6 +5644,7 @@
       "profesion": "Encantamiento",
       "calidad": "common",
       "personajes": [
+        "Bartolo Tololo",
         "Dum Bo",
         "Finn Felagund",
         "Sr Byron"
@@ -5669,6 +5764,7 @@
       "profesion": "Encantamiento",
       "calidad": "common",
       "personajes": [
+        "Bartolo Tololo",
         "Dum Bo",
         "Finn Felagund",
         "Sr Byron",
@@ -5689,6 +5785,7 @@
       "profesion": "Encantamiento",
       "calidad": "common",
       "personajes": [
+        "Bartolo Tololo",
         "Dum Bo",
         "Finn Felagund",
         "Sr Byron"
@@ -5835,6 +5932,7 @@
       "profesion": "Encantamiento",
       "calidad": "common",
       "personajes": [
+        "Bartolo Tololo",
         "Dum Bo",
         "Finn Felagund",
         "Sr Byron"
@@ -5875,6 +5973,14 @@
         "Saint Peligroxa",
         "Sr Byron",
         "Vichyssoise Velon"
+      ]
+    },
+    {
+      "nombre": "Enchant Bracer - Lesser Strength",
+      "profesion": "Encantamiento",
+      "calidad": "common",
+      "personajes": [
+        "Bartolo Tololo"
       ]
     },
     {
@@ -5963,6 +6069,7 @@
       "profesion": "Encantamiento",
       "calidad": "common",
       "personajes": [
+        "Bartolo Tololo",
         "Dum Bo",
         "Finn Felagund",
         "Sr Byron",
@@ -5974,6 +6081,7 @@
       "profesion": "Encantamiento",
       "calidad": "common",
       "personajes": [
+        "Bartolo Tololo",
         "Dum Bo",
         "Finn Felagund",
         "Sr Byron"
@@ -5984,6 +6092,7 @@
       "profesion": "Encantamiento",
       "calidad": "common",
       "personajes": [
+        "Bartolo Tololo",
         "Dum Bo",
         "Finn Felagund",
         "Sr Byron"
@@ -6044,6 +6153,7 @@
       "profesion": "Encantamiento",
       "calidad": "common",
       "personajes": [
+        "Bartolo Tololo",
         "Dum Bo",
         "Finn Felagund",
         "Sr Byron"
@@ -6054,6 +6164,7 @@
       "profesion": "Encantamiento",
       "calidad": "common",
       "personajes": [
+        "Bartolo Tololo",
         "Dum Bo",
         "Finn Felagund",
         "Sr Byron",
@@ -6127,6 +6238,7 @@
       "profesion": "Encantamiento",
       "calidad": "common",
       "personajes": [
+        "Bartolo Tololo",
         "Dum Bo",
         "Finn Felagund",
         "Sr Byron"
@@ -6251,6 +6363,7 @@
       "profesion": "Encantamiento",
       "calidad": "common",
       "personajes": [
+        "Bartolo Tololo",
         "Dum Bo",
         "Finn Felagund",
         "Sr Byron"
@@ -6261,6 +6374,7 @@
       "profesion": "Encantamiento",
       "calidad": "common",
       "personajes": [
+        "Bartolo Tololo",
         "Dum Bo",
         "Finn Felagund",
         "Sr Byron"
@@ -6326,6 +6440,7 @@
       "profesion": "Encantamiento",
       "calidad": "common",
       "personajes": [
+        "Bartolo Tololo",
         "Dum Bo"
       ]
     },
@@ -6366,6 +6481,7 @@
       "profesion": "Encantamiento",
       "calidad": "common",
       "personajes": [
+        "Bartolo Tololo",
         "Dum Bo",
         "Finn Felagund",
         "Sr Byron"
@@ -6393,6 +6509,7 @@
       "profesion": "Encantamiento",
       "calidad": "common",
       "personajes": [
+        "Bartolo Tololo",
         "Dum Bo",
         "Finn Felagund",
         "Sr Byron"
@@ -6623,6 +6740,7 @@
       "profesion": "Encantamiento",
       "calidad": "common",
       "personajes": [
+        "Bartolo Tololo",
         "Dum Bo",
         "Finn Felagund",
         "Sr Byron"
@@ -6753,6 +6871,7 @@
       "profesion": "Encantamiento",
       "calidad": "common",
       "personajes": [
+        "Bartolo Tololo",
         "Dum Bo",
         "Finn Felagund",
         "Sr Byron"
@@ -6820,6 +6939,7 @@
       "profesion": "Encantamiento",
       "calidad": "uncommon",
       "personajes": [
+        "Bartolo Tololo",
         "Dum Bo",
         "Finn Felagund",
         "Sr Byron"
@@ -6994,6 +7114,7 @@
       "profesion": "Encantamiento",
       "calidad": "common",
       "personajes": [
+        "Bartolo Tololo",
         "Dum Bo",
         "Finn Felagund",
         "Sr Byron"
@@ -7082,7 +7203,8 @@
         "Aynita Again",
         "Black Phanter",
         "Blind Minds",
-        "Fitipaldi Sendaumbria"
+        "Fitipaldi Sendaumbria",
+        "Vamagu Xysy"
       ]
     },
     {
@@ -7093,7 +7215,8 @@
         "Aynita Again",
         "Black Phanter",
         "Blind Minds",
-        "Fitipaldi Sendaumbria"
+        "Fitipaldi Sendaumbria",
+        "Vamagu Xysy"
       ]
     },
     {
@@ -7133,7 +7256,8 @@
         "Reaper Dead",
         "Sugar Papy",
         "Takkaao Valengri",
-        "Tommy Durum"
+        "Tommy Durum",
+        "Vamagu Xysy"
       ]
     },
     {
@@ -7848,6 +7972,7 @@
         "Coloso Tempestad",
         "Espartaco Gladiador",
         "Españoleitor Españoleitor",
+        "Hugo Forjaluz",
         "Khyoraku Shunsui",
         "Llamas Xx",
         "Shiryoku Moonfury"
@@ -8044,6 +8169,14 @@
         "Coloso Tempestad",
         "Espartaco Gladiador",
         "Llamas Xx",
+        "Shiryoku Moonfury"
+      ]
+    },
+    {
+      "nombre": "Heavy Mithril Helm",
+      "profesion": "Herrería",
+      "calidad": "uncommon",
+      "personajes": [
         "Shiryoku Moonfury"
       ]
     },
@@ -9346,7 +9479,8 @@
       "profesion": "Ingeniería",
       "calidad": "common",
       "personajes": [
-        "Flexita Shadowsoul"
+        "Flexita Shadowsoul",
+        "Tanki Llo"
       ]
     },
     {
@@ -9354,7 +9488,8 @@
       "profesion": "Ingeniería",
       "calidad": "common",
       "personajes": [
-        "Flexita Shadowsoul"
+        "Flexita Shadowsoul",
+        "Tanki Llo"
       ]
     },
     {
@@ -9412,6 +9547,14 @@
       ]
     },
     {
+      "nombre": "Gnomish Death Ray",
+      "profesion": "Ingeniería",
+      "calidad": "common",
+      "personajes": [
+        "Tanki Llo"
+      ]
+    },
+    {
       "nombre": "Gnomish Goggles",
       "profesion": "Ingeniería",
       "calidad": "uncommon",
@@ -9433,7 +9576,8 @@
       "profesion": "Ingeniería",
       "calidad": "uncommon",
       "personajes": [
-        "Cuzcu Aker"
+        "Cuzcu Aker",
+        "Tanki Llo"
       ]
     },
     {
@@ -9498,7 +9642,8 @@
       "profesion": "Ingeniería",
       "calidad": "rare",
       "personajes": [
-        "Flexita Shadowsoul"
+        "Flexita Shadowsoul",
+        "Tanki Llo"
       ]
     },
     {
@@ -9586,7 +9731,8 @@
       "calidad": "common",
       "personajes": [
         "Cuzcu Aker",
-        "Flexita Shadowsoul"
+        "Flexita Shadowsoul",
+        "Tanki Llo"
       ]
     },
     {
@@ -9734,7 +9880,8 @@
       "profesion": "Ingeniería",
       "calidad": "uncommon",
       "personajes": [
-        "Flexita Shadowsoul"
+        "Flexita Shadowsoul",
+        "Tanki Llo"
       ]
     },
     {
@@ -9794,7 +9941,8 @@
       "profesion": "Ingeniería",
       "calidad": "uncommon",
       "personajes": [
-        "Flexita Shadowsoul"
+        "Flexita Shadowsoul",
+        "Tanki Llo"
       ]
     },
     {
@@ -9857,7 +10005,8 @@
       "profesion": "Ingeniería",
       "calidad": "common",
       "personajes": [
-        "Flexita Shadowsoul"
+        "Flexita Shadowsoul",
+        "Tanki Llo"
       ]
     },
     {
@@ -10090,7 +10239,8 @@
         "Khyoraku Shunsui",
         "La Pety",
         "Llamas Xx",
-        "Shiryoku Moonfury"
+        "Shiryoku Moonfury",
+        "Tanki Llo"
       ]
     },
     {
@@ -10114,7 +10264,6 @@
         "Miakkes Shadowbow",
         "Mosu Warryn",
         "Samael Thallanor",
-        "Tanki Llo",
         "Tharindel Magnaluz",
         "Tommy Durum"
       ]
@@ -10310,7 +10459,8 @@
         "Llamas Xx",
         "Miakkes Shadowbow",
         "Mosu Warryn",
-        "Shiryoku Moonfury"
+        "Shiryoku Moonfury",
+        "Tanki Llo"
       ]
     },
     {
@@ -10480,6 +10630,7 @@
         "Memas Tour",
         "Norte Bayas",
         "Palmira Natblida",
+        "Rosaleda Malaguista",
         "Runa Ruina",
         "Tankesito Khrih",
         "Tom Kha"
@@ -10576,6 +10727,7 @@
         "Nindalf Pizpireta",
         "Norte Bayas",
         "Palmira Natblida",
+        "Rosaleda Malaguista",
         "Runa Ruina",
         "Tankesito Khrih",
         "Tom Kha"
@@ -10618,6 +10770,7 @@
         "Nindalf Pizpireta",
         "Norte Bayas",
         "Palmira Natblida",
+        "Rosaleda Malaguista",
         "Runa Ruina",
         "Tankesito Khrih",
         "Tom Kha"
@@ -10701,6 +10854,7 @@
         "Memas Tour",
         "Norte Bayas",
         "Palmira Natblida",
+        "Rosaleda Malaguista",
         "Runa Ruina",
         "Tankesito Khrih",
         "Tom Kha"
@@ -10908,6 +11062,7 @@
         "Nindalf Pizpireta",
         "Norte Bayas",
         "Palmira Natblida",
+        "Rosaleda Malaguista",
         "Runa Ruina",
         "Tankesito Khrih",
         "Tom Kha"
@@ -10930,6 +11085,7 @@
         "Nindalf Pizpireta",
         "Norte Bayas",
         "Palmira Natblida",
+        "Rosaleda Malaguista",
         "Runa Ruina",
         "Tankesito Khrih",
         "Tom Kha"
@@ -10971,6 +11127,7 @@
         "Nindalf Pizpireta",
         "Norte Bayas",
         "Palmira Natblida",
+        "Rosaleda Malaguista",
         "Runa Ruina",
         "Tankesito Khrih",
         "Tom Kha"
@@ -11228,6 +11385,7 @@
         "Nindalf Pizpireta",
         "Norte Bayas",
         "Palmira Natblida",
+        "Rosaleda Malaguista",
         "Runa Ruina",
         "Tankesito Khrih",
         "Tom Kha"
@@ -11252,6 +11410,7 @@
         "Nindalf Pizpireta",
         "Norte Bayas",
         "Palmira Natblida",
+        "Rosaleda Malaguista",
         "Runa Ruina",
         "Tankesito Khrih",
         "Tom Kha"
@@ -11276,6 +11435,7 @@
         "Nindalf Pizpireta",
         "Norte Bayas",
         "Palmira Natblida",
+        "Rosaleda Malaguista",
         "Runa Ruina",
         "Tankesito Khrih",
         "Tom Kha"
@@ -11300,6 +11460,7 @@
         "Nindalf Pizpireta",
         "Norte Bayas",
         "Palmira Natblida",
+        "Rosaleda Malaguista",
         "Runa Ruina",
         "Tankesito Khrih",
         "Tom Kha"
@@ -11324,6 +11485,7 @@
         "Nindalf Pizpireta",
         "Norte Bayas",
         "Palmira Natblida",
+        "Rosaleda Malaguista",
         "Runa Ruina",
         "Tankesito Khrih",
         "Tom Kha"
@@ -11348,6 +11510,7 @@
         "Nindalf Pizpireta",
         "Norte Bayas",
         "Palmira Natblida",
+        "Rosaleda Malaguista",
         "Runa Ruina",
         "Tankesito Khrih",
         "Tom Kha"
@@ -11520,6 +11683,7 @@
         "Nindalf Pizpireta",
         "Norte Bayas",
         "Palmira Natblida",
+        "Rosaleda Malaguista",
         "Runa Ruina",
         "Tankesito Khrih",
         "Tom Kha"
@@ -11544,6 +11708,7 @@
         "Nindalf Pizpireta",
         "Norte Bayas",
         "Palmira Natblida",
+        "Rosaleda Malaguista",
         "Runa Ruina",
         "Tankesito Khrih",
         "Tom Kha"
@@ -11564,6 +11729,7 @@
         "Memas Tour",
         "Norte Bayas",
         "Palmira Natblida",
+        "Rosaleda Malaguista",
         "Runa Ruina",
         "Tankesito Khrih",
         "Tom Kha"
@@ -11605,6 +11771,7 @@
         "Nindalf Pizpireta",
         "Norte Bayas",
         "Palmira Natblida",
+        "Rosaleda Malaguista",
         "Runa Ruina",
         "Tankesito Khrih",
         "Tom Kha"
@@ -11719,6 +11886,7 @@
         "Memas Tour",
         "Norte Bayas",
         "Palmira Natblida",
+        "Rosaleda Malaguista",
         "Runa Ruina",
         "Tankesito Khrih",
         "Tom Kha"
@@ -11787,6 +11955,7 @@
         "Memas Tour",
         "Norte Bayas",
         "Palmira Natblida",
+        "Rosaleda Malaguista",
         "Runa Ruina",
         "Tankesito Khrih",
         "Tom Kha"
@@ -12085,6 +12254,7 @@
         "Nindalf Pizpireta",
         "Norte Bayas",
         "Palmira Natblida",
+        "Rosaleda Malaguista",
         "Runa Ruina",
         "Tankesito Khrih",
         "Tom Kha"
@@ -12126,6 +12296,7 @@
       "profesion": "Peletería",
       "calidad": "rare",
       "personajes": [
+        "Ildaren Belisar",
         "Palmira Natblida",
         "Tankesito Khrih"
       ]
@@ -12505,6 +12676,7 @@
         "Nindalf Pizpireta",
         "Norte Bayas",
         "Palmira Natblida",
+        "Rosaleda Malaguista",
         "Saint Peligroxa",
         "Samael Thallanor",
         "Shiryoku Moonfury",
@@ -12513,6 +12685,7 @@
         "Tankesito Khrih",
         "Tharindel Magnaluz",
         "Tom Kha",
+        "Vamagu Xysy",
         "Vaporeta Pizpireta",
         "Vichyssoise Velon"
       ]
@@ -12595,11 +12768,13 @@
         "Lyriana Shadowsoul",
         "Nindalf Pizpireta",
         "Reaper Dead",
+        "Rosaleda Malaguista",
         "Saint Peligroxa",
         "Señor Ollivander",
         "Thundrik Volgrim",
         "Tio Richard",
         "Tommy Durum",
+        "Vamagu Xysy",
         "Vaporeta Pizpireta"
       ]
     },
@@ -12626,6 +12801,7 @@
       "personajes": [
         "Archi Amnesia",
         "Arthas Yevon",
+        "Bartolo Tololo",
         "Breezy Reaver",
         "Chaca Choochoo",
         "Coloso Tempestad",
@@ -12706,6 +12882,7 @@
         "Nindalf Pizpireta",
         "Norte Bayas",
         "Palmira Natblida",
+        "Rosaleda Malaguista",
         "Runa Ruina",
         "Samael Thallanor",
         "Señor Ollivander",
@@ -12716,6 +12893,7 @@
         "Tankesito Khrih",
         "Tharindel Magnaluz",
         "Tio Richard",
+        "Vamagu Xysy",
         "Vaporeta Pizpireta",
         "Vichyssoise Velon"
       ]
@@ -12743,6 +12921,7 @@
         "Archi Amnesia",
         "Arthas Yevon",
         "Aurelio Amador",
+        "Bartolo Tololo",
         "Breezy Reaver",
         "Coloso Tempestad",
         "Dum Bo",
@@ -12888,6 +13067,7 @@
         "Archi Amnesia",
         "Arthas Yevon",
         "Aurelio Amador",
+        "Bartolo Tololo",
         "Breezy Reaver",
         "Chaca Choochoo",
         "Coloso Tempestad",
@@ -12943,6 +13123,7 @@
         "Archi Amnesia",
         "Arthas Yevon",
         "Aurelio Amador",
+        "Bartolo Tololo",
         "Breezy Reaver",
         "Chaca Choochoo",
         "Coloso Tempestad",
@@ -13027,6 +13208,7 @@
         "Nindalf Pizpireta",
         "Norte Bayas",
         "Palmira Natblida",
+        "Rosaleda Malaguista",
         "Runa Ruina",
         "Saint Peligroxa",
         "Samael Thallanor",
@@ -13039,6 +13221,7 @@
         "Tharindel Magnaluz",
         "Thundrik Volgrim",
         "Tio Richard",
+        "Vamagu Xysy",
         "Vaporeta Pizpireta",
         "Vichyssoise Velon"
       ]
@@ -13113,6 +13296,7 @@
         "Nindalf Pizpireta",
         "Norte Bayas",
         "Palmira Natblida",
+        "Rosaleda Malaguista",
         "Runa Ruina",
         "Samael Thallanor",
         "Señor Ollivander",
@@ -13124,6 +13308,7 @@
         "Tharindel Magnaluz",
         "Thundrik Volgrim",
         "Tio Richard",
+        "Vamagu Xysy",
         "Vichyssoise Velon"
       ]
     },
@@ -13210,6 +13395,7 @@
       "personajes": [
         "Archi Amnesia",
         "Arthas Yevon",
+        "Bartolo Tololo",
         "Breezy Reaver",
         "Coloso Tempestad",
         "Dum Bo",
@@ -13296,6 +13482,7 @@
         "Archi Amnesia",
         "Arthas Yevon",
         "Aurelio Amador",
+        "Bartolo Tololo",
         "Breezy Reaver",
         "Chaca Choochoo",
         "Coloso Tempestad",
@@ -13337,6 +13524,7 @@
         "Archi Amnesia",
         "Arthas Yevon",
         "Aurelio Amador",
+        "Bartolo Tololo",
         "Breezy Reaver",
         "Chaca Choochoo",
         "Coloso Tempestad",
@@ -13513,6 +13701,7 @@
       "profesion": "Sastrería",
       "calidad": "uncommon",
       "personajes": [
+        "Bartolo Tololo",
         "Dum Bo",
         "Finn Felagund",
         "Señor Ollivander",
@@ -13536,6 +13725,7 @@
       "profesion": "Sastrería",
       "calidad": "uncommon",
       "personajes": [
+        "Bartolo Tololo",
         "Dum Bo",
         "Finn Felagund",
         "Rhyomen Sukuna",
@@ -13549,6 +13739,7 @@
       "profesion": "Sastrería",
       "calidad": "uncommon",
       "personajes": [
+        "Bartolo Tololo",
         "Dum Bo",
         "Finn Felagund",
         "Señor Ollivander",
@@ -13572,6 +13763,7 @@
       "profesion": "Sastrería",
       "calidad": "uncommon",
       "personajes": [
+        "Bartolo Tololo",
         "Dum Bo",
         "Finn Felagund",
         "Rhyomen Sukuna",
@@ -13789,6 +13981,7 @@
       "profesion": "Sastrería",
       "calidad": "uncommon",
       "personajes": [
+        "Dum Bo",
         "Finn Felagund"
       ]
     },
@@ -13958,6 +14151,7 @@
       "profesion": "Sastrería",
       "calidad": "uncommon",
       "personajes": [
+        "Bartolo Tololo",
         "Dum Bo",
         "Finn Felagund",
         "Señor Ollivander",
@@ -13974,6 +14168,7 @@
         "Bartolo Tololo",
         "Dum Bo",
         "Finn Felagund",
+        "Nimassus Pater",
         "Rhyomen Sukuna",
         "Señor Ollivander",
         "Sr Byron",
@@ -14135,6 +14330,14 @@
       "calidad": "uncommon",
       "personajes": [
         "Finn Felagund"
+      ]
+    },
+    {
+      "nombre": "Earthenweave Vest",
+      "profesion": "Sastrería",
+      "calidad": "uncommon",
+      "personajes": [
+        "Dum Bo"
       ]
     },
     {
@@ -15304,6 +15507,7 @@
       "profesion": "Sastrería",
       "calidad": "uncommon",
       "personajes": [
+        "Dum Bo",
         "Finn Felagund"
       ]
     },

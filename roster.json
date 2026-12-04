@@ -35,6 +35,16 @@
     "role": "Heal"
   },
   {
+    "name": "Ildaren",
+    "class": "Rogue",
+    "role": "Melee"
+  },
+  {
+    "name": "Joaquin",
+    "class": "Warlock",
+    "role": "Ranged"
+  },
+  {
     "name": "Khyoraku",
     "class": "Warrior",
     "role": "Melee"
@@ -67,6 +77,11 @@
   {
     "name": "Señor",
     "class": "Mage",
+    "role": "Ranged"
+  },
+  {
+    "name": "Tanki",
+    "class": "Warlock",
     "role": "Ranged"
   }
 ]
