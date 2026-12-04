@@ -47,7 +47,15 @@
       "personaje": "Memas Tour",
       "clase": "shaman",
       "raider": false,
-      "nivel": 286,
+      "nivel": 292,
+      "max": 300,
+      "pct": 33
+    },
+    {
+      "personaje": "Palmira Natblida",
+      "clase": "rogue",
+      "raider": true,
+      "nivel": 282,
       "max": 300,
       "pct": 33
     },
@@ -56,14 +64,6 @@
       "clase": "druid",
       "raider": false,
       "nivel": 281,
-      "max": 300,
-      "pct": 33
-    },
-    {
-      "personaje": "Palmira Natblida",
-      "clase": "rogue",
-      "raider": true,
-      "nivel": 280,
       "max": 300,
       "pct": 33
     },
@@ -79,7 +79,7 @@
       "personaje": "Reaper Dead",
       "clase": "paladin",
       "raider": false,
-      "nivel": 271,
+      "nivel": 272,
       "max": 300,
       "pct": 33
     },
@@ -87,7 +87,7 @@
       "personaje": "Tankesito Khrih",
       "clase": "druid",
       "raider": false,
-      "nivel": 268,
+      "nivel": 269,
       "max": 300,
       "pct": 33
     },
@@ -108,18 +108,10 @@
       "pct": 33
     },
     {
-      "personaje": "Arthas Yevon",
-      "clase": "paladin",
-      "raider": false,
-      "nivel": 220,
-      "max": 300,
-      "pct": 33
-    },
-    {
       "personaje": "Samael Thallanor",
       "clase": "hunter",
       "raider": true,
-      "nivel": 210,
+      "nivel": 217,
       "max": 225,
       "pct": 33
     },
@@ -127,7 +119,7 @@
       "personaje": "Fitipaldi Sendaumbria",
       "clase": "rogue",
       "raider": true,
-      "nivel": 186,
+      "nivel": 201,
       "max": 225,
       "pct": 33
     },
@@ -220,9 +212,8 @@
             14,
             15,
             16,
-            17,
-            19,
-            20
+            18,
+            19
           ]
         },
         {

@@ -28,6 +28,14 @@
       "pct": 71
     },
     {
+      "personaje": "Cuzcu Aker",
+      "clase": "paladin",
+      "raider": true,
+      "nivel": 300,
+      "max": 300,
+      "pct": 65
+    },
+    {
       "personaje": "Khyoraku Shunsui",
       "clase": "warrior",
       "raider": true,
@@ -50,14 +58,6 @@
       "nivel": 300,
       "max": 300,
       "pct": 71
-    },
-    {
-      "personaje": "Cuzcu Aker",
-      "clase": "paladin",
-      "raider": true,
-      "nivel": 298,
-      "max": 300,
-      "pct": 65
     },
     {
       "personaje": "Flexita Shadowsoul",
@@ -84,6 +84,22 @@
       "pct": 59
     },
     {
+      "personaje": "Miakkes Shadowbow",
+      "clase": "hunter",
+      "raider": false,
+      "nivel": 204,
+      "max": 225,
+      "pct": 53
+    },
+    {
+      "personaje": "Tanki Llo",
+      "clase": "warlock",
+      "raider": false,
+      "nivel": 204,
+      "max": 225,
+      "pct": 35
+    },
+    {
       "personaje": "Jonaver Legends",
       "clase": "mage",
       "raider": false,
@@ -92,20 +108,20 @@
       "pct": 53
     },
     {
-      "personaje": "Tanki Llo",
-      "clase": "warlock",
+      "personaje": "Españoleitor Españoleitor",
+      "clase": "warrior",
       "raider": false,
-      "nivel": 185,
+      "nivel": 175,
       "max": 225,
-      "pct": 35
+      "pct": 53
     },
     {
-      "personaje": "Españoleitor Españoleitor",
+      "personaje": "Mosu Warryn",
       "clase": "warrior",
       "raider": false,
       "nivel": 174,
       "max": 225,
-      "pct": 41
+      "pct": 47
     },
     {
       "personaje": "Tommy Durum",
@@ -116,18 +132,18 @@
       "pct": 12
     },
     {
-      "personaje": "Mosu Warryn",
-      "clase": "warrior",
+      "personaje": "Arthas Yevon",
+      "clase": "paladin",
       "raider": false,
-      "nivel": 170,
+      "nivel": 152,
       "max": 225,
       "pct": 35
     },
     {
-      "personaje": "Arthas Yevon",
-      "clase": "paladin",
-      "raider": false,
-      "nivel": 150,
+      "personaje": "Samael Thallanor",
+      "clase": "hunter",
+      "raider": true,
+      "nivel": 146,
       "max": 225,
       "pct": 35
     },
@@ -136,14 +152,6 @@
       "clase": "paladin",
       "raider": false,
       "nivel": 140,
-      "max": 225,
-      "pct": 35
-    },
-    {
-      "personaje": "Samael Thallanor",
-      "clase": "hunter",
-      "raider": true,
-      "nivel": 138,
       "max": 225,
       "pct": 35
     },
@@ -175,7 +183,7 @@
       "personaje": "Tio Richard",
       "clase": "paladin",
       "raider": false,
-      "nivel": 76,
+      "nivel": 82,
       "max": 150,
       "pct": 29
     },
@@ -230,14 +238,15 @@
             10,
             11,
             12,
+            13,
             14,
-            15,
             16,
             17,
             18,
             19,
             20,
-            21
+            21,
+            22
           ]
         },
         {
@@ -283,14 +292,15 @@
             10,
             11,
             12,
+            13,
             14,
-            15,
             16,
             17,
             18,
             19,
             20,
-            21
+            21,
+            22
           ]
         },
         {
@@ -327,7 +337,9 @@
             8,
             9,
             10,
-            12
+            12,
+            13,
+            14
           ]
         },
         {
@@ -368,12 +380,13 @@
             10,
             11,
             12,
+            13,
             14,
-            15,
             16,
             17,
             18,
-            19
+            19,
+            20
           ]
         },
         {
@@ -414,14 +427,15 @@
             10,
             11,
             12,
+            13,
             14,
-            15,
             16,
             17,
             18,
             19,
             20,
-            21
+            21,
+            22
           ]
         },
         {
@@ -462,7 +476,10 @@
             7,
             8,
             9,
-            10
+            10,
+            12,
+            13,
+            14
           ]
         },
         {
@@ -512,7 +529,8 @@
             19,
             20,
             21,
-            22
+            22,
+            23
           ]
         },
         {
@@ -542,7 +560,7 @@
           "quien": [
             0,
             2,
-            4,
+            3,
             5,
             6,
             7,
@@ -584,7 +602,9 @@
             8,
             9,
             10,
-            11
+            11,
+            12,
+            13
           ]
         },
         {
@@ -640,7 +660,7 @@
           "quien": [
             0,
             2,
-            4,
+            3,
             5,
             6,
             7,
@@ -734,8 +754,8 @@
           },
           "quien": [
             2,
-            4,
-            5
+            5,
+            6
           ]
         }
       ]
@@ -791,7 +811,8 @@
             19,
             20,
             21,
-            22
+            22,
+            23
           ]
         },
         {

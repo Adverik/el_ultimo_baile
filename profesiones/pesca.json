@@ -100,6 +100,14 @@
       "pct": 33
     },
     {
+      "personaje": "Layrela Rondanit",
+      "clase": "druid",
+      "raider": true,
+      "nivel": 155,
+      "max": 225,
+      "pct": 33
+    },
+    {
       "personaje": "Samael Thallanor",
       "clase": "hunter",
       "raider": true,
@@ -148,14 +156,6 @@
       "pct": 33
     },
     {
-      "personaje": "Layrela Rondanit",
-      "clase": "druid",
-      "raider": true,
-      "nivel": 133,
-      "max": 150,
-      "pct": 33
-    },
-    {
       "personaje": "Flexita Shadowsoul",
       "clase": "hunter",
       "raider": false,
@@ -180,6 +180,14 @@
       "pct": 33
     },
     {
+      "personaje": "Llamas Xx",
+      "clase": "warrior",
+      "raider": false,
+      "nivel": 130,
+      "max": 150,
+      "pct": 33
+    },
+    {
       "personaje": "Kroketa Torreja",
       "clase": "druid",
       "raider": false,
@@ -196,14 +204,6 @@
       "pct": 33
     },
     {
-      "personaje": "Llamas Xx",
-      "clase": "warrior",
-      "raider": false,
-      "nivel": 123,
-      "max": 150,
-      "pct": 33
-    },
-    {
       "personaje": "Sr Byron",
       "clase": "warlock",
       "raider": false,
@@ -215,7 +215,7 @@
       "personaje": "Hugo Forjaluz",
       "clase": "paladin",
       "raider": false,
-      "nivel": 110,
+      "nivel": 113,
       "max": 150,
       "pct": 33
     },
@@ -228,10 +228,26 @@
       "pct": 33
     },
     {
+      "personaje": "Miakkes Shadowbow",
+      "clase": "hunter",
+      "raider": false,
+      "nivel": 100,
+      "max": 150,
+      "pct": 33
+    },
+    {
       "personaje": "Arthas Yevon",
       "clase": "paladin",
       "raider": false,
       "nivel": 96,
+      "max": 150,
+      "pct": 33
+    },
+    {
+      "personaje": "Vichyssoise Velon",
+      "clase": "priest",
+      "raider": false,
+      "nivel": 91,
       "max": 150,
       "pct": 33
     },
@@ -522,7 +538,9 @@
             37,
             38,
             39,
-            40
+            40,
+            41,
+            42
           ]
         },
         {

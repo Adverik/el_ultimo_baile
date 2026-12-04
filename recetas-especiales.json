@@ -1,5 +1,5 @@
 {
-  "actualizado": "2026-12-03",
+  "actualizado": "2026-12-04",
   "recetas": [
     {
       "id": 54437,
@@ -2199,12 +2199,12 @@
           "clase": "druid"
         },
         {
-          "n": "Edoras Duskranger",
-          "clase": "hunter"
-        },
-        {
           "n": "Ildaren Belisar",
           "clase": "rogue"
+        },
+        {
+          "n": "Edoras Duskranger",
+          "clase": "hunter"
         },
         {
           "n": "Diana Flechaveloz",
@@ -2746,12 +2746,12 @@
           "clase": "druid"
         },
         {
-          "n": "Edoras Duskranger",
-          "clase": "hunter"
-        },
-        {
           "n": "Ildaren Belisar",
           "clase": "rogue"
+        },
+        {
+          "n": "Edoras Duskranger",
+          "clase": "hunter"
         },
         {
           "n": "Kroketa Torreja",
@@ -3225,12 +3225,12 @@
           "clase": "druid"
         },
         {
-          "n": "Edoras Duskranger",
-          "clase": "hunter"
-        },
-        {
           "n": "Ildaren Belisar",
           "clase": "rogue"
+        },
+        {
+          "n": "Edoras Duskranger",
+          "clase": "hunter"
         },
         {
           "n": "Diana Flechaveloz",
@@ -4366,6 +4366,10 @@
         {
           "n": "Memas Tour",
           "clase": "shaman"
+        },
+        {
+          "n": "Ildaren Belisar",
+          "clase": "rogue"
         }
       ]
     },
@@ -4419,6 +4423,56 @@
         {
           "n": "Manelhon Gargon",
           "clase": "shaman"
+        }
+      ]
+    },
+    {
+      "id": 55121,
+      "n": "Zapatos de cuero de ensalmador",
+      "q": "rare",
+      "ico": "136235",
+      "reac": [
+        [
+          "Cuero pesado",
+          8
+        ],
+        [
+          "Pellejo medio curado",
+          2
+        ],
+        [
+          "Perla iridiscente",
+          2
+        ]
+      ],
+      "obj": {
+        "arm": "92 armadura",
+        "id": 252533,
+        "ilvl": 45,
+        "lig": "Se liga al recogerlo",
+        "n": "Zapatos de cuero de ensalmador",
+        "q": "rare",
+        "ranura": "Pies",
+        "req": 40,
+        "stats": [
+          "+7 intelecto",
+          "+5 aguante",
+          "+8 Daño con hechizos",
+          "+24 Sanación con hechizos",
+          "+7 espíritu"
+        ],
+        "sub": "Cuero",
+        "venta": [
+          "0",
+          "74",
+          "43"
+        ]
+      },
+      "profesion": "Peletería",
+      "personajes": [
+        {
+          "n": "Ildaren Belisar",
+          "clase": "rogue"
         }
       ]
     },
@@ -4706,6 +4760,10 @@
         {
           "n": "Rhyomen Sukuna",
           "clase": "warlock"
+        },
+        {
+          "n": "Vichyssoise Velon",
+          "clase": "priest"
         },
         {
           "n": "Bartolo Tololo",
@@ -5352,6 +5410,10 @@
       "profesion": "Sastrería",
       "personajes": [
         {
+          "n": "Vichyssoise Velon",
+          "clase": "priest"
+        },
+        {
           "n": "Nimassus Pater",
           "clase": "priest"
         },
@@ -5422,6 +5484,10 @@
         {
           "n": "Rhyomen Sukuna",
           "clase": "warlock"
+        },
+        {
+          "n": "Vichyssoise Velon",
+          "clase": "priest"
         },
         {
           "n": "Bartolo Tololo",
@@ -5523,6 +5589,10 @@
         {
           "n": "Rhyomen Sukuna",
           "clase": "warlock"
+        },
+        {
+          "n": "Vichyssoise Velon",
+          "clase": "priest"
         },
         {
           "n": "Bartolo Tololo",
@@ -5856,6 +5926,119 @@
         {
           "n": "Señor Ollivander",
           "clase": "mage"
+        },
+        {
+          "n": "Vichyssoise Velon",
+          "clase": "priest"
+        }
+      ]
+    },
+    {
+      "id": 55440,
+      "n": "Guantes de las Sombras",
+      "q": "rare",
+      "ico": "132961",
+      "reac": [
+        [
+          "Madeja de paño de lana",
+          6
+        ],
+        [
+          "Hilo refinado",
+          4
+        ],
+        [
+          "Tinte cerúleo",
+          3
+        ],
+        [
+          "Gema de las Sombras",
+          2
+        ]
+      ],
+      "obj": {
+        "arm": "23 armadura",
+        "id": 253919,
+        "ilvl": 20,
+        "lig": "Se liga al recogerlo",
+        "n": "Guantes de las Sombras",
+        "q": "rare",
+        "ranura": "Manos",
+        "req": 15,
+        "stats": [
+          "+3 intelecto",
+          "+4 aguante",
+          "+7 Daño de las Sombras"
+        ],
+        "sub": "Tela",
+        "venta": [
+          "0",
+          "3",
+          "44"
+        ]
+      },
+      "profesion": "Sastrería",
+      "personajes": [
+        {
+          "n": "Vichyssoise Velon",
+          "clase": "priest"
+        }
+      ]
+    },
+    {
+      "id": 55532,
+      "n": "Guantes dorados",
+      "q": "rare",
+      "ico": "132955",
+      "reac": [
+        [
+          "Madeja de paño rúnico",
+          8
+        ],
+        [
+          "Hilo de seda pesada",
+          4
+        ],
+        [
+          "Tinte magenta",
+          4
+        ],
+        [
+          "Tinte cerúleo",
+          4
+        ],
+        [
+          "Perla de oro",
+          4
+        ]
+      ],
+      "obj": {
+        "arm": "49 armadura",
+        "id": 254103,
+        "ilvl": 55,
+        "lig": "Se liga al recogerlo",
+        "n": "Guantes dorados",
+        "q": "rare",
+        "ranura": "Manos",
+        "req": 50,
+        "stats": [
+          "+10 intelecto",
+          "+9 aguante",
+          "+8 espíritu",
+          "+19 Daño Arcano"
+        ],
+        "sub": "Tela",
+        "venta": [
+          "0",
+          "73",
+          "79"
+        ]
+      },
+      "profesion": "Sastrería",
+      "personajes": [
+        {
+          "n": "Sr Byron",
+          "clase": "warlock"
         }
       ]
     },
@@ -6100,6 +6283,10 @@
         {
           "n": "Señor Ollivander",
           "clase": "mage"
+        },
+        {
+          "n": "Vichyssoise Velon",
+          "clase": "priest"
         }
       ]
     },
@@ -6374,6 +6561,10 @@
         {
           "n": "Finn Felagund",
           "clase": "priest"
+        },
+        {
+          "n": "Sr Byron",
+          "clase": "warlock"
         }
       ]
     },
@@ -6446,6 +6637,10 @@
         {
           "n": "Señor Ollivander",
           "clase": "mage"
+        },
+        {
+          "n": "Vichyssoise Velon",
+          "clase": "priest"
         },
         {
           "n": "Bartolo Tololo",
@@ -6523,6 +6718,10 @@
         {
           "n": "Señor Ollivander",
           "clase": "mage"
+        },
+        {
+          "n": "Vichyssoise Velon",
+          "clase": "priest"
         },
         {
           "n": "Bartolo Tololo",
@@ -6606,6 +6805,10 @@
           "clase": "mage"
         },
         {
+          "n": "Vichyssoise Velon",
+          "clase": "priest"
+        },
+        {
           "n": "Bartolo Tololo",
           "clase": "priest"
         },
@@ -6687,6 +6890,10 @@
           "clase": "mage"
         },
         {
+          "n": "Vichyssoise Velon",
+          "clase": "priest"
+        },
+        {
           "n": "Bartolo Tololo",
           "clase": "priest"
         },
@@ -6766,6 +6973,10 @@
         {
           "n": "Señor Ollivander",
           "clase": "mage"
+        },
+        {
+          "n": "Vichyssoise Velon",
+          "clase": "priest"
         },
         {
           "n": "Bartolo Tololo",
@@ -6850,6 +7061,10 @@
           "clase": "mage"
         },
         {
+          "n": "Vichyssoise Velon",
+          "clase": "priest"
+        },
+        {
           "n": "Bartolo Tololo",
           "clase": "priest"
         },
@@ -6929,6 +7144,10 @@
         {
           "n": "Señor Ollivander",
           "clase": "mage"
+        },
+        {
+          "n": "Vichyssoise Velon",
+          "clase": "priest"
         },
         {
           "n": "Bartolo Tololo",

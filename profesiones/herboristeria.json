@@ -71,7 +71,7 @@
       "personaje": "Ibu Profenus",
       "clase": "shaman",
       "raider": false,
-      "nivel": 164,
+      "nivel": 165,
       "max": 225,
       "pct": 33
     },
@@ -79,7 +79,7 @@
       "personaje": "Reaper Dead",
       "clase": "paladin",
       "raider": false,
-      "nivel": 163,
+      "nivel": 165,
       "max": 225,
       "pct": 33
     },
