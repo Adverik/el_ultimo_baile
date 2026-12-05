@@ -23,15 +23,15 @@
       "personaje": "Manelhon Gargon",
       "clase": "shaman",
       "raider": true,
-      "nivel": 226,
+      "nivel": 235,
       "max": 300,
-      "pct": 15
+      "pct": 16
     },
     {
       "personaje": "Runa Ruina",
       "clase": "shaman",
       "raider": false,
-      "nivel": 222,
+      "nivel": 225,
       "max": 225,
       "pct": 9
     },
@@ -57,7 +57,7 @@
       "raider": true,
       "nivel": 202,
       "max": 225,
-      "pct": 9
+      "pct": 10
     },
     {
       "personaje": "Edoras Duskranger",
@@ -516,7 +516,9 @@
               "50"
             ]
           },
-          "quien": []
+          "quien": [
+            2
+          ]
         },
         {
           "id": 10770,
@@ -2972,7 +2974,9 @@
               "85"
             ]
           },
-          "quien": []
+          "quien": [
+            2
+          ]
         },
         {
           "id": 10766,
@@ -4702,7 +4706,9 @@
             "req": 50,
             "sub": "Permanente"
           },
-          "quien": []
+          "quien": [
+            2
+          ]
         },
         {
           "id": 55027,
@@ -17864,7 +17870,9 @@
               "79"
             ]
           },
-          "quien": []
+          "quien": [
+            2
+          ]
         },
         {
           "id": 10771,
@@ -19582,6 +19590,7 @@
           },
           "quien": [
             4,
+            6,
             7
           ]
         },
@@ -21084,7 +21093,8 @@
             ]
           },
           "quien": [
-            5
+            5,
+            6
           ]
         },
         {
@@ -23290,6 +23300,7 @@
             ]
           },
           "quien": [
+            2,
             3,
             9
           ]

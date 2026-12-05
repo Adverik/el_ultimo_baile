@@ -33,7 +33,7 @@
       "raider": true,
       "nivel": 300,
       "max": 300,
-      "pct": 65
+      "pct": 76
     },
     {
       "personaje": "Khyoraku Shunsui",
@@ -71,7 +71,7 @@
       "personaje": "Llamas Xx",
       "clase": "warrior",
       "raider": false,
-      "nivel": 271,
+      "nivel": 274,
       "max": 300,
       "pct": 65
     },
@@ -87,7 +87,7 @@
       "personaje": "Tanki Llo",
       "clase": "warlock",
       "raider": true,
-      "nivel": 211,
+      "nivel": 216,
       "max": 300,
       "pct": 41
     },
@@ -95,9 +95,17 @@
       "personaje": "Miakkes Shadowbow",
       "clase": "hunter",
       "raider": false,
-      "nivel": 204,
+      "nivel": 205,
       "max": 225,
       "pct": 53
+    },
+    {
+      "personaje": "Mosu Warryn",
+      "clase": "warrior",
+      "raider": false,
+      "nivel": 193,
+      "max": 225,
+      "pct": 47
     },
     {
       "personaje": "Jonaver Legends",
@@ -111,17 +119,9 @@
       "personaje": "Españoleitor Españoleitor",
       "clase": "warrior",
       "raider": false,
-      "nivel": 179,
+      "nivel": 181,
       "max": 225,
       "pct": 53
-    },
-    {
-      "personaje": "Mosu Warryn",
-      "clase": "warrior",
-      "raider": false,
-      "nivel": 174,
-      "max": 225,
-      "pct": 47
     },
     {
       "personaje": "Tommy Durum",
@@ -604,8 +604,8 @@
             9,
             10,
             11,
-            12,
-            13
+            13,
+            14
           ]
         },
         {
@@ -724,7 +724,9 @@
               "0"
             ]
           },
-          "quien": []
+          "quien": [
+            3
+          ]
         },
         {
           "id": 59104,
@@ -755,6 +757,7 @@
           },
           "quien": [
             2,
+            3,
             5,
             6
           ]

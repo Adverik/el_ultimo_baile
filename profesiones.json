@@ -1,5 +1,5 @@
 {
-  "actualizado": "2026-12-04",
+  "actualizado": "2026-12-05",
   "artesanos": [
     {
       "personaje": "Aeloria Shadowsoul",
@@ -529,7 +529,7 @@
       "profesiones": [
         {
           "nombre": "Sastrería",
-          "nivel": 254,
+          "nivel": 255,
           "max": 300
         },
         {
@@ -625,7 +625,7 @@
       "profesiones": [
         {
           "nombre": "Minería",
-          "nivel": 179,
+          "nivel": 181,
           "max": 225
         },
         {
@@ -645,7 +645,7 @@
         },
         {
           "nombre": "Primeros auxilios",
-          "nivel": 241,
+          "nivel": 244,
           "max": 300
         }
       ]
@@ -780,8 +780,8 @@
         },
         {
           "nombre": "Primeros auxilios",
-          "nivel": 146,
-          "max": 150
+          "nivel": 159,
+          "max": 225
         }
       ]
     },
@@ -824,7 +824,7 @@
       "profesiones": [
         {
           "nombre": "Alquimia",
-          "nivel": 287,
+          "nivel": 290,
           "max": 300
         },
         {
@@ -947,7 +947,7 @@
         },
         {
           "nombre": "Herboristería",
-          "nivel": 167,
+          "nivel": 175,
           "max": 225
         },
         {
@@ -957,7 +957,7 @@
         },
         {
           "nombre": "Pesca",
-          "nivel": 134,
+          "nivel": 136,
           "max": 150
         }
       ]
@@ -974,7 +974,7 @@
         },
         {
           "nombre": "Desuello",
-          "nivel": 280,
+          "nivel": 281,
           "max": 300
         },
         {
@@ -1055,7 +1055,7 @@
       "profesiones": [
         {
           "nombre": "Sastrería",
-          "nivel": 162,
+          "nivel": 172,
           "max": 225
         },
         {
@@ -1114,7 +1114,7 @@
         },
         {
           "nombre": "Desuello",
-          "nivel": 281,
+          "nivel": 282,
           "max": 300
         },
         {
@@ -1129,7 +1129,7 @@
         },
         {
           "nombre": "Primeros auxilios",
-          "nivel": 184,
+          "nivel": 198,
           "max": 225
         }
       ]
@@ -1205,7 +1205,7 @@
       "profesiones": [
         {
           "nombre": "Minería",
-          "nivel": 271,
+          "nivel": 274,
           "max": 300
         },
         {
@@ -1220,7 +1220,7 @@
         },
         {
           "nombre": "Pesca",
-          "nivel": 130,
+          "nivel": 136,
           "max": 150
         },
         {
@@ -1269,7 +1269,7 @@
       "profesiones": [
         {
           "nombre": "Peletería",
-          "nivel": 226,
+          "nivel": 235,
           "max": 300
         },
         {
@@ -1333,7 +1333,7 @@
       "profesiones": [
         {
           "nombre": "Minería",
-          "nivel": 204,
+          "nivel": 205,
           "max": 225
         },
         {
@@ -1343,7 +1343,7 @@
         },
         {
           "nombre": "Cocina",
-          "nivel": 227,
+          "nivel": 237,
           "max": 300
         },
         {
@@ -1409,12 +1409,12 @@
       "profesiones": [
         {
           "nombre": "Minería",
-          "nivel": 174,
+          "nivel": 193,
           "max": 225
         },
         {
           "nombre": "Herrería",
-          "nivel": 166,
+          "nivel": 172,
           "max": 225
         },
         {
@@ -1429,7 +1429,7 @@
         },
         {
           "nombre": "Primeros auxilios",
-          "nivel": 210,
+          "nivel": 225,
           "max": 225
         }
       ]
@@ -1564,12 +1564,12 @@
       "profesiones": [
         {
           "nombre": "Desuello",
-          "nivel": 272,
+          "nivel": 277,
           "max": 300
         },
         {
           "nombre": "Herboristería",
-          "nivel": 165,
+          "nivel": 175,
           "max": 225
         },
         {
@@ -1645,7 +1645,7 @@
       "profesiones": [
         {
           "nombre": "Peletería",
-          "nivel": 222,
+          "nivel": 225,
           "max": 225
         },
         {
@@ -1923,12 +1923,12 @@
       "profesiones": [
         {
           "nombre": "Minería",
-          "nivel": 211,
+          "nivel": 216,
           "max": 300
         },
         {
           "nombre": "Ingeniería",
-          "nivel": 264,
+          "nivel": 300,
           "max": 300
         },
         {
@@ -2169,12 +2169,12 @@
         },
         {
           "nombre": "Encantamiento",
-          "nivel": 165,
+          "nivel": 191,
           "max": 225
         },
         {
           "nombre": "Cocina",
-          "nivel": 231,
+          "nivel": 235,
           "max": 300
         },
         {
@@ -3274,6 +3274,8 @@
       "calidad": "uncommon",
       "personajes": [
         "Betadine Pervinox",
+        "Fran Furion",
+        "Layrela Rondanit",
         "Sugar Papy"
       ]
     },
@@ -4471,7 +4473,8 @@
       "profesion": "Cocina",
       "calidad": "common",
       "personajes": [
-        "Edoras Duskranger"
+        "Edoras Duskranger",
+        "Kroketa Torreja"
       ]
     },
     {
@@ -4564,6 +4567,7 @@
         "Edoras Duskranger",
         "Flexita Shadowsoul",
         "Layrela Rondanit",
+        "Miakkes Shadowbow",
         "Sugar Papy"
       ]
     },
@@ -4950,6 +4954,7 @@
         "Dum Bo",
         "Edoras Duskranger",
         "Finn Felagund",
+        "Ibu Profenus",
         "Ildaren Belisar",
         "Jonaver Legends",
         "Kroketa Torreja",
@@ -4972,7 +4977,8 @@
         "Dum Bo",
         "Edoras Duskranger",
         "Finn Felagund",
-        "Layrela Rondanit"
+        "Layrela Rondanit",
+        "Vichyssoise Velon"
       ]
     },
     {
@@ -5381,6 +5387,7 @@
         "Edoras Duskranger",
         "Finn Felagund",
         "Flexita Shadowsoul",
+        "Kroketa Torreja",
         "Layrela Rondanit",
         "Llamas Xx",
         "Manelhon Gargon",
@@ -5419,6 +5426,7 @@
         "Dum Bo",
         "Espartaco Gladiador",
         "Flexita Shadowsoul",
+        "Kroketa Torreja",
         "Layrela Rondanit",
         "Manelhon Gargon",
         "Miakkes Shadowbow",
@@ -5777,7 +5785,8 @@
       "calidad": "common",
       "personajes": [
         "Kadeharz Apsus",
-        "Sr Byron"
+        "Sr Byron",
+        "Vichyssoise Velon"
       ]
     },
     {
@@ -5936,6 +5945,14 @@
         "Dum Bo",
         "Finn Felagund",
         "Sr Byron"
+      ]
+    },
+    {
+      "nombre": "Enchant Bracer - Lesser Deflection",
+      "profesion": "Encantamiento",
+      "calidad": "common",
+      "personajes": [
+        "Vichyssoise Velon"
       ]
     },
     {
@@ -9257,6 +9274,14 @@
       ]
     },
     {
+      "nombre": "Alarm-O-Bot",
+      "profesion": "Ingeniería",
+      "calidad": "common",
+      "personajes": [
+        "Tanki Llo"
+      ]
+    },
+    {
       "nombre": "Aquadynamic Fish Attractor",
       "profesion": "Ingeniería",
       "calidad": "common",
@@ -9449,6 +9474,14 @@
       ]
     },
     {
+      "nombre": "Dark Iron Bomb",
+      "profesion": "Ingeniería",
+      "calidad": "common",
+      "personajes": [
+        "Tanki Llo"
+      ]
+    },
+    {
       "nombre": "Deadly Blunderbuss",
       "profesion": "Ingeniería",
       "calidad": "uncommon",
@@ -9499,6 +9532,22 @@
       "personajes": [
         "Cuzcu Aker",
         "Flexita Shadowsoul",
+        "Tanki Llo"
+      ]
+    },
+    {
+      "nombre": "EZ-Thro Shell",
+      "profesion": "Ingeniería",
+      "calidad": "common",
+      "personajes": [
+        "Tanki Llo"
+      ]
+    },
+    {
+      "nombre": "EZ-Thro Thorium Grenade",
+      "profesion": "Ingeniería",
+      "calidad": "common",
+      "personajes": [
         "Tanki Llo"
       ]
     },
@@ -9937,10 +9986,19 @@
       ]
     },
     {
+      "nombre": "Repair Bot",
+      "profesion": "Ingeniería",
+      "calidad": "common",
+      "personajes": [
+        "Cuzcu Aker"
+      ]
+    },
+    {
       "nombre": "Rose Colored Goggles",
       "profesion": "Ingeniería",
       "calidad": "uncommon",
       "personajes": [
+        "Cuzcu Aker",
         "Flexita Shadowsoul",
         "Tanki Llo"
       ]
@@ -10114,7 +10172,16 @@
       "profesion": "Ingeniería",
       "calidad": "common",
       "personajes": [
-        "Flexita Shadowsoul"
+        "Flexita Shadowsoul",
+        "Tanki Llo"
+      ]
+    },
+    {
+      "nombre": "Thorium Shells",
+      "profesion": "Ingeniería",
+      "calidad": "uncommon",
+      "personajes": [
+        "Tanki Llo"
       ]
     },
     {
@@ -10122,7 +10189,8 @@
       "profesion": "Ingeniería",
       "calidad": "common",
       "personajes": [
-        "Flexita Shadowsoul"
+        "Flexita Shadowsoul",
+        "Tanki Llo"
       ]
     },
     {
@@ -10282,6 +10350,7 @@
       "calidad": "uncommon",
       "personajes": [
         "Coloso Tempestad",
+        "Cuzcu Aker",
         "La Pety",
         "Shiryoku Moonfury"
       ]
@@ -10364,6 +10433,14 @@
         "Miakkes Shadowbow",
         "Mosu Warryn",
         "Shiryoku Moonfury"
+      ]
+    },
+    {
+      "nombre": "Smelt Heavy Thorium",
+      "profesion": "Minería",
+      "calidad": "uncommon",
+      "personajes": [
+        "Cuzcu Aker"
       ]
     },
     {
@@ -10975,6 +11052,14 @@
       ]
     },
     {
+      "nombre": "Dragonscale Gauntlets",
+      "profesion": "Peletería",
+      "calidad": "rare",
+      "personajes": [
+        "Manelhon Gargon"
+      ]
+    },
+    {
       "nombre": "Dusky Belt",
       "profesion": "Peletería",
       "calidad": "uncommon",
@@ -11247,6 +11332,14 @@
         "Palmira Natblida",
         "Runa Ruina",
         "Tankesito Khrih"
+      ]
+    },
+    {
+      "nombre": "Forceful Rugged Armor Kit",
+      "profesion": "Peletería",
+      "calidad": "uncommon",
+      "personajes": [
+        "Manelhon Gargon"
       ]
     },
     {
@@ -11571,6 +11664,7 @@
       "calidad": "common",
       "personajes": [
         "Kroketa Torreja",
+        "Manelhon Gargon",
         "Runa Ruina"
       ]
     },
@@ -11861,6 +11955,7 @@
       "profesion": "Peletería",
       "calidad": "rare",
       "personajes": [
+        "Ildaren Belisar",
         "Tankesito Khrih"
       ]
     },
@@ -12407,6 +12502,7 @@
       "calidad": "uncommon",
       "personajes": [
         "Edoras Duskranger",
+        "Ildaren Belisar",
         "Palmira Natblida"
       ]
     },
@@ -12595,6 +12691,14 @@
       ]
     },
     {
+      "nombre": "Wild Leather Boots",
+      "profesion": "Peletería",
+      "calidad": "uncommon",
+      "personajes": [
+        "Manelhon Gargon"
+      ]
+    },
+    {
       "nombre": "Wild Leather Helmet",
       "profesion": "Peletería",
       "calidad": "uncommon",
@@ -12602,6 +12706,14 @@
         "Manelhon Gargon",
         "Palmira Natblida",
         "Runa Ruina"
+      ]
+    },
+    {
+      "nombre": "Wild Leather Leggings",
+      "profesion": "Peletería",
+      "calidad": "uncommon",
+      "personajes": [
+        "Manelhon Gargon"
       ]
     },
     {
@@ -13327,7 +13439,8 @@
       "personajes": [
         "Coloso Tempestad",
         "Dum Bo",
-        "Manelhon Gargon"
+        "Manelhon Gargon",
+        "Mosu Warryn"
       ]
     },
     {
@@ -13336,6 +13449,7 @@
       "calidad": "common",
       "personajes": [
         "Flexita Shadowsoul",
+        "Runa Ruina",
         "Shiryoku Moonfury"
       ]
     },
@@ -13368,6 +13482,7 @@
         "Edoras Duskranger",
         "Espartaco Gladiador",
         "Españoleitor Españoleitor",
+        "Fitipaldi Sendaumbria",
         "Flexita Shadowsoul",
         "Genethika Brisaveloz",
         "Ildaren Belisar",
@@ -13444,7 +13559,8 @@
         "Coloso Tempestad",
         "Dum Bo",
         "Genethika Brisaveloz",
-        "Layrela Rondanit"
+        "Layrela Rondanit",
+        "Mosu Warryn"
       ]
     },
     {
@@ -15184,7 +15300,8 @@
       "personajes": [
         "Dum Bo",
         "Finn Felagund",
-        "Sr Byron"
+        "Sr Byron",
+        "Vichyssoise Velon"
       ]
     },
     {

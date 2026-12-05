@@ -1859,6 +1859,10 @@
     "calidad": "uncommon",
     "objeto": true
   },
+  "5683": {
+    "calidad": "rare",
+    "objeto": true
+  },
   "5685": {
     "calidad": "uncommon",
     "objeto": true
@@ -1887,11 +1891,19 @@
     "calidad": "uncommon",
     "objeto": true
   },
+  "5695": {
+    "calidad": "uncommon",
+    "objeto": true
+  },
   "5696": {
     "calidad": "uncommon",
     "objeto": true
   },
   "5697": {
+    "calidad": "uncommon",
+    "objeto": true
+  },
+  "5698": {
     "calidad": "uncommon",
     "objeto": true
   },
@@ -2356,6 +2368,10 @@
     "objeto": false
   },
   "7508": {
+    "calidad": "common",
+    "objeto": false
+  },
+  "7509": {
     "calidad": "common",
     "objeto": false
   },
@@ -2839,6 +2855,14 @@
     "calidad": "common",
     "objeto": true
   },
+  "11238": {
+    "calidad": "common",
+    "objeto": true
+  },
+  "11239": {
+    "calidad": "uncommon",
+    "objeto": true
+  },
   "11316": {
     "calidad": "common",
     "objeto": true
@@ -2940,6 +2964,10 @@
     "objeto": true
   },
   "12425": {
+    "calidad": "common",
+    "objeto": true
+  },
+  "12432": {
     "calidad": "common",
     "objeto": true
   },
@@ -3567,6 +3595,10 @@
     "calidad": "uncommon",
     "objeto": true
   },
+  "55026": {
+    "calidad": "uncommon",
+    "objeto": true
+  },
   "55047": {
     "calidad": "rare",
     "objeto": true
@@ -3983,6 +4015,14 @@
     "calidad": "common",
     "objeto": true
   },
+  "56780": {
+    "calidad": "common",
+    "objeto": true
+  },
+  "56781": {
+    "calidad": "common",
+    "objeto": true
+  },
   "56881": {
     "calidad": "common",
     "objeto": true
@@ -3996,6 +4036,10 @@
     "objeto": false
   },
   "57006": {
+    "calidad": "common",
+    "objeto": true
+  },
+  "57011": {
     "calidad": "common",
     "objeto": true
   },
@@ -4081,6 +4125,10 @@
   },
   "58812": {
     "calidad": "common",
+    "objeto": true
+  },
+  "58875": {
+    "calidad": "uncommon",
     "objeto": true
   },
   "59104": {

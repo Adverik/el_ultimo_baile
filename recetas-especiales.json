@@ -1,5 +1,5 @@
 {
-  "actualizado": "2026-12-04",
+  "actualizado": "2026-12-05",
   "recetas": [
     {
       "id": 54437,
@@ -1875,12 +1875,12 @@
       "profesion": "Ingeniería",
       "personajes": [
         {
-          "n": "Flexita Shadowsoul",
-          "clase": "hunter"
-        },
-        {
           "n": "Tanki Llo",
           "clase": "warlock"
+        },
+        {
+          "n": "Flexita Shadowsoul",
+          "clase": "hunter"
         }
       ]
     },
@@ -2389,6 +2389,10 @@
         {
           "n": "Tankesito Khrih",
           "clase": "druid"
+        },
+        {
+          "n": "Ildaren Belisar",
+          "clase": "rogue"
         }
       ]
     },
@@ -3421,6 +3425,58 @@
       "personajes": [
         {
           "n": "Memas Tour",
+          "clase": "shaman"
+        }
+      ]
+    },
+    {
+      "id": 5683,
+      "n": "Guanteletes de escamas de dragón",
+      "q": "rare",
+      "ico": "132944",
+      "reac": [
+        [
+          "Cuero grueso",
+          24
+        ],
+        [
+          "Escamas de dragón desgastadas",
+          12
+        ],
+        [
+          "Hilo de seda pesada",
+          4
+        ],
+        [
+          "Pellejo grueso curado",
+          2
+        ]
+      ],
+      "obj": {
+        "arm": "171 armadura",
+        "id": 8347,
+        "ilvl": 45,
+        "lig": "Se liga al equiparlo",
+        "n": "Guanteletes de escamas de dragón",
+        "q": "rare",
+        "ranura": "Manos",
+        "req": 40,
+        "stats": [
+          "+6 agilidad",
+          "+7 aguante",
+          "+14 golpe crítico"
+        ],
+        "sub": "Mallas",
+        "venta": [
+          "0",
+          "59",
+          "79"
+        ]
+      },
+      "profesion": "Peletería",
+      "personajes": [
+        {
+          "n": "Manelhon Gargon",
           "clase": "shaman"
         }
       ]
@@ -5518,12 +5574,12 @@
           "clase": "priest"
         },
         {
-          "n": "Archi Amnesia",
-          "clase": "priest"
-        },
-        {
           "n": "Kadeharz Apsus",
           "clase": "mage"
+        },
+        {
+          "n": "Archi Amnesia",
+          "clase": "priest"
         },
         {
           "n": "Aeloria Shadowsoul",
@@ -5623,16 +5679,16 @@
           "clase": "priest"
         },
         {
+          "n": "Kadeharz Apsus",
+          "clase": "mage"
+        },
+        {
           "n": "Nimassus Pater",
           "clase": "priest"
         },
         {
           "n": "Archi Amnesia",
           "clase": "priest"
-        },
-        {
-          "n": "Kadeharz Apsus",
-          "clase": "mage"
         },
         {
           "n": "Aeloria Shadowsoul",

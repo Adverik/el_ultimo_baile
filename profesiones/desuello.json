@@ -52,6 +52,14 @@
       "pct": 33
     },
     {
+      "personaje": "Kroketa Torreja",
+      "clase": "druid",
+      "raider": false,
+      "nivel": 282,
+      "max": 300,
+      "pct": 33
+    },
+    {
       "personaje": "Palmira Natblida",
       "clase": "rogue",
       "raider": true,
@@ -60,18 +68,10 @@
       "pct": 33
     },
     {
-      "personaje": "Kroketa Torreja",
-      "clase": "druid",
-      "raider": false,
-      "nivel": 281,
-      "max": 300,
-      "pct": 33
-    },
-    {
       "personaje": "Ildaren Belisar",
       "clase": "rogue",
       "raider": true,
-      "nivel": 280,
+      "nivel": 281,
       "max": 300,
       "pct": 33
     },
@@ -79,7 +79,7 @@
       "personaje": "Reaper Dead",
       "clase": "paladin",
       "raider": false,
-      "nivel": 272,
+      "nivel": 277,
       "max": 300,
       "pct": 33
     },
