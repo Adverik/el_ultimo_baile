@@ -121,12 +121,12 @@
       "profesiones": [
         {
           "nombre": "Minería",
-          "nivel": 152,
+          "nivel": 158,
           "max": 225
         },
         {
           "nombre": "Herrería",
-          "nivel": 96,
+          "nivel": 125,
           "max": 150
         },
         {
@@ -207,7 +207,7 @@
       "profesiones": [
         {
           "nombre": "Sastrería",
-          "nivel": 180,
+          "nivel": 183,
           "max": 225
         },
         {
@@ -738,7 +738,7 @@
       "profesiones": [
         {
           "nombre": "Sastrería",
-          "nivel": 290,
+          "nivel": 293,
           "max": 300
         },
         {
@@ -780,7 +780,7 @@
         },
         {
           "nombre": "Primeros auxilios",
-          "nivel": 159,
+          "nivel": 204,
           "max": 225
         }
       ]
@@ -1205,13 +1205,13 @@
       "profesiones": [
         {
           "nombre": "Minería",
-          "nivel": 274,
+          "nivel": 275,
           "max": 300
         },
         {
           "nombre": "Herrería",
-          "nivel": 198,
-          "max": 225
+          "nivel": 200,
+          "max": 300
         },
         {
           "nombre": "Cocina",
@@ -1220,7 +1220,7 @@
         },
         {
           "nombre": "Pesca",
-          "nivel": 136,
+          "nivel": 139,
           "max": 150
         },
         {
@@ -1269,7 +1269,7 @@
       "profesiones": [
         {
           "nombre": "Peletería",
-          "nivel": 235,
+          "nivel": 250,
           "max": 300
         },
         {
@@ -1334,16 +1334,16 @@
         {
           "nombre": "Minería",
           "nivel": 205,
-          "max": 225
+          "max": 300
         },
         {
           "nombre": "Herrería",
-          "nivel": 173,
+          "nivel": 182,
           "max": 225
         },
         {
           "nombre": "Cocina",
-          "nivel": 237,
+          "nivel": 247,
           "max": 300
         },
         {
@@ -1353,8 +1353,8 @@
         },
         {
           "nombre": "Primeros auxilios",
-          "nivel": 225,
-          "max": 225
+          "nivel": 235,
+          "max": 300
         }
       ]
     },
@@ -1704,12 +1704,12 @@
       "profesiones": [
         {
           "nombre": "Desuello",
-          "nivel": 217,
+          "nivel": 222,
           "max": 225
         },
         {
           "nombre": "Minería",
-          "nivel": 146,
+          "nivel": 151,
           "max": 225
         },
         {
@@ -1725,7 +1725,7 @@
         {
           "nombre": "Primeros auxilios",
           "nivel": 150,
-          "max": 150
+          "max": 225
         }
       ]
     },
@@ -1736,7 +1736,7 @@
       "profesiones": [
         {
           "nombre": "Sastrería",
-          "nivel": 245,
+          "nivel": 246,
           "max": 300
         },
         {
@@ -2721,6 +2721,14 @@
       ]
     },
     {
+      "nombre": "Greater Arcane Elixir",
+      "profesion": "Alquimia",
+      "calidad": "common",
+      "personajes": [
+        "Dio Hotmetal"
+      ]
+    },
+    {
       "nombre": "Greater Discolored Healing Potion",
       "profesion": "Alquimia",
       "calidad": "common",
@@ -3274,6 +3282,7 @@
       "calidad": "uncommon",
       "personajes": [
         "Betadine Pervinox",
+        "Dio Hotmetal",
         "Fran Furion",
         "Layrela Rondanit",
         "Sugar Papy"
@@ -3666,6 +3675,7 @@
         "Kroketa Torreja",
         "La Pety",
         "Layrela Rondanit",
+        "Llamas Xx",
         "Manelhon Gargon",
         "Memas Tour",
         "Miakkes Shadowbow",
@@ -4114,6 +4124,7 @@
         "Kroketa Torreja",
         "Mosu Warryn",
         "Runa Ruina",
+        "Samael Thallanor",
         "Shiryoku Moonfury",
         "Sr Byron",
         "Tom Kha",
@@ -4391,6 +4402,7 @@
       "calidad": "common",
       "personajes": [
         "Layrela Rondanit",
+        "Llamas Xx",
         "Memas Tour"
       ]
     },
@@ -5911,7 +5923,8 @@
       "profesion": "Encantamiento",
       "calidad": "common",
       "personajes": [
-        "Finn Felagund"
+        "Finn Felagund",
+        "Sr Byron"
       ]
     },
     {
@@ -7433,6 +7446,7 @@
       "calidad": "uncommon",
       "personajes": [
         "Althez Sendagris",
+        "Arthas Yevon",
         "Coloso Tempestad",
         "Españoleitor Españoleitor",
         "Farhan Ironbeard",
@@ -8354,6 +8368,7 @@
       "calidad": "uncommon",
       "personajes": [
         "Espartaco Gladiador",
+        "Llamas Xx",
         "Miakkes Shadowbow"
       ]
     },
@@ -8417,6 +8432,7 @@
       "calidad": "uncommon",
       "personajes": [
         "Coloso Tempestad",
+        "Llamas Xx",
         "Miakkes Shadowbow"
       ]
     },
@@ -9013,7 +9029,8 @@
       "profesion": "Herrería",
       "calidad": "uncommon",
       "personajes": [
-        "Españoleitor Españoleitor"
+        "Españoleitor Españoleitor",
+        "Tharindel Magnaluz"
       ]
     },
     {
@@ -9049,6 +9066,7 @@
         "Espartaco Gladiador",
         "Khyoraku Shunsui",
         "Llamas Xx",
+        "Miakkes Shadowbow",
         "Shiryoku Moonfury"
       ]
     },
@@ -10307,6 +10325,7 @@
         "Khyoraku Shunsui",
         "La Pety",
         "Llamas Xx",
+        "Miakkes Shadowbow",
         "Shiryoku Moonfury",
         "Tanki Llo"
       ]
@@ -10329,7 +10348,6 @@
         "Españoleitor Españoleitor",
         "Hugo Forjaluz",
         "Jonaver Legends",
-        "Miakkes Shadowbow",
         "Mosu Warryn",
         "Samael Thallanor",
         "Tharindel Magnaluz",
@@ -10878,6 +10896,7 @@
       "calidad": "common",
       "personajes": [
         "Aurelio Amador",
+        "Manelhon Gargon",
         "Memas Tour"
       ]
     },
@@ -11370,6 +11389,14 @@
         "Palmira Natblida",
         "Tankesito Khrih",
         "Tom Kha"
+      ]
+    },
+    {
+      "nombre": "Green Dragonscale Breastplate",
+      "profesion": "Peletería",
+      "calidad": "rare",
+      "personajes": [
+        "Manelhon Gargon"
       ]
     },
     {
@@ -11965,6 +11992,7 @@
       "calidad": "rare",
       "personajes": [
         "Aurelio Amador",
+        "Manelhon Gargon",
         "Memas Tour"
       ]
     },
@@ -12212,6 +12240,7 @@
       "calidad": "common",
       "personajes": [
         "Aurelio Amador",
+        "Manelhon Gargon",
         "Memas Tour"
       ]
     },
@@ -12221,6 +12250,7 @@
       "calidad": "common",
       "personajes": [
         "Aurelio Amador",
+        "Manelhon Gargon",
         "Memas Tour"
       ]
     },
@@ -12328,6 +12358,7 @@
       "profesion": "Peletería",
       "calidad": "rare",
       "personajes": [
+        "Manelhon Gargon",
         "Memas Tour"
       ]
     },
@@ -12394,6 +12425,14 @@
         "Ildaren Belisar",
         "Palmira Natblida",
         "Tankesito Khrih"
+      ]
+    },
+    {
+      "nombre": "Supple Scorpid Boots",
+      "profesion": "Peletería",
+      "calidad": "uncommon",
+      "personajes": [
+        "Manelhon Gargon"
       ]
     },
     {
@@ -12687,11 +12726,20 @@
       "calidad": "uncommon",
       "personajes": [
         "Aurelio Amador",
+        "Manelhon Gargon",
         "Memas Tour"
       ]
     },
     {
       "nombre": "Wild Leather Boots",
+      "profesion": "Peletería",
+      "calidad": "uncommon",
+      "personajes": [
+        "Manelhon Gargon"
+      ]
+    },
+    {
+      "nombre": "Wild Leather Cloak",
       "profesion": "Peletería",
       "calidad": "uncommon",
       "personajes": [
@@ -13802,6 +13850,14 @@
       ]
     },
     {
+      "nombre": "Black Gloves",
+      "profesion": "Sastrería",
+      "calidad": "rare",
+      "personajes": [
+        "Señor Ollivander"
+      ]
+    },
+    {
       "nombre": "Black Mageweave Boots",
       "profesion": "Sastrería",
       "calidad": "uncommon",
@@ -14462,6 +14518,7 @@
       "calidad": "uncommon",
       "personajes": [
         "Dum Bo",
+        "Finn Felagund",
         "Sr Byron"
       ]
     },
@@ -15226,6 +15283,7 @@
       "personajes": [
         "Dum Bo",
         "Finn Felagund",
+        "Señor Ollivander",
         "Sr Byron"
       ]
     },

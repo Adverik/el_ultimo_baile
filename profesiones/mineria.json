@@ -71,7 +71,7 @@
       "personaje": "Llamas Xx",
       "clase": "warrior",
       "raider": false,
-      "nivel": 274,
+      "nivel": 275,
       "max": 300,
       "pct": 65
     },
@@ -96,7 +96,7 @@
       "clase": "hunter",
       "raider": false,
       "nivel": 205,
-      "max": 225,
+      "max": 300,
       "pct": 53
     },
     {
@@ -135,7 +135,7 @@
       "personaje": "Arthas Yevon",
       "clase": "paladin",
       "raider": false,
-      "nivel": 152,
+      "nivel": 158,
       "max": 225,
       "pct": 35
     },
@@ -143,7 +143,7 @@
       "personaje": "Samael Thallanor",
       "clase": "hunter",
       "raider": true,
-      "nivel": 146,
+      "nivel": 151,
       "max": 225,
       "pct": 35
     },

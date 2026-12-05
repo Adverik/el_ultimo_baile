@@ -9,7 +9,7 @@
       "raider": false,
       "nivel": 300,
       "max": 300,
-      "pct": 28
+      "pct": 29
     },
     {
       "personaje": "Sugar Papy",
@@ -1310,7 +1310,9 @@
               "50"
             ]
           },
-          "quien": []
+          "quien": [
+            0
+          ]
         },
         {
           "id": 12137,
@@ -6419,6 +6421,7 @@
             ]
           },
           "quien": [
+            0,
             1,
             2,
             3,

@@ -7,7 +7,7 @@
       "personaje": "Finn Felagund",
       "clase": "priest",
       "raider": true,
-      "nivel": 290,
+      "nivel": 293,
       "max": 300,
       "pct": 28
     },
@@ -31,9 +31,9 @@
       "personaje": "Señor Ollivander",
       "clase": "mage",
       "raider": true,
-      "nivel": 245,
+      "nivel": 246,
       "max": 300,
-      "pct": 19
+      "pct": 20
     },
     {
       "personaje": "Rhyomen Sukuna",
@@ -55,7 +55,7 @@
       "personaje": "Bartolo Tololo",
       "clase": "priest",
       "raider": false,
-      "nivel": 180,
+      "nivel": 183,
       "max": 225,
       "pct": 17
     },
@@ -368,7 +368,8 @@
           "quien": [
             0,
             1,
-            2
+            2,
+            3
           ]
         }
       ]
@@ -9559,7 +9560,9 @@
               "23"
             ]
           },
-          "quien": []
+          "quien": [
+            3
+          ]
         },
         {
           "id": 55532,
@@ -18701,6 +18704,7 @@
             ]
           },
           "quien": [
+            0,
             1,
             2
           ]

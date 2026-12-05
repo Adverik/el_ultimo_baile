@@ -132,6 +132,14 @@
       "pct": 33
     },
     {
+      "personaje": "Llamas Xx",
+      "clase": "warrior",
+      "raider": false,
+      "nivel": 139,
+      "max": 150,
+      "pct": 33
+    },
+    {
       "personaje": "Nimassus Pater",
       "clase": "priest",
       "raider": true,
@@ -150,14 +158,6 @@
     {
       "personaje": "Ibu Profenus",
       "clase": "shaman",
-      "raider": false,
-      "nivel": 136,
-      "max": 150,
-      "pct": 33
-    },
-    {
-      "personaje": "Llamas Xx",
-      "clase": "warrior",
       "raider": false,
       "nivel": 136,
       "max": 150,
