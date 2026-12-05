@@ -87,7 +87,7 @@
       "personaje": "Layrela Rondanit",
       "clase": "druid",
       "raider": true,
-      "nivel": 160,
+      "nivel": 161,
       "max": 225,
       "pct": 33
     },
@@ -111,8 +111,8 @@
       "personaje": "Samael Thallanor",
       "clase": "hunter",
       "raider": true,
-      "nivel": 150,
-      "max": 150,
+      "nivel": 151,
+      "max": 225,
       "pct": 33
     },
     {
@@ -121,6 +121,14 @@
       "raider": false,
       "nivel": 148,
       "max": 225,
+      "pct": 33
+    },
+    {
+      "personaje": "Ibu Profenus",
+      "clase": "shaman",
+      "raider": false,
+      "nivel": 147,
+      "max": 150,
       "pct": 33
     },
     {
@@ -134,7 +142,7 @@
     {
       "personaje": "Llamas Xx",
       "clase": "warrior",
-      "raider": false,
+      "raider": true,
       "nivel": 139,
       "max": 150,
       "pct": 33
@@ -152,14 +160,6 @@
       "clase": "hunter",
       "raider": false,
       "nivel": 137,
-      "max": 150,
-      "pct": 33
-    },
-    {
-      "personaje": "Ibu Profenus",
-      "clase": "shaman",
-      "raider": false,
-      "nivel": 136,
       "max": 150,
       "pct": 33
     },
@@ -324,6 +324,14 @@
       "pct": 33
     },
     {
+      "personaje": "Rosaleda Malaguista",
+      "clase": "hunter",
+      "raider": false,
+      "nivel": 24,
+      "max": 75,
+      "pct": 33
+    },
+    {
       "personaje": "Vaporeta Pizpireta",
       "clase": "mage",
       "raider": false,
@@ -342,14 +350,6 @@
     {
       "personaje": "La Pety",
       "clase": "rogue",
-      "raider": false,
-      "nivel": 20,
-      "max": 75,
-      "pct": 33
-    },
-    {
-      "personaje": "Rosaleda Malaguista",
-      "clase": "hunter",
       "raider": false,
       "nivel": 20,
       "max": 75,

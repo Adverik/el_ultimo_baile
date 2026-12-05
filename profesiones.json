@@ -149,7 +149,7 @@
     {
       "personaje": "Aurelio Amador",
       "clase": "rogue",
-      "raider": false,
+      "raider": true,
       "profesiones": [
         {
           "nombre": "Peletería",
@@ -529,7 +529,7 @@
       "profesiones": [
         {
           "nombre": "Sastrería",
-          "nivel": 255,
+          "nivel": 256,
           "max": 300
         },
         {
@@ -765,7 +765,7 @@
       "profesiones": [
         {
           "nombre": "Desuello",
-          "nivel": 201,
+          "nivel": 203,
           "max": 225
         },
         {
@@ -780,7 +780,7 @@
         },
         {
           "nombre": "Primeros auxilios",
-          "nivel": 204,
+          "nivel": 209,
           "max": 225
         }
       ]
@@ -947,7 +947,7 @@
         },
         {
           "nombre": "Herboristería",
-          "nivel": 175,
+          "nivel": 185,
           "max": 225
         },
         {
@@ -957,7 +957,7 @@
         },
         {
           "nombre": "Pesca",
-          "nivel": 136,
+          "nivel": 147,
           "max": 150
         }
       ]
@@ -969,12 +969,12 @@
       "profesiones": [
         {
           "nombre": "Peletería",
-          "nivel": 202,
+          "nivel": 208,
           "max": 225
         },
         {
           "nombre": "Desuello",
-          "nivel": 281,
+          "nivel": 283,
           "max": 300
         },
         {
@@ -989,8 +989,8 @@
         },
         {
           "nombre": "Primeros auxilios",
-          "nivel": 225,
-          "max": 225
+          "nivel": 242,
+          "max": 300
         }
       ]
     },
@@ -1055,7 +1055,7 @@
       "profesiones": [
         {
           "nombre": "Sastrería",
-          "nivel": 172,
+          "nivel": 174,
           "max": 225
         },
         {
@@ -1082,7 +1082,7 @@
         },
         {
           "nombre": "Herrería",
-          "nivel": 185,
+          "nivel": 210,
           "max": 225
         },
         {
@@ -1188,12 +1188,12 @@
         },
         {
           "nombre": "Pesca",
-          "nivel": 160,
+          "nivel": 161,
           "max": 225
         },
         {
           "nombre": "Primeros auxilios",
-          "nivel": 262,
+          "nivel": 300,
           "max": 300
         }
       ]
@@ -1201,7 +1201,7 @@
     {
       "personaje": "Llamas Xx",
       "clase": "warrior",
-      "raider": false,
+      "raider": true,
       "profesiones": [
         {
           "nombre": "Minería",
@@ -1289,7 +1289,7 @@
         },
         {
           "nombre": "Primeros auxilios",
-          "nivel": 258,
+          "nivel": 260,
           "max": 300
         }
       ]
@@ -1409,12 +1409,12 @@
       "profesiones": [
         {
           "nombre": "Minería",
-          "nivel": 193,
-          "max": 225
+          "nivel": 206,
+          "max": 300
         },
         {
           "nombre": "Herrería",
-          "nivel": 172,
+          "nivel": 191,
           "max": 225
         },
         {
@@ -1430,7 +1430,7 @@
         {
           "nombre": "Primeros auxilios",
           "nivel": 225,
-          "max": 225
+          "max": 300
         }
       ]
     },
@@ -1537,7 +1537,7 @@
         },
         {
           "nombre": "Desuello",
-          "nivel": 282,
+          "nivel": 283,
           "max": 300
         },
         {
@@ -1552,7 +1552,7 @@
         },
         {
           "nombre": "Primeros auxilios",
-          "nivel": 240,
+          "nivel": 255,
           "max": 300
         }
       ]
@@ -1618,8 +1618,8 @@
         },
         {
           "nombre": "Desuello",
-          "nivel": 75,
-          "max": 75
+          "nivel": 78,
+          "max": 150
         },
         {
           "nombre": "Cocina",
@@ -1628,13 +1628,13 @@
         },
         {
           "nombre": "Pesca",
-          "nivel": 20,
+          "nivel": 24,
           "max": 75
         },
         {
           "nombre": "Primeros auxilios",
-          "nivel": 47,
-          "max": 75
+          "nivel": 52,
+          "max": 150
         }
       ]
     },
@@ -1704,12 +1704,12 @@
       "profesiones": [
         {
           "nombre": "Desuello",
-          "nivel": 222,
+          "nivel": 225,
           "max": 225
         },
         {
           "nombre": "Minería",
-          "nivel": 151,
+          "nivel": 159,
           "max": 225
         },
         {
@@ -1719,8 +1719,8 @@
         },
         {
           "nombre": "Pesca",
-          "nivel": 150,
-          "max": 150
+          "nivel": 151,
+          "max": 225
         },
         {
           "nombre": "Primeros auxilios",
@@ -1955,7 +1955,7 @@
         },
         {
           "nombre": "Herrería",
-          "nivel": 135,
+          "nivel": 136,
           "max": 150
         },
         {
@@ -2100,13 +2100,13 @@
       "profesiones": [
         {
           "nombre": "Alquimia",
-          "nivel": 12,
+          "nivel": 61,
           "max": 75
         },
         {
           "nombre": "Herboristería",
-          "nivel": 51,
-          "max": 75
+          "nivel": 72,
+          "max": 150
         },
         {
           "nombre": "Cocina",
@@ -2953,7 +2953,8 @@
         "Layrela Rondanit",
         "Señor Ollivander",
         "Sugar Papy",
-        "Takkaao Valengri"
+        "Takkaao Valengri",
+        "Vamagu Xysy"
       ]
     },
     {
@@ -3004,11 +3005,20 @@
       ]
     },
     {
+      "nombre": "Minor Frenzy Potion",
+      "profesion": "Alquimia",
+      "calidad": "common",
+      "personajes": [
+        "Vamagu Xysy"
+      ]
+    },
+    {
       "nombre": "Minor Mageblood Elixir",
       "profesion": "Alquimia",
       "calidad": "common",
       "personajes": [
-        "Layrela Rondanit"
+        "Layrela Rondanit",
+        "Vamagu Xysy"
       ]
     },
     {
@@ -3034,7 +3044,8 @@
         "Layrela Rondanit",
         "Señor Ollivander",
         "Sugar Papy",
-        "Takkaao Valengri"
+        "Takkaao Valengri",
+        "Vamagu Xysy"
       ]
     },
     {
@@ -3483,6 +3494,7 @@
       "personajes": [
         "Arthas Yevon",
         "Breezy Reaver",
+        "Coloso Tempestad",
         "Dum Bo",
         "Jonaver Legends",
         "Kadeharz Apsus",
@@ -3974,6 +3986,7 @@
         "Arthas Yevon",
         "Bartolo Tololo",
         "Chaca Choochoo",
+        "Coloso Tempestad",
         "Diana Flechaveloz",
         "Dum Bo",
         "Edoras Duskranger",
@@ -4027,6 +4040,7 @@
         "Bartolo Tololo",
         "Breezy Reaver",
         "Chaca Choochoo",
+        "Coloso Tempestad",
         "Diana Flechaveloz",
         "Dum Bo",
         "Edoras Duskranger",
@@ -4224,6 +4238,7 @@
         "Bartolo Tololo",
         "Breezy Reaver",
         "Chaca Choochoo",
+        "Coloso Tempestad",
         "Cuzcu Aker",
         "Diana Flechaveloz",
         "Dum Bo",
@@ -4579,6 +4594,7 @@
         "Edoras Duskranger",
         "Flexita Shadowsoul",
         "Layrela Rondanit",
+        "Manelhon Gargon",
         "Miakkes Shadowbow",
         "Sugar Papy"
       ]
@@ -5541,7 +5557,8 @@
         "Fifi Fififran",
         "Filps Pachamamamon",
         "Lyriana Shadowsoul",
-        "Nindalf Pizpireta"
+        "Nindalf Pizpireta",
+        "Rosaleda Malaguista"
       ]
     },
     {
@@ -5554,14 +5571,6 @@
         "Fitipaldi Sendaumbria",
         "Samael Thallanor",
         "Tom Kha"
-      ]
-    },
-    {
-      "nombre": "Skinning",
-      "profesion": "Desuello",
-      "calidad": "common",
-      "personajes": [
-        "Rosaleda Malaguista"
       ]
     },
     {
@@ -7057,6 +7066,14 @@
       ]
     },
     {
+      "nombre": "Molten Heart of the Mountain",
+      "profesion": "Encantamiento",
+      "calidad": "rare",
+      "personajes": [
+        "Sr Byron"
+      ]
+    },
+    {
       "nombre": "Novice's Practice Wand",
       "profesion": "Encantamiento",
       "calidad": "common",
@@ -7083,6 +7100,7 @@
       "profesion": "Encantamiento",
       "calidad": "common",
       "personajes": [
+        "Dum Bo",
         "Finn Felagund",
         "Sr Byron"
       ]
@@ -7199,7 +7217,8 @@
         "Reaper Dead",
         "Sugar Papy",
         "Takkaao Valengri",
-        "Tommy Durum"
+        "Tommy Durum",
+        "Vamagu Xysy"
       ]
     },
     {
@@ -7222,18 +7241,7 @@
       "calidad": "common",
       "personajes": [
         "Grimmjow Jaegerjakez",
-        "Takkaao Valengri"
-      ]
-    },
-    {
-      "nombre": "Herbalism",
-      "profesion": "Herboristería",
-      "calidad": "common",
-      "personajes": [
-        "Aynita Again",
-        "Black Phanter",
-        "Blind Minds",
-        "Fitipaldi Sendaumbria",
+        "Takkaao Valengri",
         "Vamagu Xysy"
       ]
     },
@@ -7245,8 +7253,18 @@
         "Aynita Again",
         "Black Phanter",
         "Blind Minds",
-        "Fitipaldi Sendaumbria",
-        "Vamagu Xysy"
+        "Fitipaldi Sendaumbria"
+      ]
+    },
+    {
+      "nombre": "Herbalism",
+      "profesion": "Herboristería",
+      "calidad": "common",
+      "personajes": [
+        "Aynita Again",
+        "Black Phanter",
+        "Blind Minds",
+        "Fitipaldi Sendaumbria"
       ]
     },
     {
@@ -7336,6 +7354,7 @@
       "calidad": "uncommon",
       "personajes": [
         "Coloso Tempestad",
+        "Khyoraku Shunsui",
         "Shiryoku Moonfury"
       ]
     },
@@ -7888,6 +7907,7 @@
         "Espartaco Gladiador",
         "Khyoraku Shunsui",
         "Llamas Xx",
+        "Mosu Warryn",
         "Shiryoku Moonfury"
       ]
     },
@@ -7918,6 +7938,7 @@
       "personajes": [
         "Coloso Tempestad",
         "Espartaco Gladiador",
+        "Khyoraku Shunsui",
         "Shiryoku Moonfury"
       ]
     },
@@ -8169,6 +8190,7 @@
       "personajes": [
         "Althez Sendagris",
         "Coloso Tempestad",
+        "Khyoraku Shunsui",
         "Llamas Xx",
         "Shiryoku Moonfury"
       ]
@@ -8179,6 +8201,7 @@
       "calidad": "uncommon",
       "personajes": [
         "Coloso Tempestad",
+        "Khyoraku Shunsui",
         "Shiryoku Moonfury"
       ]
     },
@@ -8189,6 +8212,7 @@
       "personajes": [
         "Coloso Tempestad",
         "Espartaco Gladiador",
+        "Khyoraku Shunsui",
         "Shiryoku Moonfury"
       ]
     },
@@ -8199,6 +8223,7 @@
       "personajes": [
         "Coloso Tempestad",
         "Espartaco Gladiador",
+        "Khyoraku Shunsui",
         "Llamas Xx",
         "Shiryoku Moonfury"
       ]
@@ -8229,6 +8254,7 @@
       "personajes": [
         "Coloso Tempestad",
         "Espartaco Gladiador",
+        "Khyoraku Shunsui",
         "Llamas Xx",
         "Shiryoku Moonfury"
       ]
@@ -8396,6 +8422,7 @@
       "personajes": [
         "Coloso Tempestad",
         "Espartaco Gladiador",
+        "Khyoraku Shunsui",
         "Shiryoku Moonfury"
       ]
     },
@@ -8414,7 +8441,9 @@
       "personajes": [
         "Coloso Tempestad",
         "Espartaco Gladiador",
+        "Khyoraku Shunsui",
         "Llamas Xx",
+        "Mosu Warryn",
         "Shiryoku Moonfury"
       ]
     },
@@ -8432,6 +8461,7 @@
       "calidad": "uncommon",
       "personajes": [
         "Coloso Tempestad",
+        "Khyoraku Shunsui",
         "Llamas Xx",
         "Miakkes Shadowbow"
       ]
@@ -8862,6 +8892,7 @@
       "profesion": "Herrería",
       "calidad": "rare",
       "personajes": [
+        "Khyoraku Shunsui",
         "Shiryoku Moonfury"
       ]
     },
@@ -8906,6 +8937,7 @@
       "profesion": "Herrería",
       "calidad": "uncommon",
       "personajes": [
+        "Khyoraku Shunsui",
         "Shiryoku Moonfury"
       ]
     },
@@ -9043,6 +9075,7 @@
         "Espartaco Gladiador",
         "Khyoraku Shunsui",
         "Llamas Xx",
+        "Mosu Warryn",
         "Shiryoku Moonfury"
       ]
     },
@@ -9067,6 +9100,7 @@
         "Khyoraku Shunsui",
         "Llamas Xx",
         "Miakkes Shadowbow",
+        "Mosu Warryn",
         "Shiryoku Moonfury"
       ]
     },
@@ -9079,6 +9113,7 @@
         "Espartaco Gladiador",
         "Khyoraku Shunsui",
         "Llamas Xx",
+        "Mosu Warryn",
         "Shiryoku Moonfury"
       ]
     },
@@ -9100,7 +9135,9 @@
       "personajes": [
         "Coloso Tempestad",
         "Espartaco Gladiador",
+        "Khyoraku Shunsui",
         "Llamas Xx",
+        "Mosu Warryn",
         "Shiryoku Moonfury"
       ]
     },
@@ -9193,6 +9230,7 @@
         "Coloso Tempestad",
         "Espartaco Gladiador",
         "Khyoraku Shunsui",
+        "Mosu Warryn",
         "Shiryoku Moonfury"
       ]
     },
@@ -9205,6 +9243,7 @@
         "Espartaco Gladiador",
         "Khyoraku Shunsui",
         "Llamas Xx",
+        "Mosu Warryn",
         "Shiryoku Moonfury"
       ]
     },
@@ -10326,6 +10365,7 @@
         "La Pety",
         "Llamas Xx",
         "Miakkes Shadowbow",
+        "Mosu Warryn",
         "Shiryoku Moonfury",
         "Tanki Llo"
       ]
@@ -10348,7 +10388,6 @@
         "Españoleitor Españoleitor",
         "Hugo Forjaluz",
         "Jonaver Legends",
-        "Mosu Warryn",
         "Samael Thallanor",
         "Tharindel Magnaluz",
         "Tommy Durum"
@@ -10504,6 +10543,7 @@
         "La Pety",
         "Llamas Xx",
         "Miakkes Shadowbow",
+        "Mosu Warryn",
         "Shiryoku Moonfury",
         "Tanki Llo"
       ]
@@ -10740,6 +10780,14 @@
         "Kroketa Torreja",
         "Norte Bayas",
         "Runa Ruina"
+      ]
+    },
+    {
+      "nombre": "Blue Suede Gloves",
+      "profesion": "Peletería",
+      "calidad": "uncommon",
+      "personajes": [
+        "Manelhon Gargon"
       ]
     },
     {
@@ -11908,6 +11956,7 @@
         "Kroketa Torreja",
         "Memas Tour",
         "Palmira Natblida",
+        "Rosaleda Malaguista",
         "Tankesito Khrih"
       ]
     },
@@ -12882,7 +12931,6 @@
         "Micro Bolas",
         "Nimassus Pater",
         "Norte Bayas",
-        "Samael Thallanor",
         "Sr Byron",
         "Sugar Papy",
         "Tharindel Magnaluz",
@@ -12902,6 +12950,7 @@
         "Jonaver Legends",
         "Layrela Rondanit",
         "Palmira Natblida",
+        "Samael Thallanor",
         "Tankesito Khrih",
         "Tanki Llo"
       ]
@@ -13148,6 +13197,7 @@
         "Nindalf Pizpireta",
         "Norte Bayas",
         "Palmira Natblida",
+        "Rosaleda Malaguista",
         "Runa Ruina",
         "Samael Thallanor",
         "Señor Ollivander",
@@ -13169,6 +13219,7 @@
         "Dum Bo",
         "Edoras Duskranger",
         "Flexita Shadowsoul",
+        "Ildaren Belisar",
         "La Pety",
         "Layrela Rondanit",
         "Llamas Xx",
@@ -13187,6 +13238,7 @@
         "Coloso Tempestad",
         "Edoras Duskranger",
         "Flexita Shadowsoul",
+        "Layrela Rondanit",
         "Llamas Xx",
         "Shiryoku Moonfury"
       ]
@@ -13512,6 +13564,7 @@
         "Edoras Duskranger",
         "Flexita Shadowsoul",
         "La Pety",
+        "Layrela Rondanit",
         "Llamas Xx",
         "Runa Ruina",
         "Shiryoku Moonfury"
@@ -13608,6 +13661,7 @@
         "Dum Bo",
         "Genethika Brisaveloz",
         "Layrela Rondanit",
+        "Manelhon Gargon",
         "Mosu Warryn"
       ]
     },
@@ -13618,7 +13672,8 @@
       "personajes": [
         "Dum Bo",
         "Flexita Shadowsoul",
-        "Ildaren Belisar"
+        "Ildaren Belisar",
+        "Mosu Warryn"
       ]
     },
     {
@@ -14340,6 +14395,7 @@
         "Bartolo Tololo",
         "Dum Bo",
         "Finn Felagund",
+        "Kadeharz Apsus",
         "Nimassus Pater",
         "Rhyomen Sukuna",
         "Señor Ollivander",
@@ -14574,6 +14630,7 @@
       "profesion": "Sastrería",
       "calidad": "uncommon",
       "personajes": [
+        "Dum Bo",
         "Sr Byron"
       ]
     },

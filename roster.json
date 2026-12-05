@@ -1,5 +1,10 @@
 [
   {
+    "name": "Aurelio",
+    "class": "Rogue",
+    "role": "Melee"
+  },
+  {
     "name": "Blind",
     "class": "Priest",
     "role": "Heal"
@@ -53,6 +58,11 @@
     "name": "Layrela",
     "class": "Druid",
     "role": "Heal"
+  },
+  {
+    "name": "Llamas",
+    "class": "Warrior",
+    "role": "Melee"
   },
   {
     "name": "Manelhon",

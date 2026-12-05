@@ -70,7 +70,7 @@
     {
       "personaje": "Llamas Xx",
       "clase": "warrior",
-      "raider": false,
+      "raider": true,
       "nivel": 275,
       "max": 300,
       "pct": 65
@@ -92,20 +92,20 @@
       "pct": 41
     },
     {
+      "personaje": "Mosu Warryn",
+      "clase": "warrior",
+      "raider": false,
+      "nivel": 206,
+      "max": 300,
+      "pct": 53
+    },
+    {
       "personaje": "Miakkes Shadowbow",
       "clase": "hunter",
       "raider": false,
       "nivel": 205,
       "max": 300,
       "pct": 53
-    },
-    {
-      "personaje": "Mosu Warryn",
-      "clase": "warrior",
-      "raider": false,
-      "nivel": 193,
-      "max": 225,
-      "pct": 47
     },
     {
       "personaje": "Jonaver Legends",
@@ -132,18 +132,18 @@
       "pct": 12
     },
     {
-      "personaje": "Arthas Yevon",
-      "clase": "paladin",
-      "raider": false,
-      "nivel": 158,
+      "personaje": "Samael Thallanor",
+      "clase": "hunter",
+      "raider": true,
+      "nivel": 159,
       "max": 225,
       "pct": 35
     },
     {
-      "personaje": "Samael Thallanor",
-      "clase": "hunter",
-      "raider": true,
-      "nivel": 151,
+      "personaje": "Arthas Yevon",
+      "clase": "paladin",
+      "raider": false,
+      "nivel": 158,
       "max": 225,
       "pct": 35
     },
@@ -604,6 +604,7 @@
             9,
             10,
             11,
+            12,
             13,
             14
           ]

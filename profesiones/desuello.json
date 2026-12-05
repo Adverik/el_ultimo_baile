@@ -6,7 +6,7 @@
     {
       "personaje": "Aurelio Amador",
       "clase": "rogue",
-      "raider": false,
+      "raider": true,
       "nivel": 300,
       "max": 300,
       "pct": 33
@@ -52,10 +52,10 @@
       "pct": 33
     },
     {
-      "personaje": "Kroketa Torreja",
-      "clase": "druid",
-      "raider": false,
-      "nivel": 282,
+      "personaje": "Ildaren Belisar",
+      "clase": "rogue",
+      "raider": true,
+      "nivel": 283,
       "max": 300,
       "pct": 33
     },
@@ -63,15 +63,15 @@
       "personaje": "Palmira Natblida",
       "clase": "rogue",
       "raider": true,
-      "nivel": 282,
+      "nivel": 283,
       "max": 300,
       "pct": 33
     },
     {
-      "personaje": "Ildaren Belisar",
-      "clase": "rogue",
-      "raider": true,
-      "nivel": 281,
+      "personaje": "Kroketa Torreja",
+      "clase": "druid",
+      "raider": false,
+      "nivel": 282,
       "max": 300,
       "pct": 33
     },
@@ -100,6 +100,14 @@
       "pct": 33
     },
     {
+      "personaje": "Samael Thallanor",
+      "clase": "hunter",
+      "raider": true,
+      "nivel": 225,
+      "max": 225,
+      "pct": 33
+    },
+    {
       "personaje": "Breezy Reaver",
       "clase": "shaman",
       "raider": false,
@@ -108,18 +116,10 @@
       "pct": 33
     },
     {
-      "personaje": "Samael Thallanor",
-      "clase": "hunter",
-      "raider": true,
-      "nivel": 222,
-      "max": 225,
-      "pct": 33
-    },
-    {
       "personaje": "Fitipaldi Sendaumbria",
       "clase": "rogue",
       "raider": true,
-      "nivel": 201,
+      "nivel": 203,
       "max": 225,
       "pct": 33
     },
@@ -156,19 +156,19 @@
       "pct": 33
     },
     {
+      "personaje": "Rosaleda Malaguista",
+      "clase": "hunter",
+      "raider": false,
+      "nivel": 78,
+      "max": 150,
+      "pct": 33
+    },
+    {
       "personaje": "Lyriana Shadowsoul",
       "clase": "rogue",
       "raider": false,
       "nivel": 77,
       "max": 150,
-      "pct": 33
-    },
-    {
-      "personaje": "Rosaleda Malaguista",
-      "clase": "hunter",
-      "raider": false,
-      "nivel": 75,
-      "max": 75,
       "pct": 33
     }
   ],

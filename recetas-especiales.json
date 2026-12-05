@@ -53,6 +53,58 @@
       ]
     },
     {
+      "id": 54436,
+      "n": "Corazón de la montaña fundido",
+      "q": "rare",
+      "ico": "134128",
+      "reac": [
+        [
+          "Sangre de la Montaña",
+          1
+        ],
+        [
+          "Esencia de tierra",
+          1
+        ],
+        [
+          "Fragmento luminoso pequeño",
+          3
+        ]
+      ],
+      "obj": {
+        "efectos": [
+          "Usar: Aumenta 55 p. el poder de ataque durante 15 s. El efecto se duplica en zonas volcánicas. (5 min de tiempo de reutilización)."
+        ],
+        "id": 249470,
+        "ilvl": 55,
+        "lig": "Se liga al recogerlo",
+        "n": "Corazón de la montaña fundido",
+        "q": "rare",
+        "ranura": "Alhaja",
+        "req": 50,
+        "stats": [
+          "+7 resistencia a Fuego",
+          "+7 resistencia a Escarcha",
+          "+7 resistencia a Sombras",
+          "+7 resistencia a Naturaleza",
+          "+2 Daño físico"
+        ],
+        "sub": "Misceláneo",
+        "venta": [
+          "0",
+          "15",
+          "0"
+        ]
+      },
+      "profesion": "Encantamiento",
+      "personajes": [
+        {
+          "n": "Sr Byron",
+          "clase": "warlock"
+        }
+      ]
+    },
+    {
       "id": 54759,
       "n": "Botas de centinela",
       "q": "rare",
@@ -96,6 +148,10 @@
       "personajes": [
         {
           "n": "Shiryoku Moonfury",
+          "clase": "warrior"
+        },
+        {
+          "n": "Khyoraku Shunsui",
           "clase": "warrior"
         }
       ]
@@ -158,15 +214,15 @@
           "clase": "paladin"
         },
         {
+          "n": "Khyoraku Shunsui",
+          "clase": "warrior"
+        },
+        {
           "n": "Espartaco Gladiador",
           "clase": "warrior"
         },
         {
           "n": "Llamas Xx",
-          "clase": "warrior"
-        },
-        {
-          "n": "Khyoraku Shunsui",
           "clase": "warrior"
         },
         {
@@ -245,11 +301,11 @@
           "clase": "warrior"
         },
         {
-          "n": "Llamas Xx",
+          "n": "Khyoraku Shunsui",
           "clase": "warrior"
         },
         {
-          "n": "Khyoraku Shunsui",
+          "n": "Llamas Xx",
           "clase": "warrior"
         },
         {
@@ -325,11 +381,11 @@
           "clase": "warrior"
         },
         {
-          "n": "Llamas Xx",
+          "n": "Khyoraku Shunsui",
           "clase": "warrior"
         },
         {
-          "n": "Khyoraku Shunsui",
+          "n": "Llamas Xx",
           "clase": "warrior"
         },
         {
@@ -755,11 +811,11 @@
           "clase": "warrior"
         },
         {
-          "n": "Espartaco Gladiador",
+          "n": "Khyoraku Shunsui",
           "clase": "warrior"
         },
         {
-          "n": "Khyoraku Shunsui",
+          "n": "Espartaco Gladiador",
           "clase": "warrior"
         }
       ]
@@ -1043,11 +1099,11 @@
           "clase": "paladin"
         },
         {
-          "n": "Llamas Xx",
+          "n": "Khyoraku Shunsui",
           "clase": "warrior"
         },
         {
-          "n": "Khyoraku Shunsui",
+          "n": "Llamas Xx",
           "clase": "warrior"
         }
       ]
@@ -1430,11 +1486,11 @@
           "clase": "paladin"
         },
         {
-          "n": "Llamas Xx",
+          "n": "Khyoraku Shunsui",
           "clase": "warrior"
         },
         {
-          "n": "Khyoraku Shunsui",
+          "n": "Llamas Xx",
           "clase": "warrior"
         },
         {
@@ -1617,11 +1673,11 @@
           "clase": "warrior"
         },
         {
-          "n": "Llamas Xx",
+          "n": "Khyoraku Shunsui",
           "clase": "warrior"
         },
         {
-          "n": "Khyoraku Shunsui",
+          "n": "Llamas Xx",
           "clase": "warrior"
         },
         {

@@ -6,7 +6,7 @@
     {
       "personaje": "Aurelio Amador",
       "clase": "rogue",
-      "raider": false,
+      "raider": true,
       "nivel": 251,
       "max": 300,
       "pct": 8
@@ -55,7 +55,7 @@
       "personaje": "Ildaren Belisar",
       "clase": "rogue",
       "raider": true,
-      "nivel": 202,
+      "nivel": 208,
       "max": 225,
       "pct": 10
     },
@@ -137,7 +137,7 @@
       "raider": false,
       "nivel": 45,
       "max": 75,
-      "pct": 3
+      "pct": 4
     },
     {
       "personaje": "Nindalf Pizpireta",
@@ -9856,7 +9856,9 @@
               "24"
             ]
           },
-          "quien": []
+          "quien": [
+            1
+          ]
         },
         {
           "id": 55126,
@@ -15998,7 +16000,8 @@
             5,
             6,
             7,
-            9
+            9,
+            16
           ]
         }
       ]

@@ -23,7 +23,7 @@
       "personaje": "Dum Bo",
       "clase": "mage",
       "raider": true,
-      "nivel": 255,
+      "nivel": 256,
       "max": 300,
       "pct": 31
     },
@@ -63,9 +63,9 @@
       "personaje": "Kadeharz Apsus",
       "clase": "mage",
       "raider": false,
-      "nivel": 172,
+      "nivel": 174,
       "max": 225,
-      "pct": 10
+      "pct": 11
     },
     {
       "personaje": "Nimassus Pater",
@@ -10955,6 +10955,7 @@
             4,
             5,
             6,
+            7,
             8,
             9
           ]
@@ -11317,7 +11318,8 @@
             ]
           },
           "quien": [
-            1
+            1,
+            2
           ]
         },
         {

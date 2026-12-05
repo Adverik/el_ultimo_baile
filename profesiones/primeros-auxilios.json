@@ -6,7 +6,7 @@
     {
       "personaje": "Aurelio Amador",
       "clase": "rogue",
-      "raider": false,
+      "raider": true,
       "nivel": 300,
       "max": 300,
       "pct": 50
@@ -52,9 +52,17 @@
       "pct": 38
     },
     {
+      "personaje": "Layrela Rondanit",
+      "clase": "druid",
+      "raider": true,
+      "nivel": 300,
+      "max": 300,
+      "pct": 62
+    },
+    {
       "personaje": "Llamas Xx",
       "clase": "warrior",
-      "raider": false,
+      "raider": true,
       "nivel": 300,
       "max": 300,
       "pct": 53
@@ -76,18 +84,18 @@
       "pct": 56
     },
     {
-      "personaje": "Layrela Rondanit",
-      "clase": "druid",
-      "raider": true,
-      "nivel": 262,
-      "max": 300,
-      "pct": 56
-    },
-    {
       "personaje": "Manelhon Gargon",
       "clase": "shaman",
       "raider": true,
-      "nivel": 258,
+      "nivel": 260,
+      "max": 300,
+      "pct": 53
+    },
+    {
+      "personaje": "Palmira Natblida",
+      "clase": "rogue",
+      "raider": true,
+      "nivel": 255,
       "max": 300,
       "pct": 50
     },
@@ -108,17 +116,17 @@
       "pct": 47
     },
     {
+      "personaje": "Ildaren Belisar",
+      "clase": "rogue",
+      "raider": true,
+      "nivel": 242,
+      "max": 300,
+      "pct": 56
+    },
+    {
       "personaje": "Genethika Brisaveloz",
       "clase": "hunter",
       "raider": false,
-      "nivel": 240,
-      "max": 300,
-      "pct": 50
-    },
-    {
-      "personaje": "Palmira Natblida",
-      "clase": "rogue",
-      "raider": true,
       "nivel": 240,
       "max": 300,
       "pct": 50
@@ -130,14 +138,6 @@
       "nivel": 235,
       "max": 300,
       "pct": 50
-    },
-    {
-      "personaje": "Ildaren Belisar",
-      "clase": "rogue",
-      "raider": true,
-      "nivel": 225,
-      "max": 225,
-      "pct": 53
     },
     {
       "personaje": "Jonaver Legends",
@@ -152,8 +152,8 @@
       "clase": "warrior",
       "raider": false,
       "nivel": 225,
-      "max": 225,
-      "pct": 53
+      "max": 300,
+      "pct": 56
     },
     {
       "personaje": "Tankesito Khrih",
@@ -175,7 +175,7 @@
       "personaje": "Fitipaldi Sendaumbria",
       "clase": "rogue",
       "raider": true,
-      "nivel": 204,
+      "nivel": 209,
       "max": 225,
       "pct": 25
     },
@@ -340,6 +340,14 @@
       "pct": 9
     },
     {
+      "personaje": "Rosaleda Malaguista",
+      "clase": "hunter",
+      "raider": false,
+      "nivel": 52,
+      "max": 150,
+      "pct": 12
+    },
+    {
       "personaje": "Sr Byron",
       "clase": "warlock",
       "raider": false,
@@ -354,14 +362,6 @@
       "nivel": 50,
       "max": 150,
       "pct": 12
-    },
-    {
-      "personaje": "Rosaleda Malaguista",
-      "clase": "hunter",
-      "raider": false,
-      "nivel": 47,
-      "max": 75,
-      "pct": 9
     },
     {
       "personaje": "Vaporeta Pizpireta",
@@ -618,7 +618,8 @@
             38,
             39,
             40,
-            43,
+            42,
+            44,
             46
           ]
         },
@@ -942,6 +943,7 @@
             8,
             9,
             10,
+            11,
             14
           ]
         },
@@ -980,7 +982,8 @@
             5,
             6,
             7,
-            8
+            8,
+            9
           ]
         },
         {
@@ -1015,7 +1018,8 @@
             3,
             4,
             6,
-            7
+            7,
+            8
           ]
         },
         {
@@ -1173,9 +1177,9 @@
           },
           "quien": [
             2,
-            7,
             8,
-            12
+            9,
+            13
           ]
         },
         {
@@ -1281,10 +1285,10 @@
           "quien": [
             2,
             4,
-            9,
+            6,
             11,
+            12,
             14,
-            15,
             16,
             19
           ]
@@ -1389,8 +1393,8 @@
           },
           "quien": [
             4,
-            7,
-            8
+            8,
+            9
           ]
         },
         {
@@ -1431,7 +1435,8 @@
           "quien": [
             2,
             4,
-            16
+            14,
+            18
           ]
         },
         {
@@ -1472,7 +1477,7 @@
           "quien": [
             2,
             4,
-            9
+            6
           ]
         },
         {
@@ -1691,7 +1696,7 @@
           },
           "quien": [
             2,
-            7
+            8
           ]
         },
         {
@@ -2004,8 +2009,8 @@
           "quien": [
             1,
             2,
-            11,
-            13,
+            12,
+            14,
             15,
             16,
             18,
@@ -2051,8 +2056,9 @@
             0,
             1,
             2,
-            9,
-            13,
+            6,
+            10,
+            15,
             18
           ]
         },

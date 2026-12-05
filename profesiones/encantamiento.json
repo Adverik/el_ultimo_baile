@@ -9,7 +9,7 @@
       "raider": true,
       "nivel": 300,
       "max": 300,
-      "pct": 37
+      "pct": 38
     },
     {
       "personaje": "Finn Felagund",
@@ -1502,6 +1502,7 @@
             ]
           },
           "quien": [
+            0,
             1,
             2
           ]
@@ -4651,7 +4652,9 @@
               "0"
             ]
           },
-          "quien": []
+          "quien": [
+            2
+          ]
         },
         {
           "id": 54437,
