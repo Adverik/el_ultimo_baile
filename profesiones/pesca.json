@@ -71,7 +71,7 @@
       "personaje": "Tanki Llo",
       "clase": "warlock",
       "raider": true,
-      "nivel": 199,
+      "nivel": 200,
       "max": 225,
       "pct": 0
     },
@@ -247,7 +247,7 @@
       "personaje": "Vichyssoise Velon",
       "clase": "priest",
       "raider": false,
-      "nivel": 91,
+      "nivel": 93,
       "max": 150,
       "pct": 33
     },
@@ -284,6 +284,14 @@
       "pct": 33
     },
     {
+      "personaje": "Vamagu Xysy",
+      "clase": "druid",
+      "raider": false,
+      "nivel": 47,
+      "max": 75,
+      "pct": 33
+    },
+    {
       "personaje": "Aynita Again",
       "clase": "hunter",
       "raider": false,
@@ -308,6 +316,14 @@
       "pct": 33
     },
     {
+      "personaje": "Rosaleda Malaguista",
+      "clase": "hunter",
+      "raider": false,
+      "nivel": 28,
+      "max": 75,
+      "pct": 33
+    },
+    {
       "personaje": "Archi Amnesia",
       "clase": "priest",
       "raider": false,
@@ -320,14 +336,6 @@
       "clase": "rogue",
       "raider": true,
       "nivel": 25,
-      "max": 75,
-      "pct": 33
-    },
-    {
-      "personaje": "Rosaleda Malaguista",
-      "clase": "hunter",
-      "raider": false,
-      "nivel": 24,
       "max": 75,
       "pct": 33
     },
@@ -350,14 +358,6 @@
     {
       "personaje": "La Pety",
       "clase": "rogue",
-      "raider": false,
-      "nivel": 20,
-      "max": 75,
-      "pct": 33
-    },
-    {
-      "personaje": "Vamagu Xysy",
-      "clase": "druid",
       "raider": false,
       "nivel": 20,
       "max": 75,

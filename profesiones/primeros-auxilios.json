@@ -33,7 +33,7 @@
       "raider": true,
       "nivel": 300,
       "max": 300,
-      "pct": 53
+      "pct": 56
     },
     {
       "personaje": "Flexita Shadowsoul",
@@ -100,6 +100,22 @@
       "pct": 50
     },
     {
+      "personaje": "Ildaren Belisar",
+      "clase": "rogue",
+      "raider": true,
+      "nivel": 254,
+      "max": 300,
+      "pct": 56
+    },
+    {
+      "personaje": "Españoleitor Españoleitor",
+      "clase": "warrior",
+      "raider": false,
+      "nivel": 247,
+      "max": 300,
+      "pct": 47
+    },
+    {
       "personaje": "Tio Richard",
       "clase": "paladin",
       "raider": false,
@@ -108,28 +124,12 @@
       "pct": 50
     },
     {
-      "personaje": "Españoleitor Españoleitor",
-      "clase": "warrior",
-      "raider": false,
-      "nivel": 244,
-      "max": 300,
-      "pct": 47
-    },
-    {
-      "personaje": "Ildaren Belisar",
-      "clase": "rogue",
-      "raider": true,
-      "nivel": 242,
-      "max": 300,
-      "pct": 56
-    },
-    {
       "personaje": "Genethika Brisaveloz",
       "clase": "hunter",
       "raider": false,
       "nivel": 240,
       "max": 300,
-      "pct": 50
+      "pct": 53
     },
     {
       "personaje": "Miakkes Shadowbow",
@@ -153,7 +153,7 @@
       "raider": false,
       "nivel": 225,
       "max": 300,
-      "pct": 56
+      "pct": 59
     },
     {
       "personaje": "Tankesito Khrih",
@@ -172,28 +172,28 @@
       "pct": 25
     },
     {
-      "personaje": "Fitipaldi Sendaumbria",
-      "clase": "rogue",
-      "raider": true,
-      "nivel": 209,
-      "max": 225,
-      "pct": 25
-    },
-    {
       "personaje": "Kroketa Torreja",
       "clase": "druid",
       "raider": false,
-      "nivel": 198,
+      "nivel": 212,
       "max": 225,
-      "pct": 41
+      "pct": 50
+    },
+    {
+      "personaje": "Fitipaldi Sendaumbria",
+      "clase": "rogue",
+      "raider": true,
+      "nivel": 210,
+      "max": 225,
+      "pct": 25
     },
     {
       "personaje": "Archi Amnesia",
       "clase": "priest",
       "raider": false,
-      "nivel": 152,
+      "nivel": 163,
       "max": 225,
-      "pct": 38
+      "pct": 41
     },
     {
       "personaje": "Arthas Yevon",
@@ -292,18 +292,18 @@
       "pct": 16
     },
     {
+      "personaje": "Vichyssoise Velon",
+      "clase": "priest",
+      "raider": false,
+      "nivel": 92,
+      "max": 150,
+      "pct": 22
+    },
+    {
       "personaje": "Filps Pachamamamon",
       "clase": "hunter",
       "raider": false,
       "nivel": 83,
-      "max": 150,
-      "pct": 16
-    },
-    {
-      "personaje": "Vichyssoise Velon",
-      "clase": "priest",
-      "raider": false,
-      "nivel": 82,
       "max": 150,
       "pct": 16
     },
@@ -343,7 +343,7 @@
       "personaje": "Rosaleda Malaguista",
       "clase": "hunter",
       "raider": false,
-      "nivel": 52,
+      "nivel": 54,
       "max": 150,
       "pct": 12
     },
@@ -684,7 +684,8 @@
             31,
             32,
             33,
-            34
+            34,
+            36
           ]
         },
         {
@@ -852,7 +853,8 @@
             17,
             18,
             19,
-            20
+            20,
+            21
           ]
         },
         {
@@ -902,7 +904,8 @@
             17,
             18,
             19,
-            20
+            20,
+            21
           ]
         },
         {
@@ -944,7 +947,7 @@
             9,
             10,
             11,
-            14
+            12
           ]
         },
         {
@@ -1134,7 +1137,7 @@
             17,
             18,
             19,
-            22,
+            21,
             23,
             24,
             25,
@@ -1145,7 +1148,8 @@
             30,
             31,
             33,
-            34
+            34,
+            36
           ]
         },
         {
@@ -1289,8 +1293,11 @@
             11,
             12,
             14,
+            15,
             16,
-            19
+            18,
+            19,
+            21
           ]
         },
         {
@@ -1344,7 +1351,7 @@
             17,
             18,
             19,
-            22,
+            21,
             23,
             24,
             25,
@@ -1392,6 +1399,7 @@
             ]
           },
           "quien": [
+            3,
             4,
             8,
             9
@@ -1435,7 +1443,7 @@
           "quien": [
             2,
             4,
-            14,
+            12,
             18
           ]
         },
@@ -1534,7 +1542,7 @@
             17,
             18,
             19,
-            22,
+            21,
             23,
             24,
             26,
@@ -1959,7 +1967,7 @@
             17,
             18,
             19,
-            22,
+            21,
             23,
             24,
             26,
@@ -2014,7 +2022,8 @@
             15,
             16,
             18,
-            22
+            21,
+            23
           ]
         },
         {

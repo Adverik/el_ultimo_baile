@@ -1,5 +1,5 @@
 {
-  "actualizado": "2026-12-05",
+  "actualizado": "2026-12-06",
   "artesanos": [
     {
       "personaje": "Aeloria Shadowsoul",
@@ -67,7 +67,7 @@
       "profesiones": [
         {
           "nombre": "Sastrería",
-          "nivel": 164,
+          "nivel": 167,
           "max": 225
         },
         {
@@ -77,7 +77,7 @@
         },
         {
           "nombre": "Cocina",
-          "nivel": 224,
+          "nivel": 225,
           "max": 225
         },
         {
@@ -87,7 +87,7 @@
         },
         {
           "nombre": "Primeros auxilios",
-          "nivel": 152,
+          "nivel": 163,
           "max": 225
         }
       ]
@@ -645,7 +645,7 @@
         },
         {
           "nombre": "Primeros auxilios",
-          "nivel": 244,
+          "nivel": 247,
           "max": 300
         }
       ]
@@ -765,7 +765,7 @@
       "profesiones": [
         {
           "nombre": "Desuello",
-          "nivel": 203,
+          "nivel": 225,
           "max": 225
         },
         {
@@ -780,7 +780,7 @@
         },
         {
           "nombre": "Primeros auxilios",
-          "nivel": 209,
+          "nivel": 210,
           "max": 225
         }
       ]
@@ -947,12 +947,12 @@
         },
         {
           "nombre": "Herboristería",
-          "nivel": 185,
+          "nivel": 190,
           "max": 225
         },
         {
           "nombre": "Cocina",
-          "nivel": 208,
+          "nivel": 212,
           "max": 225
         },
         {
@@ -974,7 +974,7 @@
         },
         {
           "nombre": "Desuello",
-          "nivel": 283,
+          "nivel": 286,
           "max": 300
         },
         {
@@ -989,7 +989,7 @@
         },
         {
           "nombre": "Primeros auxilios",
-          "nivel": 242,
+          "nivel": 254,
           "max": 300
         }
       ]
@@ -1082,8 +1082,8 @@
         },
         {
           "nombre": "Herrería",
-          "nivel": 210,
-          "max": 225
+          "nivel": 235,
+          "max": 300
         },
         {
           "nombre": "Cocina",
@@ -1109,7 +1109,7 @@
       "profesiones": [
         {
           "nombre": "Peletería",
-          "nivel": 186,
+          "nivel": 194,
           "max": 225
         },
         {
@@ -1129,7 +1129,7 @@
         },
         {
           "nombre": "Primeros auxilios",
-          "nivel": 198,
+          "nivel": 212,
           "max": 225
         }
       ]
@@ -1338,7 +1338,7 @@
         },
         {
           "nombre": "Herrería",
-          "nivel": 182,
+          "nivel": 183,
           "max": 225
         },
         {
@@ -1409,12 +1409,12 @@
       "profesiones": [
         {
           "nombre": "Minería",
-          "nivel": 206,
+          "nivel": 218,
           "max": 300
         },
         {
           "nombre": "Herrería",
-          "nivel": 191,
+          "nivel": 198,
           "max": 225
         },
         {
@@ -1532,12 +1532,12 @@
       "profesiones": [
         {
           "nombre": "Peletería",
-          "nivel": 210,
-          "max": 225
+          "nivel": 225,
+          "max": 300
         },
         {
           "nombre": "Desuello",
-          "nivel": 283,
+          "nivel": 285,
           "max": 300
         },
         {
@@ -1613,27 +1613,27 @@
       "profesiones": [
         {
           "nombre": "Peletería",
-          "nivel": 45,
+          "nivel": 50,
           "max": 75
         },
         {
           "nombre": "Desuello",
-          "nivel": 78,
+          "nivel": 91,
           "max": 150
         },
         {
           "nombre": "Cocina",
-          "nivel": 5,
+          "nivel": 16,
           "max": 75
         },
         {
           "nombre": "Pesca",
-          "nivel": 24,
+          "nivel": 28,
           "max": 75
         },
         {
           "nombre": "Primeros auxilios",
-          "nivel": 52,
+          "nivel": 54,
           "max": 150
         }
       ]
@@ -1938,7 +1938,7 @@
         },
         {
           "nombre": "Pesca",
-          "nivel": 199,
+          "nivel": 200,
           "max": 225
         }
       ]
@@ -2105,7 +2105,7 @@
         },
         {
           "nombre": "Herboristería",
-          "nivel": 72,
+          "nivel": 74,
           "max": 150
         },
         {
@@ -2115,7 +2115,7 @@
         },
         {
           "nombre": "Pesca",
-          "nivel": 20,
+          "nivel": 47,
           "max": 75
         },
         {
@@ -2174,17 +2174,17 @@
         },
         {
           "nombre": "Cocina",
-          "nivel": 235,
+          "nivel": 265,
           "max": 300
         },
         {
           "nombre": "Pesca",
-          "nivel": 91,
+          "nivel": 93,
           "max": 150
         },
         {
           "nombre": "Primeros auxilios",
-          "nivel": 82,
+          "nivel": 92,
           "max": 150
         }
       ]
@@ -2788,7 +2788,8 @@
       "calidad": "common",
       "personajes": [
         "Betadine Pervinox",
-        "Fran Furion"
+        "Fran Furion",
+        "Sugar Papy"
       ]
     },
     {
@@ -2870,7 +2871,8 @@
       "profesion": "Alquimia",
       "calidad": "common",
       "personajes": [
-        "Betadine Pervinox"
+        "Betadine Pervinox",
+        "Sugar Papy"
       ]
     },
     {
@@ -4027,7 +4029,8 @@
         "Memas Tour",
         "Samael Thallanor",
         "Tankesito Khrih",
-        "Tharindel Magnaluz"
+        "Tharindel Magnaluz",
+        "Vichyssoise Velon"
       ]
     },
     {
@@ -4314,6 +4317,7 @@
       "personajes": [
         "Edoras Duskranger",
         "Flexita Shadowsoul",
+        "Ildaren Belisar",
         "Kroketa Torreja",
         "Layrela Rondanit",
         "Manelhon Gargon",
@@ -4596,7 +4600,8 @@
         "Layrela Rondanit",
         "Manelhon Gargon",
         "Miakkes Shadowbow",
-        "Sugar Papy"
+        "Sugar Papy",
+        "Vichyssoise Velon"
       ]
     },
     {
@@ -4656,6 +4661,7 @@
         "Edoras Duskranger",
         "Espartaco Gladiador",
         "Finn Felagund",
+        "Ildaren Belisar",
         "Kroketa Torreja",
         "Layrela Rondanit",
         "Miakkes Shadowbow",
@@ -5006,6 +5012,7 @@
         "Edoras Duskranger",
         "Finn Felagund",
         "Layrela Rondanit",
+        "Manelhon Gargon",
         "Vichyssoise Velon"
       ]
     },
@@ -5099,7 +5106,9 @@
         "Samael Thallanor",
         "Shiryoku Moonfury",
         "Tharindel Magnaluz",
-        "Tom Kha"
+        "Tom Kha",
+        "Vamagu Xysy",
+        "Vichyssoise Velon"
       ]
     },
     {
@@ -5235,6 +5244,7 @@
         "Palmira Natblida",
         "Reaper Dead",
         "Rhyomen Sukuna",
+        "Rosaleda Malaguista",
         "Runa Ruina",
         "Samael Thallanor",
         "Shiryoku Moonfury",
@@ -5328,7 +5338,8 @@
         "Dum Bo",
         "Espartaco Gladiador",
         "Ibu Profenus",
-        "Kroketa Torreja"
+        "Kroketa Torreja",
+        "Vichyssoise Velon"
       ]
     },
     {
@@ -7777,7 +7788,8 @@
       "profesion": "Herrería",
       "calidad": "uncommon",
       "personajes": [
-        "Coloso Tempestad"
+        "Coloso Tempestad",
+        "Khyoraku Shunsui"
       ]
     },
     {
@@ -7795,6 +7807,7 @@
       "calidad": "common",
       "personajes": [
         "Coloso Tempestad",
+        "Khyoraku Shunsui",
         "Shiryoku Moonfury"
       ]
     },
@@ -7804,6 +7817,7 @@
       "calidad": "common",
       "personajes": [
         "Coloso Tempestad",
+        "Khyoraku Shunsui",
         "Shiryoku Moonfury"
       ]
     },
@@ -7813,6 +7827,7 @@
       "calidad": "common",
       "personajes": [
         "Coloso Tempestad",
+        "Khyoraku Shunsui",
         "Shiryoku Moonfury"
       ]
     },
@@ -7907,6 +7922,7 @@
         "Espartaco Gladiador",
         "Khyoraku Shunsui",
         "Llamas Xx",
+        "Miakkes Shadowbow",
         "Mosu Warryn",
         "Shiryoku Moonfury"
       ]
@@ -8102,7 +8118,8 @@
       "calidad": "uncommon",
       "personajes": [
         "Althez Sendagris",
-        "Khyoraku Shunsui"
+        "Khyoraku Shunsui",
+        "Miakkes Shadowbow"
       ]
     },
     {
@@ -8225,6 +8242,8 @@
         "Espartaco Gladiador",
         "Khyoraku Shunsui",
         "Llamas Xx",
+        "Miakkes Shadowbow",
+        "Mosu Warryn",
         "Shiryoku Moonfury"
       ]
     },
@@ -8233,6 +8252,7 @@
       "profesion": "Herrería",
       "calidad": "uncommon",
       "personajes": [
+        "Khyoraku Shunsui",
         "Shiryoku Moonfury"
       ]
     },
@@ -8256,6 +8276,7 @@
         "Espartaco Gladiador",
         "Khyoraku Shunsui",
         "Llamas Xx",
+        "Miakkes Shadowbow",
         "Shiryoku Moonfury"
       ]
     },
@@ -8452,7 +8473,8 @@
       "profesion": "Herrería",
       "calidad": "uncommon",
       "personajes": [
-        "Coloso Tempestad"
+        "Coloso Tempestad",
+        "Khyoraku Shunsui"
       ]
     },
     {
@@ -9075,6 +9097,7 @@
         "Espartaco Gladiador",
         "Khyoraku Shunsui",
         "Llamas Xx",
+        "Miakkes Shadowbow",
         "Mosu Warryn",
         "Shiryoku Moonfury"
       ]
@@ -10733,7 +10756,8 @@
       "profesion": "Peletería",
       "calidad": "uncommon",
       "personajes": [
-        "Memas Tour"
+        "Memas Tour",
+        "Palmira Natblida"
       ]
     },
     {
@@ -10945,7 +10969,8 @@
       "personajes": [
         "Aurelio Amador",
         "Manelhon Gargon",
-        "Memas Tour"
+        "Memas Tour",
+        "Palmira Natblida"
       ]
     },
     {
@@ -11193,6 +11218,7 @@
         "Memas Tour",
         "Norte Bayas",
         "Palmira Natblida",
+        "Rosaleda Malaguista",
         "Runa Ruina",
         "Tankesito Khrih",
         "Tom Kha"
@@ -11257,6 +11283,7 @@
         "Memas Tour",
         "Norte Bayas",
         "Palmira Natblida",
+        "Rosaleda Malaguista",
         "Runa Ruina",
         "Tankesito Khrih",
         "Tom Kha"
@@ -12171,7 +12198,8 @@
       "personajes": [
         "Aurelio Amador",
         "Manelhon Gargon",
-        "Memas Tour"
+        "Memas Tour",
+        "Palmira Natblida"
       ]
     },
     {
@@ -12198,7 +12226,8 @@
       "personajes": [
         "Aurelio Amador",
         "Manelhon Gargon",
-        "Memas Tour"
+        "Memas Tour",
+        "Palmira Natblida"
       ]
     },
     {
@@ -12207,7 +12236,8 @@
       "calidad": "uncommon",
       "personajes": [
         "Manelhon Gargon",
-        "Memas Tour"
+        "Memas Tour",
+        "Palmira Natblida"
       ]
     },
     {
@@ -12290,7 +12320,8 @@
       "personajes": [
         "Aurelio Amador",
         "Manelhon Gargon",
-        "Memas Tour"
+        "Memas Tour",
+        "Palmira Natblida"
       ]
     },
     {
@@ -12300,7 +12331,8 @@
       "personajes": [
         "Aurelio Amador",
         "Manelhon Gargon",
-        "Memas Tour"
+        "Memas Tour",
+        "Palmira Natblida"
       ]
     },
     {
@@ -12727,7 +12759,8 @@
       "calidad": "uncommon",
       "personajes": [
         "Manelhon Gargon",
-        "Memas Tour"
+        "Memas Tour",
+        "Palmira Natblida"
       ]
     },
     {
@@ -12736,7 +12769,8 @@
       "calidad": "uncommon",
       "personajes": [
         "Manelhon Gargon",
-        "Memas Tour"
+        "Memas Tour",
+        "Palmira Natblida"
       ]
     },
     {
@@ -12784,7 +12818,8 @@
       "profesion": "Peletería",
       "calidad": "uncommon",
       "personajes": [
-        "Manelhon Gargon"
+        "Manelhon Gargon",
+        "Palmira Natblida"
       ]
     },
     {
@@ -12792,7 +12827,8 @@
       "profesion": "Peletería",
       "calidad": "uncommon",
       "personajes": [
-        "Manelhon Gargon"
+        "Manelhon Gargon",
+        "Palmira Natblida"
       ]
     },
     {
@@ -12810,7 +12846,8 @@
       "profesion": "Peletería",
       "calidad": "uncommon",
       "personajes": [
-        "Manelhon Gargon"
+        "Manelhon Gargon",
+        "Palmira Natblida"
       ]
     },
     {
@@ -13037,7 +13074,8 @@
         "Sugar Papy",
         "Tankesito Khrih",
         "Tharindel Magnaluz",
-        "Tio Richard"
+        "Tio Richard",
+        "Vichyssoise Velon"
       ]
     },
     {
@@ -13112,6 +13150,7 @@
       "profesion": "Primeros auxilios",
       "calidad": "common",
       "personajes": [
+        "Archi Amnesia",
         "Coloso Tempestad",
         "Dum Bo",
         "Genethika Brisaveloz",
@@ -13258,6 +13297,7 @@
         "Genethika Brisaveloz",
         "Ildaren Belisar",
         "Jonaver Legends",
+        "Kroketa Torreja",
         "La Pety",
         "Layrela Rondanit",
         "Llamas Xx",
@@ -13319,9 +13359,12 @@
       "personajes": [
         "Dum Bo",
         "Flexita Shadowsoul",
+        "Genethika Brisaveloz",
         "Ildaren Belisar",
+        "Kroketa Torreja",
         "Layrela Rondanit",
         "Miakkes Shadowbow",
+        "Mosu Warryn",
         "Palmira Natblida",
         "Tankesito Khrih",
         "Tio Richard"
@@ -13453,6 +13496,7 @@
         "Genethika Brisaveloz",
         "Ildaren Belisar",
         "Jonaver Legends",
+        "Kroketa Torreja",
         "La Pety",
         "Layrela Rondanit",
         "Llamas Xx",
@@ -13548,6 +13592,7 @@
       "profesion": "Primeros auxilios",
       "calidad": "common",
       "personajes": [
+        "Edoras Duskranger",
         "Flexita Shadowsoul",
         "Runa Ruina",
         "Shiryoku Moonfury"
@@ -13732,7 +13777,8 @@
         "Sugar Papy",
         "Tankesito Khrih",
         "Tharindel Magnaluz",
-        "Tio Richard"
+        "Tio Richard",
+        "Vichyssoise Velon"
       ]
     },
     {
@@ -14575,7 +14621,8 @@
       "personajes": [
         "Dum Bo",
         "Finn Felagund",
-        "Sr Byron"
+        "Sr Byron",
+        "Vichyssoise Velon"
       ]
     },
     {
@@ -15164,6 +15211,14 @@
         "Bartolo Tololo",
         "Kadeharz Apsus",
         "Nimassus Pater"
+      ]
+    },
+    {
+      "nombre": "Lavender Mageweave Shirt",
+      "profesion": "Sastrería",
+      "calidad": "common",
+      "personajes": [
+        "Vichyssoise Velon"
       ]
     },
     {
@@ -16073,10 +16128,20 @@
       ]
     },
     {
+      "nombre": "Tuxedo Jacket",
+      "profesion": "Sastrería",
+      "calidad": "common",
+      "personajes": [
+        "Archi Amnesia",
+        "Vichyssoise Velon"
+      ]
+    },
+    {
       "nombre": "Tuxedo Pants",
       "profesion": "Sastrería",
       "calidad": "common",
       "personajes": [
+        "Archi Amnesia",
         "Finn Felagund",
         "Vichyssoise Velon"
       ]

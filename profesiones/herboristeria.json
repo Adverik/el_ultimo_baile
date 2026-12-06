@@ -71,7 +71,7 @@
       "personaje": "Ibu Profenus",
       "clase": "shaman",
       "raider": false,
-      "nivel": 185,
+      "nivel": 190,
       "max": 225,
       "pct": 33
     },
@@ -103,7 +103,7 @@
       "personaje": "Vamagu Xysy",
       "clase": "druid",
       "raider": false,
-      "nivel": 72,
+      "nivel": 74,
       "max": 150,
       "pct": 33
     },

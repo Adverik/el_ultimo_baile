@@ -84,20 +84,20 @@
       "pct": 59
     },
     {
+      "personaje": "Mosu Warryn",
+      "clase": "warrior",
+      "raider": false,
+      "nivel": 218,
+      "max": 300,
+      "pct": 53
+    },
+    {
       "personaje": "Tanki Llo",
       "clase": "warlock",
       "raider": true,
       "nivel": 216,
       "max": 300,
       "pct": 41
-    },
-    {
-      "personaje": "Mosu Warryn",
-      "clase": "warrior",
-      "raider": false,
-      "nivel": 206,
-      "max": 300,
-      "pct": 53
     },
     {
       "personaje": "Miakkes Shadowbow",
@@ -336,7 +336,7 @@
             7,
             8,
             9,
-            11,
+            10,
             12,
             13,
             14
@@ -805,7 +805,7 @@
             7,
             8,
             9,
-            11,
+            10,
             12,
             13,
             14,

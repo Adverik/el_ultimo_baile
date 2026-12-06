@@ -55,7 +55,7 @@
       "personaje": "Ildaren Belisar",
       "clase": "rogue",
       "raider": true,
-      "nivel": 283,
+      "nivel": 286,
       "max": 300,
       "pct": 33
     },
@@ -63,7 +63,7 @@
       "personaje": "Palmira Natblida",
       "clase": "rogue",
       "raider": true,
-      "nivel": 283,
+      "nivel": 285,
       "max": 300,
       "pct": 33
     },
@@ -100,6 +100,14 @@
       "pct": 33
     },
     {
+      "personaje": "Fitipaldi Sendaumbria",
+      "clase": "rogue",
+      "raider": true,
+      "nivel": 225,
+      "max": 225,
+      "pct": 33
+    },
+    {
       "personaje": "Samael Thallanor",
       "clase": "hunter",
       "raider": true,
@@ -112,14 +120,6 @@
       "clase": "shaman",
       "raider": false,
       "nivel": 222,
-      "max": 225,
-      "pct": 33
-    },
-    {
-      "personaje": "Fitipaldi Sendaumbria",
-      "clase": "rogue",
-      "raider": true,
-      "nivel": 203,
       "max": 225,
       "pct": 33
     },
@@ -159,7 +159,7 @@
       "personaje": "Rosaleda Malaguista",
       "clase": "hunter",
       "raider": false,
-      "nivel": 78,
+      "nivel": 91,
       "max": 150,
       "pct": 33
     },

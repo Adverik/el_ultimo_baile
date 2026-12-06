@@ -17,7 +17,7 @@
       "raider": false,
       "nivel": 300,
       "max": 300,
-      "pct": 38
+      "pct": 39
     },
     {
       "personaje": "Fran Furion",
@@ -3961,6 +3961,7 @@
             ]
           },
           "quien": [
+            1,
             2,
             4
           ]
@@ -4335,6 +4336,7 @@
             ]
           },
           "quien": [
+            1,
             4
           ]
         },
