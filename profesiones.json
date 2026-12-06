@@ -121,7 +121,7 @@
       "profesiones": [
         {
           "nombre": "Minería",
-          "nivel": 158,
+          "nivel": 160,
           "max": 225
         },
         {
@@ -529,7 +529,7 @@
       "profesiones": [
         {
           "nombre": "Sastrería",
-          "nivel": 256,
+          "nivel": 284,
           "max": 300
         },
         {
@@ -942,22 +942,22 @@
       "profesiones": [
         {
           "nombre": "Alquimia",
-          "nivel": 188,
+          "nivel": 202,
           "max": 225
         },
         {
           "nombre": "Herboristería",
-          "nivel": 190,
+          "nivel": 195,
           "max": 225
         },
         {
           "nombre": "Cocina",
-          "nivel": 212,
+          "nivel": 213,
           "max": 225
         },
         {
           "nombre": "Pesca",
-          "nivel": 147,
+          "nivel": 150,
           "max": 150
         }
       ]
@@ -970,11 +970,11 @@
         {
           "nombre": "Peletería",
           "nivel": 208,
-          "max": 225
+          "max": 300
         },
         {
           "nombre": "Desuello",
-          "nivel": 286,
+          "nivel": 288,
           "max": 300
         },
         {
@@ -984,12 +984,12 @@
         },
         {
           "nombre": "Pesca",
-          "nivel": 25,
+          "nivel": 30,
           "max": 75
         },
         {
           "nombre": "Primeros auxilios",
-          "nivel": 254,
+          "nivel": 271,
           "max": 300
         }
       ]
@@ -1146,8 +1146,8 @@
         },
         {
           "nombre": "Ingeniería",
-          "nivel": 153,
-          "max": 225
+          "nivel": 300,
+          "max": 300
         },
         {
           "nombre": "Cocina",
@@ -3712,6 +3712,7 @@
         "Dum Bo",
         "Edoras Duskranger",
         "Finn Felagund",
+        "Ibu Profenus",
         "Ildaren Belisar",
         "Jonaver Legends",
         "Kroketa Torreja",
@@ -5021,6 +5022,7 @@
       "profesion": "Cocina",
       "calidad": "common",
       "personajes": [
+        "Finn Felagund",
         "Hugo Forjaluz"
       ]
     },
@@ -6292,6 +6294,14 @@
         "Dum Bo",
         "Finn Felagund",
         "Sr Byron"
+      ]
+    },
+    {
+      "nombre": "Enchant Chest - Major Stamina",
+      "profesion": "Encantamiento",
+      "calidad": "common",
+      "personajes": [
+        "Dum Bo"
       ]
     },
     {
@@ -9350,6 +9360,7 @@
         "Cuzcu Aker",
         "Flexita Shadowsoul",
         "Jonaver Legends",
+        "La Pety",
         "Tanki Llo"
       ]
     },
@@ -9593,6 +9604,7 @@
       "calidad": "common",
       "personajes": [
         "Flexita Shadowsoul",
+        "La Pety",
         "Tanki Llo"
       ]
     },
@@ -9613,6 +9625,22 @@
         "Cuzcu Aker",
         "Flexita Shadowsoul",
         "Tanki Llo"
+      ]
+    },
+    {
+      "nombre": "EZ-Thro Field Transporter: Gadgetzan",
+      "profesion": "Ingeniería",
+      "calidad": "uncommon",
+      "personajes": [
+        "La Pety"
+      ]
+    },
+    {
+      "nombre": "EZ-Thro Mana Bomb",
+      "profesion": "Ingeniería",
+      "calidad": "common",
+      "personajes": [
+        "La Pety"
       ]
     },
     {
@@ -9749,6 +9777,14 @@
       ]
     },
     {
+      "nombre": "Goblin Land Mine",
+      "profesion": "Ingeniería",
+      "calidad": "common",
+      "personajes": [
+        "La Pety"
+      ]
+    },
+    {
       "nombre": "Gold Power Core",
       "profesion": "Ingeniería",
       "calidad": "common",
@@ -9861,6 +9897,7 @@
       "personajes": [
         "Cuzcu Aker",
         "Flexita Shadowsoul",
+        "La Pety",
         "Tanki Llo"
       ]
     },
@@ -9936,7 +9973,8 @@
       "profesion": "Ingeniería",
       "calidad": "common",
       "personajes": [
-        "Cuzcu Aker"
+        "Cuzcu Aker",
+        "La Pety"
       ]
     },
     {
@@ -9991,6 +10029,7 @@
       "personajes": [
         "Cuzcu Aker",
         "Flexita Shadowsoul",
+        "La Pety",
         "Tanki Llo"
       ]
     },
@@ -10029,6 +10068,7 @@
         "Cuzcu Aker",
         "Flexita Shadowsoul",
         "Jonaver Legends",
+        "La Pety",
         "Tanki Llo"
       ]
     },
@@ -10213,6 +10253,7 @@
         "Cuzcu Aker",
         "Flexita Shadowsoul",
         "Jonaver Legends",
+        "La Pety",
         "Tanki Llo"
       ]
     },
@@ -10224,6 +10265,14 @@
         "Cuzcu Aker",
         "Flexita Shadowsoul",
         "Jonaver Legends"
+      ]
+    },
+    {
+      "nombre": "Spellpower Goggles Xtreme",
+      "profesion": "Ingeniería",
+      "calidad": "uncommon",
+      "personajes": [
+        "La Pety"
       ]
     },
     {
@@ -10257,10 +10306,19 @@
       ]
     },
     {
+      "nombre": "Thorium Rifle",
+      "profesion": "Ingeniería",
+      "calidad": "uncommon",
+      "personajes": [
+        "La Pety"
+      ]
+    },
+    {
       "nombre": "Thorium Shells",
       "profesion": "Ingeniería",
       "calidad": "uncommon",
       "personajes": [
+        "La Pety",
         "Tanki Llo"
       ]
     },
@@ -10270,6 +10328,7 @@
       "calidad": "common",
       "personajes": [
         "Flexita Shadowsoul",
+        "La Pety",
         "Tanki Llo"
       ]
     },
@@ -10297,6 +10356,7 @@
         "Cuzcu Aker",
         "Flexita Shadowsoul",
         "Jonaver Legends",
+        "La Pety",
         "Tanki Llo"
       ]
     },
@@ -11197,6 +11257,7 @@
       "profesion": "Peletería",
       "calidad": "uncommon",
       "personajes": [
+        "Ildaren Belisar",
         "Kroketa Torreja",
         "Memas Tour",
         "Norte Bayas",
@@ -11402,6 +11463,7 @@
       "calidad": "uncommon",
       "personajes": [
         "Edoras Duskranger",
+        "Ildaren Belisar",
         "Kroketa Torreja",
         "Manelhon Gargon",
         "Memas Tour",
@@ -12235,6 +12297,7 @@
       "profesion": "Peletería",
       "calidad": "uncommon",
       "personajes": [
+        "Ildaren Belisar",
         "Manelhon Gargon",
         "Memas Tour",
         "Palmira Natblida"
@@ -13511,6 +13574,14 @@
       ]
     },
     {
+      "nombre": "Major Healing Potion",
+      "profesion": "Primeros auxilios",
+      "calidad": "common",
+      "personajes": [
+        "Dum Bo"
+      ]
+    },
+    {
       "nombre": "Minor Healing Potion",
       "profesion": "Primeros auxilios",
       "calidad": "common",
@@ -13951,6 +14022,14 @@
       ]
     },
     {
+      "nombre": "Big Bag of Enchantment",
+      "profesion": "Sastrería",
+      "calidad": "uncommon",
+      "personajes": [
+        "Dum Bo"
+      ]
+    },
+    {
       "nombre": "Black Gloves",
       "profesion": "Sastrería",
       "calidad": "rare",
@@ -14378,6 +14457,7 @@
       "profesion": "Sastrería",
       "calidad": "rare",
       "personajes": [
+        "Dum Bo",
         "Sr Byron"
       ]
     },
@@ -14952,6 +15032,7 @@
       "calidad": "uncommon",
       "personajes": [
         "Dum Bo",
+        "Finn Felagund",
         "Vichyssoise Velon"
       ]
     },
@@ -15404,6 +15485,7 @@
       "profesion": "Sastrería",
       "calidad": "uncommon",
       "personajes": [
+        "Dum Bo",
         "Finn Felagund",
         "Sr Byron"
       ]
@@ -15777,6 +15859,14 @@
       "personajes": [
         "Dum Bo",
         "Finn Felagund"
+      ]
+    },
+    {
+      "nombre": "Runecloth Cuffs",
+      "profesion": "Sastrería",
+      "calidad": "uncommon",
+      "personajes": [
+        "Dum Bo"
       ]
     },
     {

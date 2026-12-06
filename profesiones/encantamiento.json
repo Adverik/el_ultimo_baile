@@ -1201,7 +1201,9 @@
             ]
           ],
           "desc": "Encanta de forma permanente una armadura de torso para que proporcione +10 p. de aguante.",
-          "quien": []
+          "quien": [
+            0
+          ]
         },
         {
           "id": 11384,

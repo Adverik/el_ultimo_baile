@@ -116,19 +116,19 @@
       "pct": 33
     },
     {
+      "personaje": "Ibu Profenus",
+      "clase": "shaman",
+      "raider": false,
+      "nivel": 150,
+      "max": 150,
+      "pct": 33
+    },
+    {
       "personaje": "Tankesito Khrih",
       "clase": "druid",
       "raider": false,
       "nivel": 148,
       "max": 225,
-      "pct": 33
-    },
-    {
-      "personaje": "Ibu Profenus",
-      "clase": "shaman",
-      "raider": false,
-      "nivel": 147,
-      "max": 150,
       "pct": 33
     },
     {
@@ -308,6 +308,14 @@
       "pct": 33
     },
     {
+      "personaje": "Ildaren Belisar",
+      "clase": "rogue",
+      "raider": true,
+      "nivel": 30,
+      "max": 75,
+      "pct": 33
+    },
+    {
       "personaje": "Nindalf Pizpireta",
       "clase": "rogue",
       "raider": false,
@@ -328,14 +336,6 @@
       "clase": "priest",
       "raider": false,
       "nivel": 27,
-      "max": 75,
-      "pct": 33
-    },
-    {
-      "personaje": "Ildaren Belisar",
-      "clase": "rogue",
-      "raider": true,
-      "nivel": 25,
       "max": 75,
       "pct": 33
     },

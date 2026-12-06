@@ -105,7 +105,7 @@
       "raider": true,
       "nivel": 273,
       "max": 300,
-      "pct": 29
+      "pct": 30
     },
     {
       "personaje": "Flexita Shadowsoul",
@@ -183,7 +183,7 @@
       "personaje": "Ibu Profenus",
       "clase": "shaman",
       "raider": false,
-      "nivel": 212,
+      "nivel": 213,
       "max": 225,
       "pct": 20
     },
@@ -2826,6 +2826,7 @@
             ]
           },
           "quien": [
+            12,
             37
           ]
         }
@@ -4577,6 +4578,7 @@
             18,
             19,
             21,
+            22,
             24,
             27,
             28,
