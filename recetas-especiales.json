@@ -2271,10 +2271,6 @@
           "clase": "druid"
         },
         {
-          "n": "Diana Flechaveloz",
-          "clase": "hunter"
-        },
-        {
           "n": "Norte Bayas",
           "clase": "druid"
         },
@@ -2283,12 +2279,12 @@
           "clase": "shaman"
         },
         {
-          "n": "Breezy Reaver",
-          "clase": "shaman"
-        },
-        {
           "n": "Rosaleda Malaguista",
           "clase": "hunter"
+        },
+        {
+          "n": "Breezy Reaver",
+          "clase": "shaman"
         },
         {
           "n": "Lyriana Shadowsoul",
@@ -2579,12 +2575,12 @@
           "clase": "shaman"
         },
         {
-          "n": "Breezy Reaver",
-          "clase": "shaman"
-        },
-        {
           "n": "Rosaleda Malaguista",
           "clase": "hunter"
+        },
+        {
+          "n": "Breezy Reaver",
+          "clase": "shaman"
         },
         {
           "n": "Lyriana Shadowsoul",
@@ -3309,10 +3305,6 @@
           "clase": "druid"
         },
         {
-          "n": "Diana Flechaveloz",
-          "clase": "hunter"
-        },
-        {
           "n": "Norte Bayas",
           "clase": "druid"
         }
@@ -3834,10 +3826,6 @@
         {
           "n": "Kroketa Torreja",
           "clase": "druid"
-        },
-        {
-          "n": "Diana Flechaveloz",
-          "clase": "hunter"
         },
         {
           "n": "Norte Bayas",
@@ -4496,12 +4484,12 @@
           "clase": "shaman"
         },
         {
-          "n": "Breezy Reaver",
-          "clase": "shaman"
-        },
-        {
           "n": "Rosaleda Malaguista",
           "clase": "hunter"
+        },
+        {
+          "n": "Breezy Reaver",
+          "clase": "shaman"
         },
         {
           "n": "Lyriana Shadowsoul",
@@ -4743,12 +4731,12 @@
           "clase": "shaman"
         },
         {
-          "n": "Breezy Reaver",
-          "clase": "shaman"
-        },
-        {
           "n": "Rosaleda Malaguista",
           "clase": "hunter"
+        },
+        {
+          "n": "Breezy Reaver",
+          "clase": "shaman"
         },
         {
           "n": "Lyriana Shadowsoul",
@@ -5043,6 +5031,10 @@
         {
           "n": "Sr Byron",
           "clase": "warlock"
+        },
+        {
+          "n": "Señor Ollivander",
+          "clase": "mage"
         }
       ]
     },
@@ -6759,6 +6751,10 @@
       },
       "profesion": "Sastrería",
       "personajes": [
+        {
+          "n": "Rhyomen Sukuna",
+          "clase": "warlock"
+        },
         {
           "n": "Nimassus Pater",
           "clase": "priest"

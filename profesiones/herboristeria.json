@@ -79,7 +79,7 @@
       "personaje": "Reaper Dead",
       "clase": "paladin",
       "raider": false,
-      "nivel": 175,
+      "nivel": 177,
       "max": 225,
       "pct": 33
     },
@@ -87,7 +87,15 @@
       "personaje": "Grimmjow Jaegerjakez",
       "clase": "druid",
       "raider": false,
-      "nivel": 102,
+      "nivel": 113,
+      "max": 150,
+      "pct": 33
+    },
+    {
+      "personaje": "Vamagu Xysy",
+      "clase": "druid",
+      "raider": false,
+      "nivel": 84,
       "max": 150,
       "pct": 33
     },
@@ -96,14 +104,6 @@
       "clase": "warlock",
       "raider": false,
       "nivel": 82,
-      "max": 150,
-      "pct": 33
-    },
-    {
-      "personaje": "Vamagu Xysy",
-      "clase": "druid",
-      "raider": false,
-      "nivel": 74,
       "max": 150,
       "pct": 33
     },

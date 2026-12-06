@@ -87,7 +87,7 @@
       "personaje": "Mosu Warryn",
       "clase": "warrior",
       "raider": false,
-      "nivel": 218,
+      "nivel": 222,
       "max": 300,
       "pct": 53
     },
@@ -95,7 +95,7 @@
       "personaje": "Tanki Llo",
       "clase": "warlock",
       "raider": true,
-      "nivel": 216,
+      "nivel": 218,
       "max": 300,
       "pct": 41
     },
@@ -135,7 +135,7 @@
       "personaje": "Arthas Yevon",
       "clase": "paladin",
       "raider": false,
-      "nivel": 160,
+      "nivel": 165,
       "max": 225,
       "pct": 35
     },
@@ -151,7 +151,7 @@
       "personaje": "Hugo Forjaluz",
       "clase": "paladin",
       "raider": false,
-      "nivel": 144,
+      "nivel": 145,
       "max": 225,
       "pct": 35
     },
@@ -191,7 +191,7 @@
       "personaje": "Grimmjow Jaegerjakez",
       "clase": "druid",
       "raider": false,
-      "nivel": 59,
+      "nivel": 75,
       "max": 75,
       "pct": 12
     }

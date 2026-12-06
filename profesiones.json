@@ -55,7 +55,7 @@
         },
         {
           "nombre": "Pesca",
-          "nivel": 1,
+          "nivel": 6,
           "max": 75
         }
       ]
@@ -121,7 +121,7 @@
       "profesiones": [
         {
           "nombre": "Minería",
-          "nivel": 160,
+          "nivel": 165,
           "max": 225
         },
         {
@@ -136,7 +136,7 @@
         },
         {
           "nombre": "Pesca",
-          "nivel": 96,
+          "nivel": 109,
           "max": 150
         },
         {
@@ -437,38 +437,6 @@
       ]
     },
     {
-      "personaje": "Diana Flechaveloz",
-      "clase": "hunter",
-      "raider": false,
-      "profesiones": [
-        {
-          "nombre": "Peletería",
-          "nivel": 186,
-          "max": 225
-        },
-        {
-          "nombre": "Desuello",
-          "nivel": 225,
-          "max": 225
-        },
-        {
-          "nombre": "Cocina",
-          "nivel": 205,
-          "max": 225
-        },
-        {
-          "nombre": "Pesca",
-          "nivel": 137,
-          "max": 150
-        },
-        {
-          "nombre": "Primeros auxilios",
-          "nivel": 40,
-          "max": 75
-        }
-      ]
-    },
-    {
       "personaje": "Dio Hotmetal",
       "clase": "hunter",
       "raider": false,
@@ -571,7 +539,7 @@
         },
         {
           "nombre": "Cocina",
-          "nivel": 285,
+          "nivel": 288,
           "max": 300
         },
         {
@@ -878,12 +846,12 @@
       "profesiones": [
         {
           "nombre": "Minería",
-          "nivel": 59,
+          "nivel": 75,
           "max": 75
         },
         {
           "nombre": "Herboristería",
-          "nivel": 102,
+          "nivel": 113,
           "max": 150
         },
         {
@@ -910,7 +878,7 @@
       "profesiones": [
         {
           "nombre": "Minería",
-          "nivel": 144,
+          "nivel": 145,
           "max": 225
         },
         {
@@ -974,7 +942,7 @@
         },
         {
           "nombre": "Desuello",
-          "nivel": 288,
+          "nivel": 292,
           "max": 300
         },
         {
@@ -1114,7 +1082,7 @@
         },
         {
           "nombre": "Desuello",
-          "nivel": 282,
+          "nivel": 283,
           "max": 300
         },
         {
@@ -1188,7 +1156,7 @@
         },
         {
           "nombre": "Pesca",
-          "nivel": 161,
+          "nivel": 165,
           "max": 225
         },
         {
@@ -1353,7 +1321,7 @@
         },
         {
           "nombre": "Primeros auxilios",
-          "nivel": 235,
+          "nivel": 239,
           "max": 300
         }
       ]
@@ -1380,7 +1348,7 @@
         },
         {
           "nombre": "Pesca",
-          "nivel": 75,
+          "nivel": 77,
           "max": 150
         },
         {
@@ -1409,17 +1377,17 @@
       "profesiones": [
         {
           "nombre": "Minería",
-          "nivel": 218,
+          "nivel": 222,
           "max": 300
         },
         {
           "nombre": "Herrería",
-          "nivel": 198,
+          "nivel": 200,
           "max": 225
         },
         {
           "nombre": "Cocina",
-          "nivel": 270,
+          "nivel": 278,
           "max": 300
         },
         {
@@ -1429,7 +1397,7 @@
         },
         {
           "nombre": "Primeros auxilios",
-          "nivel": 225,
+          "nivel": 240,
           "max": 300
         }
       ]
@@ -1537,7 +1505,7 @@
         },
         {
           "nombre": "Desuello",
-          "nivel": 285,
+          "nivel": 293,
           "max": 300
         },
         {
@@ -1564,12 +1532,12 @@
       "profesiones": [
         {
           "nombre": "Desuello",
-          "nivel": 277,
+          "nivel": 278,
           "max": 300
         },
         {
           "nombre": "Herboristería",
-          "nivel": 175,
+          "nivel": 177,
           "max": 225
         },
         {
@@ -1596,7 +1564,7 @@
         },
         {
           "nombre": "Encantamiento",
-          "nivel": 57,
+          "nivel": 59,
           "max": 75
         },
         {
@@ -1613,27 +1581,27 @@
       "profesiones": [
         {
           "nombre": "Peletería",
-          "nivel": 50,
-          "max": 75
+          "nivel": 70,
+          "max": 150
         },
         {
           "nombre": "Desuello",
-          "nivel": 91,
+          "nivel": 117,
           "max": 150
         },
         {
           "nombre": "Cocina",
-          "nivel": 16,
-          "max": 75
+          "nivel": 110,
+          "max": 150
         },
         {
           "nombre": "Pesca",
-          "nivel": 28,
-          "max": 75
+          "nivel": 75,
+          "max": 150
         },
         {
           "nombre": "Primeros auxilios",
-          "nivel": 54,
+          "nivel": 66,
           "max": 150
         }
       ]
@@ -1741,8 +1709,8 @@
         },
         {
           "nombre": "Alquimia",
-          "nivel": 150,
-          "max": 225
+          "nivel": 270,
+          "max": 300
         },
         {
           "nombre": "Cocina",
@@ -1852,8 +1820,8 @@
         },
         {
           "nombre": "Primeros auxilios",
-          "nivel": 150,
-          "max": 150
+          "nivel": 225,
+          "max": 225
         }
       ]
     },
@@ -1923,7 +1891,7 @@
       "profesiones": [
         {
           "nombre": "Minería",
-          "nivel": 216,
+          "nivel": 218,
           "max": 300
         },
         {
@@ -1938,7 +1906,7 @@
         },
         {
           "nombre": "Pesca",
-          "nivel": 200,
+          "nivel": 210,
           "max": 225
         }
       ]
@@ -2100,23 +2068,23 @@
       "profesiones": [
         {
           "nombre": "Alquimia",
-          "nivel": 61,
-          "max": 75
+          "nivel": 87,
+          "max": 150
         },
         {
           "nombre": "Herboristería",
-          "nivel": 74,
+          "nivel": 84,
           "max": 150
         },
         {
           "nombre": "Cocina",
-          "nivel": 5,
+          "nivel": 17,
           "max": 75
         },
         {
           "nombre": "Pesca",
-          "nivel": 47,
-          "max": 75
+          "nivel": 75,
+          "max": 150
         },
         {
           "nombre": "Primeros auxilios",
@@ -2228,6 +2196,7 @@
         "Don Josechu",
         "Fran Furion",
         "Layrela Rondanit",
+        "Señor Ollivander",
         "Sugar Papy"
       ]
     },
@@ -2297,6 +2266,7 @@
         "Dio Hotmetal",
         "Fran Furion",
         "Layrela Rondanit",
+        "Señor Ollivander",
         "Sugar Papy"
       ]
     },
@@ -2345,6 +2315,7 @@
         "Don Josechu",
         "Fran Furion",
         "Layrela Rondanit",
+        "Señor Ollivander",
         "Sugar Papy"
       ]
     },
@@ -2366,6 +2337,7 @@
         "Don Josechu",
         "Fran Furion",
         "Layrela Rondanit",
+        "Señor Ollivander",
         "Sugar Papy"
       ]
     },
@@ -2471,6 +2443,7 @@
         "Fran Furion",
         "Genethika Brisaveloz",
         "Layrela Rondanit",
+        "Señor Ollivander",
         "Sugar Papy"
       ]
     },
@@ -2532,7 +2505,8 @@
         "Layrela Rondanit",
         "Señor Ollivander",
         "Sugar Papy",
-        "Takkaao Valengri"
+        "Takkaao Valengri",
+        "Vamagu Xysy"
       ]
     },
     {
@@ -2549,7 +2523,8 @@
         "Layrela Rondanit",
         "Señor Ollivander",
         "Sugar Papy",
-        "Takkaao Valengri"
+        "Takkaao Valengri",
+        "Vamagu Xysy"
       ]
     },
     {
@@ -2645,6 +2620,14 @@
       ]
     },
     {
+      "nombre": "Flask of Supreme Power",
+      "profesion": "Alquimia",
+      "calidad": "common",
+      "personajes": [
+        "Sugar Papy"
+      ]
+    },
+    {
       "nombre": "Free Action Potion",
       "profesion": "Alquimia",
       "calidad": "common",
@@ -2655,6 +2638,7 @@
         "Genethika Brisaveloz",
         "Ibu Profenus",
         "Layrela Rondanit",
+        "Señor Ollivander",
         "Sugar Papy"
       ]
     },
@@ -2753,6 +2737,7 @@
         "Dio Hotmetal",
         "Fran Furion",
         "Layrela Rondanit",
+        "Señor Ollivander",
         "Sugar Papy"
       ]
     },
@@ -2821,6 +2806,7 @@
         "Genethika Brisaveloz",
         "Ibu Profenus",
         "Layrela Rondanit",
+        "Señor Ollivander",
         "Sugar Papy"
       ]
     },
@@ -2938,6 +2924,7 @@
         "Genethika Brisaveloz",
         "Ibu Profenus",
         "Layrela Rondanit",
+        "Señor Ollivander",
         "Sugar Papy"
       ]
     },
@@ -3121,6 +3108,7 @@
         "Dio Hotmetal",
         "Fran Furion",
         "Layrela Rondanit",
+        "Señor Ollivander",
         "Sugar Papy"
       ]
     },
@@ -3290,6 +3278,14 @@
       ]
     },
     {
+      "nombre": "Transmute: Earth to Water",
+      "profesion": "Alquimia",
+      "calidad": "uncommon",
+      "personajes": [
+        "Sugar Papy"
+      ]
+    },
+    {
       "nombre": "Transmute: Fire to Earth",
       "profesion": "Alquimia",
       "calidad": "uncommon",
@@ -3355,6 +3351,7 @@
         "Dio Hotmetal",
         "Fran Furion",
         "Layrela Rondanit",
+        "Señor Ollivander",
         "Sugar Papy"
       ]
     },
@@ -3383,7 +3380,6 @@
       "calidad": "common",
       "personajes": [
         "Chaca Choochoo",
-        "Diana Flechaveloz",
         "Dum Bo",
         "Edoras Duskranger",
         "Flexita Shadowsoul",
@@ -3419,7 +3415,6 @@
         "Chaca Choochoo",
         "Coloso Tempestad",
         "Cuzcu Aker",
-        "Diana Flechaveloz",
         "Dio Hotmetal",
         "Don Josechu",
         "Dum Bo",
@@ -3507,6 +3502,7 @@
         "Micro Bolas",
         "Mosu Warryn",
         "Nindalf Pizpireta",
+        "Rosaleda Malaguista",
         "Runa Ruina",
         "Samael Thallanor",
         "Sr Byron",
@@ -3571,7 +3567,6 @@
         "Breezy Reaver",
         "Chaca Choochoo",
         "Coloso Tempestad",
-        "Diana Flechaveloz",
         "Dio Hotmetal",
         "Dum Bo",
         "Edoras Duskranger",
@@ -3597,6 +3592,7 @@
         "Palmira Natblida",
         "Reaper Dead",
         "Rhyomen Sukuna",
+        "Rosaleda Malaguista",
         "Runa Ruina",
         "Samael Thallanor",
         "Shiryoku Moonfury",
@@ -3618,7 +3614,6 @@
         "Betadine Pervinox",
         "Breezy Reaver",
         "Coloso Tempestad",
-        "Diana Flechaveloz",
         "Dio Hotmetal",
         "Flexita Shadowsoul",
         "Hugo Forjaluz",
@@ -3641,7 +3636,6 @@
         "Breezy Reaver",
         "Coloso Tempestad",
         "Cuzcu Aker",
-        "Diana Flechaveloz",
         "Dum Bo",
         "Edoras Duskranger",
         "Espartaco Gladiador",
@@ -3661,6 +3655,7 @@
         "Nimassus Pater",
         "Nindalf Pizpireta",
         "Palmira Natblida",
+        "Rosaleda Malaguista",
         "Shiryoku Moonfury",
         "Sr Byron",
         "Sugar Papy",
@@ -3693,6 +3688,7 @@
         "Manelhon Gargon",
         "Memas Tour",
         "Miakkes Shadowbow",
+        "Mosu Warryn",
         "Palmira Natblida",
         "Runa Ruina",
         "Shiryoku Moonfury",
@@ -3708,7 +3704,6 @@
         "Archi Amnesia",
         "Betadine Pervinox",
         "Coloso Tempestad",
-        "Diana Flechaveloz",
         "Dum Bo",
         "Edoras Duskranger",
         "Finn Felagund",
@@ -3759,7 +3754,6 @@
         "Chaca Choochoo",
         "Coloso Tempestad",
         "Cuzcu Aker",
-        "Diana Flechaveloz",
         "Dio Hotmetal",
         "Don Josechu",
         "Dum Bo",
@@ -3895,7 +3889,6 @@
         "Breezy Reaver",
         "Chaca Choochoo",
         "Coloso Tempestad",
-        "Diana Flechaveloz",
         "Dio Hotmetal",
         "Dum Bo",
         "Edoras Duskranger",
@@ -3920,6 +3913,7 @@
         "Palmira Natblida",
         "Reaper Dead",
         "Rhyomen Sukuna",
+        "Rosaleda Malaguista",
         "Runa Ruina",
         "Samael Thallanor",
         "Shiryoku Moonfury",
@@ -3944,7 +3938,6 @@
         "Breezy Reaver",
         "Chaca Choochoo",
         "Coloso Tempestad",
-        "Diana Flechaveloz",
         "Dio Hotmetal",
         "Dum Bo",
         "Edoras Duskranger",
@@ -3968,6 +3961,7 @@
         "Palmira Natblida",
         "Reaper Dead",
         "Rhyomen Sukuna",
+        "Rosaleda Malaguista",
         "Runa Ruina",
         "Samael Thallanor",
         "Shiryoku Moonfury",
@@ -3990,7 +3984,6 @@
         "Bartolo Tololo",
         "Chaca Choochoo",
         "Coloso Tempestad",
-        "Diana Flechaveloz",
         "Dum Bo",
         "Edoras Duskranger",
         "Espartaco Gladiador",
@@ -4045,7 +4038,6 @@
         "Breezy Reaver",
         "Chaca Choochoo",
         "Coloso Tempestad",
-        "Diana Flechaveloz",
         "Dum Bo",
         "Edoras Duskranger",
         "Espartaco Gladiador",
@@ -4076,7 +4068,6 @@
         "Breezy Reaver",
         "Chaca Choochoo",
         "Coloso Tempestad",
-        "Diana Flechaveloz",
         "Dio Hotmetal",
         "Dum Bo",
         "Edoras Duskranger",
@@ -4099,6 +4090,7 @@
         "Nimassus Pater",
         "Palmira Natblida",
         "Reaper Dead",
+        "Rosaleda Malaguista",
         "Runa Ruina",
         "Samael Thallanor",
         "Shiryoku Moonfury",
@@ -4183,7 +4175,6 @@
         "Breezy Reaver",
         "Coloso Tempestad",
         "Cuzcu Aker",
-        "Diana Flechaveloz",
         "Dum Bo",
         "Edoras Duskranger",
         "Espartaco Gladiador",
@@ -4244,7 +4235,6 @@
         "Chaca Choochoo",
         "Coloso Tempestad",
         "Cuzcu Aker",
-        "Diana Flechaveloz",
         "Dum Bo",
         "Edoras Duskranger",
         "Espartaco Gladiador",
@@ -4346,7 +4336,6 @@
         "Chaca Choochoo",
         "Coloso Tempestad",
         "Cuzcu Aker",
-        "Diana Flechaveloz",
         "Dio Hotmetal",
         "Don Josechu",
         "Dum Bo",
@@ -4471,7 +4460,6 @@
       "calidad": "common",
       "personajes": [
         "Coloso Tempestad",
-        "Diana Flechaveloz",
         "Dum Bo",
         "Finn Felagund",
         "Flexita Shadowsoul",
@@ -4479,7 +4467,9 @@
         "Kroketa Torreja",
         "La Pety",
         "Miakkes Shadowbow",
+        "Rosaleda Malaguista",
         "Shiryoku Moonfury",
+        "Vamagu Xysy",
         "Vichyssoise Velon"
       ]
     },
@@ -4554,6 +4544,7 @@
         "Memas Tour",
         "Mosu Warryn",
         "Reaper Dead",
+        "Rosaleda Malaguista",
         "Tankesito Khrih",
         "Tharindel Magnaluz",
         "Vichyssoise Velon"
@@ -4576,7 +4567,6 @@
         "Archi Amnesia",
         "Betadine Pervinox",
         "Coloso Tempestad",
-        "Diana Flechaveloz",
         "Dum Bo",
         "Edoras Duskranger",
         "Espartaco Gladiador",
@@ -4627,7 +4617,6 @@
         "Chaca Choochoo",
         "Coloso Tempestad",
         "Cuzcu Aker",
-        "Diana Flechaveloz",
         "Dio Hotmetal",
         "Dum Bo",
         "Espartaco Gladiador",
@@ -4700,7 +4689,6 @@
       "calidad": "common",
       "personajes": [
         "Chaca Choochoo",
-        "Diana Flechaveloz",
         "Dum Bo",
         "Edoras Duskranger",
         "Grimmjow Jaegerjakez",
@@ -4738,6 +4726,7 @@
         "Coloso Tempestad",
         "Edoras Duskranger",
         "Finn Felagund",
+        "Llamas Xx",
         "Shiryoku Moonfury",
         "Sugar Papy"
       ]
@@ -4760,7 +4749,6 @@
         "Betadine Pervinox",
         "Breezy Reaver",
         "Coloso Tempestad",
-        "Diana Flechaveloz",
         "Dio Hotmetal",
         "Dum Bo",
         "Edoras Duskranger",
@@ -4780,6 +4768,7 @@
         "Micro Bolas",
         "Mosu Warryn",
         "Palmira Natblida",
+        "Rosaleda Malaguista",
         "Runa Ruina",
         "Samael Thallanor",
         "Shiryoku Moonfury",
@@ -4801,7 +4790,6 @@
         "Breezy Reaver",
         "Chaca Choochoo",
         "Coloso Tempestad",
-        "Diana Flechaveloz",
         "Dio Hotmetal",
         "Dum Bo",
         "Flexita Shadowsoul",
@@ -4860,7 +4848,6 @@
         "Chaca Choochoo",
         "Coloso Tempestad",
         "Cuzcu Aker",
-        "Diana Flechaveloz",
         "Dio Hotmetal",
         "Don Josechu",
         "Dum Bo",
@@ -4928,7 +4915,6 @@
         "Archi Amnesia",
         "Betadine Pervinox",
         "Coloso Tempestad",
-        "Diana Flechaveloz",
         "Dum Bo",
         "Edoras Duskranger",
         "Espartaco Gladiador",
@@ -5040,7 +5026,6 @@
         "Chaca Choochoo",
         "Coloso Tempestad",
         "Cuzcu Aker",
-        "Diana Flechaveloz",
         "Dum Bo",
         "Edoras Duskranger",
         "Espartaco Gladiador",
@@ -5070,7 +5055,6 @@
       "personajes": [
         "Chaca Choochoo",
         "Coloso Tempestad",
-        "Diana Flechaveloz",
         "Dum Bo",
         "Edoras Duskranger",
         "Grimmjow Jaegerjakez",
@@ -5087,7 +5071,6 @@
         "Bartolo Tololo",
         "Blind Minds",
         "Coloso Tempestad",
-        "Diana Flechaveloz",
         "Dum Bo",
         "Edoras Duskranger",
         "Finn Felagund",
@@ -5105,6 +5088,7 @@
         "Nimassus Pater",
         "Palmira Natblida",
         "Reaper Dead",
+        "Rosaleda Malaguista",
         "Samael Thallanor",
         "Shiryoku Moonfury",
         "Tharindel Magnaluz",
@@ -5143,7 +5127,6 @@
         "Betadine Pervinox",
         "Breezy Reaver",
         "Coloso Tempestad",
-        "Diana Flechaveloz",
         "Dio Hotmetal",
         "Dum Bo",
         "Edoras Duskranger",
@@ -5183,7 +5166,6 @@
         "Chaca Choochoo",
         "Coloso Tempestad",
         "Cuzcu Aker",
-        "Diana Flechaveloz",
         "Dum Bo",
         "Edoras Duskranger",
         "Finn Felagund",
@@ -5215,7 +5197,6 @@
         "Chaca Choochoo",
         "Coloso Tempestad",
         "Cuzcu Aker",
-        "Diana Flechaveloz",
         "Dio Hotmetal",
         "Dum Bo",
         "Edoras Duskranger",
@@ -5318,13 +5299,13 @@
       "profesion": "Cocina",
       "calidad": "common",
       "personajes": [
-        "Diana Flechaveloz",
         "Dum Bo",
         "Ildaren Belisar",
         "Kadeharz Apsus",
         "Kroketa Torreja",
         "Layrela Rondanit",
         "Miakkes Shadowbow",
+        "Rosaleda Malaguista",
         "Shiryoku Moonfury",
         "Tom Kha",
         "Vichyssoise Velon"
@@ -5359,12 +5340,12 @@
       "personajes": [
         "Althez Sendagris",
         "Archi Amnesia",
+        "Arthas Yevon",
         "Bartolo Tololo",
         "Betadine Pervinox",
         "Chaca Choochoo",
         "Coloso Tempestad",
         "Cuzcu Aker",
-        "Diana Flechaveloz",
         "Dum Bo",
         "Edoras Duskranger",
         "Espartaco Gladiador",
@@ -5515,7 +5496,6 @@
       "personajes": [
         "Aurelio Amador",
         "Breezy Reaver",
-        "Diana Flechaveloz",
         "Edoras Duskranger",
         "Filps Pachamamamon",
         "Fitipaldi Sendaumbria",
@@ -5580,7 +5560,6 @@
       "calidad": "common",
       "personajes": [
         "Breezy Reaver",
-        "Diana Flechaveloz",
         "Fitipaldi Sendaumbria",
         "Samael Thallanor",
         "Tom Kha"
@@ -8141,6 +8120,7 @@
         "Españoleitor Españoleitor",
         "Khyoraku Shunsui",
         "Miakkes Shadowbow",
+        "Mosu Warryn",
         "Shiryoku Moonfury"
       ]
     },
@@ -8426,7 +8406,8 @@
       "personajes": [
         "Espartaco Gladiador",
         "Llamas Xx",
-        "Miakkes Shadowbow"
+        "Miakkes Shadowbow",
+        "Mosu Warryn"
       ]
     },
     {
@@ -10751,7 +10732,6 @@
       "profesion": "Peletería",
       "calidad": "uncommon",
       "personajes": [
-        "Diana Flechaveloz",
         "Palmira Natblida"
       ]
     },
@@ -10773,7 +10753,6 @@
       "profesion": "Peletería",
       "calidad": "uncommon",
       "personajes": [
-        "Diana Flechaveloz",
         "Edoras Duskranger",
         "Ildaren Belisar",
         "Kroketa Torreja",
@@ -10790,7 +10769,6 @@
       "calidad": "uncommon",
       "personajes": [
         "Aurelio Amador",
-        "Diana Flechaveloz",
         "Edoras Duskranger",
         "Ildaren Belisar",
         "Kroketa Torreja",
@@ -10860,7 +10838,6 @@
       "profesion": "Peletería",
       "calidad": "uncommon",
       "personajes": [
-        "Diana Flechaveloz",
         "Kroketa Torreja",
         "Norte Bayas",
         "Runa Ruina"
@@ -10942,7 +10919,6 @@
       "personajes": [
         "Aurelio Amador",
         "Breezy Reaver",
-        "Diana Flechaveloz",
         "Edoras Duskranger",
         "Fifi Fififran",
         "Filps Pachamamamon",
@@ -10966,7 +10942,6 @@
       "calidad": "common",
       "personajes": [
         "Aurelio Amador",
-        "Diana Flechaveloz",
         "Edoras Duskranger",
         "Ildaren Belisar",
         "Kroketa Torreja",
@@ -10985,7 +10960,6 @@
       "personajes": [
         "Aurelio Amador",
         "Breezy Reaver",
-        "Diana Flechaveloz",
         "Edoras Duskranger",
         "Fifi Fififran",
         "Filps Pachamamamon",
@@ -11009,7 +10983,6 @@
       "calidad": "common",
       "personajes": [
         "Aurelio Amador",
-        "Diana Flechaveloz",
         "Edoras Duskranger",
         "Ildaren Belisar",
         "Kroketa Torreja",
@@ -11039,7 +11012,6 @@
       "calidad": "common",
       "personajes": [
         "Aurelio Amador",
-        "Diana Flechaveloz",
         "Edoras Duskranger",
         "Manelhon Gargon",
         "Memas Tour",
@@ -11055,7 +11027,6 @@
       "calidad": "uncommon",
       "personajes": [
         "Aurelio Amador",
-        "Diana Flechaveloz",
         "Edoras Duskranger",
         "Ildaren Belisar",
         "Kroketa Torreja",
@@ -11074,7 +11045,6 @@
       "personajes": [
         "Aurelio Amador",
         "Breezy Reaver",
-        "Diana Flechaveloz",
         "Edoras Duskranger",
         "Ildaren Belisar",
         "Kroketa Torreja",
@@ -11094,7 +11064,6 @@
       "profesion": "Peletería",
       "calidad": "uncommon",
       "personajes": [
-        "Diana Flechaveloz",
         "Edoras Duskranger",
         "Kroketa Torreja",
         "Manelhon Gargon",
@@ -11118,7 +11087,6 @@
       "profesion": "Peletería",
       "calidad": "uncommon",
       "personajes": [
-        "Diana Flechaveloz",
         "Edoras Duskranger",
         "Ildaren Belisar",
         "Kroketa Torreja",
@@ -11136,7 +11104,6 @@
       "profesion": "Peletería",
       "calidad": "uncommon",
       "personajes": [
-        "Diana Flechaveloz",
         "Ildaren Belisar",
         "Kroketa Torreja",
         "Palmira Natblida"
@@ -11229,7 +11196,6 @@
       "profesion": "Peletería",
       "calidad": "uncommon",
       "personajes": [
-        "Diana Flechaveloz",
         "Edoras Duskranger",
         "Kroketa Torreja",
         "Memas Tour",
@@ -11243,7 +11209,6 @@
       "profesion": "Peletería",
       "calidad": "uncommon",
       "personajes": [
-        "Diana Flechaveloz",
         "Edoras Duskranger",
         "Kroketa Torreja",
         "Memas Tour",
@@ -11271,7 +11236,6 @@
       "calidad": "uncommon",
       "personajes": [
         "Breezy Reaver",
-        "Diana Flechaveloz",
         "Edoras Duskranger",
         "Ildaren Belisar",
         "Kroketa Torreja",
@@ -11291,7 +11255,6 @@
       "calidad": "uncommon",
       "personajes": [
         "Breezy Reaver",
-        "Diana Flechaveloz",
         "Edoras Duskranger",
         "Ildaren Belisar",
         "Kroketa Torreja",
@@ -11314,7 +11277,6 @@
       "personajes": [
         "Aurelio Amador",
         "Breezy Reaver",
-        "Diana Flechaveloz",
         "Edoras Duskranger",
         "Ildaren Belisar",
         "Kroketa Torreja",
@@ -11336,7 +11298,6 @@
       "calidad": "uncommon",
       "personajes": [
         "Breezy Reaver",
-        "Diana Flechaveloz",
         "Edoras Duskranger",
         "Ildaren Belisar",
         "Kroketa Torreja",
@@ -11356,7 +11317,6 @@
       "calidad": "uncommon",
       "personajes": [
         "Breezy Reaver",
-        "Diana Flechaveloz",
         "Edoras Duskranger",
         "Fifi Fififran",
         "Ildaren Belisar",
@@ -11379,7 +11339,6 @@
       "calidad": "uncommon",
       "personajes": [
         "Aurelio Amador",
-        "Diana Flechaveloz",
         "Edoras Duskranger",
         "Ildaren Belisar",
         "Kroketa Torreja",
@@ -11387,6 +11346,7 @@
         "Memas Tour",
         "Norte Bayas",
         "Palmira Natblida",
+        "Rosaleda Malaguista",
         "Tankesito Khrih",
         "Tom Kha"
       ]
@@ -11406,7 +11366,6 @@
       "calidad": "uncommon",
       "personajes": [
         "Breezy Reaver",
-        "Diana Flechaveloz",
         "Edoras Duskranger",
         "Ildaren Belisar",
         "Kroketa Torreja",
@@ -11414,6 +11373,7 @@
         "Memas Tour",
         "Norte Bayas",
         "Palmira Natblida",
+        "Rosaleda Malaguista",
         "Tankesito Khrih",
         "Tom Kha"
       ]
@@ -11431,7 +11391,6 @@
       "profesion": "Peletería",
       "calidad": "uncommon",
       "personajes": [
-        "Diana Flechaveloz",
         "Edoras Duskranger",
         "Ildaren Belisar",
         "Kroketa Torreja",
@@ -11439,6 +11398,7 @@
         "Memas Tour",
         "Norte Bayas",
         "Palmira Natblida",
+        "Rosaleda Malaguista",
         "Tankesito Khrih",
         "Tom Kha"
       ]
@@ -11448,7 +11408,6 @@
       "profesion": "Peletería",
       "calidad": "uncommon",
       "personajes": [
-        "Diana Flechaveloz",
         "Edoras Duskranger",
         "Kroketa Torreja",
         "Memas Tour",
@@ -11478,7 +11437,6 @@
       "profesion": "Peletería",
       "calidad": "uncommon",
       "personajes": [
-        "Diana Flechaveloz",
         "Edoras Duskranger",
         "Ildaren Belisar",
         "Kroketa Torreja",
@@ -11516,7 +11474,6 @@
       "profesion": "Peletería",
       "calidad": "uncommon",
       "personajes": [
-        "Diana Flechaveloz",
         "Edoras Duskranger",
         "Ildaren Belisar",
         "Kroketa Torreja",
@@ -11550,7 +11507,6 @@
       "profesion": "Peletería",
       "calidad": "uncommon",
       "personajes": [
-        "Diana Flechaveloz",
         "Edoras Duskranger",
         "Kroketa Torreja",
         "Memas Tour",
@@ -11564,7 +11520,6 @@
       "profesion": "Peletería",
       "calidad": "uncommon",
       "personajes": [
-        "Diana Flechaveloz",
         "Edoras Duskranger",
         "Kroketa Torreja",
         "Manelhon Gargon",
@@ -11599,7 +11554,6 @@
       "calidad": "uncommon",
       "personajes": [
         "Aurelio Amador",
-        "Diana Flechaveloz",
         "Edoras Duskranger",
         "Ildaren Belisar",
         "Kroketa Torreja",
@@ -11616,7 +11570,6 @@
       "profesion": "Peletería",
       "calidad": "uncommon",
       "personajes": [
-        "Diana Flechaveloz",
         "Edoras Duskranger",
         "Kroketa Torreja",
         "Memas Tour",
@@ -11631,7 +11584,6 @@
       "calidad": "uncommon",
       "personajes": [
         "Breezy Reaver",
-        "Diana Flechaveloz",
         "Edoras Duskranger",
         "Fifi Fififran",
         "Ildaren Belisar",
@@ -11655,7 +11607,6 @@
       "personajes": [
         "Aurelio Amador",
         "Breezy Reaver",
-        "Diana Flechaveloz",
         "Edoras Duskranger",
         "Fifi Fififran",
         "Filps Pachamamamon",
@@ -11680,7 +11631,6 @@
       "personajes": [
         "Aurelio Amador",
         "Breezy Reaver",
-        "Diana Flechaveloz",
         "Edoras Duskranger",
         "Fifi Fififran",
         "Filps Pachamamamon",
@@ -11705,7 +11655,6 @@
       "personajes": [
         "Aurelio Amador",
         "Breezy Reaver",
-        "Diana Flechaveloz",
         "Edoras Duskranger",
         "Fifi Fififran",
         "Filps Pachamamamon",
@@ -11730,7 +11679,6 @@
       "personajes": [
         "Aurelio Amador",
         "Breezy Reaver",
-        "Diana Flechaveloz",
         "Edoras Duskranger",
         "Fifi Fififran",
         "Filps Pachamamamon",
@@ -11755,7 +11703,6 @@
       "personajes": [
         "Aurelio Amador",
         "Breezy Reaver",
-        "Diana Flechaveloz",
         "Edoras Duskranger",
         "Fifi Fififran",
         "Filps Pachamamamon",
@@ -11779,7 +11726,6 @@
       "calidad": "common",
       "personajes": [
         "Aurelio Amador",
-        "Diana Flechaveloz",
         "Edoras Duskranger",
         "Ildaren Belisar",
         "Kroketa Torreja",
@@ -11797,7 +11743,6 @@
       "calidad": "common",
       "personajes": [
         "Aurelio Amador",
-        "Diana Flechaveloz",
         "Edoras Duskranger",
         "Ildaren Belisar",
         "Kroketa Torreja",
@@ -11837,7 +11782,6 @@
       "profesion": "Peletería",
       "calidad": "uncommon",
       "personajes": [
-        "Diana Flechaveloz",
         "Edoras Duskranger",
         "Kroketa Torreja",
         "Memas Tour",
@@ -11869,7 +11813,6 @@
       "profesion": "Peletería",
       "calidad": "uncommon",
       "personajes": [
-        "Diana Flechaveloz",
         "Edoras Duskranger",
         "Kroketa Torreja",
         "Manelhon Gargon",
@@ -11886,7 +11829,6 @@
       "calidad": "uncommon",
       "personajes": [
         "Aurelio Amador",
-        "Diana Flechaveloz",
         "Edoras Duskranger",
         "Kroketa Torreja",
         "Manelhon Gargon",
@@ -11911,7 +11853,6 @@
       "calidad": "uncommon",
       "personajes": [
         "Aurelio Amador",
-        "Diana Flechaveloz",
         "Edoras Duskranger",
         "Ildaren Belisar",
         "Kroketa Torreja",
@@ -11929,7 +11870,6 @@
       "personajes": [
         "Aurelio Amador",
         "Breezy Reaver",
-        "Diana Flechaveloz",
         "Edoras Duskranger",
         "Fifi Fififran",
         "Filps Pachamamamon",
@@ -11954,7 +11894,6 @@
       "personajes": [
         "Aurelio Amador",
         "Breezy Reaver",
-        "Diana Flechaveloz",
         "Edoras Duskranger",
         "Fifi Fififran",
         "Filps Pachamamamon",
@@ -11978,7 +11917,6 @@
       "calidad": "uncommon",
       "personajes": [
         "Breezy Reaver",
-        "Diana Flechaveloz",
         "Edoras Duskranger",
         "Ildaren Belisar",
         "Kroketa Torreja",
@@ -11999,7 +11937,6 @@
       "calidad": "uncommon",
       "personajes": [
         "Aurelio Amador",
-        "Diana Flechaveloz",
         "Edoras Duskranger",
         "Ildaren Belisar",
         "Kroketa Torreja",
@@ -12018,7 +11955,6 @@
       "calidad": "common",
       "personajes": [
         "Breezy Reaver",
-        "Diana Flechaveloz",
         "Edoras Duskranger",
         "Fifi Fififran",
         "Ildaren Belisar",
@@ -12055,7 +11991,6 @@
       "calidad": "common",
       "personajes": [
         "Aurelio Amador",
-        "Diana Flechaveloz",
         "Edoras Duskranger",
         "Kroketa Torreja",
         "Manelhon Gargon",
@@ -12073,7 +12008,6 @@
       "calidad": "common",
       "personajes": [
         "Aurelio Amador",
-        "Diana Flechaveloz",
         "Edoras Duskranger",
         "Ildaren Belisar",
         "Kroketa Torreja",
@@ -12169,7 +12103,6 @@
       "profesion": "Peletería",
       "calidad": "uncommon",
       "personajes": [
-        "Diana Flechaveloz",
         "Edoras Duskranger",
         "Ildaren Belisar",
         "Kroketa Torreja",
@@ -12195,7 +12128,6 @@
       "calidad": "uncommon",
       "personajes": [
         "Aurelio Amador",
-        "Diana Flechaveloz",
         "Edoras Duskranger",
         "Ildaren Belisar",
         "Kroketa Torreja",
@@ -12270,7 +12202,6 @@
       "calidad": "uncommon",
       "personajes": [
         "Aurelio Amador",
-        "Diana Flechaveloz",
         "Edoras Duskranger",
         "Ildaren Belisar",
         "Manelhon Gargon",
@@ -12309,7 +12240,6 @@
       "calidad": "uncommon",
       "personajes": [
         "Aurelio Amador",
-        "Diana Flechaveloz",
         "Edoras Duskranger",
         "Manelhon Gargon",
         "Memas Tour",
@@ -12324,7 +12254,6 @@
       "profesion": "Peletería",
       "calidad": "uncommon",
       "personajes": [
-        "Diana Flechaveloz",
         "Edoras Duskranger",
         "Kroketa Torreja",
         "Manelhon Gargon",
@@ -12450,7 +12379,6 @@
       "calidad": "rare",
       "personajes": [
         "Aurelio Amador",
-        "Diana Flechaveloz",
         "Edoras Duskranger",
         "Ildaren Belisar",
         "Kroketa Torreja",
@@ -12512,7 +12440,6 @@
       "calidad": "common",
       "personajes": [
         "Breezy Reaver",
-        "Diana Flechaveloz",
         "Edoras Duskranger",
         "Fifi Fififran",
         "Filps Pachamamamon",
@@ -12593,7 +12520,6 @@
       "calidad": "common",
       "personajes": [
         "Aurelio Amador",
-        "Diana Flechaveloz",
         "Edoras Duskranger",
         "Ildaren Belisar",
         "Manelhon Gargon",
@@ -12610,7 +12536,6 @@
       "calidad": "common",
       "personajes": [
         "Aurelio Amador",
-        "Diana Flechaveloz",
         "Edoras Duskranger",
         "Manelhon Gargon",
         "Memas Tour",
@@ -12637,7 +12562,6 @@
       "profesion": "Peletería",
       "calidad": "uncommon",
       "personajes": [
-        "Diana Flechaveloz",
         "Ildaren Belisar",
         "Kroketa Torreja",
         "Manelhon Gargon",
@@ -12736,7 +12660,6 @@
       "profesion": "Peletería",
       "calidad": "uncommon",
       "personajes": [
-        "Diana Flechaveloz",
         "Edoras Duskranger",
         "Kroketa Torreja",
         "Manelhon Gargon",
@@ -12752,7 +12675,6 @@
       "calidad": "rare",
       "personajes": [
         "Aurelio Amador",
-        "Diana Flechaveloz",
         "Edoras Duskranger",
         "Kroketa Torreja",
         "Manelhon Gargon",
@@ -12960,7 +12882,6 @@
         "Breezy Reaver",
         "Coloso Tempestad",
         "Cuzcu Aker",
-        "Diana Flechaveloz",
         "Dio Hotmetal",
         "Dum Bo",
         "Edoras Duskranger",
@@ -13019,7 +12940,6 @@
       "personajes": [
         "Arthas Yevon",
         "Breezy Reaver",
-        "Diana Flechaveloz",
         "Dio Hotmetal",
         "Flexita Shadowsoul",
         "Hugo Forjaluz",
@@ -13031,10 +12951,12 @@
         "Micro Bolas",
         "Nimassus Pater",
         "Norte Bayas",
+        "Rosaleda Malaguista",
         "Sr Byron",
         "Sugar Papy",
         "Tharindel Magnaluz",
         "Tom Kha",
+        "Vamagu Xysy",
         "Vichyssoise Velon"
       ]
     },
@@ -13077,13 +12999,11 @@
         "Lyriana Shadowsoul",
         "Nindalf Pizpireta",
         "Reaper Dead",
-        "Rosaleda Malaguista",
         "Saint Peligroxa",
         "Señor Ollivander",
         "Thundrik Volgrim",
         "Tio Richard",
         "Tommy Durum",
-        "Vamagu Xysy",
         "Vaporeta Pizpireta"
       ]
     },
@@ -13163,7 +13083,6 @@
         "Breezy Reaver",
         "Chaca Choochoo",
         "Coloso Tempestad",
-        "Diana Flechaveloz",
         "Dio Hotmetal",
         "Dum Bo",
         "Edoras Duskranger",
@@ -13272,7 +13191,6 @@
         "Breezy Reaver",
         "Chaca Choochoo",
         "Coloso Tempestad",
-        "Diana Flechaveloz",
         "Dio Hotmetal",
         "Dum Bo",
         "Edoras Duskranger",
@@ -13356,6 +13274,7 @@
         "Edoras Duskranger",
         "Espartaco Gladiador",
         "Españoleitor Españoleitor",
+        "Fitipaldi Sendaumbria",
         "Flexita Shadowsoul",
         "Genethika Brisaveloz",
         "Ildaren Belisar",
@@ -13370,6 +13289,7 @@
         "Palmira Natblida",
         "Runa Ruina",
         "Shiryoku Moonfury",
+        "Sugar Papy",
         "Tankesito Khrih",
         "Tio Richard"
       ]
@@ -13469,6 +13389,7 @@
         "Nindalf Pizpireta",
         "Norte Bayas",
         "Palmira Natblida",
+        "Rosaleda Malaguista",
         "Runa Ruina",
         "Samael Thallanor",
         "Señor Ollivander",
@@ -13495,7 +13416,6 @@
         "Chaca Choochoo",
         "Coloso Tempestad",
         "Cuzcu Aker",
-        "Diana Flechaveloz",
         "Dio Hotmetal",
         "Dum Bo",
         "Edoras Duskranger",
@@ -13555,6 +13475,7 @@
         "Edoras Duskranger",
         "Espartaco Gladiador",
         "Españoleitor Españoleitor",
+        "Fitipaldi Sendaumbria",
         "Flexita Shadowsoul",
         "Genethika Brisaveloz",
         "Ildaren Belisar",
@@ -13595,7 +13516,6 @@
         "Chaca Choochoo",
         "Coloso Tempestad",
         "Cuzcu Aker",
-        "Diana Flechaveloz",
         "Dio Hotmetal",
         "Dum Bo",
         "Edoras Duskranger",
@@ -13789,7 +13709,8 @@
         "Dum Bo",
         "Flexita Shadowsoul",
         "Ildaren Belisar",
-        "Mosu Warryn"
+        "Mosu Warryn",
+        "Sugar Papy"
       ]
     },
     {
@@ -14458,6 +14379,7 @@
       "calidad": "rare",
       "personajes": [
         "Dum Bo",
+        "Señor Ollivander",
         "Sr Byron"
       ]
     },
@@ -14851,7 +14773,8 @@
       "profesion": "Sastrería",
       "calidad": "rare",
       "personajes": [
-        "Nimassus Pater"
+        "Nimassus Pater",
+        "Rhyomen Sukuna"
       ]
     },
     {

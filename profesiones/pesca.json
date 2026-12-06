@@ -71,7 +71,7 @@
       "personaje": "Tanki Llo",
       "clase": "warlock",
       "raider": true,
-      "nivel": 200,
+      "nivel": 210,
       "max": 225,
       "pct": 0
     },
@@ -87,7 +87,7 @@
       "personaje": "Layrela Rondanit",
       "clase": "druid",
       "raider": true,
-      "nivel": 161,
+      "nivel": 165,
       "max": 225,
       "pct": 33
     },
@@ -156,14 +156,6 @@
       "pct": 33
     },
     {
-      "personaje": "Diana Flechaveloz",
-      "clase": "hunter",
-      "raider": false,
-      "nivel": 137,
-      "max": 150,
-      "pct": 33
-    },
-    {
       "personaje": "Tharindel Magnaluz",
       "clase": "paladin",
       "raider": false,
@@ -220,6 +212,14 @@
       "pct": 33
     },
     {
+      "personaje": "Arthas Yevon",
+      "clase": "paladin",
+      "raider": false,
+      "nivel": 109,
+      "max": 150,
+      "pct": 33
+    },
+    {
       "personaje": "Breezy Reaver",
       "clase": "shaman",
       "raider": false,
@@ -232,14 +232,6 @@
       "clase": "hunter",
       "raider": false,
       "nivel": 100,
-      "max": 150,
-      "pct": 33
-    },
-    {
-      "personaje": "Arthas Yevon",
-      "clase": "paladin",
-      "raider": false,
-      "nivel": 96,
       "max": 150,
       "pct": 33
     },
@@ -271,7 +263,7 @@
       "personaje": "Micro Bolas",
       "clase": "warlock",
       "raider": false,
-      "nivel": 75,
+      "nivel": 77,
       "max": 150,
       "pct": 33
     },
@@ -284,11 +276,19 @@
       "pct": 33
     },
     {
+      "personaje": "Rosaleda Malaguista",
+      "clase": "hunter",
+      "raider": false,
+      "nivel": 75,
+      "max": 150,
+      "pct": 33
+    },
+    {
       "personaje": "Vamagu Xysy",
       "clase": "druid",
       "raider": false,
-      "nivel": 47,
-      "max": 75,
+      "nivel": 75,
+      "max": 150,
       "pct": 33
     },
     {
@@ -320,14 +320,6 @@
       "clase": "rogue",
       "raider": false,
       "nivel": 30,
-      "max": 75,
-      "pct": 33
-    },
-    {
-      "personaje": "Rosaleda Malaguista",
-      "clase": "hunter",
-      "raider": false,
-      "nivel": 28,
       "max": 75,
       "pct": 33
     },
@@ -388,6 +380,14 @@
       "pct": 0
     },
     {
+      "personaje": "Althez Sendagris",
+      "clase": "paladin",
+      "raider": false,
+      "nivel": 6,
+      "max": 75,
+      "pct": 0
+    },
+    {
       "personaje": "Khyoraku Shunsui",
       "clase": "warrior",
       "raider": true,
@@ -398,14 +398,6 @@
     {
       "personaje": "Aeloria Shadowsoul",
       "clase": "priest",
-      "raider": false,
-      "nivel": 1,
-      "max": 75,
-      "pct": 0
-    },
-    {
-      "personaje": "Althez Sendagris",
-      "clase": "paladin",
       "raider": false,
       "nivel": 1,
       "max": 75,
@@ -557,8 +549,7 @@
             40,
             41,
             42,
-            43,
-            44
+            43
           ]
         },
         {

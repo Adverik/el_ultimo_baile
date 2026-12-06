@@ -52,18 +52,18 @@
       "pct": 33
     },
     {
-      "personaje": "Ildaren Belisar",
+      "personaje": "Palmira Natblida",
       "clase": "rogue",
       "raider": true,
-      "nivel": 288,
+      "nivel": 293,
       "max": 300,
       "pct": 33
     },
     {
-      "personaje": "Palmira Natblida",
+      "personaje": "Ildaren Belisar",
       "clase": "rogue",
       "raider": true,
-      "nivel": 285,
+      "nivel": 292,
       "max": 300,
       "pct": 33
     },
@@ -71,7 +71,7 @@
       "personaje": "Kroketa Torreja",
       "clase": "druid",
       "raider": false,
-      "nivel": 282,
+      "nivel": 283,
       "max": 300,
       "pct": 33
     },
@@ -79,7 +79,7 @@
       "personaje": "Reaper Dead",
       "clase": "paladin",
       "raider": false,
-      "nivel": 277,
+      "nivel": 278,
       "max": 300,
       "pct": 33
     },
@@ -89,14 +89,6 @@
       "raider": false,
       "nivel": 269,
       "max": 300,
-      "pct": 33
-    },
-    {
-      "personaje": "Diana Flechaveloz",
-      "clase": "hunter",
-      "raider": false,
-      "nivel": 225,
-      "max": 225,
       "pct": 33
     },
     {
@@ -140,6 +132,14 @@
       "pct": 33
     },
     {
+      "personaje": "Rosaleda Malaguista",
+      "clase": "hunter",
+      "raider": false,
+      "nivel": 117,
+      "max": 150,
+      "pct": 33
+    },
+    {
       "personaje": "Fifi Fififran",
       "clase": "hunter",
       "raider": false,
@@ -152,14 +152,6 @@
       "clase": "hunter",
       "raider": false,
       "nivel": 100,
-      "max": 150,
-      "pct": 33
-    },
-    {
-      "personaje": "Rosaleda Malaguista",
-      "clase": "hunter",
-      "raider": false,
-      "nivel": 91,
       "max": 150,
       "pct": 33
     },
@@ -221,8 +213,7 @@
             15,
             16,
             18,
-            19,
-            20
+            19
           ]
         },
         {
