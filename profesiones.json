@@ -1,5 +1,5 @@
 {
-  "actualizado": "2026-12-06",
+  "actualizado": "2026-12-07",
   "artesanos": [
     {
       "personaje": "Aeloria Shadowsoul",
@@ -87,7 +87,7 @@
         },
         {
           "nombre": "Primeros auxilios",
-          "nivel": 163,
+          "nivel": 190,
           "max": 225
         }
       ]
@@ -227,8 +227,8 @@
         },
         {
           "nombre": "Primeros auxilios",
-          "nivel": 135,
-          "max": 150
+          "nivel": 149,
+          "max": 225
         }
       ]
     },
@@ -529,8 +529,8 @@
       "profesiones": [
         {
           "nombre": "Peletería",
-          "nivel": 201,
-          "max": 225
+          "nivel": 219,
+          "max": 300
         },
         {
           "nombre": "Desuello",
@@ -593,7 +593,7 @@
       "profesiones": [
         {
           "nombre": "Minería",
-          "nivel": 181,
+          "nivel": 183,
           "max": 225
         },
         {
@@ -748,7 +748,7 @@
         },
         {
           "nombre": "Primeros auxilios",
-          "nivel": 210,
+          "nivel": 225,
           "max": 225
         }
       ]
@@ -937,17 +937,17 @@
       "profesiones": [
         {
           "nombre": "Peletería",
-          "nivel": 208,
+          "nivel": 210,
           "max": 300
         },
         {
           "nombre": "Desuello",
-          "nivel": 292,
+          "nivel": 294,
           "max": 300
         },
         {
           "nombre": "Cocina",
-          "nivel": 200,
+          "nivel": 203,
           "max": 225
         },
         {
@@ -1173,7 +1173,7 @@
       "profesiones": [
         {
           "nombre": "Minería",
-          "nivel": 275,
+          "nivel": 280,
           "max": 300
         },
         {
@@ -1311,7 +1311,7 @@
         },
         {
           "nombre": "Cocina",
-          "nivel": 247,
+          "nivel": 263,
           "max": 300
         },
         {
@@ -1321,7 +1321,7 @@
         },
         {
           "nombre": "Primeros auxilios",
-          "nivel": 239,
+          "nivel": 245,
           "max": 300
         }
       ]
@@ -1377,17 +1377,17 @@
       "profesiones": [
         {
           "nombre": "Minería",
-          "nivel": 222,
+          "nivel": 228,
           "max": 300
         },
         {
           "nombre": "Herrería",
-          "nivel": 200,
+          "nivel": 201,
           "max": 225
         },
         {
           "nombre": "Cocina",
-          "nivel": 278,
+          "nivel": 300,
           "max": 300
         },
         {
@@ -1468,8 +1468,8 @@
       "profesiones": [
         {
           "nombre": "Peletería",
-          "nivel": 180,
-          "max": 225
+          "nivel": 216,
+          "max": 300
         },
         {
           "nombre": "Desuello",
@@ -1505,7 +1505,7 @@
         },
         {
           "nombre": "Desuello",
-          "nivel": 293,
+          "nivel": 296,
           "max": 300
         },
         {
@@ -1520,7 +1520,7 @@
         },
         {
           "nombre": "Primeros auxilios",
-          "nivel": 255,
+          "nivel": 267,
           "max": 300
         }
       ]
@@ -1891,7 +1891,7 @@
       "profesiones": [
         {
           "nombre": "Minería",
-          "nivel": 218,
+          "nivel": 225,
           "max": 300
         },
         {
@@ -3958,6 +3958,7 @@
         "Manelhon Gargon",
         "Memas Tour",
         "Miakkes Shadowbow",
+        "Nimassus Pater",
         "Palmira Natblida",
         "Reaper Dead",
         "Rhyomen Sukuna",
@@ -4667,6 +4668,7 @@
         "Coloso Tempestad",
         "Edoras Duskranger",
         "Finn Felagund",
+        "Mosu Warryn",
         "Sugar Papy"
       ]
     },
@@ -4727,6 +4729,7 @@
         "Edoras Duskranger",
         "Finn Felagund",
         "Llamas Xx",
+        "Mosu Warryn",
         "Shiryoku Moonfury",
         "Sugar Papy"
       ]
@@ -4776,6 +4779,14 @@
         "Sugar Papy",
         "Tom Kha",
         "Vichyssoise Velon"
+      ]
+    },
+    {
+      "nombre": "Raptor Rouladen",
+      "profesion": "Cocina",
+      "calidad": "common",
+      "personajes": [
+        "Mosu Warryn"
       ]
     },
     {
@@ -6867,6 +6878,7 @@
       "profesion": "Encantamiento",
       "calidad": "common",
       "personajes": [
+        "Bartolo Tololo",
         "Dum Bo",
         "Finn Felagund",
         "Vichyssoise Velon"
@@ -8457,6 +8469,14 @@
         "Llamas Xx",
         "Mosu Warryn",
         "Shiryoku Moonfury"
+      ]
+    },
+    {
+      "nombre": "Mithril Shield Spike",
+      "profesion": "Herrería",
+      "calidad": "uncommon",
+      "personajes": [
+        "Mosu Warryn"
       ]
     },
     {
@@ -11147,6 +11167,7 @@
       "calidad": "rare",
       "personajes": [
         "Edoras Duskranger",
+        "Kroketa Torreja",
         "Memas Tour",
         "Palmira Natblida",
         "Tom Kha"
@@ -11157,6 +11178,7 @@
       "profesion": "Peletería",
       "calidad": "uncommon",
       "personajes": [
+        "Kroketa Torreja",
         "Memas Tour",
         "Palmira Natblida"
       ]
@@ -11166,6 +11188,7 @@
       "profesion": "Peletería",
       "calidad": "uncommon",
       "personajes": [
+        "Kroketa Torreja",
         "Memas Tour",
         "Palmira Natblida"
       ]
@@ -11535,8 +11558,10 @@
       "calidad": "uncommon",
       "personajes": [
         "Edoras Duskranger",
+        "Ildaren Belisar",
         "Manelhon Gargon",
         "Memas Tour",
+        "Norte Bayas",
         "Palmira Natblida"
       ]
     },
@@ -11980,6 +12005,7 @@
         "Ildaren Belisar",
         "Kroketa Torreja",
         "Memas Tour",
+        "Norte Bayas",
         "Palmira Natblida",
         "Rosaleda Malaguista",
         "Tankesito Khrih"
@@ -12191,8 +12217,10 @@
       "calidad": "uncommon",
       "personajes": [
         "Aurelio Amador",
+        "Edoras Duskranger",
         "Manelhon Gargon",
         "Memas Tour",
+        "Norte Bayas",
         "Palmira Natblida"
       ]
     },
@@ -12218,8 +12246,10 @@
       "calidad": "uncommon",
       "personajes": [
         "Aurelio Amador",
+        "Edoras Duskranger",
         "Manelhon Gargon",
         "Memas Tour",
+        "Norte Bayas",
         "Palmira Natblida"
       ]
     },
@@ -12228,6 +12258,7 @@
       "profesion": "Peletería",
       "calidad": "uncommon",
       "personajes": [
+        "Edoras Duskranger",
         "Ildaren Belisar",
         "Manelhon Gargon",
         "Memas Tour",
@@ -12293,6 +12324,7 @@
         "Edoras Duskranger",
         "Manelhon Gargon",
         "Memas Tour",
+        "Norte Bayas",
         "Palmira Natblida",
         "Tankesito Khrih"
       ]
@@ -12553,6 +12585,7 @@
         "Edoras Duskranger",
         "Manelhon Gargon",
         "Memas Tour",
+        "Norte Bayas",
         "Palmira Natblida",
         "Tankesito Khrih"
       ]
@@ -12610,6 +12643,7 @@
       "personajes": [
         "Edoras Duskranger",
         "Ildaren Belisar",
+        "Norte Bayas",
         "Palmira Natblida"
       ]
     },
@@ -12710,6 +12744,7 @@
         "Edoras Duskranger",
         "Manelhon Gargon",
         "Memas Tour",
+        "Norte Bayas",
         "Palmira Natblida",
         "Tankesito Khrih"
       ]
@@ -12722,6 +12757,7 @@
         "Edoras Duskranger",
         "Manelhon Gargon",
         "Memas Tour",
+        "Norte Bayas",
         "Palmira Natblida",
         "Tankesito Khrih"
       ]
@@ -12743,8 +12779,10 @@
       "profesion": "Peletería",
       "calidad": "uncommon",
       "personajes": [
+        "Edoras Duskranger",
         "Manelhon Gargon",
         "Memas Tour",
+        "Norte Bayas",
         "Palmira Natblida"
       ]
     },
@@ -12753,8 +12791,10 @@
       "profesion": "Peletería",
       "calidad": "uncommon",
       "personajes": [
+        "Edoras Duskranger",
         "Manelhon Gargon",
         "Memas Tour",
+        "Norte Bayas",
         "Palmira Natblida"
       ]
     },
@@ -13244,6 +13284,7 @@
         "Layrela Rondanit",
         "Llamas Xx",
         "Manelhon Gargon",
+        "Mosu Warryn",
         "Palmira Natblida",
         "Runa Ruina",
         "Shiryoku Moonfury"
@@ -13258,6 +13299,7 @@
         "Coloso Tempestad",
         "Edoras Duskranger",
         "Flexita Shadowsoul",
+        "La Pety",
         "Layrela Rondanit",
         "Llamas Xx",
         "Shiryoku Moonfury"
@@ -13268,6 +13310,7 @@
       "profesion": "Primeros auxilios",
       "calidad": "common",
       "personajes": [
+        "Archi Amnesia",
         "Aurelio Amador",
         "Coloso Tempestad",
         "Dum Bo",
