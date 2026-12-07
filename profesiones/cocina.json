@@ -257,7 +257,7 @@
       "raider": false,
       "nivel": 150,
       "max": 150,
-      "pct": 17
+      "pct": 18
     },
     {
       "personaje": "Tankesito Khrih",
@@ -281,7 +281,7 @@
       "raider": false,
       "nivel": 140,
       "max": 150,
-      "pct": 17
+      "pct": 18
     },
     {
       "personaje": "Samael Thallanor",
@@ -3858,6 +3858,7 @@
             28,
             29,
             30,
+            31,
             32,
             33,
             34,
@@ -4469,6 +4470,7 @@
             19,
             21,
             25,
+            34,
             35,
             37,
             40,

@@ -148,18 +148,18 @@
       "pct": 33
     },
     {
-      "personaje": "Nimassus Pater",
-      "clase": "priest",
-      "raider": true,
-      "nivel": 138,
+      "personaje": "Tharindel Magnaluz",
+      "clase": "paladin",
+      "raider": false,
+      "nivel": 139,
       "max": 150,
       "pct": 33
     },
     {
-      "personaje": "Tharindel Magnaluz",
-      "clase": "paladin",
-      "raider": false,
-      "nivel": 135,
+      "personaje": "Nimassus Pater",
+      "clase": "priest",
+      "raider": true,
+      "nivel": 138,
       "max": 150,
       "pct": 33
     },
@@ -239,7 +239,7 @@
       "personaje": "Vichyssoise Velon",
       "clase": "priest",
       "raider": false,
-      "nivel": 93,
+      "nivel": 96,
       "max": 150,
       "pct": 33
     },

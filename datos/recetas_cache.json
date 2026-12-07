@@ -1875,6 +1875,10 @@
     "calidad": "uncommon",
     "objeto": true
   },
+  "5686": {
+    "calidad": "uncommon",
+    "objeto": true
+  },
   "5687": {
     "calidad": "uncommon",
     "objeto": true
@@ -2423,6 +2427,10 @@
     "calidad": "common",
     "objeto": false
   },
+  "7528": {
+    "calidad": "common",
+    "objeto": false
+  },
   "7529": {
     "calidad": "common",
     "objeto": false
@@ -2952,6 +2960,10 @@
     "objeto": false
   },
   "11394": {
+    "calidad": "common",
+    "objeto": false
+  },
+  "11395": {
     "calidad": "common",
     "objeto": false
   },

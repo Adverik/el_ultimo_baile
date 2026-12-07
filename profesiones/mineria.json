@@ -137,13 +137,13 @@
       "raider": false,
       "nivel": 165,
       "max": 225,
-      "pct": 35
+      "pct": 47
     },
     {
       "personaje": "Samael Thallanor",
       "clase": "hunter",
       "raider": true,
-      "nivel": 159,
+      "nivel": 161,
       "max": 225,
       "pct": 35
     },
@@ -339,7 +339,8 @@
             10,
             12,
             13,
-            14
+            14,
+            16
           ]
         },
         {
@@ -480,7 +481,8 @@
             11,
             12,
             13,
-            14
+            14,
+            16
           ]
         },
         {

@@ -126,8 +126,8 @@
         },
         {
           "nombre": "Herrería",
-          "nivel": 125,
-          "max": 150
+          "nivel": 157,
+          "max": 225
         },
         {
           "nombre": "Cocina",
@@ -529,7 +529,7 @@
       "profesiones": [
         {
           "nombre": "Peletería",
-          "nivel": 219,
+          "nivel": 231,
           "max": 300
         },
         {
@@ -942,7 +942,7 @@
         },
         {
           "nombre": "Desuello",
-          "nivel": 294,
+          "nivel": 299,
           "max": 300
         },
         {
@@ -1677,7 +1677,7 @@
         },
         {
           "nombre": "Minería",
-          "nivel": 159,
+          "nivel": 161,
           "max": 225
         },
         {
@@ -1933,7 +1933,7 @@
         },
         {
           "nombre": "Pesca",
-          "nivel": 135,
+          "nivel": 139,
           "max": 150
         },
         {
@@ -2132,7 +2132,7 @@
       "profesiones": [
         {
           "nombre": "Sastrería",
-          "nivel": 190,
+          "nivel": 200,
           "max": 225
         },
         {
@@ -2147,7 +2147,7 @@
         },
         {
           "nombre": "Pesca",
-          "nivel": 93,
+          "nivel": 96,
           "max": 150
         },
         {
@@ -4138,6 +4138,7 @@
         "Samael Thallanor",
         "Shiryoku Moonfury",
         "Sr Byron",
+        "Tharindel Magnaluz",
         "Tom Kha",
         "Vichyssoise Velon"
       ]
@@ -4171,6 +4172,7 @@
       "personajes": [
         "Althez Sendagris",
         "Archi Amnesia",
+        "Arthas Yevon",
         "Bartolo Tololo",
         "Betadine Pervinox",
         "Breezy Reaver",
@@ -6214,6 +6216,14 @@
       ]
     },
     {
+      "nombre": "Enchant Chest - Greater Stats",
+      "profesion": "Encantamiento",
+      "calidad": "common",
+      "personajes": [
+        "Sr Byron"
+      ]
+    },
+    {
       "nombre": "Enchant Chest - Inferior Stamina",
       "profesion": "Encantamiento",
       "calidad": "common",
@@ -6291,7 +6301,8 @@
       "profesion": "Encantamiento",
       "calidad": "common",
       "personajes": [
-        "Dum Bo"
+        "Dum Bo",
+        "Sr Byron"
       ]
     },
     {
@@ -6599,7 +6610,8 @@
       "profesion": "Encantamiento",
       "calidad": "common",
       "personajes": [
-        "Finn Felagund"
+        "Finn Felagund",
+        "Sr Byron"
       ]
     },
     {
@@ -6731,6 +6743,14 @@
       "personajes": [
         "Dum Bo",
         "Finn Felagund",
+        "Sr Byron"
+      ]
+    },
+    {
+      "nombre": "Enchant Shield - Lesser Block",
+      "profesion": "Encantamiento",
+      "calidad": "common",
+      "personajes": [
         "Sr Byron"
       ]
     },
@@ -7989,6 +8009,7 @@
       "calidad": "uncommon",
       "personajes": [
         "Althez Sendagris",
+        "Arthas Yevon",
         "Coloso Tempestad",
         "Espartaco Gladiador",
         "Españoleitor Españoleitor",
@@ -8025,6 +8046,7 @@
       "calidad": "uncommon",
       "personajes": [
         "Althez Sendagris",
+        "Arthas Yevon",
         "Coloso Tempestad",
         "Espartaco Gladiador",
         "Khyoraku Shunsui",
@@ -8038,6 +8060,7 @@
       "calidad": "uncommon",
       "personajes": [
         "Althez Sendagris",
+        "Arthas Yevon",
         "Coloso Tempestad",
         "Espartaco Gladiador",
         "Españoleitor Españoleitor",
@@ -8189,6 +8212,7 @@
       "calidad": "common",
       "personajes": [
         "Althez Sendagris",
+        "Arthas Yevon",
         "Coloso Tempestad",
         "Espartaco Gladiador",
         "Españoleitor Españoleitor",
@@ -8407,6 +8431,7 @@
       "profesion": "Herrería",
       "calidad": "rare",
       "personajes": [
+        "Arthas Yevon",
         "Coloso Tempestad",
         "Shiryoku Moonfury"
       ]
@@ -8505,6 +8530,7 @@
       "calidad": "rare",
       "personajes": [
         "Althez Sendagris",
+        "Arthas Yevon",
         "Coloso Tempestad",
         "Khyoraku Shunsui",
         "Llamas Xx",
@@ -8611,6 +8637,7 @@
       "profesion": "Herrería",
       "calidad": "rare",
       "personajes": [
+        "Arthas Yevon",
         "Coloso Tempestad",
         "Shiryoku Moonfury"
       ]
@@ -8913,6 +8940,7 @@
       "profesion": "Herrería",
       "calidad": "rare",
       "personajes": [
+        "Arthas Yevon",
         "Coloso Tempestad",
         "Espartaco Gladiador",
         "Llamas Xx",
@@ -9323,6 +9351,7 @@
       "profesion": "Herrería",
       "calidad": "rare",
       "personajes": [
+        "Arthas Yevon",
         "Coloso Tempestad",
         "Llamas Xx",
         "Shiryoku Moonfury"
@@ -9701,6 +9730,7 @@
       "calidad": "common",
       "personajes": [
         "Cuzcu Aker",
+        "La Pety",
         "Tanki Llo"
       ]
     },
@@ -9709,6 +9739,7 @@
       "profesion": "Ingeniería",
       "calidad": "common",
       "personajes": [
+        "La Pety",
         "Tanki Llo"
       ]
     },
@@ -9718,6 +9749,7 @@
       "calidad": "uncommon",
       "personajes": [
         "Flexita Shadowsoul",
+        "La Pety",
         "Tanki Llo"
       ]
     },
@@ -9726,6 +9758,7 @@
       "profesion": "Ingeniería",
       "calidad": "uncommon",
       "personajes": [
+        "La Pety",
         "Tanki Llo"
       ]
     },
@@ -9735,6 +9768,7 @@
       "calidad": "uncommon",
       "personajes": [
         "Cuzcu Aker",
+        "La Pety",
         "Tanki Llo"
       ]
     },
@@ -9745,6 +9779,7 @@
       "personajes": [
         "Cuzcu Aker",
         "Flexita Shadowsoul",
+        "La Pety",
         "Tanki Llo"
       ]
     },
@@ -9754,6 +9789,7 @@
       "calidad": "uncommon",
       "personajes": [
         "Cuzcu Aker",
+        "La Pety",
         "Tanki Llo"
       ]
     },
@@ -9764,6 +9800,7 @@
       "personajes": [
         "Cuzcu Aker",
         "Flexita Shadowsoul",
+        "La Pety",
         "Tanki Llo"
       ]
     },
@@ -9935,6 +9972,7 @@
       "personajes": [
         "Cuzcu Aker",
         "Flexita Shadowsoul",
+        "La Pety",
         "Tanki Llo"
       ]
     },
@@ -10562,6 +10600,7 @@
       "calidad": "uncommon",
       "personajes": [
         "Althez Sendagris",
+        "Arthas Yevon",
         "Coloso Tempestad",
         "Cuzcu Aker",
         "Espartaco Gladiador",
@@ -10667,6 +10706,7 @@
       "calidad": "common",
       "personajes": [
         "Althez Sendagris",
+        "Arthas Yevon",
         "Coloso Tempestad",
         "Cuzcu Aker",
         "Espartaco Gladiador",
@@ -12225,6 +12265,14 @@
       ]
     },
     {
+      "nombre": "Nightscape Cloak",
+      "profesion": "Peletería",
+      "calidad": "uncommon",
+      "personajes": [
+        "Edoras Duskranger"
+      ]
+    },
+    {
       "nombre": "Nightscape Headband",
       "profesion": "Peletería",
       "calidad": "uncommon",
@@ -12668,6 +12716,7 @@
       "profesion": "Peletería",
       "calidad": "uncommon",
       "personajes": [
+        "Edoras Duskranger",
         "Memas Tour"
       ]
     },
