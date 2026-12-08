@@ -20,6 +20,14 @@
       "pct": 100
     },
     {
+      "personaje": "Ildaren Belisar",
+      "clase": "rogue",
+      "raider": true,
+      "nivel": 300,
+      "max": 300,
+      "pct": 33
+    },
+    {
       "personaje": "Manelhon Gargon",
       "clase": "shaman",
       "raider": true,
@@ -44,6 +52,14 @@
       "pct": 33
     },
     {
+      "personaje": "Palmira Natblida",
+      "clase": "rogue",
+      "raider": true,
+      "nivel": 300,
+      "max": 300,
+      "pct": 33
+    },
+    {
       "personaje": "Runa Ruina",
       "clase": "shaman",
       "raider": false,
@@ -52,26 +68,10 @@
       "pct": 33
     },
     {
-      "personaje": "Ildaren Belisar",
-      "clase": "rogue",
-      "raider": true,
-      "nivel": 299,
-      "max": 300,
-      "pct": 33
-    },
-    {
-      "personaje": "Palmira Natblida",
-      "clase": "rogue",
-      "raider": true,
-      "nivel": 296,
-      "max": 300,
-      "pct": 33
-    },
-    {
       "personaje": "Kroketa Torreja",
       "clase": "druid",
       "raider": false,
-      "nivel": 283,
+      "nivel": 286,
       "max": 300,
       "pct": 33
     },
@@ -92,6 +92,14 @@
       "pct": 33
     },
     {
+      "personaje": "Breezy Reaver",
+      "clase": "shaman",
+      "raider": false,
+      "nivel": 225,
+      "max": 300,
+      "pct": 33
+    },
+    {
       "personaje": "Fitipaldi Sendaumbria",
       "clase": "rogue",
       "raider": true,
@@ -104,14 +112,6 @@
       "clase": "hunter",
       "raider": true,
       "nivel": 225,
-      "max": 225,
-      "pct": 33
-    },
-    {
-      "personaje": "Breezy Reaver",
-      "clase": "shaman",
-      "raider": false,
-      "nivel": 222,
       "max": 225,
       "pct": 33
     },
@@ -135,8 +135,8 @@
       "personaje": "Rosaleda Malaguista",
       "clase": "hunter",
       "raider": false,
-      "nivel": 117,
-      "max": 150,
+      "nivel": 128,
+      "max": 225,
       "pct": 33
     },
     {
@@ -248,7 +248,7 @@
           },
           "quien": [
             1,
-            2
+            3
           ]
         },
         {

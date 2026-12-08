@@ -1,5 +1,5 @@
 {
-  "actualizado": "2026-12-07",
+  "actualizado": "2026-12-08",
   "artesanos": [
     {
       "personaje": "Aeloria Shadowsoul",
@@ -67,7 +67,7 @@
       "profesiones": [
         {
           "nombre": "Sastrería",
-          "nivel": 167,
+          "nivel": 194,
           "max": 225
         },
         {
@@ -227,7 +227,7 @@
         },
         {
           "nombre": "Primeros auxilios",
-          "nivel": 149,
+          "nivel": 154,
           "max": 225
         }
       ]
@@ -320,17 +320,17 @@
         },
         {
           "nombre": "Desuello",
-          "nivel": 222,
-          "max": 225
+          "nivel": 225,
+          "max": 300
         },
         {
           "nombre": "Cocina",
-          "nivel": 142,
+          "nivel": 150,
           "max": 150
         },
         {
           "nombre": "Pesca",
-          "nivel": 107,
+          "nivel": 108,
           "max": 150
         },
         {
@@ -439,7 +439,7 @@
     {
       "personaje": "Dio Hotmetal",
       "clase": "hunter",
-      "raider": false,
+      "raider": true,
       "profesiones": [
         {
           "nombre": "Alquimia",
@@ -497,7 +497,7 @@
       "profesiones": [
         {
           "nombre": "Sastrería",
-          "nivel": 284,
+          "nivel": 286,
           "max": 300
         },
         {
@@ -613,7 +613,7 @@
         },
         {
           "nombre": "Primeros auxilios",
-          "nivel": 247,
+          "nivel": 248,
           "max": 300
         }
       ]
@@ -760,12 +760,12 @@
       "profesiones": [
         {
           "nombre": "Minería",
-          "nivel": 275,
+          "nivel": 285,
           "max": 300
         },
         {
           "nombre": "Ingeniería",
-          "nivel": 268,
+          "nivel": 274,
           "max": 300
         },
         {
@@ -883,12 +883,12 @@
         },
         {
           "nombre": "Herrería",
-          "nivel": 134,
+          "nivel": 135,
           "max": 225
         },
         {
           "nombre": "Cocina",
-          "nivel": 131,
+          "nivel": 150,
           "max": 150
         },
         {
@@ -898,7 +898,7 @@
         },
         {
           "nombre": "Primeros auxilios",
-          "nivel": 149,
+          "nivel": 150,
           "max": 150
         }
       ]
@@ -915,18 +915,18 @@
         },
         {
           "nombre": "Herboristería",
-          "nivel": 195,
-          "max": 225
+          "nivel": 215,
+          "max": 300
         },
         {
           "nombre": "Cocina",
-          "nivel": 213,
+          "nivel": 223,
           "max": 225
         },
         {
           "nombre": "Pesca",
           "nivel": 150,
-          "max": 150
+          "max": 225
         }
       ]
     },
@@ -937,12 +937,12 @@
       "profesiones": [
         {
           "nombre": "Peletería",
-          "nivel": 210,
+          "nivel": 212,
           "max": 300
         },
         {
           "nombre": "Desuello",
-          "nivel": 299,
+          "nivel": 300,
           "max": 300
         },
         {
@@ -1023,7 +1023,7 @@
       "profesiones": [
         {
           "nombre": "Sastrería",
-          "nivel": 174,
+          "nivel": 177,
           "max": 225
         },
         {
@@ -1082,7 +1082,7 @@
         },
         {
           "nombre": "Desuello",
-          "nivel": 283,
+          "nivel": 286,
           "max": 300
         },
         {
@@ -1141,7 +1141,7 @@
       "profesiones": [
         {
           "nombre": "Alquimia",
-          "nivel": 287,
+          "nivel": 289,
           "max": 300
         },
         {
@@ -1156,7 +1156,7 @@
         },
         {
           "nombre": "Pesca",
-          "nivel": 165,
+          "nivel": 167,
           "max": 225
         },
         {
@@ -1188,7 +1188,7 @@
         },
         {
           "nombre": "Pesca",
-          "nivel": 139,
+          "nivel": 140,
           "max": 150
         },
         {
@@ -1237,7 +1237,7 @@
       "profesiones": [
         {
           "nombre": "Peletería",
-          "nivel": 250,
+          "nivel": 265,
           "max": 300
         },
         {
@@ -1301,12 +1301,12 @@
       "profesiones": [
         {
           "nombre": "Minería",
-          "nivel": 205,
+          "nivel": 211,
           "max": 300
         },
         {
           "nombre": "Herrería",
-          "nivel": 183,
+          "nivel": 193,
           "max": 225
         },
         {
@@ -1377,13 +1377,13 @@
       "profesiones": [
         {
           "nombre": "Minería",
-          "nivel": 228,
+          "nivel": 242,
           "max": 300
         },
         {
           "nombre": "Herrería",
-          "nivel": 201,
-          "max": 225
+          "nivel": 207,
+          "max": 300
         },
         {
           "nombre": "Cocina",
@@ -1397,7 +1397,7 @@
         },
         {
           "nombre": "Primeros auxilios",
-          "nivel": 240,
+          "nivel": 270,
           "max": 300
         }
       ]
@@ -1500,12 +1500,12 @@
       "profesiones": [
         {
           "nombre": "Peletería",
-          "nivel": 225,
+          "nivel": 238,
           "max": 300
         },
         {
           "nombre": "Desuello",
-          "nivel": 296,
+          "nivel": 300,
           "max": 300
         },
         {
@@ -1520,7 +1520,7 @@
         },
         {
           "nombre": "Primeros auxilios",
-          "nivel": 267,
+          "nivel": 277,
           "max": 300
         }
       ]
@@ -1564,7 +1564,7 @@
         },
         {
           "nombre": "Encantamiento",
-          "nivel": 59,
+          "nivel": 60,
           "max": 75
         },
         {
@@ -1581,17 +1581,17 @@
       "profesiones": [
         {
           "nombre": "Peletería",
-          "nivel": 70,
+          "nivel": 76,
           "max": 150
         },
         {
           "nombre": "Desuello",
-          "nivel": 117,
-          "max": 150
+          "nivel": 128,
+          "max": 225
         },
         {
           "nombre": "Cocina",
-          "nivel": 110,
+          "nivel": 120,
           "max": 150
         },
         {
@@ -1601,7 +1601,7 @@
         },
         {
           "nombre": "Primeros auxilios",
-          "nivel": 66,
+          "nivel": 71,
           "max": 150
         }
       ]
@@ -1741,7 +1741,7 @@
         },
         {
           "nombre": "Herrería",
-          "nivel": 252,
+          "nivel": 253,
           "max": 300
         },
         {
@@ -2068,12 +2068,12 @@
       "profesiones": [
         {
           "nombre": "Alquimia",
-          "nivel": 87,
+          "nivel": 99,
           "max": 150
         },
         {
           "nombre": "Herboristería",
-          "nivel": 84,
+          "nivel": 98,
           "max": 150
         },
         {
@@ -2132,17 +2132,17 @@
       "profesiones": [
         {
           "nombre": "Sastrería",
+          "nivel": 215,
+          "max": 300
+        },
+        {
+          "nombre": "Encantamiento",
           "nivel": 200,
           "max": 225
         },
         {
-          "nombre": "Encantamiento",
-          "nivel": 191,
-          "max": 225
-        },
-        {
           "nombre": "Cocina",
-          "nivel": 265,
+          "nivel": 280,
           "max": 300
         },
         {
@@ -2558,7 +2558,8 @@
         "Ibu Profenus",
         "Layrela Rondanit",
         "Señor Ollivander",
-        "Sugar Papy"
+        "Sugar Papy",
+        "Vamagu Xysy"
       ]
     },
     {
@@ -2649,6 +2650,14 @@
       "personajes": [
         "Dio Hotmetal",
         "Fran Furion",
+        "Sugar Papy"
+      ]
+    },
+    {
+      "nombre": "Frost Oil",
+      "profesion": "Alquimia",
+      "calidad": "common",
+      "personajes": [
         "Sugar Papy"
       ]
     },
@@ -2898,6 +2907,14 @@
     },
     {
       "nombre": "Major Frenzy Potion",
+      "profesion": "Alquimia",
+      "calidad": "common",
+      "personajes": [
+        "Sugar Papy"
+      ]
+    },
+    {
+      "nombre": "Major Mana Potion",
       "profesion": "Alquimia",
       "calidad": "common",
       "personajes": [
@@ -3171,6 +3188,14 @@
       ]
     },
     {
+      "nombre": "Shadow Oil",
+      "profesion": "Alquimia",
+      "calidad": "common",
+      "personajes": [
+        "Sugar Papy"
+      ]
+    },
+    {
       "nombre": "Shadow Protection Potion",
       "profesion": "Alquimia",
       "calidad": "common",
@@ -3328,6 +3353,14 @@
         "Dio Hotmetal",
         "Fran Furion",
         "Layrela Rondanit",
+        "Sugar Papy"
+      ]
+    },
+    {
+      "nombre": "Transmute: Water to Air",
+      "profesion": "Alquimia",
+      "calidad": "uncommon",
+      "personajes": [
         "Sugar Papy"
       ]
     },
@@ -3493,6 +3526,7 @@
         "Breezy Reaver",
         "Coloso Tempestad",
         "Dum Bo",
+        "Hugo Forjaluz",
         "Jonaver Legends",
         "Kadeharz Apsus",
         "Khyoraku Shunsui",
@@ -3536,6 +3570,7 @@
         "Coloso Tempestad",
         "Dum Bo",
         "Espartaco Gladiador",
+        "Hugo Forjaluz",
         "Ibu Profenus",
         "Khyoraku Shunsui",
         "Kroketa Torreja",
@@ -3722,6 +3757,7 @@
         "Shiryoku Moonfury",
         "Sugar Papy",
         "Tankesito Khrih",
+        "Tanki Llo",
         "Vichyssoise Velon"
       ]
     },
@@ -3833,7 +3869,8 @@
       "personajes": [
         "Chaca Choochoo",
         "Coloso Tempestad",
-        "Layrela Rondanit"
+        "Layrela Rondanit",
+        "Vichyssoise Velon"
       ]
     },
     {
@@ -3848,6 +3885,7 @@
         "Dum Bo",
         "Finn Felagund",
         "Flexita Shadowsoul",
+        "Hugo Forjaluz",
         "Ibu Profenus",
         "Kroketa Torreja",
         "Layrela Rondanit",
@@ -3983,6 +4021,7 @@
         "Archi Amnesia",
         "Arthas Yevon",
         "Bartolo Tololo",
+        "Breezy Reaver",
         "Chaca Choochoo",
         "Coloso Tempestad",
         "Dum Bo",
@@ -3990,6 +4029,7 @@
         "Espartaco Gladiador",
         "Finn Felagund",
         "Flexita Shadowsoul",
+        "Hugo Forjaluz",
         "Ibu Profenus",
         "Jonaver Legends",
         "Khyoraku Shunsui",
@@ -4019,6 +4059,7 @@
         "Breezy Reaver",
         "Coloso Tempestad",
         "Dum Bo",
+        "Hugo Forjaluz",
         "Kroketa Torreja",
         "Manelhon Gargon",
         "Memas Tour",
@@ -4150,6 +4191,7 @@
       "personajes": [
         "Betadine Pervinox",
         "Espartaco Gladiador",
+        "Ibu Profenus",
         "Ildaren Belisar",
         "Layrela Rondanit",
         "Vichyssoise Velon"
@@ -4273,6 +4315,7 @@
         "Edoras Duskranger",
         "Flexita Shadowsoul",
         "Grimmjow Jaegerjakez",
+        "Hugo Forjaluz",
         "Jonaver Legends",
         "Khyoraku Shunsui",
         "Kroketa Torreja",
@@ -4311,6 +4354,7 @@
       "personajes": [
         "Edoras Duskranger",
         "Flexita Shadowsoul",
+        "Ibu Profenus",
         "Ildaren Belisar",
         "Kroketa Torreja",
         "Layrela Rondanit",
@@ -4462,6 +4506,7 @@
       "profesion": "Cocina",
       "calidad": "common",
       "personajes": [
+        "Bartolo Tololo",
         "Coloso Tempestad",
         "Dum Bo",
         "Finn Felagund",
@@ -4654,6 +4699,7 @@
         "Edoras Duskranger",
         "Espartaco Gladiador",
         "Finn Felagund",
+        "Ibu Profenus",
         "Ildaren Belisar",
         "Kroketa Torreja",
         "Layrela Rondanit",
@@ -4779,6 +4825,7 @@
         "Shiryoku Moonfury",
         "Sr Byron",
         "Sugar Papy",
+        "Tanki Llo",
         "Tom Kha",
         "Vichyssoise Velon"
       ]
@@ -4806,6 +4853,7 @@
         "Dio Hotmetal",
         "Dum Bo",
         "Flexita Shadowsoul",
+        "Hugo Forjaluz",
         "Jonaver Legends",
         "Khyoraku Shunsui",
         "Kroketa Torreja",
@@ -5044,6 +5092,7 @@
         "Espartaco Gladiador",
         "Finn Felagund",
         "Flexita Shadowsoul",
+        "Hugo Forjaluz",
         "Khyoraku Shunsui",
         "Kroketa Torreja",
         "La Pety",
@@ -5091,6 +5140,7 @@
         "Flexita Shadowsoul",
         "Fran Furion",
         "Grimmjow Jaegerjakez",
+        "Hugo Forjaluz",
         "Ibu Profenus",
         "Ildaren Belisar",
         "Jonaver Legends",
@@ -5333,6 +5383,7 @@
         "Cuzcu Aker",
         "Dum Bo",
         "Espartaco Gladiador",
+        "Hugo Forjaluz",
         "Ibu Profenus",
         "Kroketa Torreja",
         "Vichyssoise Velon"
@@ -5484,6 +5535,7 @@
         "Edoras Duskranger",
         "Flexita Shadowsoul",
         "Grimmjow Jaegerjakez",
+        "Hugo Forjaluz",
         "Jonaver Legends",
         "Khyoraku Shunsui",
         "Kroketa Torreja",
@@ -5543,6 +5595,7 @@
       "calidad": "common",
       "personajes": [
         "Aurelio Amador",
+        "Breezy Reaver",
         "Edoras Duskranger",
         "Ildaren Belisar",
         "Kroketa Torreja",
@@ -5563,8 +5616,7 @@
         "Fifi Fififran",
         "Filps Pachamamamon",
         "Lyriana Shadowsoul",
-        "Nindalf Pizpireta",
-        "Rosaleda Malaguista"
+        "Nindalf Pizpireta"
       ]
     },
     {
@@ -5572,8 +5624,8 @@
       "profesion": "Desuello",
       "calidad": "common",
       "personajes": [
-        "Breezy Reaver",
         "Fitipaldi Sendaumbria",
+        "Rosaleda Malaguista",
         "Samael Thallanor",
         "Tom Kha"
       ]
@@ -5681,7 +5733,8 @@
         "Bartolo Tololo",
         "Dum Bo",
         "Finn Felagund",
-        "Sr Byron"
+        "Sr Byron",
+        "Vichyssoise Velon"
       ]
     },
     {
@@ -5823,7 +5876,8 @@
         "Bartolo Tololo",
         "Dum Bo",
         "Finn Felagund",
-        "Sr Byron"
+        "Sr Byron",
+        "Vichyssoise Velon"
       ]
     },
     {
@@ -6128,7 +6182,8 @@
         "Bartolo Tololo",
         "Dum Bo",
         "Finn Felagund",
-        "Sr Byron"
+        "Sr Byron",
+        "Vichyssoise Velon"
       ]
     },
     {
@@ -6139,7 +6194,8 @@
         "Bartolo Tololo",
         "Dum Bo",
         "Finn Felagund",
-        "Sr Byron"
+        "Sr Byron",
+        "Vichyssoise Velon"
       ]
     },
     {
@@ -6200,7 +6256,8 @@
         "Bartolo Tololo",
         "Dum Bo",
         "Finn Felagund",
-        "Sr Byron"
+        "Sr Byron",
+        "Vichyssoise Velon"
       ]
     },
     {
@@ -6293,7 +6350,8 @@
         "Bartolo Tololo",
         "Dum Bo",
         "Finn Felagund",
-        "Sr Byron"
+        "Sr Byron",
+        "Vichyssoise Velon"
       ]
     },
     {
@@ -6427,7 +6485,8 @@
         "Bartolo Tololo",
         "Dum Bo",
         "Finn Felagund",
-        "Sr Byron"
+        "Sr Byron",
+        "Vichyssoise Velon"
       ]
     },
     {
@@ -6656,7 +6715,8 @@
       "profesion": "Encantamiento",
       "calidad": "common",
       "personajes": [
-        "Dum Bo"
+        "Dum Bo",
+        "Vichyssoise Velon"
       ]
     },
     {
@@ -6813,7 +6873,8 @@
         "Bartolo Tololo",
         "Dum Bo",
         "Finn Felagund",
-        "Sr Byron"
+        "Sr Byron",
+        "Vichyssoise Velon"
       ]
     },
     {
@@ -6945,7 +7006,8 @@
         "Bartolo Tololo",
         "Dum Bo",
         "Finn Felagund",
-        "Sr Byron"
+        "Sr Byron",
+        "Vichyssoise Velon"
       ]
     },
     {
@@ -7013,7 +7075,8 @@
         "Bartolo Tololo",
         "Dum Bo",
         "Finn Felagund",
-        "Sr Byron"
+        "Sr Byron",
+        "Vichyssoise Velon"
       ]
     },
     {
@@ -7197,7 +7260,8 @@
         "Bartolo Tololo",
         "Dum Bo",
         "Finn Felagund",
-        "Sr Byron"
+        "Sr Byron",
+        "Vichyssoise Velon"
       ]
     },
     {
@@ -7228,6 +7292,7 @@
         "Dio Hotmetal",
         "Don Josechu",
         "Fran Furion",
+        "Ibu Profenus",
         "Layrela Rondanit",
         "Sugar Papy",
         "Tommy Durum"
@@ -7262,6 +7327,7 @@
         "Dio Hotmetal",
         "Don Josechu",
         "Fran Furion",
+        "Ibu Profenus",
         "Layrela Rondanit",
         "Sugar Papy",
         "Tommy Durum"
@@ -7305,7 +7371,6 @@
       "calidad": "common",
       "personajes": [
         "Genethika Brisaveloz",
-        "Ibu Profenus",
         "Reaper Dead"
       ]
     },
@@ -7315,7 +7380,6 @@
       "calidad": "common",
       "personajes": [
         "Genethika Brisaveloz",
-        "Ibu Profenus",
         "Reaper Dead"
       ]
     },
@@ -7692,6 +7756,7 @@
         "Coloso Tempestad",
         "Espartaco Gladiador",
         "Españoleitor Españoleitor",
+        "Hugo Forjaluz",
         "Miakkes Shadowbow",
         "Tharindel Magnaluz"
       ]
@@ -7928,6 +7993,7 @@
         "Hugo Forjaluz",
         "Khyoraku Shunsui",
         "Llamas Xx",
+        "Miakkes Shadowbow",
         "Mosu Warryn",
         "Shiryoku Moonfury",
         "Tharindel Magnaluz"
@@ -7957,7 +8023,8 @@
         "Espartaco Gladiador",
         "Khyoraku Shunsui",
         "Llamas Xx",
-        "Miakkes Shadowbow"
+        "Miakkes Shadowbow",
+        "Mosu Warryn"
       ]
     },
     {
@@ -7998,6 +8065,7 @@
         "Hugo Forjaluz",
         "Khyoraku Shunsui",
         "Llamas Xx",
+        "Miakkes Shadowbow",
         "Mosu Warryn",
         "Shiryoku Moonfury",
         "Tharindel Magnaluz"
@@ -8892,6 +8960,7 @@
       "personajes": [
         "Coloso Tempestad",
         "Españoleitor Españoleitor",
+        "Hugo Forjaluz",
         "Miakkes Shadowbow",
         "Shiryoku Moonfury"
       ]
@@ -10025,6 +10094,14 @@
       ]
     },
     {
+      "nombre": "Masterwork Target Dummy",
+      "profesion": "Ingeniería",
+      "calidad": "common",
+      "personajes": [
+        "Tanki Llo"
+      ]
+    },
+    {
       "nombre": "Mechanical Repair Kit",
       "profesion": "Ingeniería",
       "calidad": "common",
@@ -10358,6 +10435,14 @@
       "calidad": "uncommon",
       "personajes": [
         "La Pety",
+        "Tanki Llo"
+      ]
+    },
+    {
+      "nombre": "Thorium Tube",
+      "profesion": "Ingeniería",
+      "calidad": "common",
+      "personajes": [
         "Tanki Llo"
       ]
     },
@@ -10776,6 +10861,7 @@
         "Flexita Shadowsoul",
         "La Pety",
         "Llamas Xx",
+        "Mosu Warryn",
         "Shiryoku Moonfury"
       ]
     },
@@ -10802,6 +10888,7 @@
       "personajes": [
         "Edoras Duskranger",
         "Kroketa Torreja",
+        "Manelhon Gargon",
         "Memas Tour",
         "Norte Bayas",
         "Palmira Natblida",
@@ -10867,6 +10954,14 @@
       ]
     },
     {
+      "nombre": "Black Dragonscale Breastplate",
+      "profesion": "Peletería",
+      "calidad": "rare",
+      "personajes": [
+        "Manelhon Gargon"
+      ]
+    },
+    {
       "nombre": "Black Whelp Cloak",
       "profesion": "Peletería",
       "calidad": "uncommon",
@@ -10905,6 +11000,14 @@
     },
     {
       "nombre": "Blue Suede Gloves",
+      "profesion": "Peletería",
+      "calidad": "uncommon",
+      "personajes": [
+        "Manelhon Gargon"
+      ]
+    },
+    {
+      "nombre": "Blue Suede Pants",
       "profesion": "Peletería",
       "calidad": "uncommon",
       "personajes": [
@@ -11050,6 +11153,7 @@
         "Memas Tour",
         "Norte Bayas",
         "Palmira Natblida",
+        "Rosaleda Malaguista",
         "Runa Ruina",
         "Tankesito Khrih",
         "Tom Kha"
@@ -11073,6 +11177,7 @@
       "personajes": [
         "Aurelio Amador",
         "Edoras Duskranger",
+        "Ildaren Belisar",
         "Manelhon Gargon",
         "Memas Tour",
         "Norte Bayas",
@@ -11248,6 +11353,7 @@
       "personajes": [
         "Edoras Duskranger",
         "Kroketa Torreja",
+        "Manelhon Gargon",
         "Memas Tour",
         "Norte Bayas",
         "Palmira Natblida",
@@ -11261,6 +11367,7 @@
       "personajes": [
         "Edoras Duskranger",
         "Kroketa Torreja",
+        "Manelhon Gargon",
         "Memas Tour",
         "Norte Bayas",
         "Palmira Natblida",
@@ -11274,6 +11381,7 @@
       "personajes": [
         "Edoras Duskranger",
         "Kroketa Torreja",
+        "Manelhon Gargon",
         "Memas Tour",
         "Norte Bayas",
         "Palmira Natblida",
@@ -11473,6 +11581,7 @@
       "personajes": [
         "Edoras Duskranger",
         "Kroketa Torreja",
+        "Manelhon Gargon",
         "Memas Tour",
         "Norte Bayas",
         "Palmira Natblida",
@@ -11526,6 +11635,7 @@
       "personajes": [
         "Edoras Duskranger",
         "Kroketa Torreja",
+        "Manelhon Gargon",
         "Memas Tour",
         "Norte Bayas",
         "Palmira Natblida",
@@ -11544,6 +11654,7 @@
         "Memas Tour",
         "Norte Bayas",
         "Palmira Natblida",
+        "Rosaleda Malaguista",
         "Tankesito Khrih",
         "Tom Kha"
       ]
@@ -11572,6 +11683,7 @@
       "personajes": [
         "Edoras Duskranger",
         "Kroketa Torreja",
+        "Manelhon Gargon",
         "Memas Tour",
         "Norte Bayas",
         "Palmira Natblida",
@@ -11637,6 +11749,7 @@
       "personajes": [
         "Edoras Duskranger",
         "Kroketa Torreja",
+        "Manelhon Gargon",
         "Memas Tour",
         "Norte Bayas",
         "Palmira Natblida",
@@ -11826,6 +11939,7 @@
       "personajes": [
         "Edoras Duskranger",
         "Kroketa Torreja",
+        "Manelhon Gargon",
         "Memas Tour",
         "Norte Bayas",
         "Palmira Natblida",
@@ -11849,10 +11963,19 @@
       "personajes": [
         "Edoras Duskranger",
         "Kroketa Torreja",
+        "Manelhon Gargon",
         "Memas Tour",
         "Norte Bayas",
         "Palmira Natblida",
         "Tankesito Khrih"
+      ]
+    },
+    {
+      "nombre": "Heavy Scorpid Bracers",
+      "profesion": "Peletería",
+      "calidad": "uncommon",
+      "personajes": [
+        "Manelhon Gargon"
       ]
     },
     {
@@ -11909,7 +12032,8 @@
       "calidad": "uncommon",
       "personajes": [
         "Norte Bayas",
-        "Palmira Natblida"
+        "Palmira Natblida",
+        "Rosaleda Malaguista"
       ]
     },
     {
@@ -12009,6 +12133,7 @@
         "Memas Tour",
         "Norte Bayas",
         "Palmira Natblida",
+        "Rosaleda Malaguista",
         "Runa Ruina",
         "Tankesito Khrih",
         "Tom Kha"
@@ -12063,6 +12188,7 @@
         "Memas Tour",
         "Norte Bayas",
         "Palmira Natblida",
+        "Rosaleda Malaguista",
         "Runa Ruina",
         "Tankesito Khrih",
         "Tom Kha"
@@ -12081,6 +12207,7 @@
         "Memas Tour",
         "Norte Bayas",
         "Palmira Natblida",
+        "Rosaleda Malaguista",
         "Runa Ruina",
         "Tankesito Khrih",
         "Tom Kha"
@@ -12092,6 +12219,7 @@
       "calidad": "rare",
       "personajes": [
         "Kroketa Torreja",
+        "Manelhon Gargon",
         "Memas Tour",
         "Norte Bayas",
         "Palmira Natblida",
@@ -12198,6 +12326,7 @@
         "Ildaren Belisar",
         "Kroketa Torreja",
         "Memas Tour",
+        "Rosaleda Malaguista",
         "Tom Kha"
       ]
     },
@@ -12226,6 +12355,7 @@
       "calidad": "uncommon",
       "personajes": [
         "Edoras Duskranger",
+        "Ildaren Belisar",
         "Kroketa Torreja",
         "Manelhon Gargon",
         "Memas Tour",
@@ -12462,6 +12592,7 @@
         "Edoras Duskranger",
         "Ildaren Belisar",
         "Kroketa Torreja",
+        "Manelhon Gargon",
         "Memas Tour",
         "Norte Bayas",
         "Palmira Natblida",
@@ -12482,6 +12613,7 @@
       "calidad": "rare",
       "personajes": [
         "Kroketa Torreja",
+        "Manelhon Gargon",
         "Memas Tour",
         "Norte Bayas",
         "Palmira Natblida",
@@ -12545,6 +12677,7 @@
         "Edoras Duskranger",
         "Ildaren Belisar",
         "Kroketa Torreja",
+        "Manelhon Gargon",
         "Memas Tour",
         "Norte Bayas",
         "Palmira Natblida",
@@ -12617,6 +12750,7 @@
       "personajes": [
         "Aurelio Amador",
         "Edoras Duskranger",
+        "Ildaren Belisar",
         "Manelhon Gargon",
         "Memas Tour",
         "Norte Bayas",
@@ -12854,6 +12988,7 @@
       "personajes": [
         "Ildaren Belisar",
         "Kroketa Torreja",
+        "Manelhon Gargon",
         "Memas Tour",
         "Norte Bayas",
         "Palmira Natblida",
@@ -12929,6 +13064,7 @@
       "profesion": "Peletería",
       "calidad": "uncommon",
       "personajes": [
+        "Ildaren Belisar",
         "Manelhon Gargon",
         "Palmira Natblida",
         "Runa Ruina"
@@ -13032,7 +13168,6 @@
         "Dio Hotmetal",
         "Flexita Shadowsoul",
         "Hugo Forjaluz",
-        "Ibu Profenus",
         "Kroketa Torreja",
         "Llamas Xx",
         "Manelhon Gargon",
@@ -13058,6 +13193,7 @@
         "Cuzcu Aker",
         "Edoras Duskranger",
         "Espartaco Gladiador",
+        "Ibu Profenus",
         "Jonaver Legends",
         "Layrela Rondanit",
         "Palmira Natblida",
@@ -13691,6 +13827,7 @@
         "Dum Bo",
         "Edoras Duskranger",
         "Flexita Shadowsoul",
+        "Ildaren Belisar",
         "La Pety",
         "Layrela Rondanit",
         "Llamas Xx",
@@ -13706,6 +13843,7 @@
         "Archi Amnesia",
         "Arthas Yevon",
         "Aurelio Amador",
+        "Bartolo Tololo",
         "Coloso Tempestad",
         "Dum Bo",
         "Edoras Duskranger",
@@ -13765,7 +13903,8 @@
         "Sugar Papy",
         "Tankesito Khrih",
         "Tharindel Magnaluz",
-        "Tio Richard"
+        "Tio Richard",
+        "Vichyssoise Velon"
       ]
     },
     {
@@ -14058,7 +14197,8 @@
         "Dum Bo",
         "Finn Felagund",
         "Señor Ollivander",
-        "Sr Byron"
+        "Sr Byron",
+        "Vichyssoise Velon"
       ]
     },
     {
@@ -14082,7 +14222,8 @@
         "Dum Bo",
         "Finn Felagund",
         "Señor Ollivander",
-        "Sr Byron"
+        "Sr Byron",
+        "Vichyssoise Velon"
       ]
     },
     {
@@ -14090,6 +14231,7 @@
       "profesion": "Sastrería",
       "calidad": "uncommon",
       "personajes": [
+        "Archi Amnesia",
         "Bartolo Tololo",
         "Dum Bo",
         "Finn Felagund",
@@ -14104,6 +14246,7 @@
       "profesion": "Sastrería",
       "calidad": "uncommon",
       "personajes": [
+        "Archi Amnesia",
         "Bartolo Tololo",
         "Dum Bo",
         "Finn Felagund",
@@ -14120,7 +14263,8 @@
         "Dum Bo",
         "Finn Felagund",
         "Señor Ollivander",
-        "Sr Byron"
+        "Sr Byron",
+        "Vichyssoise Velon"
       ]
     },
     {
@@ -14128,6 +14272,7 @@
       "profesion": "Sastrería",
       "calidad": "uncommon",
       "personajes": [
+        "Archi Amnesia",
         "Bartolo Tololo",
         "Dum Bo",
         "Finn Felagund",
@@ -14272,7 +14417,8 @@
         "Dum Bo",
         "Finn Felagund",
         "Señor Ollivander",
-        "Sr Byron"
+        "Sr Byron",
+        "Vichyssoise Velon"
       ]
     },
     {
@@ -14442,7 +14588,8 @@
         "Dum Bo",
         "Finn Felagund",
         "Señor Ollivander",
-        "Sr Byron"
+        "Sr Byron",
+        "Vichyssoise Velon"
       ]
     },
     {
@@ -14518,6 +14665,7 @@
       "profesion": "Sastrería",
       "calidad": "uncommon",
       "personajes": [
+        "Archi Amnesia",
         "Bartolo Tololo",
         "Dum Bo",
         "Finn Felagund",
@@ -14616,7 +14764,8 @@
         "Dum Bo",
         "Finn Felagund",
         "Señor Ollivander",
-        "Sr Byron"
+        "Sr Byron",
+        "Vichyssoise Velon"
       ]
     },
     {
@@ -14965,7 +15114,8 @@
       "profesion": "Sastrería",
       "calidad": "uncommon",
       "personajes": [
-        "Dum Bo"
+        "Dum Bo",
+        "Vichyssoise Velon"
       ]
     },
     {
@@ -15699,7 +15849,8 @@
         "Dum Bo",
         "Finn Felagund",
         "Señor Ollivander",
-        "Sr Byron"
+        "Sr Byron",
+        "Vichyssoise Velon"
       ]
     },
     {
@@ -15845,7 +15996,8 @@
       "personajes": [
         "Dum Bo",
         "Finn Felagund",
-        "Sr Byron"
+        "Sr Byron",
+        "Vichyssoise Velon"
       ]
     },
     {
@@ -15855,7 +16007,8 @@
       "personajes": [
         "Dum Bo",
         "Finn Felagund",
-        "Señor Ollivander"
+        "Señor Ollivander",
+        "Vichyssoise Velon"
       ]
     },
     {
@@ -16002,7 +16155,8 @@
         "Dum Bo",
         "Finn Felagund",
         "Señor Ollivander",
-        "Sr Byron"
+        "Sr Byron",
+        "Vichyssoise Velon"
       ]
     },
     {
@@ -16127,7 +16281,8 @@
       "calidad": "uncommon",
       "personajes": [
         "Dum Bo",
-        "Sr Byron"
+        "Sr Byron",
+        "Vichyssoise Velon"
       ]
     },
     {

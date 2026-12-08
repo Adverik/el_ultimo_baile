@@ -15,6 +15,11 @@
     "role": "Heal"
   },
   {
+    "name": "Dio",
+    "class": "Hunter",
+    "role": "Ranged"
+  },
+  {
     "name": "Dum",
     "class": "Mage",
     "role": "Ranged"

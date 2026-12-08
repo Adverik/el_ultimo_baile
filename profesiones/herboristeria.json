@@ -14,7 +14,7 @@
     {
       "personaje": "Dio Hotmetal",
       "clase": "hunter",
-      "raider": false,
+      "raider": true,
       "nivel": 300,
       "max": 300,
       "pct": 33
@@ -60,19 +60,19 @@
       "pct": 33
     },
     {
+      "personaje": "Ibu Profenus",
+      "clase": "shaman",
+      "raider": false,
+      "nivel": 215,
+      "max": 300,
+      "pct": 33
+    },
+    {
       "personaje": "Don Josechu",
       "clase": "warlock",
       "raider": false,
       "nivel": 206,
       "max": 300,
-      "pct": 33
-    },
-    {
-      "personaje": "Ibu Profenus",
-      "clase": "shaman",
-      "raider": false,
-      "nivel": 195,
-      "max": 225,
       "pct": 33
     },
     {
@@ -95,7 +95,7 @@
       "personaje": "Vamagu Xysy",
       "clase": "druid",
       "raider": false,
-      "nivel": 84,
+      "nivel": 98,
       "max": 150,
       "pct": 33
     },

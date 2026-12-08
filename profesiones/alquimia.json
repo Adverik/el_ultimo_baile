@@ -6,7 +6,7 @@
     {
       "personaje": "Dio Hotmetal",
       "clase": "hunter",
-      "raider": false,
+      "raider": true,
       "nivel": 300,
       "max": 300,
       "pct": 29
@@ -17,7 +17,7 @@
       "raider": false,
       "nivel": 300,
       "max": 300,
-      "pct": 40
+      "pct": 42
     },
     {
       "personaje": "Fran Furion",
@@ -31,7 +31,7 @@
       "personaje": "Layrela Rondanit",
       "clase": "druid",
       "raider": true,
-      "nivel": 287,
+      "nivel": 289,
       "max": 300,
       "pct": 34
     },
@@ -79,7 +79,7 @@
       "personaje": "Vamagu Xysy",
       "clase": "druid",
       "raider": false,
-      "nivel": 87,
+      "nivel": 99,
       "max": 150,
       "pct": 5
     },
@@ -238,7 +238,8 @@
             5,
             6,
             7,
-            8
+            8,
+            9
           ]
         },
         {
@@ -2985,7 +2986,9 @@
               "0"
             ]
           },
-          "quien": []
+          "quien": [
+            1
+          ]
         },
         {
           "id": 12299,
@@ -5713,7 +5716,9 @@
               "50"
             ]
           },
-          "quien": []
+          "quien": [
+            1
+          ]
         },
         {
           "id": 1937,
@@ -5751,7 +5756,9 @@
               "50"
             ]
           },
-          "quien": []
+          "quien": [
+            1
+          ]
         }
       ]
     },
@@ -6499,7 +6506,9 @@
               "0"
             ]
           },
-          "quien": []
+          "quien": [
+            1
+          ]
         },
         {
           "id": 9949,

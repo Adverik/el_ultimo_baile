@@ -87,7 +87,7 @@
       "personaje": "Layrela Rondanit",
       "clase": "druid",
       "raider": true,
-      "nivel": 165,
+      "nivel": 167,
       "max": 225,
       "pct": 33
     },
@@ -120,7 +120,7 @@
       "clase": "shaman",
       "raider": false,
       "nivel": 150,
-      "max": 150,
+      "max": 225,
       "pct": 33
     },
     {
@@ -132,16 +132,16 @@
       "pct": 33
     },
     {
-      "personaje": "Dio Hotmetal",
-      "clase": "hunter",
-      "raider": false,
-      "nivel": 139,
+      "personaje": "Llamas Xx",
+      "clase": "warrior",
+      "raider": true,
+      "nivel": 140,
       "max": 150,
       "pct": 33
     },
     {
-      "personaje": "Llamas Xx",
-      "clase": "warrior",
+      "personaje": "Dio Hotmetal",
+      "clase": "hunter",
       "raider": true,
       "nivel": 139,
       "max": 150,
@@ -223,7 +223,7 @@
       "personaje": "Breezy Reaver",
       "clase": "shaman",
       "raider": false,
-      "nivel": 107,
+      "nivel": 108,
       "max": 150,
       "pct": 33
     },

@@ -84,20 +84,28 @@
       "pct": 56
     },
     {
+      "personaje": "Palmira Natblida",
+      "clase": "rogue",
+      "raider": true,
+      "nivel": 277,
+      "max": 300,
+      "pct": 50
+    },
+    {
       "personaje": "Ildaren Belisar",
       "clase": "rogue",
       "raider": true,
       "nivel": 271,
       "max": 300,
-      "pct": 56
+      "pct": 59
     },
     {
-      "personaje": "Palmira Natblida",
-      "clase": "rogue",
-      "raider": true,
-      "nivel": 267,
+      "personaje": "Mosu Warryn",
+      "clase": "warrior",
+      "raider": false,
+      "nivel": 270,
       "max": 300,
-      "pct": 50
+      "pct": 62
     },
     {
       "personaje": "Manelhon Gargon",
@@ -111,7 +119,7 @@
       "personaje": "Españoleitor Españoleitor",
       "clase": "warrior",
       "raider": false,
-      "nivel": 247,
+      "nivel": 248,
       "max": 300,
       "pct": 47
     },
@@ -138,14 +146,6 @@
       "nivel": 240,
       "max": 300,
       "pct": 53
-    },
-    {
-      "personaje": "Mosu Warryn",
-      "clase": "warrior",
-      "raider": false,
-      "nivel": 240,
-      "max": 300,
-      "pct": 62
     },
     {
       "personaje": "Fitipaldi Sendaumbria",
@@ -204,6 +204,14 @@
       "pct": 44
     },
     {
+      "personaje": "Bartolo Tololo",
+      "clase": "priest",
+      "raider": false,
+      "nivel": 154,
+      "max": 225,
+      "pct": 38
+    },
+    {
       "personaje": "Arthas Yevon",
       "clase": "paladin",
       "raider": false,
@@ -218,6 +226,14 @@
       "nivel": 150,
       "max": 150,
       "pct": 28
+    },
+    {
+      "personaje": "Hugo Forjaluz",
+      "clase": "paladin",
+      "raider": false,
+      "nivel": 150,
+      "max": 150,
+      "pct": 34
     },
     {
       "personaje": "Norte Bayas",
@@ -244,22 +260,6 @@
       "pct": 28
     },
     {
-      "personaje": "Bartolo Tololo",
-      "clase": "priest",
-      "raider": false,
-      "nivel": 149,
-      "max": 225,
-      "pct": 34
-    },
-    {
-      "personaje": "Hugo Forjaluz",
-      "clase": "paladin",
-      "raider": false,
-      "nivel": 149,
-      "max": 150,
-      "pct": 34
-    },
-    {
       "personaje": "Breezy Reaver",
       "clase": "shaman",
       "raider": false,
@@ -270,7 +270,7 @@
     {
       "personaje": "Dio Hotmetal",
       "clase": "hunter",
-      "raider": false,
+      "raider": true,
       "nivel": 141,
       "max": 150,
       "pct": 22
@@ -297,7 +297,7 @@
       "raider": false,
       "nivel": 92,
       "max": 150,
-      "pct": 22
+      "pct": 25
     },
     {
       "personaje": "Filps Pachamamamon",
@@ -335,7 +335,7 @@
       "personaje": "Rosaleda Malaguista",
       "clase": "hunter",
       "raider": false,
-      "nivel": 66,
+      "nivel": 71,
       "max": 150,
       "pct": 16
     },
@@ -734,8 +734,8 @@
             26,
             27,
             28,
+            29,
             30,
-            31,
             32,
             33,
             34
@@ -793,7 +793,8 @@
             23,
             24,
             25,
-            28
+            26,
+            30
           ]
         },
         {
@@ -942,7 +943,7 @@
             10,
             11,
             12,
-            17
+            13
           ]
         },
         {
@@ -981,7 +982,8 @@
             6,
             7,
             8,
-            9
+            9,
+            11
           ]
         },
         {
@@ -1179,7 +1181,7 @@
             2,
             8,
             9,
-            13
+            14
           ]
         },
         {
@@ -1288,7 +1290,7 @@
             6,
             10,
             11,
-            14,
+            12,
             15,
             16,
             17,
@@ -1354,8 +1356,8 @@
             26,
             27,
             28,
+            29,
             30,
-            31,
             32
           ]
         },
@@ -1439,8 +1441,8 @@
           "quien": [
             2,
             4,
-            10,
-            17,
+            11,
+            12,
             20
           ]
         },
@@ -1543,13 +1545,14 @@
             23,
             24,
             25,
-            27,
+            26,
             28,
             29,
             30,
             31,
             32,
-            34
+            34,
+            36
           ]
         },
         {
@@ -1583,7 +1586,7 @@
             1,
             2,
             12,
-            17
+            13
           ]
         }
       ]
@@ -1967,7 +1970,7 @@
             23,
             24,
             25,
-            27,
+            26,
             28,
             29,
             30,
@@ -2013,8 +2016,8 @@
           "quien": [
             1,
             2,
-            10,
-            14,
+            11,
+            12,
             15,
             16,
             17,
@@ -2063,7 +2066,7 @@
             2,
             6,
             12,
-            16,
+            13,
             17
           ]
         },

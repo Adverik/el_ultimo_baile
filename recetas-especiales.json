@@ -1,5 +1,5 @@
 {
-  "actualizado": "2026-12-07",
+  "actualizado": "2026-12-08",
   "recetas": [
     {
       "id": 54437,
@@ -218,11 +218,11 @@
           "clase": "paladin"
         },
         {
-          "n": "Espartaco Gladiador",
+          "n": "Mosu Warryn",
           "clase": "warrior"
         },
         {
-          "n": "Mosu Warryn",
+          "n": "Espartaco Gladiador",
           "clase": "warrior"
         },
         {
@@ -923,11 +923,11 @@
           "clase": "warrior"
         },
         {
-          "n": "Espartaco Gladiador",
+          "n": "Mosu Warryn",
           "clase": "warrior"
         },
         {
-          "n": "Mosu Warryn",
+          "n": "Espartaco Gladiador",
           "clase": "warrior"
         },
         {
@@ -2255,24 +2255,24 @@
       "profesion": "Peletería",
       "personajes": [
         {
-          "n": "Aurelio Amador",
-          "clase": "rogue"
-        },
-        {
           "n": "Manelhon Gargon",
           "clase": "shaman"
+        },
+        {
+          "n": "Aurelio Amador",
+          "clase": "rogue"
         },
         {
           "n": "Memas Tour",
           "clase": "shaman"
         },
         {
-          "n": "Edoras Duskranger",
-          "clase": "hunter"
-        },
-        {
           "n": "Palmira Natblida",
           "clase": "rogue"
+        },
+        {
+          "n": "Edoras Duskranger",
+          "clase": "hunter"
         },
         {
           "n": "Runa Ruina",
@@ -2822,16 +2822,20 @@
       "profesion": "Peletería",
       "personajes": [
         {
+          "n": "Manelhon Gargon",
+          "clase": "shaman"
+        },
+        {
           "n": "Memas Tour",
           "clase": "shaman"
         },
         {
-          "n": "Edoras Duskranger",
-          "clase": "hunter"
-        },
-        {
           "n": "Palmira Natblida",
           "clase": "rogue"
+        },
+        {
+          "n": "Edoras Duskranger",
+          "clase": "hunter"
         },
         {
           "n": "Norte Bayas",
@@ -2955,6 +2959,10 @@
       "profesion": "Peletería",
       "personajes": [
         {
+          "n": "Manelhon Gargon",
+          "clase": "shaman"
+        },
+        {
           "n": "Memas Tour",
           "clase": "shaman"
         },
@@ -3024,6 +3032,10 @@
       "profesion": "Peletería",
       "personajes": [
         {
+          "n": "Manelhon Gargon",
+          "clase": "shaman"
+        },
+        {
           "n": "Memas Tour",
           "clase": "shaman"
         },
@@ -3089,6 +3101,10 @@
       },
       "profesion": "Peletería",
       "personajes": [
+        {
+          "n": "Manelhon Gargon",
+          "clase": "shaman"
+        },
         {
           "n": "Memas Tour",
           "clase": "shaman"
@@ -3297,6 +3313,10 @@
       "profesion": "Peletería",
       "personajes": [
         {
+          "n": "Manelhon Gargon",
+          "clase": "shaman"
+        },
+        {
           "n": "Aurelio Amador",
           "clase": "rogue"
         },
@@ -3305,12 +3325,12 @@
           "clase": "shaman"
         },
         {
-          "n": "Edoras Duskranger",
-          "clase": "hunter"
-        },
-        {
           "n": "Palmira Natblida",
           "clase": "rogue"
+        },
+        {
+          "n": "Edoras Duskranger",
+          "clase": "hunter"
         },
         {
           "n": "Norte Bayas",
@@ -3377,12 +3397,12 @@
           "clase": "shaman"
         },
         {
-          "n": "Edoras Duskranger",
-          "clase": "hunter"
-        },
-        {
           "n": "Palmira Natblida",
           "clase": "rogue"
+        },
+        {
+          "n": "Edoras Duskranger",
+          "clase": "hunter"
         },
         {
           "n": "Kroketa Torreja",
@@ -3651,12 +3671,12 @@
       "profesion": "Peletería",
       "personajes": [
         {
-          "n": "Aurelio Amador",
-          "clase": "rogue"
-        },
-        {
           "n": "Manelhon Gargon",
           "clase": "shaman"
+        },
+        {
+          "n": "Aurelio Amador",
+          "clase": "rogue"
         },
         {
           "n": "Memas Tour",
@@ -3824,24 +3844,24 @@
       "profesion": "Peletería",
       "personajes": [
         {
-          "n": "Aurelio Amador",
-          "clase": "rogue"
-        },
-        {
           "n": "Manelhon Gargon",
           "clase": "shaman"
+        },
+        {
+          "n": "Aurelio Amador",
+          "clase": "rogue"
         },
         {
           "n": "Memas Tour",
           "clase": "shaman"
         },
         {
-          "n": "Edoras Duskranger",
-          "clase": "hunter"
-        },
-        {
           "n": "Palmira Natblida",
           "clase": "rogue"
+        },
+        {
+          "n": "Edoras Duskranger",
+          "clase": "hunter"
         },
         {
           "n": "Norte Bayas",
@@ -3962,12 +3982,12 @@
       "profesion": "Peletería",
       "personajes": [
         {
-          "n": "Edoras Duskranger",
-          "clase": "hunter"
-        },
-        {
           "n": "Palmira Natblida",
           "clase": "rogue"
+        },
+        {
+          "n": "Edoras Duskranger",
+          "clase": "hunter"
         }
       ]
     },
@@ -4113,6 +4133,58 @@
           "1",
           "99",
           "38"
+        ]
+      },
+      "profesion": "Peletería",
+      "personajes": [
+        {
+          "n": "Manelhon Gargon",
+          "clase": "shaman"
+        }
+      ]
+    },
+    {
+      "id": 10788,
+      "n": "Peto negro de escamas de dragón",
+      "q": "rare",
+      "ico": "132741",
+      "reac": [
+        [
+          "Cuero basto",
+          40
+        ],
+        [
+          "Escamas de dragón negro",
+          60
+        ],
+        [
+          "Pellejo basto curado",
+          1
+        ],
+        [
+          "Hilo rúnico",
+          2
+        ]
+      ],
+      "obj": {
+        "arm": "344 armadura",
+        "id": 15050,
+        "ilvl": 58,
+        "lig": "Se liga al equiparlo",
+        "n": "Peto de escamas de dragón negro",
+        "q": "rare",
+        "ranura": "Pecho",
+        "req": 53,
+        "stats": [
+          "+8 aguante",
+          "+50 Poder de ataque",
+          "+12 resistencia a Fuego"
+        ],
+        "sub": "Mallas",
+        "venta": [
+          "2",
+          "60",
+          "71"
         ]
       },
       "profesion": "Peletería",
@@ -4618,12 +4690,12 @@
       "profesion": "Peletería",
       "personajes": [
         {
-          "n": "Aurelio Amador",
-          "clase": "rogue"
-        },
-        {
           "n": "Manelhon Gargon",
           "clase": "shaman"
+        },
+        {
+          "n": "Aurelio Amador",
+          "clase": "rogue"
         }
       ]
     },
@@ -4837,6 +4909,10 @@
         {
           "n": "Señor Ollivander",
           "clase": "mage"
+        },
+        {
+          "n": "Vichyssoise Velon",
+          "clase": "priest"
         }
       ]
     },
@@ -4967,15 +5043,15 @@
           "clase": "priest"
         },
         {
+          "n": "Archi Amnesia",
+          "clase": "priest"
+        },
+        {
           "n": "Rhyomen Sukuna",
           "clase": "warlock"
         },
         {
           "n": "Bartolo Tololo",
-          "clase": "priest"
-        },
-        {
-          "n": "Archi Amnesia",
           "clase": "priest"
         },
         {
@@ -5699,6 +5775,10 @@
           "clase": "priest"
         },
         {
+          "n": "Archi Amnesia",
+          "clase": "priest"
+        },
+        {
           "n": "Rhyomen Sukuna",
           "clase": "warlock"
         },
@@ -5709,10 +5789,6 @@
         {
           "n": "Kadeharz Apsus",
           "clase": "mage"
-        },
-        {
-          "n": "Archi Amnesia",
-          "clase": "priest"
         },
         {
           "n": "Aeloria Shadowsoul",
@@ -5804,6 +5880,10 @@
           "clase": "priest"
         },
         {
+          "n": "Archi Amnesia",
+          "clase": "priest"
+        },
+        {
           "n": "Rhyomen Sukuna",
           "clase": "warlock"
         },
@@ -5814,10 +5894,6 @@
         {
           "n": "Kadeharz Apsus",
           "clase": "mage"
-        },
-        {
-          "n": "Archi Amnesia",
-          "clase": "priest"
         },
         {
           "n": "Nimassus Pater",
@@ -6917,11 +6993,11 @@
           "clase": "priest"
         },
         {
-          "n": "Bartolo Tololo",
+          "n": "Archi Amnesia",
           "clase": "priest"
         },
         {
-          "n": "Archi Amnesia",
+          "n": "Bartolo Tololo",
           "clase": "priest"
         },
         {
@@ -6998,11 +7074,11 @@
           "clase": "priest"
         },
         {
-          "n": "Bartolo Tololo",
+          "n": "Archi Amnesia",
           "clase": "priest"
         },
         {
-          "n": "Archi Amnesia",
+          "n": "Bartolo Tololo",
           "clase": "priest"
         },
         {
@@ -7083,11 +7159,11 @@
           "clase": "priest"
         },
         {
-          "n": "Bartolo Tololo",
+          "n": "Archi Amnesia",
           "clase": "priest"
         },
         {
-          "n": "Archi Amnesia",
+          "n": "Bartolo Tololo",
           "clase": "priest"
         },
         {
@@ -7168,11 +7244,11 @@
           "clase": "priest"
         },
         {
-          "n": "Bartolo Tololo",
+          "n": "Archi Amnesia",
           "clase": "priest"
         },
         {
-          "n": "Archi Amnesia",
+          "n": "Bartolo Tololo",
           "clase": "priest"
         },
         {
@@ -7253,11 +7329,11 @@
           "clase": "priest"
         },
         {
-          "n": "Bartolo Tololo",
+          "n": "Archi Amnesia",
           "clase": "priest"
         },
         {
-          "n": "Archi Amnesia",
+          "n": "Bartolo Tololo",
           "clase": "priest"
         },
         {
@@ -7339,11 +7415,11 @@
           "clase": "priest"
         },
         {
-          "n": "Bartolo Tololo",
+          "n": "Archi Amnesia",
           "clase": "priest"
         },
         {
-          "n": "Archi Amnesia",
+          "n": "Bartolo Tololo",
           "clase": "priest"
         },
         {
@@ -7424,11 +7500,11 @@
           "clase": "priest"
         },
         {
-          "n": "Bartolo Tololo",
+          "n": "Archi Amnesia",
           "clase": "priest"
         },
         {
-          "n": "Archi Amnesia",
+          "n": "Bartolo Tololo",
           "clase": "priest"
         },
         {

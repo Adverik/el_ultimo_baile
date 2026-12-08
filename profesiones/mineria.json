@@ -60,6 +60,14 @@
       "pct": 71
     },
     {
+      "personaje": "Flexita Shadowsoul",
+      "clase": "hunter",
+      "raider": false,
+      "nivel": 285,
+      "max": 300,
+      "pct": 65
+    },
+    {
       "personaje": "Llamas Xx",
       "clase": "warrior",
       "raider": true,
@@ -68,12 +76,12 @@
       "pct": 65
     },
     {
-      "personaje": "Flexita Shadowsoul",
-      "clase": "hunter",
+      "personaje": "Mosu Warryn",
+      "clase": "warrior",
       "raider": false,
-      "nivel": 275,
+      "nivel": 242,
       "max": 300,
-      "pct": 65
+      "pct": 59
     },
     {
       "personaje": "Espartaco Gladiador",
@@ -82,14 +90,6 @@
       "nivel": 228,
       "max": 300,
       "pct": 59
-    },
-    {
-      "personaje": "Mosu Warryn",
-      "clase": "warrior",
-      "raider": false,
-      "nivel": 228,
-      "max": 300,
-      "pct": 53
     },
     {
       "personaje": "Tanki Llo",
@@ -103,7 +103,7 @@
       "personaje": "Miakkes Shadowbow",
       "clase": "hunter",
       "raider": false,
-      "nivel": 205,
+      "nivel": 211,
       "max": 300,
       "pct": 53
     },
@@ -567,7 +567,8 @@
             5,
             6,
             7,
-            8
+            8,
+            9
           ]
         },
         {
@@ -853,7 +854,7 @@
             "sub": "Otros"
           },
           "quien": [
-            9
+            10
           ]
         },
         {
