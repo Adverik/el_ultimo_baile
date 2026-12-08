@@ -71,7 +71,7 @@
       "personaje": "Kroketa Torreja",
       "clase": "druid",
       "raider": false,
-      "nivel": 286,
+      "nivel": 292,
       "max": 300,
       "pct": 33
     },
@@ -87,7 +87,7 @@
       "personaje": "Tankesito Khrih",
       "clase": "druid",
       "raider": false,
-      "nivel": 269,
+      "nivel": 271,
       "max": 300,
       "pct": 33
     },
@@ -124,19 +124,19 @@
       "pct": 33
     },
     {
+      "personaje": "Rosaleda Malaguista",
+      "clase": "hunter",
+      "raider": false,
+      "nivel": 146,
+      "max": 225,
+      "pct": 33
+    },
+    {
       "personaje": "Nindalf Pizpireta",
       "clase": "rogue",
       "raider": false,
       "nivel": 138,
       "max": 150,
-      "pct": 33
-    },
-    {
-      "personaje": "Rosaleda Malaguista",
-      "clase": "hunter",
-      "raider": false,
-      "nivel": 128,
-      "max": 225,
       "pct": 33
     },
     {

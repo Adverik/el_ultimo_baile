@@ -212,8 +212,24 @@
       "pct": 33
     },
     {
+      "personaje": "Vamagu Xysy",
+      "clase": "druid",
+      "raider": false,
+      "nivel": 110,
+      "max": 150,
+      "pct": 33
+    },
+    {
       "personaje": "Arthas Yevon",
       "clase": "paladin",
+      "raider": false,
+      "nivel": 109,
+      "max": 150,
+      "pct": 33
+    },
+    {
+      "personaje": "Rosaleda Malaguista",
+      "clase": "hunter",
       "raider": false,
       "nivel": 109,
       "max": 150,
@@ -269,22 +285,6 @@
     },
     {
       "personaje": "Norte Bayas",
-      "clase": "druid",
-      "raider": false,
-      "nivel": 75,
-      "max": 150,
-      "pct": 33
-    },
-    {
-      "personaje": "Rosaleda Malaguista",
-      "clase": "hunter",
-      "raider": false,
-      "nivel": 75,
-      "max": 150,
-      "pct": 33
-    },
-    {
-      "personaje": "Vamagu Xysy",
       "clase": "druid",
       "raider": false,
       "nivel": 75,

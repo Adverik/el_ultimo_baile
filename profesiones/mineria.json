@@ -63,7 +63,7 @@
       "personaje": "Flexita Shadowsoul",
       "clase": "hunter",
       "raider": false,
-      "nivel": 285,
+      "nivel": 286,
       "max": 300,
       "pct": 65
     },
@@ -135,7 +135,7 @@
       "personaje": "Arthas Yevon",
       "clase": "paladin",
       "raider": false,
-      "nivel": 165,
+      "nivel": 167,
       "max": 225,
       "pct": 47
     },

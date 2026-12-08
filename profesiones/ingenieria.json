@@ -23,7 +23,7 @@
       "personaje": "Flexita Shadowsoul",
       "clase": "hunter",
       "raider": false,
-      "nivel": 274,
+      "nivel": 279,
       "max": 300,
       "pct": 28
     },
@@ -837,7 +837,8 @@
             ]
           },
           "quien": [
-            1
+            1,
+            2
           ]
         },
         {

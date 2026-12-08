@@ -45,8 +45,8 @@
         },
         {
           "nombre": "Herrería",
-          "nivel": 213,
-          "max": 225
+          "nivel": 235,
+          "max": 300
         },
         {
           "nombre": "Cocina",
@@ -67,7 +67,7 @@
       "profesiones": [
         {
           "nombre": "Sastrería",
-          "nivel": 194,
+          "nivel": 197,
           "max": 225
         },
         {
@@ -77,8 +77,8 @@
         },
         {
           "nombre": "Cocina",
-          "nivel": 225,
-          "max": 225
+          "nivel": 231,
+          "max": 300
         },
         {
           "nombre": "Pesca",
@@ -121,7 +121,7 @@
       "profesiones": [
         {
           "nombre": "Minería",
-          "nivel": 165,
+          "nivel": 167,
           "max": 225
         },
         {
@@ -131,8 +131,8 @@
         },
         {
           "nombre": "Cocina",
-          "nivel": 150,
-          "max": 150
+          "nivel": 165,
+          "max": 225
         },
         {
           "nombre": "Pesca",
@@ -141,8 +141,8 @@
         },
         {
           "nombre": "Primeros auxilios",
-          "nivel": 150,
-          "max": 150
+          "nivel": 173,
+          "max": 225
         }
       ]
     },
@@ -572,7 +572,7 @@
         {
           "nombre": "Cocina",
           "nivel": 225,
-          "max": 225
+          "max": 300
         },
         {
           "nombre": "Pesca",
@@ -760,12 +760,12 @@
       "profesiones": [
         {
           "nombre": "Minería",
-          "nivel": 285,
+          "nivel": 286,
           "max": 300
         },
         {
           "nombre": "Ingeniería",
-          "nivel": 274,
+          "nivel": 279,
           "max": 300
         },
         {
@@ -1082,7 +1082,7 @@
         },
         {
           "nombre": "Desuello",
-          "nivel": 286,
+          "nivel": 292,
           "max": 300
         },
         {
@@ -1097,7 +1097,7 @@
         },
         {
           "nombre": "Primeros auxilios",
-          "nivel": 212,
+          "nivel": 225,
           "max": 225
         }
       ]
@@ -1559,7 +1559,7 @@
       "profesiones": [
         {
           "nombre": "Sastrería",
-          "nivel": 192,
+          "nivel": 199,
           "max": 225
         },
         {
@@ -1581,22 +1581,22 @@
       "profesiones": [
         {
           "nombre": "Peletería",
-          "nivel": 76,
+          "nivel": 91,
           "max": 150
         },
         {
           "nombre": "Desuello",
-          "nivel": 128,
+          "nivel": 146,
           "max": 225
         },
         {
           "nombre": "Cocina",
-          "nivel": 120,
-          "max": 150
+          "nivel": 136,
+          "max": 225
         },
         {
           "nombre": "Pesca",
-          "nivel": 75,
+          "nivel": 109,
           "max": 150
         },
         {
@@ -1820,8 +1820,8 @@
         },
         {
           "nombre": "Primeros auxilios",
-          "nivel": 225,
-          "max": 225
+          "nivel": 263,
+          "max": 300
         }
       ]
     },
@@ -1864,7 +1864,7 @@
         },
         {
           "nombre": "Desuello",
-          "nivel": 269,
+          "nivel": 271,
           "max": 300
         },
         {
@@ -2068,12 +2068,12 @@
       "profesiones": [
         {
           "nombre": "Alquimia",
-          "nivel": 99,
+          "nivel": 133,
           "max": 150
         },
         {
           "nombre": "Herboristería",
-          "nivel": 98,
+          "nivel": 110,
           "max": 150
         },
         {
@@ -2083,7 +2083,7 @@
         },
         {
           "nombre": "Pesca",
-          "nivel": 75,
+          "nivel": 110,
           "max": 150
         },
         {
@@ -2183,7 +2183,8 @@
         "Ibu Profenus",
         "Layrela Rondanit",
         "Señor Ollivander",
-        "Sugar Papy"
+        "Sugar Papy",
+        "Vamagu Xysy"
       ]
     },
     {
@@ -2214,7 +2215,8 @@
         "Layrela Rondanit",
         "Señor Ollivander",
         "Sugar Papy",
-        "Takkaao Valengri"
+        "Takkaao Valengri",
+        "Vamagu Xysy"
       ]
     },
     {
@@ -2832,7 +2834,8 @@
         "Ibu Profenus",
         "Layrela Rondanit",
         "Señor Ollivander",
-        "Sugar Papy"
+        "Sugar Papy",
+        "Vamagu Xysy"
       ]
     },
     {
@@ -3287,7 +3290,8 @@
         "Ibu Profenus",
         "Layrela Rondanit",
         "Señor Ollivander",
-        "Sugar Papy"
+        "Sugar Papy",
+        "Vamagu Xysy"
       ]
     },
     {
@@ -3753,6 +3757,7 @@
         "Miakkes Shadowbow",
         "Mosu Warryn",
         "Palmira Natblida",
+        "Rosaleda Malaguista",
         "Runa Ruina",
         "Shiryoku Moonfury",
         "Sugar Papy",
@@ -4240,6 +4245,7 @@
         "Nimassus Pater",
         "Palmira Natblida",
         "Reaper Dead",
+        "Rosaleda Malaguista",
         "Runa Ruina",
         "Shiryoku Moonfury",
         "Sr Byron",
@@ -4634,6 +4640,7 @@
       "profesion": "Cocina",
       "calidad": "common",
       "personajes": [
+        "Archi Amnesia",
         "Edoras Duskranger",
         "Flexita Shadowsoul",
         "Layrela Rondanit",
@@ -5059,6 +5066,7 @@
         "Dum Bo",
         "Edoras Duskranger",
         "Finn Felagund",
+        "Flexita Shadowsoul",
         "Layrela Rondanit",
         "Manelhon Gargon",
         "Vichyssoise Velon"
@@ -5208,6 +5216,7 @@
         "Mosu Warryn",
         "Palmira Natblida",
         "Reaper Dead",
+        "Rosaleda Malaguista",
         "Runa Ruina",
         "Samael Thallanor",
         "Shiryoku Moonfury",
@@ -5336,6 +5345,7 @@
       "calidad": "common",
       "personajes": [
         "Althez Sendagris",
+        "Archi Amnesia",
         "Coloso Tempestad",
         "Edoras Duskranger",
         "Espartaco Gladiador",
@@ -5467,6 +5477,7 @@
       "calidad": "common",
       "personajes": [
         "Althez Sendagris",
+        "Archi Amnesia",
         "Chaca Choochoo",
         "Coloso Tempestad",
         "Cuzcu Aker",
@@ -5507,6 +5518,7 @@
       "profesion": "Cocina",
       "calidad": "common",
       "personajes": [
+        "Archi Amnesia",
         "Chaca Choochoo",
         "Coloso Tempestad",
         "Dum Bo",
@@ -7477,6 +7489,7 @@
       "calidad": "uncommon",
       "personajes": [
         "Coloso Tempestad",
+        "Espartaco Gladiador",
         "Shiryoku Moonfury"
       ]
     },
@@ -7892,6 +7905,7 @@
       "profesion": "Herrería",
       "calidad": "common",
       "personajes": [
+        "Althez Sendagris",
         "Coloso Tempestad",
         "Khyoraku Shunsui",
         "Shiryoku Moonfury"
@@ -7902,6 +7916,7 @@
       "profesion": "Herrería",
       "calidad": "common",
       "personajes": [
+        "Althez Sendagris",
         "Coloso Tempestad",
         "Khyoraku Shunsui",
         "Shiryoku Moonfury"
@@ -8321,6 +8336,7 @@
       "profesion": "Herrería",
       "calidad": "uncommon",
       "personajes": [
+        "Althez Sendagris",
         "Coloso Tempestad",
         "Espartaco Gladiador",
         "Khyoraku Shunsui",
@@ -8426,6 +8442,14 @@
       "calidad": "uncommon",
       "personajes": [
         "Coloso Tempestad"
+      ]
+    },
+    {
+      "nombre": "Inlaid Mithril Cylinder",
+      "profesion": "Herrería",
+      "calidad": "common",
+      "personajes": [
+        "Althez Sendagris"
       ]
     },
     {
@@ -8548,6 +8572,7 @@
       "profesion": "Herrería",
       "calidad": "uncommon",
       "personajes": [
+        "Althez Sendagris",
         "Coloso Tempestad"
       ]
     },
@@ -8556,6 +8581,7 @@
       "profesion": "Herrería",
       "calidad": "uncommon",
       "personajes": [
+        "Althez Sendagris",
         "Coloso Tempestad",
         "Espartaco Gladiador",
         "Khyoraku Shunsui",
@@ -9264,6 +9290,7 @@
       "profesion": "Herrería",
       "calidad": "uncommon",
       "personajes": [
+        "Althez Sendagris",
         "Coloso Tempestad",
         "Espartaco Gladiador",
         "Khyoraku Shunsui",
@@ -10443,6 +10470,7 @@
       "profesion": "Ingeniería",
       "calidad": "common",
       "personajes": [
+        "Flexita Shadowsoul",
         "Tanki Llo"
       ]
     },
@@ -10933,7 +10961,8 @@
       "calidad": "uncommon",
       "personajes": [
         "Manelhon Gargon",
-        "Memas Tour"
+        "Memas Tour",
+        "Tankesito Khrih"
       ]
     },
     {
@@ -11235,6 +11264,7 @@
         "Memas Tour",
         "Norte Bayas",
         "Palmira Natblida",
+        "Rosaleda Malaguista",
         "Tankesito Khrih",
         "Tom Kha"
       ]
@@ -11259,6 +11289,7 @@
         "Memas Tour",
         "Norte Bayas",
         "Palmira Natblida",
+        "Rosaleda Malaguista",
         "Runa Ruina",
         "Tankesito Khrih",
         "Tom Kha"
@@ -12690,7 +12721,8 @@
       "calidad": "rare",
       "personajes": [
         "Manelhon Gargon",
-        "Memas Tour"
+        "Memas Tour",
+        "Norte Bayas"
       ]
     },
     {
@@ -12993,6 +13025,14 @@
         "Norte Bayas",
         "Palmira Natblida",
         "Tankesito Khrih"
+      ]
+    },
+    {
+      "nombre": "Warden's Leather Gauntlets",
+      "profesion": "Peletería",
+      "calidad": "rare",
+      "personajes": [
+        "Aurelio Amador"
       ]
     },
     {
@@ -13718,6 +13758,7 @@
         "Palmira Natblida",
         "Runa Ruina",
         "Shiryoku Moonfury",
+        "Sugar Papy",
         "Tankesito Khrih",
         "Tio Richard"
       ]
@@ -13802,6 +13843,7 @@
       "personajes": [
         "Coloso Tempestad",
         "Dum Bo",
+        "Kroketa Torreja",
         "Manelhon Gargon",
         "Mosu Warryn"
       ]
@@ -13831,6 +13873,7 @@
         "La Pety",
         "Layrela Rondanit",
         "Llamas Xx",
+        "Mosu Warryn",
         "Runa Ruina",
         "Shiryoku Moonfury"
       ]
@@ -13929,7 +13972,8 @@
         "Genethika Brisaveloz",
         "Layrela Rondanit",
         "Manelhon Gargon",
-        "Mosu Warryn"
+        "Mosu Warryn",
+        "Tankesito Khrih"
       ]
     },
     {
@@ -14206,6 +14250,7 @@
       "profesion": "Sastrería",
       "calidad": "uncommon",
       "personajes": [
+        "Archi Amnesia",
         "Bartolo Tololo",
         "Dum Bo",
         "Finn Felagund",
@@ -14597,6 +14642,7 @@
       "profesion": "Sastrería",
       "calidad": "uncommon",
       "personajes": [
+        "Archi Amnesia",
         "Dum Bo",
         "Finn Felagund",
         "Señor Ollivander",
@@ -14696,6 +14742,7 @@
       "profesion": "Sastrería",
       "calidad": "uncommon",
       "personajes": [
+        "Archi Amnesia",
         "Dum Bo",
         "Finn Felagund",
         "Vichyssoise Velon"
@@ -14773,6 +14820,7 @@
       "profesion": "Sastrería",
       "calidad": "rare",
       "personajes": [
+        "Archi Amnesia",
         "Dum Bo",
         "Finn Felagund",
         "Señor Ollivander",
@@ -14785,6 +14833,7 @@
       "profesion": "Sastrería",
       "calidad": "rare",
       "personajes": [
+        "Archi Amnesia",
         "Dum Bo",
         "Finn Felagund",
         "Señor Ollivander",
@@ -14838,6 +14887,7 @@
       "profesion": "Sastrería",
       "calidad": "uncommon",
       "personajes": [
+        "Dum Bo",
         "Finn Felagund"
       ]
     },
@@ -14847,6 +14897,14 @@
       "calidad": "uncommon",
       "personajes": [
         "Finn Felagund"
+      ]
+    },
+    {
+      "nombre": "Earthenweave Mantle",
+      "profesion": "Sastrería",
+      "calidad": "uncommon",
+      "personajes": [
+        "Dum Bo"
       ]
     },
     {
@@ -15123,6 +15181,7 @@
       "profesion": "Sastrería",
       "calidad": "rare",
       "personajes": [
+        "Archi Amnesia",
         "Sr Byron"
       ]
     },
@@ -15618,6 +15677,7 @@
       "profesion": "Sastrería",
       "calidad": "common",
       "personajes": [
+        "Archi Amnesia",
         "Dum Bo",
         "Finn Felagund",
         "Rhyomen Sukuna",
@@ -15703,6 +15763,7 @@
       "profesion": "Sastrería",
       "calidad": "common",
       "personajes": [
+        "Archi Amnesia",
         "Dum Bo",
         "Finn Felagund",
         "Señor Ollivander",
@@ -15772,6 +15833,14 @@
       "calidad": "rare",
       "personajes": [
         "Archi Amnesia"
+      ]
+    },
+    {
+      "nombre": "Radiant Gloves",
+      "profesion": "Sastrería",
+      "calidad": "rare",
+      "personajes": [
+        "Señor Ollivander"
       ]
     },
     {

@@ -105,7 +105,15 @@
       "raider": false,
       "nivel": 270,
       "max": 300,
-      "pct": 62
+      "pct": 66
+    },
+    {
+      "personaje": "Sugar Papy",
+      "clase": "druid",
+      "raider": false,
+      "nivel": 263,
+      "max": 300,
+      "pct": 47
     },
     {
       "personaje": "Manelhon Gargon",
@@ -164,12 +172,12 @@
       "pct": 44
     },
     {
-      "personaje": "Sugar Papy",
+      "personaje": "Kroketa Torreja",
       "clase": "druid",
       "raider": false,
       "nivel": 225,
       "max": 225,
-      "pct": 44
+      "pct": 53
     },
     {
       "personaje": "Tankesito Khrih",
@@ -177,7 +185,7 @@
       "raider": false,
       "nivel": 225,
       "max": 225,
-      "pct": 47
+      "pct": 50
     },
     {
       "personaje": "Espartaco Gladiador",
@@ -188,14 +196,6 @@
       "pct": 25
     },
     {
-      "personaje": "Kroketa Torreja",
-      "clase": "druid",
-      "raider": false,
-      "nivel": 212,
-      "max": 225,
-      "pct": 50
-    },
-    {
       "personaje": "Archi Amnesia",
       "clase": "priest",
       "raider": false,
@@ -204,19 +204,19 @@
       "pct": 44
     },
     {
+      "personaje": "Arthas Yevon",
+      "clase": "paladin",
+      "raider": false,
+      "nivel": 173,
+      "max": 225,
+      "pct": 38
+    },
+    {
       "personaje": "Bartolo Tololo",
       "clase": "priest",
       "raider": false,
       "nivel": 154,
       "max": 225,
-      "pct": 38
-    },
-    {
-      "personaje": "Arthas Yevon",
-      "clase": "paladin",
-      "raider": false,
-      "nivel": 150,
-      "max": 150,
       "pct": 38
     },
     {
@@ -898,6 +898,7 @@
             17,
             18,
             19,
+            20,
             21,
             22,
             23
@@ -943,7 +944,7 @@
             10,
             11,
             12,
-            13
+            14
           ]
         },
         {
@@ -983,7 +984,8 @@
             7,
             8,
             9,
-            11
+            11,
+            12
           ]
         },
         {
@@ -1133,10 +1135,10 @@
             15,
             16,
             17,
-            19,
+            18,
             20,
             21,
-            23,
+            22,
             24,
             25,
             26,
@@ -1181,7 +1183,7 @@
             2,
             8,
             9,
-            14
+            15
           ]
         },
         {
@@ -1291,11 +1293,11 @@
             10,
             11,
             12,
-            15,
             16,
             17,
+            18,
             21,
-            23
+            22
           ]
         },
         {
@@ -1347,10 +1349,10 @@
             15,
             16,
             17,
-            19,
+            18,
             20,
             21,
-            23,
+            22,
             24,
             25,
             26,
@@ -1443,7 +1445,7 @@
             4,
             11,
             12,
-            20
+            13
           ]
         },
         {
@@ -1539,10 +1541,10 @@
             15,
             16,
             17,
-            19,
+            18,
             20,
             21,
-            23,
+            22,
             24,
             25,
             26,
@@ -1586,7 +1588,8 @@
             1,
             2,
             12,
-            13
+            14,
+            21
           ]
         }
       ]
@@ -1803,7 +1806,7 @@
             19,
             20,
             21,
-            23,
+            22,
             24,
             25,
             26,
@@ -1891,7 +1894,7 @@
             19,
             20,
             21,
-            23,
+            22,
             24,
             25,
             26,
@@ -1964,10 +1967,10 @@
             15,
             16,
             17,
-            19,
+            18,
             20,
             21,
-            23,
+            22,
             24,
             25,
             26,
@@ -2018,10 +2021,10 @@
             2,
             11,
             12,
-            15,
             16,
             17,
-            23,
+            18,
+            21,
             24
           ]
         },
@@ -2066,8 +2069,9 @@
             2,
             6,
             12,
-            13,
-            17
+            14,
+            18,
+            22
           ]
         },
         {

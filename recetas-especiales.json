@@ -210,12 +210,12 @@
           "clase": "warrior"
         },
         {
-          "n": "Khyoraku Shunsui",
-          "clase": "warrior"
-        },
-        {
           "n": "Althez Sendagris",
           "clase": "paladin"
+        },
+        {
+          "n": "Khyoraku Shunsui",
+          "clase": "warrior"
         },
         {
           "n": "Mosu Warryn",
@@ -1107,12 +1107,12 @@
           "clase": "warrior"
         },
         {
-          "n": "Khyoraku Shunsui",
-          "clase": "warrior"
-        },
-        {
           "n": "Althez Sendagris",
           "clase": "paladin"
+        },
+        {
+          "n": "Khyoraku Shunsui",
+          "clase": "warrior"
         },
         {
           "n": "Llamas Xx",
@@ -1502,12 +1502,12 @@
           "clase": "warrior"
         },
         {
-          "n": "Khyoraku Shunsui",
-          "clase": "warrior"
-        },
-        {
           "n": "Althez Sendagris",
           "clase": "paladin"
+        },
+        {
+          "n": "Khyoraku Shunsui",
+          "clase": "warrior"
         },
         {
           "n": "Llamas Xx",
@@ -2362,6 +2362,10 @@
         {
           "n": "Memas Tour",
           "clase": "shaman"
+        },
+        {
+          "n": "Norte Bayas",
+          "clase": "druid"
         }
       ]
     },
@@ -3468,6 +3472,55 @@
         {
           "n": "Tankesito Khrih",
           "clase": "druid"
+        }
+      ]
+    },
+    {
+      "id": 55099,
+      "n": "Guanteletes de cuero de celador",
+      "q": "rare",
+      "ico": "132955",
+      "reac": [
+        [
+          "Cuero grueso",
+          16
+        ],
+        [
+          "Pellejo grueso curado",
+          2
+        ],
+        [
+          "Elemental de tierra",
+          4
+        ]
+      ],
+      "obj": {
+        "arm": "99 armadura",
+        "id": 252549,
+        "ilvl": 55,
+        "lig": "Se liga al recogerlo",
+        "n": "Guanteletes de cuero de celador",
+        "q": "rare",
+        "ranura": "Manos",
+        "req": 50,
+        "stats": [
+          "+9 agilidad",
+          "+9 fuerza",
+          "+14 aguante",
+          "+62 bonus de armadura"
+        ],
+        "sub": "Cuero",
+        "venta": [
+          "0",
+          "95",
+          "76"
+        ]
+      },
+      "profesion": "Peletería",
+      "personajes": [
+        {
+          "n": "Aurelio Amador",
+          "clase": "rogue"
         }
       ]
     },
@@ -5043,12 +5096,12 @@
           "clase": "priest"
         },
         {
-          "n": "Archi Amnesia",
-          "clase": "priest"
-        },
-        {
           "n": "Rhyomen Sukuna",
           "clase": "warlock"
+        },
+        {
+          "n": "Archi Amnesia",
+          "clase": "priest"
         },
         {
           "n": "Bartolo Tololo",
@@ -5310,6 +5363,10 @@
         {
           "n": "Sr Byron",
           "clase": "warlock"
+        },
+        {
+          "n": "Archi Amnesia",
+          "clase": "priest"
         }
       ]
     },
@@ -5775,12 +5832,12 @@
           "clase": "priest"
         },
         {
-          "n": "Archi Amnesia",
-          "clase": "priest"
-        },
-        {
           "n": "Rhyomen Sukuna",
           "clase": "warlock"
+        },
+        {
+          "n": "Archi Amnesia",
+          "clase": "priest"
         },
         {
           "n": "Bartolo Tololo",
@@ -5880,12 +5937,12 @@
           "clase": "priest"
         },
         {
-          "n": "Archi Amnesia",
-          "clase": "priest"
-        },
-        {
           "n": "Rhyomen Sukuna",
           "clase": "warlock"
+        },
+        {
+          "n": "Archi Amnesia",
+          "clase": "priest"
         },
         {
           "n": "Bartolo Tololo",
@@ -6219,6 +6276,10 @@
         {
           "n": "Vichyssoise Velon",
           "clase": "priest"
+        },
+        {
+          "n": "Archi Amnesia",
+          "clase": "priest"
         }
       ]
     },
@@ -6446,6 +6507,63 @@
       ]
     },
     {
+      "id": 55533,
+      "n": "Guantes radiantes",
+      "q": "rare",
+      "ico": "132954",
+      "reac": [
+        [
+          "Madeja de paño rúnico",
+          8
+        ],
+        [
+          "Hilo de seda pesada",
+          4
+        ],
+        [
+          "Tinte magenta",
+          4
+        ],
+        [
+          "Tinte cerúleo",
+          4
+        ],
+        [
+          "Fragmento radiante grande",
+          4
+        ]
+      ],
+      "obj": {
+        "arm": "49 armadura",
+        "id": 254105,
+        "ilvl": 55,
+        "lig": "Se liga al recogerlo",
+        "n": "Guantes radiantes",
+        "q": "rare",
+        "ranura": "Manos",
+        "req": 50,
+        "stats": [
+          "+10 intelecto",
+          "+9 aguante",
+          "+8 espíritu",
+          "+19 Daño Sagrado"
+        ],
+        "sub": "Tela",
+        "venta": [
+          "0",
+          "74",
+          "34"
+        ]
+      },
+      "profesion": "Sastrería",
+      "personajes": [
+        {
+          "n": "Señor Ollivander",
+          "clase": "mage"
+        }
+      ]
+    },
+    {
       "id": 55528,
       "n": "Guantes áureos",
       "q": "rare",
@@ -6632,6 +6750,10 @@
         },
         {
           "n": "Vichyssoise Velon",
+          "clase": "priest"
+        },
+        {
+          "n": "Archi Amnesia",
           "clase": "priest"
         }
       ]
