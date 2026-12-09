@@ -23,9 +23,9 @@
       "personaje": "Sr Byron",
       "clase": "warlock",
       "raider": false,
-      "nivel": 259,
+      "nivel": 274,
       "max": 300,
-      "pct": 25
+      "pct": 26
     },
     {
       "personaje": "Señor Ollivander",
@@ -3051,7 +3051,8 @@
             ]
           },
           "quien": [
-            0
+            0,
+            2
           ]
         },
         {
@@ -5067,7 +5068,9 @@
               "12"
             ]
           },
-          "quien": []
+          "quien": [
+            2
+          ]
         },
         {
           "id": 10957,
@@ -13174,7 +13177,8 @@
             ]
           },
           "quien": [
-            0
+            0,
+            2
           ]
         },
         {
@@ -13225,7 +13229,8 @@
             ]
           },
           "quien": [
-            0
+            0,
+            2
           ]
         },
         {

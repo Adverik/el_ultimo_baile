@@ -132,26 +132,26 @@
       "pct": 12
     },
     {
-      "personaje": "Arthas Yevon",
-      "clase": "paladin",
-      "raider": false,
-      "nivel": 167,
-      "max": 225,
-      "pct": 47
-    },
-    {
       "personaje": "Samael Thallanor",
       "clase": "hunter",
       "raider": true,
-      "nivel": 161,
+      "nivel": 169,
       "max": 225,
       "pct": 35
+    },
+    {
+      "personaje": "Arthas Yevon",
+      "clase": "paladin",
+      "raider": false,
+      "nivel": 168,
+      "max": 225,
+      "pct": 47
     },
     {
       "personaje": "Hugo Forjaluz",
       "clase": "paladin",
       "raider": false,
-      "nivel": 146,
+      "nivel": 148,
       "max": 225,
       "pct": 35
     },
@@ -340,7 +340,7 @@
             12,
             13,
             14,
-            16
+            17
           ]
         },
         {
@@ -482,7 +482,7 @@
             12,
             13,
             14,
-            16
+            17
           ]
         },
         {

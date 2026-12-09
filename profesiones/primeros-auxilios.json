@@ -68,12 +68,28 @@
       "pct": 56
     },
     {
+      "personaje": "Palmira Natblida",
+      "clase": "rogue",
+      "raider": true,
+      "nivel": 300,
+      "max": 300,
+      "pct": 56
+    },
+    {
       "personaje": "Shiryoku Moonfury",
       "clase": "warrior",
       "raider": false,
       "nivel": 300,
       "max": 300,
       "pct": 62
+    },
+    {
+      "personaje": "Sugar Papy",
+      "clase": "druid",
+      "raider": false,
+      "nivel": 300,
+      "max": 300,
+      "pct": 59
     },
     {
       "personaje": "Runa Ruina",
@@ -84,18 +100,10 @@
       "pct": 59
     },
     {
-      "personaje": "Palmira Natblida",
-      "clase": "rogue",
-      "raider": true,
-      "nivel": 277,
-      "max": 300,
-      "pct": 50
-    },
-    {
       "personaje": "Ildaren Belisar",
       "clase": "rogue",
       "raider": true,
-      "nivel": 271,
+      "nivel": 287,
       "max": 300,
       "pct": 59
     },
@@ -106,14 +114,6 @@
       "nivel": 270,
       "max": 300,
       "pct": 66
-    },
-    {
-      "personaje": "Sugar Papy",
-      "clase": "druid",
-      "raider": false,
-      "nivel": 263,
-      "max": 300,
-      "pct": 47
     },
     {
       "personaje": "Manelhon Gargon",
@@ -209,7 +209,7 @@
       "raider": false,
       "nivel": 173,
       "max": 225,
-      "pct": 38
+      "pct": 41
     },
     {
       "personaje": "Bartolo Tololo",
@@ -933,6 +933,7 @@
             10,
             11,
             12,
+            13,
             14
           ]
         },
@@ -973,8 +974,10 @@
             7,
             8,
             9,
+            10,
             11,
-            12
+            12,
+            13
           ]
         },
         {
@@ -1012,7 +1015,8 @@
             6,
             7,
             8,
-            9
+            9,
+            11
           ]
         },
         {
@@ -1170,8 +1174,8 @@
           },
           "quien": [
             2,
-            8,
             9,
+            11,
             15
           ]
         },
@@ -1279,9 +1283,10 @@
             2,
             4,
             6,
+            8,
             10,
-            11,
             12,
+            13,
             16,
             17,
             18,
@@ -1389,8 +1394,8 @@
           "quien": [
             3,
             4,
-            8,
-            9
+            9,
+            11
           ]
         },
         {
@@ -1431,7 +1436,7 @@
           "quien": [
             2,
             4,
-            11,
+            10,
             12,
             13
           ]
@@ -1574,7 +1579,7 @@
           "quien": [
             1,
             2,
-            12,
+            13,
             14,
             21
           ]
@@ -1692,7 +1697,7 @@
           },
           "quien": [
             2,
-            8
+            9
           ]
         },
         {
@@ -2002,13 +2007,14 @@
           "quien": [
             1,
             2,
-            11,
             12,
+            13,
             16,
             17,
             18,
             21,
-            24
+            24,
+            25
           ]
         },
         {
@@ -2051,7 +2057,7 @@
             1,
             2,
             6,
-            12,
+            13,
             14,
             18,
             22
@@ -2094,7 +2100,8 @@
           },
           "quien": [
             2,
-            7
+            7,
+            10
           ]
         }
       ]

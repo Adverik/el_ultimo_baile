@@ -121,7 +121,7 @@
       "profesiones": [
         {
           "nombre": "Minería",
-          "nivel": 167,
+          "nivel": 168,
           "max": 225
         },
         {
@@ -878,7 +878,7 @@
       "profesiones": [
         {
           "nombre": "Minería",
-          "nivel": 146,
+          "nivel": 148,
           "max": 225
         },
         {
@@ -957,7 +957,7 @@
         },
         {
           "nombre": "Primeros auxilios",
-          "nivel": 271,
+          "nivel": 287,
           "max": 300
         }
       ]
@@ -1478,8 +1478,8 @@
         },
         {
           "nombre": "Cocina",
-          "nivel": 200,
-          "max": 225
+          "nivel": 291,
+          "max": 300
         },
         {
           "nombre": "Pesca",
@@ -1488,7 +1488,7 @@
         },
         {
           "nombre": "Primeros auxilios",
-          "nivel": 277,
+          "nivel": 300,
           "max": 300
         }
       ]
@@ -1641,11 +1641,11 @@
         {
           "nombre": "Desuello",
           "nivel": 225,
-          "max": 225
+          "max": 300
         },
         {
           "nombre": "Minería",
-          "nivel": 161,
+          "nivel": 169,
           "max": 225
         },
         {
@@ -1655,7 +1655,7 @@
         },
         {
           "nombre": "Pesca",
-          "nivel": 151,
+          "nivel": 153,
           "max": 225
         },
         {
@@ -1736,7 +1736,7 @@
       "profesiones": [
         {
           "nombre": "Sastrería",
-          "nivel": 259,
+          "nivel": 274,
           "max": 300
         },
         {
@@ -1788,7 +1788,7 @@
         },
         {
           "nombre": "Primeros auxilios",
-          "nivel": 263,
+          "nivel": 300,
           "max": 300
         }
       ]
@@ -3529,6 +3529,7 @@
         "Khyoraku Shunsui",
         "Kroketa Torreja",
         "Mosu Warryn",
+        "Samael Thallanor",
         "Shiryoku Moonfury"
       ]
     },
@@ -3826,6 +3827,7 @@
       "profesion": "Cocina",
       "calidad": "common",
       "personajes": [
+        "Arthas Yevon",
         "Betadine Pervinox",
         "Kroketa Torreja",
         "Mosu Warryn",
@@ -4134,6 +4136,7 @@
         "Dum Bo",
         "Layrela Rondanit",
         "Memas Tour",
+        "Palmira Natblida",
         "Shiryoku Moonfury",
         "Sugar Papy"
       ]
@@ -4510,6 +4513,7 @@
         "Manelhon Gargon",
         "Mosu Warryn",
         "Reaper Dead",
+        "Samael Thallanor",
         "Shiryoku Moonfury"
       ]
     },
@@ -4680,6 +4684,7 @@
         "Kroketa Torreja",
         "Layrela Rondanit",
         "Miakkes Shadowbow",
+        "Palmira Natblida",
         "Runa Ruina",
         "Vichyssoise Velon"
       ]
@@ -4772,6 +4777,7 @@
       "calidad": "common",
       "personajes": [
         "Archi Amnesia",
+        "Arthas Yevon",
         "Bartolo Tololo",
         "Betadine Pervinox",
         "Breezy Reaver",
@@ -4861,6 +4867,7 @@
         "Manelhon Gargon",
         "Miakkes Shadowbow",
         "Mosu Warryn",
+        "Palmira Natblida",
         "Shiryoku Moonfury",
         "Vichyssoise Velon"
       ]
@@ -5514,6 +5521,7 @@
         "Breezy Reaver",
         "Coloso Tempestad",
         "Cuzcu Aker",
+        "Dio Hotmetal",
         "Dum Bo",
         "Edoras Duskranger",
         "Flexita Shadowsoul",
@@ -5586,6 +5594,7 @@
         "Palmira Natblida",
         "Reaper Dead",
         "Runa Ruina",
+        "Samael Thallanor",
         "Tankesito Khrih"
       ]
     },
@@ -5607,7 +5616,6 @@
       "personajes": [
         "Fitipaldi Sendaumbria",
         "Rosaleda Malaguista",
-        "Samael Thallanor",
         "Tom Kha"
       ]
     },
@@ -9802,6 +9810,7 @@
       "calidad": "common",
       "personajes": [
         "Cuzcu Aker",
+        "Flexita Shadowsoul",
         "La Pety",
         "Tanki Llo"
       ]
@@ -9811,6 +9820,7 @@
       "profesion": "Ingeniería",
       "calidad": "common",
       "personajes": [
+        "Flexita Shadowsoul",
         "La Pety",
         "Tanki Llo"
       ]
@@ -9830,6 +9840,7 @@
       "profesion": "Ingeniería",
       "calidad": "uncommon",
       "personajes": [
+        "Flexita Shadowsoul",
         "La Pety",
         "Tanki Llo"
       ]
@@ -9840,6 +9851,7 @@
       "calidad": "uncommon",
       "personajes": [
         "Cuzcu Aker",
+        "Flexita Shadowsoul",
         "La Pety",
         "Tanki Llo"
       ]
@@ -9861,6 +9873,7 @@
       "calidad": "uncommon",
       "personajes": [
         "Cuzcu Aker",
+        "Flexita Shadowsoul",
         "La Pety",
         "Tanki Llo"
       ]
@@ -12810,6 +12823,7 @@
       "calidad": "uncommon",
       "personajes": [
         "Edoras Duskranger",
+        "Ildaren Belisar",
         "Memas Tour"
       ]
     },
@@ -13318,6 +13332,7 @@
       "calidad": "common",
       "personajes": [
         "Archi Amnesia",
+        "Arthas Yevon",
         "Coloso Tempestad",
         "Dum Bo",
         "Genethika Brisaveloz",
@@ -13430,7 +13445,8 @@
         "Mosu Warryn",
         "Palmira Natblida",
         "Runa Ruina",
-        "Shiryoku Moonfury"
+        "Shiryoku Moonfury",
+        "Sugar Papy"
       ]
     },
     {
@@ -13445,6 +13461,7 @@
         "La Pety",
         "Layrela Rondanit",
         "Llamas Xx",
+        "Palmira Natblida",
         "Runa Ruina",
         "Shiryoku Moonfury"
       ]
@@ -13535,6 +13552,7 @@
         "Miakkes Shadowbow",
         "Mosu Warryn",
         "Palmira Natblida",
+        "Sugar Papy",
         "Tankesito Khrih",
         "Tio Richard"
       ]
@@ -13686,7 +13704,8 @@
       "calidad": "common",
       "personajes": [
         "Dum Bo",
-        "Llamas Xx"
+        "Llamas Xx",
+        "Sugar Papy"
       ]
     },
     {
@@ -13791,8 +13810,10 @@
         "Layrela Rondanit",
         "Llamas Xx",
         "Mosu Warryn",
+        "Palmira Natblida",
         "Runa Ruina",
-        "Shiryoku Moonfury"
+        "Shiryoku Moonfury",
+        "Sugar Papy"
       ]
     },
     {
@@ -14891,6 +14912,14 @@
       ]
     },
     {
+      "nombre": "Felcloth Boots",
+      "profesion": "Sastrería",
+      "calidad": "uncommon",
+      "personajes": [
+        "Sr Byron"
+      ]
+    },
+    {
       "nombre": "Felcloth Hood",
       "profesion": "Sastrería",
       "calidad": "uncommon",
@@ -14912,7 +14941,8 @@
       "profesion": "Sastrería",
       "calidad": "uncommon",
       "personajes": [
-        "Finn Felagund"
+        "Finn Felagund",
+        "Sr Byron"
       ]
     },
     {
@@ -14920,7 +14950,8 @@
       "profesion": "Sastrería",
       "calidad": "uncommon",
       "personajes": [
-        "Finn Felagund"
+        "Finn Felagund",
+        "Sr Byron"
       ]
     },
     {
@@ -16077,7 +16108,8 @@
       "profesion": "Sastrería",
       "calidad": "uncommon",
       "personajes": [
-        "Finn Felagund"
+        "Finn Felagund",
+        "Sr Byron"
       ]
     },
     {
