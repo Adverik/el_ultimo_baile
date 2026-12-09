@@ -17,7 +17,7 @@
       "raider": true,
       "nivel": 300,
       "max": 300,
-      "pct": 19
+      "pct": 20
     },
     {
       "personaje": "Flexita Shadowsoul",
@@ -7360,7 +7360,8 @@
             ]
           },
           "quien": [
-            0
+            0,
+            1
           ]
         },
         {

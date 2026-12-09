@@ -84,6 +84,14 @@
       "pct": 33
     },
     {
+      "personaje": "Ibu Profenus",
+      "clase": "shaman",
+      "raider": false,
+      "nivel": 170,
+      "max": 225,
+      "pct": 33
+    },
+    {
       "personaje": "Layrela Rondanit",
       "clase": "druid",
       "raider": true,
@@ -116,14 +124,6 @@
       "pct": 33
     },
     {
-      "personaje": "Ibu Profenus",
-      "clase": "shaman",
-      "raider": false,
-      "nivel": 150,
-      "max": 225,
-      "pct": 33
-    },
-    {
       "personaje": "Tankesito Khrih",
       "clase": "druid",
       "raider": false,
@@ -135,7 +135,7 @@
       "personaje": "Llamas Xx",
       "clase": "warrior",
       "raider": true,
-      "nivel": 140,
+      "nivel": 145,
       "max": 150,
       "pct": 33
     },
@@ -196,18 +196,26 @@
       "pct": 33
     },
     {
-      "personaje": "Sr Byron",
-      "clase": "warlock",
+      "personaje": "Hugo Forjaluz",
+      "clase": "paladin",
+      "raider": false,
+      "nivel": 115,
+      "max": 150,
+      "pct": 33
+    },
+    {
+      "personaje": "Breezy Reaver",
+      "clase": "shaman",
       "raider": false,
       "nivel": 114,
       "max": 150,
       "pct": 33
     },
     {
-      "personaje": "Hugo Forjaluz",
-      "clase": "paladin",
+      "personaje": "Sr Byron",
+      "clase": "warlock",
       "raider": false,
-      "nivel": 113,
+      "nivel": 114,
       "max": 150,
       "pct": 33
     },
@@ -232,14 +240,6 @@
       "clase": "hunter",
       "raider": false,
       "nivel": 109,
-      "max": 150,
-      "pct": 33
-    },
-    {
-      "personaje": "Breezy Reaver",
-      "clase": "shaman",
-      "raider": false,
-      "nivel": 108,
       "max": 150,
       "pct": 33
     },
@@ -280,14 +280,6 @@
       "clase": "warlock",
       "raider": false,
       "nivel": 77,
-      "max": 150,
-      "pct": 33
-    },
-    {
-      "personaje": "Norte Bayas",
-      "clase": "druid",
-      "raider": false,
-      "nivel": 75,
       "max": 150,
       "pct": 33
     },
@@ -391,7 +383,7 @@
       "personaje": "Khyoraku Shunsui",
       "clase": "warrior",
       "raider": true,
-      "nivel": 3,
+      "nivel": 4,
       "max": 75,
       "pct": 0
     },
@@ -548,8 +540,7 @@
             39,
             40,
             41,
-            42,
-            43
+            42
           ]
         },
         {

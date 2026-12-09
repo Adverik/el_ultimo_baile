@@ -55,7 +55,7 @@
       "personaje": "Llamas Xx",
       "clase": "warrior",
       "raider": true,
-      "nivel": 200,
+      "nivel": 205,
       "max": 300,
       "pct": 15
     },
@@ -3666,6 +3666,7 @@
             ]
           },
           "quien": [
+            0,
             11
           ]
         },
@@ -12659,7 +12660,8 @@
             1,
             3,
             4,
-            5
+            5,
+            7
           ]
         },
         {

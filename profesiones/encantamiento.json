@@ -41,7 +41,7 @@
       "raider": false,
       "nivel": 200,
       "max": 225,
-      "pct": 23
+      "pct": 24
     },
     {
       "personaje": "Kadeharz Apsus",
@@ -55,9 +55,9 @@
       "personaje": "Nimassus Pater",
       "clase": "priest",
       "raider": true,
-      "nivel": 157,
+      "nivel": 181,
       "max": 225,
-      "pct": 14
+      "pct": 15
     },
     {
       "personaje": "Saint Peligroxa",
@@ -225,7 +225,8 @@
           ],
           "desc": "Encanta de forma permanente unos brazales para que aumenten 3 p. el espíritu del portador.",
           "quien": [
-            0
+            0,
+            10
           ]
         },
         {
@@ -348,7 +349,8 @@
             2,
             3,
             4,
-            5
+            5,
+            6
           ]
         },
         {
@@ -1056,7 +1058,8 @@
             2,
             3,
             4,
-            5
+            5,
+            6
           ]
         },
         {
@@ -4971,7 +4974,8 @@
           "quien": [
             0,
             1,
-            2
+            2,
+            4
           ]
         },
         {

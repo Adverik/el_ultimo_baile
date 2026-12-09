@@ -31,15 +31,15 @@
       "personaje": "Layrela Rondanit",
       "clase": "druid",
       "raider": true,
-      "nivel": 289,
+      "nivel": 290,
       "max": 300,
-      "pct": 34
+      "pct": 35
     },
     {
       "personaje": "Betadine Pervinox",
       "clase": "paladin",
       "raider": false,
-      "nivel": 283,
+      "nivel": 284,
       "max": 300,
       "pct": 32
     },
@@ -1278,7 +1278,8 @@
             ]
           },
           "quien": [
-            1
+            1,
+            3
           ]
         },
         {

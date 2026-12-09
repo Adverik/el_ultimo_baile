@@ -1,5 +1,5 @@
 {
-  "actualizado": "2026-12-08",
+  "actualizado": "2026-12-09",
   "artesanos": [
     {
       "personaje": "Aeloria Shadowsoul",
@@ -77,7 +77,7 @@
         },
         {
           "nombre": "Cocina",
-          "nivel": 231,
+          "nivel": 265,
           "max": 300
         },
         {
@@ -87,7 +87,7 @@
         },
         {
           "nombre": "Primeros auxilios",
-          "nivel": 190,
+          "nivel": 213,
           "max": 225
         }
       ]
@@ -239,7 +239,7 @@
       "profesiones": [
         {
           "nombre": "Alquimia",
-          "nivel": 283,
+          "nivel": 284,
           "max": 300
         },
         {
@@ -330,7 +330,7 @@
         },
         {
           "nombre": "Pesca",
-          "nivel": 108,
+          "nivel": 114,
           "max": 150
         },
         {
@@ -497,7 +497,7 @@
       "profesiones": [
         {
           "nombre": "Sastrería",
-          "nivel": 286,
+          "nivel": 287,
           "max": 300
         },
         {
@@ -760,7 +760,7 @@
       "profesiones": [
         {
           "nombre": "Minería",
-          "nivel": 286,
+          "nivel": 293,
           "max": 300
         },
         {
@@ -878,7 +878,7 @@
       "profesiones": [
         {
           "nombre": "Minería",
-          "nivel": 145,
+          "nivel": 146,
           "max": 225
         },
         {
@@ -893,7 +893,7 @@
         },
         {
           "nombre": "Pesca",
-          "nivel": 113,
+          "nivel": 115,
           "max": 150
         },
         {
@@ -915,17 +915,17 @@
         },
         {
           "nombre": "Herboristería",
-          "nivel": 215,
+          "nivel": 230,
           "max": 300
         },
         {
           "nombre": "Cocina",
-          "nivel": 223,
+          "nivel": 225,
           "max": 225
         },
         {
           "nombre": "Pesca",
-          "nivel": 150,
+          "nivel": 170,
           "max": 225
         }
       ]
@@ -937,7 +937,7 @@
       "profesiones": [
         {
           "nombre": "Peletería",
-          "nivel": 212,
+          "nivel": 225,
           "max": 300
         },
         {
@@ -1055,12 +1055,12 @@
         },
         {
           "nombre": "Cocina",
-          "nivel": 205,
-          "max": 225
+          "nivel": 225,
+          "max": 300
         },
         {
           "nombre": "Pesca",
-          "nivel": 3,
+          "nivel": 4,
           "max": 75
         },
         {
@@ -1077,12 +1077,12 @@
       "profesiones": [
         {
           "nombre": "Peletería",
-          "nivel": 194,
+          "nivel": 210,
           "max": 225
         },
         {
           "nombre": "Desuello",
-          "nivel": 292,
+          "nivel": 295,
           "max": 300
         },
         {
@@ -1098,7 +1098,7 @@
         {
           "nombre": "Primeros auxilios",
           "nivel": 225,
-          "max": 225
+          "max": 300
         }
       ]
     },
@@ -1141,7 +1141,7 @@
       "profesiones": [
         {
           "nombre": "Alquimia",
-          "nivel": 289,
+          "nivel": 290,
           "max": 300
         },
         {
@@ -1173,12 +1173,12 @@
       "profesiones": [
         {
           "nombre": "Minería",
-          "nivel": 280,
+          "nivel": 285,
           "max": 300
         },
         {
           "nombre": "Herrería",
-          "nivel": 200,
+          "nivel": 205,
           "max": 300
         },
         {
@@ -1188,7 +1188,7 @@
         },
         {
           "nombre": "Pesca",
-          "nivel": 140,
+          "nivel": 145,
           "max": 150
         },
         {
@@ -1257,7 +1257,7 @@
         },
         {
           "nombre": "Primeros auxilios",
-          "nivel": 260,
+          "nivel": 261,
           "max": 300
         }
       ]
@@ -1301,7 +1301,7 @@
       "profesiones": [
         {
           "nombre": "Minería",
-          "nivel": 211,
+          "nivel": 213,
           "max": 300
         },
         {
@@ -1377,7 +1377,7 @@
       "profesiones": [
         {
           "nombre": "Minería",
-          "nivel": 242,
+          "nivel": 244,
           "max": 300
         },
         {
@@ -1409,12 +1409,12 @@
       "profesiones": [
         {
           "nombre": "Sastrería",
-          "nivel": 167,
+          "nivel": 201,
           "max": 225
         },
         {
           "nombre": "Encantamiento",
-          "nivel": 157,
+          "nivel": 181,
           "max": 225
         },
         {
@@ -1457,38 +1457,6 @@
         {
           "nombre": "Primeros auxilios",
           "nivel": 76,
-          "max": 150
-        }
-      ]
-    },
-    {
-      "personaje": "Norte Bayas",
-      "clase": "druid",
-      "raider": false,
-      "profesiones": [
-        {
-          "nombre": "Peletería",
-          "nivel": 216,
-          "max": 300
-        },
-        {
-          "nombre": "Desuello",
-          "nivel": 300,
-          "max": 300
-        },
-        {
-          "nombre": "Cocina",
-          "nivel": 20,
-          "max": 75
-        },
-        {
-          "nombre": "Pesca",
-          "nivel": 75,
-          "max": 150
-        },
-        {
-          "nombre": "Primeros auxilios",
-          "nivel": 150,
           "max": 150
         }
       ]
@@ -1559,7 +1527,7 @@
       "profesiones": [
         {
           "nombre": "Sastrería",
-          "nivel": 199,
+          "nivel": 210,
           "max": 225
         },
         {
@@ -1586,12 +1554,12 @@
         },
         {
           "nombre": "Desuello",
-          "nivel": 146,
+          "nivel": 149,
           "max": 225
         },
         {
           "nombre": "Cocina",
-          "nivel": 136,
+          "nivel": 146,
           "max": 225
         },
         {
@@ -1860,11 +1828,11 @@
         {
           "nombre": "Peletería",
           "nivel": 210,
-          "max": 225
+          "max": 300
         },
         {
           "nombre": "Desuello",
-          "nivel": 271,
+          "nivel": 273,
           "max": 300
         },
         {
@@ -1891,7 +1859,7 @@
       "profesiones": [
         {
           "nombre": "Minería",
-          "nivel": 225,
+          "nivel": 229,
           "max": 300
         },
         {
@@ -2073,7 +2041,7 @@
         },
         {
           "nombre": "Herboristería",
-          "nivel": 110,
+          "nivel": 111,
           "max": 150
         },
         {
@@ -2142,7 +2110,7 @@
         },
         {
           "nombre": "Cocina",
-          "nivel": 280,
+          "nivel": 287,
           "max": 300
         },
         {
@@ -2577,6 +2545,7 @@
       "profesion": "Alquimia",
       "calidad": "common",
       "personajes": [
+        "Layrela Rondanit",
         "Sugar Papy"
       ]
     },
@@ -3486,7 +3455,6 @@
         "Mosu Warryn",
         "Nimassus Pater",
         "Nindalf Pizpireta",
-        "Norte Bayas",
         "Palmira Natblida",
         "Reaper Dead",
         "Rhyomen Sukuna",
@@ -3829,7 +3797,6 @@
         "Mosu Warryn",
         "Nimassus Pater",
         "Nindalf Pizpireta",
-        "Norte Bayas",
         "Palmira Natblida",
         "Reaper Dead",
         "Rhyomen Sukuna",
@@ -3862,6 +3829,7 @@
         "Betadine Pervinox",
         "Kroketa Torreja",
         "Mosu Warryn",
+        "Rosaleda Malaguista",
         "Runa Ruina",
         "Samael Thallanor",
         "Shiryoku Moonfury"
@@ -4089,6 +4057,7 @@
         "Edoras Duskranger",
         "Espartaco Gladiador",
         "Flexita Shadowsoul",
+        "Hugo Forjaluz",
         "Ibu Profenus",
         "Kroketa Torreja",
         "La Pety",
@@ -4265,6 +4234,7 @@
         "Edoras Duskranger",
         "Flexita Shadowsoul",
         "Khyoraku Shunsui",
+        "Kroketa Torreja",
         "Layrela Rondanit",
         "Manelhon Gargon",
         "Memas Tour",
@@ -4423,7 +4393,6 @@
         "Mosu Warryn",
         "Nimassus Pater",
         "Nindalf Pizpireta",
-        "Norte Bayas",
         "Palmira Natblida",
         "Reaper Dead",
         "Rhyomen Sukuna",
@@ -4950,7 +4919,6 @@
         "Mosu Warryn",
         "Nimassus Pater",
         "Nindalf Pizpireta",
-        "Norte Bayas",
         "Palmira Natblida",
         "Reaper Dead",
         "Rhyomen Sukuna",
@@ -5006,6 +4974,7 @@
         "Althez Sendagris",
         "Bartolo Tololo",
         "Betadine Pervinox",
+        "Breezy Reaver",
         "Coloso Tempestad",
         "Cuzcu Aker",
         "Edoras Duskranger",
@@ -5067,6 +5036,7 @@
         "Edoras Duskranger",
         "Finn Felagund",
         "Flexita Shadowsoul",
+        "Khyoraku Shunsui",
         "Layrela Rondanit",
         "Manelhon Gargon",
         "Vichyssoise Velon"
@@ -5295,7 +5265,6 @@
         "Micro Bolas",
         "Nimassus Pater",
         "Nindalf Pizpireta",
-        "Norte Bayas",
         "Palmira Natblida",
         "Reaper Dead",
         "Rhyomen Sukuna",
@@ -5364,6 +5333,7 @@
       "profesion": "Cocina",
       "calidad": "common",
       "personajes": [
+        "Layrela Rondanit",
         "Shiryoku Moonfury"
       ]
     },
@@ -5484,6 +5454,7 @@
         "Edoras Duskranger",
         "Finn Felagund",
         "Flexita Shadowsoul",
+        "Khyoraku Shunsui",
         "Kroketa Torreja",
         "Layrela Rondanit",
         "Llamas Xx",
@@ -5582,7 +5553,6 @@
         "Manelhon Gargon",
         "Memas Tour",
         "Nindalf Pizpireta",
-        "Norte Bayas",
         "Palmira Natblida",
         "Reaper Dead",
         "Rosaleda Malaguista",
@@ -5613,7 +5583,6 @@
         "Kroketa Torreja",
         "Manelhon Gargon",
         "Memas Tour",
-        "Norte Bayas",
         "Palmira Natblida",
         "Reaper Dead",
         "Runa Ruina",
@@ -6057,6 +6026,7 @@
         "Dum Bo",
         "Finn Felagund",
         "Kadeharz Apsus",
+        "Nimassus Pater",
         "Sr Byron",
         "Vichyssoise Velon"
       ]
@@ -6144,7 +6114,8 @@
       "profesion": "Encantamiento",
       "calidad": "common",
       "personajes": [
-        "Dum Bo"
+        "Dum Bo",
+        "Rhyomen Sukuna"
       ]
     },
     {
@@ -6420,6 +6391,7 @@
         "Dum Bo",
         "Finn Felagund",
         "Kadeharz Apsus",
+        "Nimassus Pater",
         "Sr Byron",
         "Vichyssoise Velon"
       ]
@@ -7139,7 +7111,8 @@
       "personajes": [
         "Dum Bo",
         "Finn Felagund",
-        "Sr Byron"
+        "Sr Byron",
+        "Vichyssoise Velon"
       ]
     },
     {
@@ -8758,7 +8731,8 @@
       "profesion": "Herrería",
       "calidad": "rare",
       "personajes": [
-        "Hugo Forjaluz"
+        "Hugo Forjaluz",
+        "Shiryoku Moonfury"
       ]
     },
     {
@@ -9388,6 +9362,7 @@
         "Coloso Tempestad",
         "Espartaco Gladiador",
         "Khyoraku Shunsui",
+        "Miakkes Shadowbow",
         "Mosu Warryn",
         "Shiryoku Moonfury"
       ]
@@ -9758,7 +9733,8 @@
       "profesion": "Ingeniería",
       "calidad": "uncommon",
       "personajes": [
-        "La Pety"
+        "La Pety",
+        "Tanki Llo"
       ]
     },
     {
@@ -10918,7 +10894,6 @@
         "Kroketa Torreja",
         "Manelhon Gargon",
         "Memas Tour",
-        "Norte Bayas",
         "Palmira Natblida",
         "Tankesito Khrih"
       ]
@@ -10933,7 +10908,6 @@
         "Kroketa Torreja",
         "Manelhon Gargon",
         "Memas Tour",
-        "Norte Bayas",
         "Palmira Natblida",
         "Runa Ruina"
       ]
@@ -10949,7 +10923,6 @@
         "Kroketa Torreja",
         "Manelhon Gargon",
         "Memas Tour",
-        "Norte Bayas",
         "Palmira Natblida",
         "Runa Ruina",
         "Tankesito Khrih"
@@ -10991,14 +10964,6 @@
       ]
     },
     {
-      "nombre": "Black Whelp Cloak",
-      "profesion": "Peletería",
-      "calidad": "uncommon",
-      "personajes": [
-        "Norte Bayas"
-      ]
-    },
-    {
       "nombre": "Black Whelp Slippers",
       "profesion": "Peletería",
       "calidad": "rare",
@@ -11009,7 +10974,6 @@
         "Lyriana Shadowsoul",
         "Manelhon Gargon",
         "Memas Tour",
-        "Norte Bayas",
         "Palmira Natblida",
         "Rosaleda Malaguista",
         "Runa Ruina",
@@ -11023,7 +10987,6 @@
       "calidad": "uncommon",
       "personajes": [
         "Kroketa Torreja",
-        "Norte Bayas",
         "Runa Ruina"
       ]
     },
@@ -11120,7 +11083,6 @@
         "Manelhon Gargon",
         "Memas Tour",
         "Nindalf Pizpireta",
-        "Norte Bayas",
         "Palmira Natblida",
         "Rosaleda Malaguista",
         "Runa Ruina",
@@ -11139,7 +11101,6 @@
         "Kroketa Torreja",
         "Manelhon Gargon",
         "Memas Tour",
-        "Norte Bayas",
         "Palmira Natblida",
         "Runa Ruina",
         "Tankesito Khrih"
@@ -11161,7 +11122,6 @@
         "Manelhon Gargon",
         "Memas Tour",
         "Nindalf Pizpireta",
-        "Norte Bayas",
         "Palmira Natblida",
         "Rosaleda Malaguista",
         "Runa Ruina",
@@ -11180,7 +11140,6 @@
         "Kroketa Torreja",
         "Manelhon Gargon",
         "Memas Tour",
-        "Norte Bayas",
         "Palmira Natblida",
         "Rosaleda Malaguista",
         "Runa Ruina",
@@ -11207,9 +11166,9 @@
         "Aurelio Amador",
         "Edoras Duskranger",
         "Ildaren Belisar",
+        "Kroketa Torreja",
         "Manelhon Gargon",
         "Memas Tour",
-        "Norte Bayas",
         "Palmira Natblida",
         "Runa Ruina",
         "Tankesito Khrih"
@@ -11226,7 +11185,6 @@
         "Kroketa Torreja",
         "Manelhon Gargon",
         "Memas Tour",
-        "Norte Bayas",
         "Palmira Natblida",
         "Runa Ruina",
         "Tankesito Khrih"
@@ -11245,7 +11203,6 @@
         "Lyriana Shadowsoul",
         "Manelhon Gargon",
         "Memas Tour",
-        "Norte Bayas",
         "Palmira Natblida",
         "Rosaleda Malaguista",
         "Runa Ruina",
@@ -11262,7 +11219,6 @@
         "Kroketa Torreja",
         "Manelhon Gargon",
         "Memas Tour",
-        "Norte Bayas",
         "Palmira Natblida",
         "Rosaleda Malaguista",
         "Tankesito Khrih",
@@ -11287,7 +11243,6 @@
         "Kroketa Torreja",
         "Manelhon Gargon",
         "Memas Tour",
-        "Norte Bayas",
         "Palmira Natblida",
         "Rosaleda Malaguista",
         "Runa Ruina",
@@ -11319,14 +11274,6 @@
       "calidad": "rare",
       "personajes": [
         "Tankesito Khrih"
-      ]
-    },
-    {
-      "nombre": "Defender's Leather Hood",
-      "profesion": "Peletería",
-      "calidad": "rare",
-      "personajes": [
-        "Norte Bayas"
       ]
     },
     {
@@ -11370,6 +11317,14 @@
       ]
     },
     {
+      "nombre": "Dragonscale Breastplate",
+      "profesion": "Peletería",
+      "calidad": "rare",
+      "personajes": [
+        "Manelhon Gargon"
+      ]
+    },
+    {
       "nombre": "Dragonscale Gauntlets",
       "profesion": "Peletería",
       "calidad": "rare",
@@ -11386,7 +11341,6 @@
         "Kroketa Torreja",
         "Manelhon Gargon",
         "Memas Tour",
-        "Norte Bayas",
         "Palmira Natblida",
         "Tankesito Khrih"
       ]
@@ -11400,7 +11354,6 @@
         "Kroketa Torreja",
         "Manelhon Gargon",
         "Memas Tour",
-        "Norte Bayas",
         "Palmira Natblida",
         "Tankesito Khrih"
       ]
@@ -11414,7 +11367,6 @@
         "Kroketa Torreja",
         "Manelhon Gargon",
         "Memas Tour",
-        "Norte Bayas",
         "Palmira Natblida",
         "Tankesito Khrih"
       ]
@@ -11427,7 +11379,6 @@
         "Ildaren Belisar",
         "Kroketa Torreja",
         "Memas Tour",
-        "Norte Bayas",
         "Runa Ruina",
         "Tankesito Khrih"
       ]
@@ -11443,7 +11394,6 @@
         "Kroketa Torreja",
         "Manelhon Gargon",
         "Memas Tour",
-        "Norte Bayas",
         "Palmira Natblida",
         "Rosaleda Malaguista",
         "Runa Ruina",
@@ -11464,7 +11414,6 @@
         "Manelhon Gargon",
         "Memas Tour",
         "Nindalf Pizpireta",
-        "Norte Bayas",
         "Palmira Natblida",
         "Rosaleda Malaguista",
         "Runa Ruina",
@@ -11486,7 +11435,6 @@
         "Manelhon Gargon",
         "Memas Tour",
         "Nindalf Pizpireta",
-        "Norte Bayas",
         "Palmira Natblida",
         "Rosaleda Malaguista",
         "Runa Ruina",
@@ -11505,7 +11453,6 @@
         "Kroketa Torreja",
         "Manelhon Gargon",
         "Memas Tour",
-        "Norte Bayas",
         "Palmira Natblida",
         "Rosaleda Malaguista",
         "Runa Ruina",
@@ -11527,7 +11474,6 @@
         "Manelhon Gargon",
         "Memas Tour",
         "Nindalf Pizpireta",
-        "Norte Bayas",
         "Palmira Natblida",
         "Rosaleda Malaguista",
         "Runa Ruina",
@@ -11546,7 +11492,6 @@
         "Kroketa Torreja",
         "Manelhon Gargon",
         "Memas Tour",
-        "Norte Bayas",
         "Palmira Natblida",
         "Rosaleda Malaguista",
         "Tankesito Khrih",
@@ -11573,7 +11518,6 @@
         "Kroketa Torreja",
         "Manelhon Gargon",
         "Memas Tour",
-        "Norte Bayas",
         "Palmira Natblida",
         "Rosaleda Malaguista",
         "Tankesito Khrih",
@@ -11598,7 +11542,6 @@
         "Kroketa Torreja",
         "Manelhon Gargon",
         "Memas Tour",
-        "Norte Bayas",
         "Palmira Natblida",
         "Rosaleda Malaguista",
         "Tankesito Khrih",
@@ -11614,7 +11557,6 @@
         "Kroketa Torreja",
         "Manelhon Gargon",
         "Memas Tour",
-        "Norte Bayas",
         "Palmira Natblida",
         "Tankesito Khrih"
       ]
@@ -11629,7 +11571,6 @@
         "Kroketa Torreja",
         "Manelhon Gargon",
         "Memas Tour",
-        "Norte Bayas",
         "Palmira Natblida",
         "Runa Ruina",
         "Tankesito Khrih"
@@ -11645,7 +11586,6 @@
         "Kroketa Torreja",
         "Manelhon Gargon",
         "Memas Tour",
-        "Norte Bayas",
         "Palmira Natblida",
         "Runa Ruina",
         "Tankesito Khrih"
@@ -11656,7 +11596,8 @@
       "profesion": "Peletería",
       "calidad": "uncommon",
       "personajes": [
-        "Manelhon Gargon"
+        "Manelhon Gargon",
+        "Palmira Natblida"
       ]
     },
     {
@@ -11668,7 +11609,6 @@
         "Kroketa Torreja",
         "Manelhon Gargon",
         "Memas Tour",
-        "Norte Bayas",
         "Palmira Natblida",
         "Tankesito Khrih"
       ]
@@ -11683,7 +11623,6 @@
         "Kroketa Torreja",
         "Manelhon Gargon",
         "Memas Tour",
-        "Norte Bayas",
         "Palmira Natblida",
         "Rosaleda Malaguista",
         "Tankesito Khrih",
@@ -11692,6 +11631,14 @@
     },
     {
       "nombre": "Green Dragonscale Breastplate",
+      "profesion": "Peletería",
+      "calidad": "rare",
+      "personajes": [
+        "Manelhon Gargon"
+      ]
+    },
+    {
+      "nombre": "Green Dragonscale Gauntlets",
       "profesion": "Peletería",
       "calidad": "rare",
       "personajes": [
@@ -11716,7 +11663,6 @@
         "Kroketa Torreja",
         "Manelhon Gargon",
         "Memas Tour",
-        "Norte Bayas",
         "Palmira Natblida",
         "Tankesito Khrih"
       ]
@@ -11730,7 +11676,6 @@
         "Kroketa Torreja",
         "Manelhon Gargon",
         "Memas Tour",
-        "Norte Bayas",
         "Palmira Natblida",
         "Tankesito Khrih"
       ]
@@ -11744,7 +11689,6 @@
         "Ildaren Belisar",
         "Manelhon Gargon",
         "Memas Tour",
-        "Norte Bayas",
         "Palmira Natblida"
       ]
     },
@@ -11767,7 +11711,6 @@
         "Kroketa Torreja",
         "Manelhon Gargon",
         "Memas Tour",
-        "Norte Bayas",
         "Palmira Natblida",
         "Runa Ruina",
         "Tankesito Khrih"
@@ -11782,7 +11725,6 @@
         "Kroketa Torreja",
         "Manelhon Gargon",
         "Memas Tour",
-        "Norte Bayas",
         "Palmira Natblida",
         "Tankesito Khrih"
       ]
@@ -11801,7 +11743,6 @@
         "Manelhon Gargon",
         "Memas Tour",
         "Nindalf Pizpireta",
-        "Norte Bayas",
         "Palmira Natblida",
         "Rosaleda Malaguista",
         "Runa Ruina",
@@ -11825,7 +11766,6 @@
         "Manelhon Gargon",
         "Memas Tour",
         "Nindalf Pizpireta",
-        "Norte Bayas",
         "Palmira Natblida",
         "Rosaleda Malaguista",
         "Runa Ruina",
@@ -11849,7 +11789,6 @@
         "Manelhon Gargon",
         "Memas Tour",
         "Nindalf Pizpireta",
-        "Norte Bayas",
         "Palmira Natblida",
         "Rosaleda Malaguista",
         "Runa Ruina",
@@ -11873,7 +11812,6 @@
         "Manelhon Gargon",
         "Memas Tour",
         "Nindalf Pizpireta",
-        "Norte Bayas",
         "Palmira Natblida",
         "Rosaleda Malaguista",
         "Runa Ruina",
@@ -11897,7 +11835,6 @@
         "Manelhon Gargon",
         "Memas Tour",
         "Nindalf Pizpireta",
-        "Norte Bayas",
         "Palmira Natblida",
         "Rosaleda Malaguista",
         "Runa Ruina",
@@ -11921,7 +11858,6 @@
         "Manelhon Gargon",
         "Memas Tour",
         "Nindalf Pizpireta",
-        "Norte Bayas",
         "Palmira Natblida",
         "Rosaleda Malaguista",
         "Runa Ruina",
@@ -11940,7 +11876,6 @@
         "Kroketa Torreja",
         "Manelhon Gargon",
         "Memas Tour",
-        "Norte Bayas",
         "Palmira Natblida",
         "Runa Ruina",
         "Tankesito Khrih"
@@ -11957,7 +11892,6 @@
         "Kroketa Torreja",
         "Manelhon Gargon",
         "Memas Tour",
-        "Norte Bayas",
         "Palmira Natblida",
         "Runa Ruina",
         "Tankesito Khrih"
@@ -11972,7 +11906,6 @@
         "Kroketa Torreja",
         "Manelhon Gargon",
         "Memas Tour",
-        "Norte Bayas",
         "Palmira Natblida",
         "Tankesito Khrih"
       ]
@@ -11996,7 +11929,6 @@
         "Kroketa Torreja",
         "Manelhon Gargon",
         "Memas Tour",
-        "Norte Bayas",
         "Palmira Natblida",
         "Tankesito Khrih"
       ]
@@ -12036,7 +11968,6 @@
         "Kroketa Torreja",
         "Manelhon Gargon",
         "Memas Tour",
-        "Norte Bayas",
         "Palmira Natblida",
         "Runa Ruina",
         "Tankesito Khrih"
@@ -12052,7 +11983,6 @@
         "Kroketa Torreja",
         "Manelhon Gargon",
         "Memas Tour",
-        "Norte Bayas",
         "Palmira Natblida",
         "Tankesito Khrih"
       ]
@@ -12062,7 +11992,6 @@
       "profesion": "Peletería",
       "calidad": "uncommon",
       "personajes": [
-        "Norte Bayas",
         "Palmira Natblida",
         "Rosaleda Malaguista"
       ]
@@ -12078,7 +12007,6 @@
         "Kroketa Torreja",
         "Manelhon Gargon",
         "Memas Tour",
-        "Norte Bayas",
         "Palmira Natblida",
         "Tankesito Khrih"
       ]
@@ -12099,7 +12027,6 @@
         "Manelhon Gargon",
         "Memas Tour",
         "Nindalf Pizpireta",
-        "Norte Bayas",
         "Palmira Natblida",
         "Rosaleda Malaguista",
         "Runa Ruina",
@@ -12123,7 +12050,6 @@
         "Manelhon Gargon",
         "Memas Tour",
         "Nindalf Pizpireta",
-        "Norte Bayas",
         "Palmira Natblida",
         "Rosaleda Malaguista",
         "Runa Ruina",
@@ -12143,7 +12069,6 @@
         "Lyriana Shadowsoul",
         "Manelhon Gargon",
         "Memas Tour",
-        "Norte Bayas",
         "Palmira Natblida",
         "Rosaleda Malaguista",
         "Runa Ruina",
@@ -12162,7 +12087,6 @@
         "Kroketa Torreja",
         "Manelhon Gargon",
         "Memas Tour",
-        "Norte Bayas",
         "Palmira Natblida",
         "Rosaleda Malaguista",
         "Runa Ruina",
@@ -12184,7 +12108,6 @@
         "Manelhon Gargon",
         "Memas Tour",
         "Nindalf Pizpireta",
-        "Norte Bayas",
         "Palmira Natblida",
         "Rosaleda Malaguista",
         "Runa Ruina",
@@ -12201,7 +12124,6 @@
         "Ildaren Belisar",
         "Kroketa Torreja",
         "Memas Tour",
-        "Norte Bayas",
         "Palmira Natblida",
         "Rosaleda Malaguista",
         "Tankesito Khrih"
@@ -12217,7 +12139,6 @@
         "Kroketa Torreja",
         "Manelhon Gargon",
         "Memas Tour",
-        "Norte Bayas",
         "Palmira Natblida",
         "Rosaleda Malaguista",
         "Runa Ruina",
@@ -12236,7 +12157,6 @@
         "Kroketa Torreja",
         "Manelhon Gargon",
         "Memas Tour",
-        "Norte Bayas",
         "Palmira Natblida",
         "Rosaleda Malaguista",
         "Runa Ruina",
@@ -12252,7 +12172,6 @@
         "Kroketa Torreja",
         "Manelhon Gargon",
         "Memas Tour",
-        "Norte Bayas",
         "Palmira Natblida",
         "Runa Ruina",
         "Tankesito Khrih"
@@ -12304,7 +12223,6 @@
         "Lyriana Shadowsoul",
         "Manelhon Gargon",
         "Memas Tour",
-        "Norte Bayas",
         "Palmira Natblida",
         "Rosaleda Malaguista",
         "Runa Ruina",
@@ -12372,7 +12290,6 @@
         "Lyriana Shadowsoul",
         "Manelhon Gargon",
         "Memas Tour",
-        "Norte Bayas",
         "Palmira Natblida",
         "Rosaleda Malaguista",
         "Runa Ruina",
@@ -12390,7 +12307,6 @@
         "Kroketa Torreja",
         "Manelhon Gargon",
         "Memas Tour",
-        "Norte Bayas",
         "Palmira Natblida",
         "Runa Ruina",
         "Tankesito Khrih"
@@ -12406,7 +12322,6 @@
         "Kroketa Torreja",
         "Manelhon Gargon",
         "Memas Tour",
-        "Norte Bayas",
         "Palmira Natblida",
         "Runa Ruina",
         "Tankesito Khrih"
@@ -12419,10 +12334,11 @@
       "personajes": [
         "Aurelio Amador",
         "Edoras Duskranger",
+        "Ildaren Belisar",
         "Manelhon Gargon",
         "Memas Tour",
-        "Norte Bayas",
-        "Palmira Natblida"
+        "Palmira Natblida",
+        "Tankesito Khrih"
       ]
     },
     {
@@ -12441,9 +12357,9 @@
         "Aurelio Amador",
         "Edoras Duskranger",
         "Ildaren Belisar",
+        "Kroketa Torreja",
         "Manelhon Gargon",
         "Memas Tour",
-        "Norte Bayas",
         "Palmira Natblida",
         "Runa Ruina",
         "Tankesito Khrih"
@@ -12456,10 +12372,11 @@
       "personajes": [
         "Aurelio Amador",
         "Edoras Duskranger",
+        "Ildaren Belisar",
         "Manelhon Gargon",
         "Memas Tour",
-        "Norte Bayas",
-        "Palmira Natblida"
+        "Palmira Natblida",
+        "Tankesito Khrih"
       ]
     },
     {
@@ -12481,9 +12398,9 @@
       "personajes": [
         "Aurelio Amador",
         "Edoras Duskranger",
+        "Kroketa Torreja",
         "Manelhon Gargon",
         "Memas Tour",
-        "Norte Bayas",
         "Palmira Natblida",
         "Runa Ruina",
         "Tankesito Khrih"
@@ -12498,7 +12415,6 @@
         "Kroketa Torreja",
         "Manelhon Gargon",
         "Memas Tour",
-        "Norte Bayas",
         "Palmira Natblida",
         "Tankesito Khrih"
       ]
@@ -12520,9 +12436,16 @@
         "Kroketa Torreja",
         "Manelhon Gargon",
         "Memas Tour",
-        "Norte Bayas",
         "Palmira Natblida",
         "Tankesito Khrih"
+      ]
+    },
+    {
+      "nombre": "Prowler's Leather Shoes",
+      "profesion": "Peletería",
+      "calidad": "rare",
+      "personajes": [
+        "Kroketa Torreja"
       ]
     },
     {
@@ -12531,9 +12454,9 @@
       "calidad": "uncommon",
       "personajes": [
         "Edoras Duskranger",
+        "Kroketa Torreja",
         "Manelhon Gargon",
         "Memas Tour",
-        "Norte Bayas",
         "Palmira Natblida",
         "Tankesito Khrih"
       ]
@@ -12586,6 +12509,14 @@
       ]
     },
     {
+      "nombre": "Runic Leather Headband",
+      "profesion": "Peletería",
+      "calidad": "uncommon",
+      "personajes": [
+        "Manelhon Gargon"
+      ]
+    },
+    {
       "nombre": "Skirmisher's Leather Belt",
       "profesion": "Peletería",
       "calidad": "rare",
@@ -12593,7 +12524,6 @@
         "Kroketa Torreja",
         "Manelhon Gargon",
         "Memas Tour",
-        "Norte Bayas",
         "Palmira Natblida",
         "Tankesito Khrih"
       ]
@@ -12625,7 +12555,6 @@
         "Kroketa Torreja",
         "Manelhon Gargon",
         "Memas Tour",
-        "Norte Bayas",
         "Palmira Natblida",
         "Tankesito Khrih"
       ]
@@ -12646,7 +12575,6 @@
         "Kroketa Torreja",
         "Manelhon Gargon",
         "Memas Tour",
-        "Norte Bayas",
         "Palmira Natblida",
         "Tankesito Khrih"
       ]
@@ -12665,6 +12593,7 @@
       "profesion": "Peletería",
       "calidad": "rare",
       "personajes": [
+        "Kroketa Torreja",
         "Memas Tour"
       ]
     },
@@ -12692,7 +12621,6 @@
         "Manelhon Gargon",
         "Memas Tour",
         "Nindalf Pizpireta",
-        "Norte Bayas",
         "Palmira Natblida",
         "Rosaleda Malaguista",
         "Runa Ruina",
@@ -12710,7 +12638,6 @@
         "Kroketa Torreja",
         "Manelhon Gargon",
         "Memas Tour",
-        "Norte Bayas",
         "Palmira Natblida",
         "Tankesito Khrih"
       ]
@@ -12720,9 +12647,9 @@
       "profesion": "Peletería",
       "calidad": "rare",
       "personajes": [
+        "Kroketa Torreja",
         "Manelhon Gargon",
-        "Memas Tour",
-        "Norte Bayas"
+        "Memas Tour"
       ]
     },
     {
@@ -12767,9 +12694,9 @@
         "Aurelio Amador",
         "Edoras Duskranger",
         "Ildaren Belisar",
+        "Kroketa Torreja",
         "Manelhon Gargon",
         "Memas Tour",
-        "Norte Bayas",
         "Palmira Natblida",
         "Runa Ruina",
         "Tankesito Khrih"
@@ -12783,9 +12710,9 @@
         "Aurelio Amador",
         "Edoras Duskranger",
         "Ildaren Belisar",
+        "Kroketa Torreja",
         "Manelhon Gargon",
         "Memas Tour",
-        "Norte Bayas",
         "Palmira Natblida",
         "Runa Ruina",
         "Tankesito Khrih"
@@ -12797,9 +12724,9 @@
       "calidad": "uncommon",
       "personajes": [
         "Edoras Duskranger",
+        "Kroketa Torreja",
         "Manelhon Gargon",
         "Memas Tour",
-        "Norte Bayas",
         "Palmira Natblida",
         "Tankesito Khrih"
       ]
@@ -12838,8 +12765,7 @@
       "profesion": "Peletería",
       "calidad": "rare",
       "personajes": [
-        "Edoras Duskranger",
-        "Norte Bayas"
+        "Edoras Duskranger"
       ]
     },
     {
@@ -12847,7 +12773,8 @@
       "profesion": "Peletería",
       "calidad": "uncommon",
       "personajes": [
-        "Manelhon Gargon"
+        "Manelhon Gargon",
+        "Tankesito Khrih"
       ]
     },
     {
@@ -12857,8 +12784,8 @@
       "personajes": [
         "Edoras Duskranger",
         "Ildaren Belisar",
-        "Norte Bayas",
-        "Palmira Natblida"
+        "Palmira Natblida",
+        "Tankesito Khrih"
       ]
     },
     {
@@ -12913,7 +12840,6 @@
         "Kroketa Torreja",
         "Manelhon Gargon",
         "Memas Tour",
-        "Norte Bayas",
         "Palmira Natblida",
         "Tankesito Khrih"
       ]
@@ -12928,7 +12854,6 @@
         "Kroketa Torreja",
         "Manelhon Gargon",
         "Memas Tour",
-        "Norte Bayas",
         "Palmira Natblida",
         "Tankesito Khrih"
       ]
@@ -12957,9 +12882,9 @@
       "calidad": "uncommon",
       "personajes": [
         "Edoras Duskranger",
+        "Kroketa Torreja",
         "Manelhon Gargon",
         "Memas Tour",
-        "Norte Bayas",
         "Palmira Natblida",
         "Tankesito Khrih"
       ]
@@ -12970,9 +12895,9 @@
       "calidad": "uncommon",
       "personajes": [
         "Edoras Duskranger",
+        "Kroketa Torreja",
         "Manelhon Gargon",
         "Memas Tour",
-        "Norte Bayas",
         "Palmira Natblida",
         "Tankesito Khrih"
       ]
@@ -12997,8 +12922,8 @@
         "Edoras Duskranger",
         "Manelhon Gargon",
         "Memas Tour",
-        "Norte Bayas",
-        "Palmira Natblida"
+        "Palmira Natblida",
+        "Tankesito Khrih"
       ]
     },
     {
@@ -13009,8 +12934,8 @@
         "Edoras Duskranger",
         "Manelhon Gargon",
         "Memas Tour",
-        "Norte Bayas",
-        "Palmira Natblida"
+        "Palmira Natblida",
+        "Tankesito Khrih"
       ]
     },
     {
@@ -13022,7 +12947,6 @@
         "Kroketa Torreja",
         "Manelhon Gargon",
         "Memas Tour",
-        "Norte Bayas",
         "Palmira Natblida",
         "Tankesito Khrih"
       ]
@@ -13169,7 +13093,6 @@
         "Mosu Warryn",
         "Nimassus Pater",
         "Nindalf Pizpireta",
-        "Norte Bayas",
         "Palmira Natblida",
         "Rosaleda Malaguista",
         "Saint Peligroxa",
@@ -13203,32 +13126,6 @@
       "profesion": "Pesca",
       "calidad": "common",
       "personajes": [
-        "Arthas Yevon",
-        "Breezy Reaver",
-        "Dio Hotmetal",
-        "Flexita Shadowsoul",
-        "Hugo Forjaluz",
-        "Kroketa Torreja",
-        "Llamas Xx",
-        "Manelhon Gargon",
-        "Miakkes Shadowbow",
-        "Micro Bolas",
-        "Nimassus Pater",
-        "Norte Bayas",
-        "Rosaleda Malaguista",
-        "Sr Byron",
-        "Sugar Papy",
-        "Tharindel Magnaluz",
-        "Tom Kha",
-        "Vamagu Xysy",
-        "Vichyssoise Velon"
-      ]
-    },
-    {
-      "nombre": "Fishing",
-      "profesion": "Pesca",
-      "calidad": "common",
-      "personajes": [
         "Betadine Pervinox",
         "Cuzcu Aker",
         "Edoras Duskranger",
@@ -13240,6 +13137,31 @@
         "Samael Thallanor",
         "Tankesito Khrih",
         "Tanki Llo"
+      ]
+    },
+    {
+      "nombre": "Fishing",
+      "profesion": "Pesca",
+      "calidad": "common",
+      "personajes": [
+        "Arthas Yevon",
+        "Breezy Reaver",
+        "Dio Hotmetal",
+        "Flexita Shadowsoul",
+        "Hugo Forjaluz",
+        "Kroketa Torreja",
+        "Llamas Xx",
+        "Manelhon Gargon",
+        "Miakkes Shadowbow",
+        "Micro Bolas",
+        "Nimassus Pater",
+        "Rosaleda Malaguista",
+        "Sr Byron",
+        "Sugar Papy",
+        "Tharindel Magnaluz",
+        "Tom Kha",
+        "Vamagu Xysy",
+        "Vichyssoise Velon"
       ]
     },
     {
@@ -13313,7 +13235,6 @@
         "Manelhon Gargon",
         "Miakkes Shadowbow",
         "Mosu Warryn",
-        "Norte Bayas",
         "Palmira Natblida",
         "Runa Ruina",
         "Samael Thallanor",
@@ -13374,7 +13295,6 @@
         "Micro Bolas",
         "Mosu Warryn",
         "Nindalf Pizpireta",
-        "Norte Bayas",
         "Palmira Natblida",
         "Rosaleda Malaguista",
         "Runa Ruina",
@@ -13433,7 +13353,6 @@
         "Manelhon Gargon",
         "Miakkes Shadowbow",
         "Mosu Warryn",
-        "Norte Bayas",
         "Palmira Natblida",
         "Runa Ruina",
         "Samael Thallanor",
@@ -13480,7 +13399,6 @@
         "Micro Bolas",
         "Mosu Warryn",
         "Nindalf Pizpireta",
-        "Norte Bayas",
         "Palmira Natblida",
         "Rosaleda Malaguista",
         "Runa Ruina",
@@ -13527,6 +13445,7 @@
         "La Pety",
         "Layrela Rondanit",
         "Llamas Xx",
+        "Runa Ruina",
         "Shiryoku Moonfury"
       ]
     },
@@ -13592,7 +13511,6 @@
         "Manelhon Gargon",
         "Miakkes Shadowbow",
         "Mosu Warryn",
-        "Norte Bayas",
         "Palmira Natblida",
         "Runa Ruina",
         "Samael Thallanor",
@@ -13655,7 +13573,6 @@
         "Miakkes Shadowbow",
         "Mosu Warryn",
         "Nindalf Pizpireta",
-        "Norte Bayas",
         "Palmira Natblida",
         "Rosaleda Malaguista",
         "Runa Ruina",
@@ -13712,7 +13629,6 @@
         "Morganiña Glz",
         "Mosu Warryn",
         "Nindalf Pizpireta",
-        "Norte Bayas",
         "Palmira Natblida",
         "Rosaleda Malaguista",
         "Runa Ruina",
@@ -13737,6 +13653,7 @@
       "profesion": "Primeros auxilios",
       "calidad": "common",
       "personajes": [
+        "Archi Amnesia",
         "Aurelio Amador",
         "Coloso Tempestad",
         "Dum Bo",
@@ -13768,7 +13685,8 @@
       "profesion": "Primeros auxilios",
       "calidad": "common",
       "personajes": [
-        "Dum Bo"
+        "Dum Bo",
+        "Llamas Xx"
       ]
     },
     {
@@ -13810,7 +13728,6 @@
         "Micro Bolas",
         "Mosu Warryn",
         "Nindalf Pizpireta",
-        "Norte Bayas",
         "Palmira Natblida",
         "Rosaleda Malaguista",
         "Runa Ruina",
@@ -13937,7 +13854,6 @@
         "Manelhon Gargon",
         "Miakkes Shadowbow",
         "Mosu Warryn",
-        "Norte Bayas",
         "Palmira Natblida",
         "Runa Ruina",
         "Samael Thallanor",
@@ -14035,7 +13951,6 @@
         "Manelhon Gargon",
         "Miakkes Shadowbow",
         "Mosu Warryn",
-        "Norte Bayas",
         "Palmira Natblida",
         "Runa Ruina",
         "Samael Thallanor",
@@ -14074,7 +13989,6 @@
         "Manelhon Gargon",
         "Miakkes Shadowbow",
         "Mosu Warryn",
-        "Norte Bayas",
         "Palmira Natblida",
         "Runa Ruina",
         "Samael Thallanor",
@@ -14254,6 +14168,8 @@
         "Bartolo Tololo",
         "Dum Bo",
         "Finn Felagund",
+        "Nimassus Pater",
+        "Rhyomen Sukuna",
         "Señor Ollivander",
         "Sr Byron",
         "Vichyssoise Velon"
@@ -14266,6 +14182,7 @@
       "personajes": [
         "Dum Bo",
         "Finn Felagund",
+        "Rhyomen Sukuna",
         "Señor Ollivander",
         "Sr Byron",
         "Vichyssoise Velon"
@@ -14280,6 +14197,7 @@
         "Bartolo Tololo",
         "Dum Bo",
         "Finn Felagund",
+        "Nimassus Pater",
         "Rhyomen Sukuna",
         "Señor Ollivander",
         "Sr Byron",
@@ -14295,6 +14213,7 @@
         "Bartolo Tololo",
         "Dum Bo",
         "Finn Felagund",
+        "Nimassus Pater",
         "Señor Ollivander",
         "Sr Byron",
         "Vichyssoise Velon"
@@ -14321,6 +14240,7 @@
         "Bartolo Tololo",
         "Dum Bo",
         "Finn Felagund",
+        "Nimassus Pater",
         "Rhyomen Sukuna",
         "Señor Ollivander",
         "Sr Byron",
@@ -14347,6 +14267,7 @@
         "Dum Bo",
         "Finn Felagund",
         "Nimassus Pater",
+        "Rhyomen Sukuna",
         "Señor Ollivander",
         "Sr Byron",
         "Vichyssoise Velon"
@@ -14461,6 +14382,7 @@
       "personajes": [
         "Dum Bo",
         "Finn Felagund",
+        "Rhyomen Sukuna",
         "Señor Ollivander",
         "Sr Byron",
         "Vichyssoise Velon"
@@ -14715,6 +14637,7 @@
         "Bartolo Tololo",
         "Dum Bo",
         "Finn Felagund",
+        "Nimassus Pater",
         "Señor Ollivander",
         "Sr Byron",
         "Vichyssoise Velon"
@@ -14922,6 +14845,8 @@
       "personajes": [
         "Dum Bo",
         "Finn Felagund",
+        "Nimassus Pater",
+        "Rhyomen Sukuna",
         "Sr Byron",
         "Vichyssoise Velon"
       ]
@@ -15766,6 +15691,7 @@
         "Archi Amnesia",
         "Dum Bo",
         "Finn Felagund",
+        "Nimassus Pater",
         "Señor Ollivander",
         "Sr Byron",
         "Vichyssoise Velon"
@@ -15917,6 +15843,7 @@
       "personajes": [
         "Dum Bo",
         "Finn Felagund",
+        "Rhyomen Sukuna",
         "Señor Ollivander",
         "Sr Byron",
         "Vichyssoise Velon"
@@ -15927,6 +15854,7 @@
       "profesion": "Sastrería",
       "calidad": "uncommon",
       "personajes": [
+        "Nimassus Pater",
         "Sr Byron"
       ]
     },
@@ -16076,6 +16004,7 @@
       "personajes": [
         "Dum Bo",
         "Finn Felagund",
+        "Rhyomen Sukuna",
         "Señor Ollivander",
         "Vichyssoise Velon"
       ]
@@ -16189,6 +16118,14 @@
       "calidad": "rare",
       "personajes": [
         "Micro Bolas"
+      ]
+    },
+    {
+      "nombre": "Shadoweave Mask",
+      "profesion": "Sastrería",
+      "calidad": "uncommon",
+      "personajes": [
+        "Vichyssoise Velon"
       ]
     },
     {

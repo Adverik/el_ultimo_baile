@@ -63,7 +63,7 @@
       "personaje": "Flexita Shadowsoul",
       "clase": "hunter",
       "raider": false,
-      "nivel": 286,
+      "nivel": 293,
       "max": 300,
       "pct": 65
     },
@@ -71,7 +71,7 @@
       "personaje": "Llamas Xx",
       "clase": "warrior",
       "raider": true,
-      "nivel": 280,
+      "nivel": 285,
       "max": 300,
       "pct": 65
     },
@@ -79,9 +79,17 @@
       "personaje": "Mosu Warryn",
       "clase": "warrior",
       "raider": false,
-      "nivel": 242,
+      "nivel": 244,
       "max": 300,
       "pct": 59
+    },
+    {
+      "personaje": "Tanki Llo",
+      "clase": "warlock",
+      "raider": true,
+      "nivel": 229,
+      "max": 300,
+      "pct": 41
     },
     {
       "personaje": "Espartaco Gladiador",
@@ -92,18 +100,10 @@
       "pct": 59
     },
     {
-      "personaje": "Tanki Llo",
-      "clase": "warlock",
-      "raider": true,
-      "nivel": 225,
-      "max": 300,
-      "pct": 41
-    },
-    {
       "personaje": "Miakkes Shadowbow",
       "clase": "hunter",
       "raider": false,
-      "nivel": 211,
+      "nivel": 213,
       "max": 300,
       "pct": 53
     },
@@ -151,7 +151,7 @@
       "personaje": "Hugo Forjaluz",
       "clase": "paladin",
       "raider": false,
-      "nivel": 145,
+      "nivel": 146,
       "max": 225,
       "pct": 35
     },
@@ -336,7 +336,7 @@
             7,
             8,
             9,
-            10,
+            11,
             12,
             13,
             14,
@@ -808,7 +808,7 @@
             7,
             8,
             9,
-            10,
+            11,
             12,
             13,
             14,
@@ -854,7 +854,7 @@
             "sub": "Otros"
           },
           "quien": [
-            10
+            11
           ]
         },
         {

@@ -1,5 +1,5 @@
 {
-  "actualizado": "2026-12-08",
+  "actualizado": "2026-12-09",
   "recetas": [
     {
       "id": 54437,
@@ -694,6 +694,10 @@
       },
       "profesion": "Herrería",
       "personajes": [
+        {
+          "n": "Shiryoku Moonfury",
+          "clase": "warrior"
+        },
         {
           "n": "Hugo Forjaluz",
           "clase": "paladin"
@@ -2275,23 +2279,19 @@
           "clase": "hunter"
         },
         {
-          "n": "Runa Ruina",
-          "clase": "shaman"
-        },
-        {
-          "n": "Norte Bayas",
-          "clase": "druid"
-        },
-        {
           "n": "Ildaren Belisar",
           "clase": "rogue"
         },
         {
-          "n": "Tankesito Khrih",
-          "clase": "druid"
+          "n": "Runa Ruina",
+          "clase": "shaman"
         },
         {
           "n": "Kroketa Torreja",
+          "clase": "druid"
+        },
+        {
+          "n": "Tankesito Khrih",
           "clase": "druid"
         },
         {
@@ -2364,7 +2364,7 @@
           "clase": "shaman"
         },
         {
-          "n": "Norte Bayas",
+          "n": "Kroketa Torreja",
           "clase": "druid"
         }
       ]
@@ -2415,6 +2415,10 @@
         {
           "n": "Memas Tour",
           "clase": "shaman"
+        },
+        {
+          "n": "Kroketa Torreja",
+          "clase": "druid"
         }
       ]
     },
@@ -2575,23 +2579,19 @@
           "clase": "rogue"
         },
         {
-          "n": "Runa Ruina",
-          "clase": "shaman"
-        },
-        {
-          "n": "Norte Bayas",
-          "clase": "druid"
-        },
-        {
           "n": "Ildaren Belisar",
           "clase": "rogue"
         },
         {
-          "n": "Tankesito Khrih",
-          "clase": "druid"
+          "n": "Runa Ruina",
+          "clase": "shaman"
         },
         {
           "n": "Kroketa Torreja",
+          "clase": "druid"
+        },
+        {
+          "n": "Tankesito Khrih",
           "clase": "druid"
         },
         {
@@ -2668,61 +2668,6 @@
         {
           "n": "Edoras Duskranger",
           "clase": "hunter"
-        }
-      ]
-    },
-    {
-      "id": 55168,
-      "n": "Caperuza de cuero de defensor",
-      "q": "rare",
-      "ico": "133150",
-      "reac": [
-        [
-          "Cuero medio",
-          8
-        ],
-        [
-          "Pellejo medio curado",
-          2
-        ],
-        [
-          "Cuero prístino",
-          4
-        ],
-        [
-          "Hilo refinado",
-          2
-        ],
-        [
-          "Elixir de entereza menor",
-          4
-        ]
-      ],
-      "obj": {
-        "arm": "76 armadura",
-        "id": 252447,
-        "ilvl": 25,
-        "lig": "Se liga al recogerlo",
-        "n": "Caperuza de cuero de defensor",
-        "q": "rare",
-        "ranura": "Cabeza",
-        "req": 20,
-        "stats": [
-          "+8 fuerza",
-          "+10 aguante"
-        ],
-        "sub": "Cuero",
-        "venta": [
-          "0",
-          "11",
-          "88"
-        ]
-      },
-      "profesion": "Peletería",
-      "personajes": [
-        {
-          "n": "Norte Bayas",
-          "clase": "druid"
         }
       ]
     },
@@ -2842,19 +2787,15 @@
           "clase": "hunter"
         },
         {
-          "n": "Norte Bayas",
-          "clase": "druid"
-        },
-        {
           "n": "Ildaren Belisar",
           "clase": "rogue"
         },
         {
-          "n": "Tankesito Khrih",
+          "n": "Kroketa Torreja",
           "clase": "druid"
         },
         {
-          "n": "Kroketa Torreja",
+          "n": "Tankesito Khrih",
           "clase": "druid"
         }
       ]
@@ -2975,19 +2916,15 @@
           "clase": "rogue"
         },
         {
-          "n": "Norte Bayas",
-          "clase": "druid"
-        },
-        {
           "n": "Ildaren Belisar",
           "clase": "rogue"
         },
         {
-          "n": "Tankesito Khrih",
+          "n": "Kroketa Torreja",
           "clase": "druid"
         },
         {
-          "n": "Kroketa Torreja",
+          "n": "Tankesito Khrih",
           "clase": "druid"
         }
       ]
@@ -3048,15 +2985,11 @@
           "clase": "rogue"
         },
         {
-          "n": "Norte Bayas",
+          "n": "Kroketa Torreja",
           "clase": "druid"
         },
         {
           "n": "Tankesito Khrih",
-          "clase": "druid"
-        },
-        {
-          "n": "Kroketa Torreja",
           "clase": "druid"
         }
       ]
@@ -3122,15 +3055,11 @@
           "clase": "shaman"
         },
         {
-          "n": "Norte Bayas",
+          "n": "Kroketa Torreja",
           "clase": "druid"
         },
         {
           "n": "Tankesito Khrih",
-          "clase": "druid"
-        },
-        {
-          "n": "Kroketa Torreja",
           "clase": "druid"
         }
       ]
@@ -3191,15 +3120,11 @@
           "clase": "rogue"
         },
         {
-          "n": "Norte Bayas",
+          "n": "Kroketa Torreja",
           "clase": "druid"
         },
         {
           "n": "Tankesito Khrih",
-          "clase": "druid"
-        },
-        {
-          "n": "Kroketa Torreja",
           "clase": "druid"
         }
       ]
@@ -3260,15 +3185,11 @@
           "clase": "rogue"
         },
         {
-          "n": "Norte Bayas",
+          "n": "Kroketa Torreja",
           "clase": "druid"
         },
         {
           "n": "Tankesito Khrih",
-          "clase": "druid"
-        },
-        {
-          "n": "Kroketa Torreja",
           "clase": "druid"
         }
       ]
@@ -3337,19 +3258,15 @@
           "clase": "hunter"
         },
         {
-          "n": "Norte Bayas",
-          "clase": "druid"
-        },
-        {
           "n": "Ildaren Belisar",
           "clase": "rogue"
         },
         {
-          "n": "Tankesito Khrih",
+          "n": "Kroketa Torreja",
           "clase": "druid"
         },
         {
-          "n": "Kroketa Torreja",
+          "n": "Tankesito Khrih",
           "clase": "druid"
         }
       ]
@@ -3616,6 +3533,58 @@
           "0",
           "59",
           "79"
+        ]
+      },
+      "profesion": "Peletería",
+      "personajes": [
+        {
+          "n": "Manelhon Gargon",
+          "clase": "shaman"
+        }
+      ]
+    },
+    {
+      "id": 13042,
+      "n": "Guanteletes de escamas de dragón verde",
+      "q": "rare",
+      "reac": [
+        [
+          "Cuero basto",
+          20
+        ],
+        [
+          "Escamas de dragón verde",
+          30
+        ],
+        [
+          "Pellejo basto curado",
+          1
+        ],
+        [
+          "Hilo rúnico",
+          2
+        ]
+      ],
+      "obj": {
+        "arm": "208 armadura",
+        "id": 20296,
+        "ilvl": 56,
+        "lig": "Se liga al equiparlo",
+        "n": "Guanteletes de escamas de dragón verde",
+        "q": "rare",
+        "ranura": "Manos",
+        "req": 51,
+        "stats": [
+          "+5 aguante",
+          "+14 Daño con hechizos",
+          "+40 Sanación con hechizos",
+          "+18 resistencia a Naturaleza"
+        ],
+        "sub": "Mallas",
+        "venta": [
+          "1",
+          "25",
+          "90"
         ]
       },
       "profesion": "Peletería",
@@ -3917,15 +3886,11 @@
           "clase": "hunter"
         },
         {
-          "n": "Norte Bayas",
+          "n": "Kroketa Torreja",
           "clase": "druid"
         },
         {
           "n": "Tankesito Khrih",
-          "clase": "druid"
-        },
-        {
-          "n": "Kroketa Torreja",
           "clase": "druid"
         }
       ]
@@ -4140,10 +4105,65 @@
         {
           "n": "Edoras Duskranger",
           "clase": "hunter"
-        },
+        }
+      ]
+    },
+    {
+      "id": 5702,
+      "n": "Peto de escamas de dragón",
+      "q": "rare",
+      "ico": "132629",
+      "reac": [
+        [
+          "Cuero grueso",
+          40
+        ],
+        [
+          "Escamas de dragón desgastadas",
+          30
+        ],
+        [
+          "Hilo de seda pesada",
+          4
+        ],
+        [
+          "Pellejo grueso curado",
+          4
+        ]
+      ],
+      "obj": {
+        "arm": "306 armadura",
+        "efectos": [
+          "Usar: Amortigua 600 p. de daño mágico. Dura 2 min. (5 min de tiempo de reutilización)."
+        ],
+        "id": 8367,
+        "ilvl": 51,
+        "lig": "Se liga al equiparlo",
+        "n": "Peto de escamas de dragón",
+        "q": "rare",
+        "ranura": "Pecho",
+        "req": 46,
+        "stats": [
+          "+10 aguante",
+          "+13 a todas las resistencias",
+          "+13 resistencia a Fuego",
+          "+13 resistencia a Escarcha",
+          "+13 resistencia a Sombras",
+          "+13 resistencia a Naturaleza",
+          "+13 resistencia a Arcano"
+        ],
+        "sub": "Mallas",
+        "venta": [
+          "1",
+          "84",
+          "55"
+        ]
+      },
+      "profesion": "Peletería",
+      "personajes": [
         {
-          "n": "Norte Bayas",
-          "clase": "druid"
+          "n": "Manelhon Gargon",
+          "clase": "shaman"
         }
       ]
     },
@@ -4609,23 +4629,19 @@
           "clase": "rogue"
         },
         {
-          "n": "Runa Ruina",
-          "clase": "shaman"
-        },
-        {
-          "n": "Norte Bayas",
-          "clase": "druid"
-        },
-        {
           "n": "Ildaren Belisar",
           "clase": "rogue"
         },
         {
-          "n": "Tankesito Khrih",
-          "clase": "druid"
+          "n": "Runa Ruina",
+          "clase": "shaman"
         },
         {
           "n": "Kroketa Torreja",
+          "clase": "druid"
+        },
+        {
+          "n": "Tankesito Khrih",
           "clase": "druid"
         },
         {
@@ -4803,6 +4819,55 @@
       ]
     },
     {
+      "id": 55125,
+      "n": "Zapatos de cuero de merodeador",
+      "q": "rare",
+      "ico": "132576",
+      "reac": [
+        [
+          "Cuero pesado",
+          8
+        ],
+        [
+          "Pellejo medio curado",
+          2
+        ],
+        [
+          "Jade",
+          2
+        ]
+      ],
+      "obj": {
+        "arm": "92 armadura",
+        "id": 252465,
+        "ilvl": 45,
+        "lig": "Se liga al recogerlo",
+        "n": "Zapatos de cuero de merodeador",
+        "q": "rare",
+        "ranura": "Pies",
+        "req": 40,
+        "stats": [
+          "+5 intelecto",
+          "+7 agilidad",
+          "+11 fuerza",
+          "+7 aguante"
+        ],
+        "sub": "Cuero",
+        "venta": [
+          "0",
+          "70",
+          "37"
+        ]
+      },
+      "profesion": "Peletería",
+      "personajes": [
+        {
+          "n": "Kroketa Torreja",
+          "clase": "druid"
+        }
+      ]
+    },
+    {
       "id": 55205,
       "n": "Zapatos de escamas de múrloc",
       "q": "rare",
@@ -4856,23 +4921,19 @@
           "clase": "rogue"
         },
         {
-          "n": "Runa Ruina",
-          "clase": "shaman"
-        },
-        {
-          "n": "Norte Bayas",
-          "clase": "druid"
-        },
-        {
           "n": "Ildaren Belisar",
           "clase": "rogue"
         },
         {
-          "n": "Tankesito Khrih",
-          "clase": "druid"
+          "n": "Runa Ruina",
+          "clase": "shaman"
         },
         {
           "n": "Kroketa Torreja",
+          "clase": "druid"
+        },
+        {
+          "n": "Tankesito Khrih",
           "clase": "druid"
         },
         {
@@ -5100,15 +5161,15 @@
           "clase": "warlock"
         },
         {
+          "n": "Nimassus Pater",
+          "clase": "priest"
+        },
+        {
           "n": "Archi Amnesia",
           "clase": "priest"
         },
         {
           "n": "Bartolo Tololo",
-          "clase": "priest"
-        },
-        {
-          "n": "Nimassus Pater",
           "clase": "priest"
         },
         {
@@ -5941,6 +6002,10 @@
           "clase": "warlock"
         },
         {
+          "n": "Nimassus Pater",
+          "clase": "priest"
+        },
+        {
           "n": "Archi Amnesia",
           "clase": "priest"
         },
@@ -5951,10 +6016,6 @@
         {
           "n": "Kadeharz Apsus",
           "clase": "mage"
-        },
-        {
-          "n": "Nimassus Pater",
-          "clase": "priest"
         },
         {
           "n": "Aeloria Shadowsoul",
@@ -7115,15 +7176,15 @@
           "clase": "priest"
         },
         {
+          "n": "Nimassus Pater",
+          "clase": "priest"
+        },
+        {
           "n": "Archi Amnesia",
           "clase": "priest"
         },
         {
           "n": "Bartolo Tololo",
-          "clase": "priest"
-        },
-        {
-          "n": "Nimassus Pater",
           "clase": "priest"
         }
       ]
@@ -7281,15 +7342,19 @@
           "clase": "priest"
         },
         {
+          "n": "Rhyomen Sukuna",
+          "clase": "warlock"
+        },
+        {
+          "n": "Nimassus Pater",
+          "clase": "priest"
+        },
+        {
           "n": "Archi Amnesia",
           "clase": "priest"
         },
         {
           "n": "Bartolo Tololo",
-          "clase": "priest"
-        },
-        {
-          "n": "Nimassus Pater",
           "clase": "priest"
         },
         {
@@ -7537,15 +7602,15 @@
           "clase": "priest"
         },
         {
+          "n": "Nimassus Pater",
+          "clase": "priest"
+        },
+        {
           "n": "Archi Amnesia",
           "clase": "priest"
         },
         {
           "n": "Bartolo Tololo",
-          "clase": "priest"
-        },
-        {
-          "n": "Nimassus Pater",
           "clase": "priest"
         },
         {

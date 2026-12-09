@@ -44,14 +44,6 @@
       "pct": 33
     },
     {
-      "personaje": "Norte Bayas",
-      "clase": "druid",
-      "raider": false,
-      "nivel": 300,
-      "max": 300,
-      "pct": 33
-    },
-    {
       "personaje": "Palmira Natblida",
       "clase": "rogue",
       "raider": true,
@@ -71,7 +63,7 @@
       "personaje": "Kroketa Torreja",
       "clase": "druid",
       "raider": false,
-      "nivel": 292,
+      "nivel": 295,
       "max": 300,
       "pct": 33
     },
@@ -87,7 +79,7 @@
       "personaje": "Tankesito Khrih",
       "clase": "druid",
       "raider": false,
-      "nivel": 271,
+      "nivel": 273,
       "max": 300,
       "pct": 33
     },
@@ -127,7 +119,7 @@
       "personaje": "Rosaleda Malaguista",
       "clase": "hunter",
       "raider": false,
-      "nivel": 146,
+      "nivel": 149,
       "max": 225,
       "pct": 33
     },
@@ -211,9 +203,8 @@
             13,
             14,
             15,
-            16,
-            18,
-            19
+            17,
+            18
           ]
         },
         {
