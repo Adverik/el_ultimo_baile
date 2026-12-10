@@ -23,9 +23,9 @@
       "personaje": "Flexita Shadowsoul",
       "clase": "hunter",
       "raider": false,
-      "nivel": 279,
+      "nivel": 285,
       "max": 300,
-      "pct": 30
+      "pct": 31
     },
     {
       "personaje": "Cuzcu Aker",
@@ -868,7 +868,9 @@
               "0"
             ]
           },
-          "quien": []
+          "quien": [
+            2
+          ]
         },
         {
           "id": 12425,
@@ -2278,6 +2280,7 @@
             ]
           },
           "quien": [
+            0,
             1
           ]
         },
@@ -3309,7 +3312,8 @@
           },
           "quien": [
             0,
-            1
+            1,
+            2
           ]
         },
         {

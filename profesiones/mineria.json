@@ -36,6 +36,14 @@
       "pct": 76
     },
     {
+      "personaje": "Flexita Shadowsoul",
+      "clase": "hunter",
+      "raider": false,
+      "nivel": 300,
+      "max": 300,
+      "pct": 76
+    },
+    {
       "personaje": "Khyoraku Shunsui",
       "clase": "warrior",
       "raider": true,
@@ -52,26 +60,10 @@
       "pct": 71
     },
     {
-      "personaje": "Shiryoku Moonfury",
-      "clase": "warrior",
-      "raider": false,
-      "nivel": 300,
-      "max": 300,
-      "pct": 71
-    },
-    {
-      "personaje": "Flexita Shadowsoul",
-      "clase": "hunter",
-      "raider": false,
-      "nivel": 293,
-      "max": 300,
-      "pct": 65
-    },
-    {
       "personaje": "Llamas Xx",
       "clase": "warrior",
       "raider": true,
-      "nivel": 285,
+      "nivel": 294,
       "max": 300,
       "pct": 65
     },
@@ -79,7 +71,7 @@
       "personaje": "Mosu Warryn",
       "clase": "warrior",
       "raider": false,
-      "nivel": 244,
+      "nivel": 247,
       "max": 300,
       "pct": 59
     },
@@ -87,7 +79,7 @@
       "personaje": "Tanki Llo",
       "clase": "warlock",
       "raider": true,
-      "nivel": 229,
+      "nivel": 231,
       "max": 300,
       "pct": 41
     },
@@ -103,8 +95,16 @@
       "personaje": "Miakkes Shadowbow",
       "clase": "hunter",
       "raider": false,
-      "nivel": 213,
+      "nivel": 218,
       "max": 300,
+      "pct": 53
+    },
+    {
+      "personaje": "Españoleitor Españoleitor",
+      "clase": "warrior",
+      "raider": false,
+      "nivel": 190,
+      "max": 225,
       "pct": 53
     },
     {
@@ -116,12 +116,20 @@
       "pct": 53
     },
     {
-      "personaje": "Españoleitor Españoleitor",
-      "clase": "warrior",
-      "raider": false,
-      "nivel": 183,
+      "personaje": "Samael Thallanor",
+      "clase": "hunter",
+      "raider": true,
+      "nivel": 180,
       "max": 225,
-      "pct": 53
+      "pct": 35
+    },
+    {
+      "personaje": "Arthas Yevon",
+      "clase": "paladin",
+      "raider": false,
+      "nivel": 171,
+      "max": 225,
+      "pct": 47
     },
     {
       "personaje": "Tommy Durum",
@@ -130,22 +138,6 @@
       "nivel": 171,
       "max": 225,
       "pct": 12
-    },
-    {
-      "personaje": "Samael Thallanor",
-      "clase": "hunter",
-      "raider": true,
-      "nivel": 169,
-      "max": 225,
-      "pct": 35
-    },
-    {
-      "personaje": "Arthas Yevon",
-      "clase": "paladin",
-      "raider": false,
-      "nivel": 168,
-      "max": 225,
-      "pct": 47
     },
     {
       "personaje": "Hugo Forjaluz",
@@ -240,13 +232,12 @@
             12,
             13,
             14,
-            16,
+            15,
             17,
             18,
             19,
             20,
-            21,
-            22
+            21
           ]
         },
         {
@@ -294,13 +285,12 @@
             12,
             13,
             14,
-            16,
+            15,
             17,
             18,
             19,
             20,
-            21,
-            22
+            21
           ]
         },
         {
@@ -335,12 +325,11 @@
             6,
             7,
             8,
-            9,
+            10,
             11,
             12,
             13,
-            14,
-            17
+            15
           ]
         },
         {
@@ -383,11 +372,10 @@
             12,
             13,
             14,
-            16,
+            15,
             17,
             18,
-            19,
-            20
+            19
           ]
         },
         {
@@ -430,13 +418,12 @@
             12,
             13,
             14,
-            16,
+            15,
             17,
             18,
             19,
             20,
-            21,
-            22
+            21
           ]
         },
         {
@@ -481,8 +468,7 @@
             11,
             12,
             13,
-            14,
-            17
+            15
           ]
         },
         {
@@ -532,8 +518,7 @@
             19,
             20,
             21,
-            22,
-            23
+            22
           ]
         },
         {
@@ -564,11 +549,10 @@
             0,
             2,
             3,
-            5,
+            4,
             6,
             7,
-            8,
-            9
+            8
           ]
         },
         {
@@ -608,8 +592,7 @@
             10,
             11,
             12,
-            13,
-            14
+            13
           ]
         },
         {
@@ -666,10 +649,9 @@
             0,
             2,
             3,
-            5,
+            4,
             6,
-            7,
-            8
+            7
           ]
         },
         {
@@ -729,7 +711,8 @@
             ]
           },
           "quien": [
-            3
+            3,
+            4
           ]
         },
         {
@@ -762,7 +745,7 @@
           "quien": [
             2,
             3,
-            5,
+            4,
             6
           ]
         }
@@ -807,7 +790,7 @@
             6,
             7,
             8,
-            9,
+            10,
             11,
             12,
             13,
@@ -819,8 +802,7 @@
             19,
             20,
             21,
-            22,
-            23
+            22
           ]
         },
         {
@@ -854,7 +836,7 @@
             "sub": "Otros"
           },
           "quien": [
-            11
+            10
           ]
         },
         {

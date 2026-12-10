@@ -1,12 +1,19 @@
 {
   "proxima_raid": {
-    "fecha": "2026-12-09",
-    "titulo": "Event",
-    "instancia": "",
-    "dificultad": "",
+    "fecha": "2026-12-10",
+    "titulo": "Vanilla Season 1",
+    "instancia": "Hyjal Summit",
+    "dificultad": "Normal",
     "apuntados": 20
   },
   "ultimas_raids": [
+    {
+      "fecha": "2026-12-09",
+      "titulo": "Event",
+      "instancia": "",
+      "dificultad": "",
+      "apuntados": 20
+    },
     {
       "fecha": "2026-12-03",
       "titulo": "Event",
@@ -20,13 +27,6 @@
       "instancia": "",
       "dificultad": "",
       "apuntados": 14
-    },
-    {
-      "fecha": "2026-11-26",
-      "titulo": "Event",
-      "instancia": "",
-      "dificultad": "",
-      "apuntados": 8
     }
   ],
   "botin": []

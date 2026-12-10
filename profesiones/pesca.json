@@ -20,14 +20,6 @@
       "pct": 33
     },
     {
-      "personaje": "Shiryoku Moonfury",
-      "clase": "warrior",
-      "raider": false,
-      "nivel": 267,
-      "max": 300,
-      "pct": 33
-    },
-    {
       "personaje": "Finn Felagund",
       "clase": "priest",
       "raider": true,
@@ -87,7 +79,7 @@
       "personaje": "Ibu Profenus",
       "clase": "shaman",
       "raider": false,
-      "nivel": 170,
+      "nivel": 173,
       "max": 225,
       "pct": 33
     },
@@ -116,6 +108,14 @@
       "pct": 33
     },
     {
+      "personaje": "Llamas Xx",
+      "clase": "warrior",
+      "raider": true,
+      "nivel": 154,
+      "max": 225,
+      "pct": 33
+    },
+    {
       "personaje": "Samael Thallanor",
       "clase": "hunter",
       "raider": true,
@@ -129,14 +129,6 @@
       "raider": false,
       "nivel": 148,
       "max": 225,
-      "pct": 33
-    },
-    {
-      "personaje": "Llamas Xx",
-      "clase": "warrior",
-      "raider": true,
-      "nivel": 145,
-      "max": 150,
       "pct": 33
     },
     {
@@ -276,7 +268,7 @@
       "pct": 33
     },
     {
-      "personaje": "Micro Bolas",
+      "personaje": "Brujito Doteador",
       "clase": "warlock",
       "raider": false,
       "nivel": 77,
@@ -506,7 +498,7 @@
             4,
             5,
             6,
-            7,
+            8,
             9,
             10,
             11,
@@ -539,8 +531,7 @@
             38,
             39,
             40,
-            41,
-            42
+            41
           ]
         },
         {

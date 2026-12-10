@@ -63,7 +63,7 @@
       "personaje": "Kroketa Torreja",
       "clase": "druid",
       "raider": false,
-      "nivel": 295,
+      "nivel": 296,
       "max": 300,
       "pct": 33
     },
@@ -84,6 +84,14 @@
       "pct": 33
     },
     {
+      "personaje": "Samael Thallanor",
+      "clase": "hunter",
+      "raider": true,
+      "nivel": 240,
+      "max": 300,
+      "pct": 33
+    },
+    {
       "personaje": "Breezy Reaver",
       "clase": "shaman",
       "raider": false,
@@ -97,14 +105,6 @@
       "raider": true,
       "nivel": 225,
       "max": 225,
-      "pct": 33
-    },
-    {
-      "personaje": "Samael Thallanor",
-      "clase": "hunter",
-      "raider": true,
-      "nivel": 225,
-      "max": 300,
       "pct": 33
     },
     {
