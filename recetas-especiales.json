@@ -170,6 +170,10 @@
       "profesion": "Encantamiento",
       "personajes": [
         {
+          "n": "Finn Felagund",
+          "clase": "priest"
+        },
+        {
           "n": "Sr Byron",
           "clase": "warlock"
         }
@@ -269,6 +273,10 @@
       "profesion": "Herrería",
       "personajes": [
         {
+          "n": "Khyoraku Shunsui",
+          "clase": "warrior"
+        },
+        {
           "n": "Coloso Tempestad",
           "clase": "warrior"
         },
@@ -277,7 +285,7 @@
           "clase": "paladin"
         },
         {
-          "n": "Khyoraku Shunsui",
+          "n": "Llamas Xx",
           "clase": "warrior"
         },
         {
@@ -289,19 +297,15 @@
           "clase": "warrior"
         },
         {
-          "n": "Llamas Xx",
-          "clase": "warrior"
-        },
-        {
           "n": "Españoleitor Españoleitor",
           "clase": "warrior"
         },
         {
-          "n": "Tharindel Magnaluz",
+          "n": "Hugo Forjaluz",
           "clase": "paladin"
         },
         {
-          "n": "Hugo Forjaluz",
+          "n": "Tharindel Magnaluz",
           "clase": "paladin"
         },
         {
@@ -356,11 +360,11 @@
       "profesion": "Herrería",
       "personajes": [
         {
-          "n": "Coloso Tempestad",
+          "n": "Khyoraku Shunsui",
           "clase": "warrior"
         },
         {
-          "n": "Khyoraku Shunsui",
+          "n": "Coloso Tempestad",
           "clase": "warrior"
         },
         {
@@ -372,11 +376,11 @@
           "clase": "warrior"
         },
         {
-          "n": "Tharindel Magnaluz",
+          "n": "Hugo Forjaluz",
           "clase": "paladin"
         },
         {
-          "n": "Hugo Forjaluz",
+          "n": "Tharindel Magnaluz",
           "clase": "paladin"
         },
         {
@@ -432,11 +436,11 @@
       "profesion": "Herrería",
       "personajes": [
         {
-          "n": "Coloso Tempestad",
+          "n": "Khyoraku Shunsui",
           "clase": "warrior"
         },
         {
-          "n": "Khyoraku Shunsui",
+          "n": "Coloso Tempestad",
           "clase": "warrior"
         },
         {
@@ -448,11 +452,11 @@
           "clase": "warrior"
         },
         {
-          "n": "Tharindel Magnaluz",
+          "n": "Hugo Forjaluz",
           "clase": "paladin"
         },
         {
-          "n": "Hugo Forjaluz",
+          "n": "Tharindel Magnaluz",
           "clase": "paladin"
         },
         {
@@ -854,11 +858,11 @@
       "profesion": "Herrería",
       "personajes": [
         {
-          "n": "Coloso Tempestad",
+          "n": "Khyoraku Shunsui",
           "clase": "warrior"
         },
         {
-          "n": "Khyoraku Shunsui",
+          "n": "Coloso Tempestad",
           "clase": "warrior"
         },
         {
@@ -966,15 +970,15 @@
           "clase": "warrior"
         },
         {
+          "n": "Llamas Xx",
+          "clase": "warrior"
+        },
+        {
           "n": "Mosu Warryn",
           "clase": "warrior"
         },
         {
           "n": "Espartaco Gladiador",
-          "clase": "warrior"
-        },
-        {
-          "n": "Llamas Xx",
           "clase": "warrior"
         },
         {
@@ -1146,16 +1150,16 @@
       "profesion": "Herrería",
       "personajes": [
         {
+          "n": "Khyoraku Shunsui",
+          "clase": "warrior"
+        },
+        {
           "n": "Coloso Tempestad",
           "clase": "warrior"
         },
         {
           "n": "Althez Sendagris",
           "clase": "paladin"
-        },
-        {
-          "n": "Khyoraku Shunsui",
-          "clase": "warrior"
         },
         {
           "n": "Llamas Xx",
@@ -1224,6 +1228,70 @@
         },
         {
           "n": "Españoleitor Españoleitor",
+          "clase": "warrior"
+        }
+      ]
+    },
+    {
+      "id": 5346,
+      "n": "El despedazado",
+      "q": "rare",
+      "ico": "133055",
+      "reac": [
+        [
+          "Lingote de mitril",
+          24
+        ],
+        [
+          "Núcleo de tierra",
+          4
+        ],
+        [
+          "Lingote de veraplata",
+          6
+        ],
+        [
+          "Citrino",
+          5
+        ],
+        [
+          "Jade",
+          5
+        ],
+        [
+          "Piedra de pulir sólida",
+          4
+        ],
+        [
+          "Cuero grueso",
+          4
+        ]
+      ],
+      "obj": {
+        "dano": "53 - 99 Daño",
+        "dps": "(31,7 daño por segundo)",
+        "efectos": [
+          "Probabilidad de acertar: Desactiva el arma de un objetivo durante 10 s."
+        ],
+        "id": 7954,
+        "ilvl": 47,
+        "lig": "Se liga al equiparlo",
+        "n": "El asolador",
+        "q": "rare",
+        "ranura": "Una mano",
+        "req": 42,
+        "sub": "Maza",
+        "vel": "Velocidad 2,40",
+        "venta": [
+          "2",
+          "31",
+          "59"
+        ]
+      },
+      "profesion": "Herrería",
+      "personajes": [
+        {
+          "n": "Llamas Xx",
           "clase": "warrior"
         }
       ]
@@ -1430,16 +1498,16 @@
       "profesion": "Herrería",
       "personajes": [
         {
+          "n": "Khyoraku Shunsui",
+          "clase": "warrior"
+        },
+        {
           "n": "Coloso Tempestad",
           "clase": "warrior"
         },
         {
           "n": "Althez Sendagris",
           "clase": "paladin"
-        },
-        {
-          "n": "Khyoraku Shunsui",
-          "clase": "warrior"
         },
         {
           "n": "Llamas Xx",
@@ -1450,11 +1518,11 @@
           "clase": "warrior"
         },
         {
-          "n": "Tharindel Magnaluz",
+          "n": "Hugo Forjaluz",
           "clase": "paladin"
         },
         {
-          "n": "Hugo Forjaluz",
+          "n": "Tharindel Magnaluz",
           "clase": "paladin"
         }
       ]
@@ -1824,6 +1892,70 @@
         {
           "n": "Flexita Shadowsoul",
           "clase": "hunter"
+        },
+        {
+          "n": "Cuzcu Aker",
+          "clase": "paladin"
+        }
+      ]
+    },
+    {
+      "id": 12426,
+      "n": "Reflector de hielo girocongelador",
+      "q": "rare",
+      "ico": "133860",
+      "reac": [
+        [
+          "Trastos wow de torio",
+          6
+        ],
+        [
+          "Transformador de veraplata",
+          2
+        ],
+        [
+          "Zafiro azul",
+          2
+        ],
+        [
+          "Esencia de Fuego",
+          4
+        ],
+        [
+          "Aceite escarchado",
+          2
+        ],
+        [
+          "Setelo",
+          4
+        ]
+      ],
+      "obj": {
+        "efectos": [
+          "Usar: Devuelve los hechizos de Escarcha a quien los lanza durante 5 s. (5 min de tiempo de reutilización)."
+        ],
+        "id": 18634,
+        "ilvl": 52,
+        "lig": "Se liga al equiparlo",
+        "n": "Refractor de hielo Girohielo",
+        "q": "rare",
+        "ranura": "Alhaja",
+        "req": 47,
+        "stats": [
+          "+15 resistencia a Escarcha"
+        ],
+        "sub": "Misceláneo",
+        "venta": [
+          "1",
+          "25",
+          "0"
+        ]
+      },
+      "profesion": "Ingeniería",
+      "personajes": [
+        {
+          "n": "Cuzcu Aker",
+          "clase": "paladin"
         }
       ]
     },
@@ -5016,12 +5148,12 @@
           "clase": "mage"
         },
         {
-          "n": "Vichyssoise Velon",
-          "clase": "priest"
-        },
-        {
           "n": "Rhyomen Sukuna",
           "clase": "warlock"
+        },
+        {
+          "n": "Vichyssoise Velon",
+          "clase": "priest"
         },
         {
           "n": "Nimassus Pater",
@@ -5752,12 +5884,12 @@
           "clase": "mage"
         },
         {
-          "n": "Vichyssoise Velon",
-          "clase": "priest"
-        },
-        {
           "n": "Rhyomen Sukuna",
           "clase": "warlock"
+        },
+        {
+          "n": "Vichyssoise Velon",
+          "clase": "priest"
         },
         {
           "n": "Archi Amnesia",
@@ -5857,12 +5989,12 @@
           "clase": "mage"
         },
         {
-          "n": "Vichyssoise Velon",
-          "clase": "priest"
-        },
-        {
           "n": "Rhyomen Sukuna",
           "clase": "warlock"
+        },
+        {
+          "n": "Vichyssoise Velon",
+          "clase": "priest"
         },
         {
           "n": "Nimassus Pater",
@@ -7261,12 +7393,12 @@
           "clase": "mage"
         },
         {
-          "n": "Vichyssoise Velon",
-          "clase": "priest"
-        },
-        {
           "n": "Rhyomen Sukuna",
           "clase": "warlock"
+        },
+        {
+          "n": "Vichyssoise Velon",
+          "clase": "priest"
         },
         {
           "n": "Nimassus Pater",

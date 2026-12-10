@@ -121,7 +121,7 @@
       "profesiones": [
         {
           "nombre": "Minería",
-          "nivel": 171,
+          "nivel": 172,
           "max": 225
         },
         {
@@ -448,7 +448,7 @@
         },
         {
           "nombre": "Ingeniería",
-          "nivel": 242,
+          "nivel": 266,
           "max": 300
         },
         {
@@ -529,7 +529,7 @@
       "profesiones": [
         {
           "nombre": "Sastrería",
-          "nivel": 290,
+          "nivel": 291,
           "max": 300
         },
         {
@@ -571,7 +571,7 @@
         },
         {
           "nombre": "Cocina",
-          "nivel": 288,
+          "nivel": 300,
           "max": 300
         },
         {
@@ -625,7 +625,7 @@
       "profesiones": [
         {
           "nombre": "Minería",
-          "nivel": 190,
+          "nivel": 191,
           "max": 225
         },
         {
@@ -645,7 +645,7 @@
         },
         {
           "nombre": "Primeros auxilios",
-          "nivel": 251,
+          "nivel": 256,
           "max": 300
         }
       ]
@@ -878,8 +878,8 @@
       "profesiones": [
         {
           "nombre": "Minería",
-          "nivel": 75,
-          "max": 75
+          "nivel": 110,
+          "max": 150
         },
         {
           "nombre": "Herboristería",
@@ -915,7 +915,7 @@
         },
         {
           "nombre": "Herrería",
-          "nivel": 135,
+          "nivel": 142,
           "max": 225
         },
         {
@@ -925,7 +925,7 @@
         },
         {
           "nombre": "Pesca",
-          "nivel": 115,
+          "nivel": 120,
           "max": 150
         },
         {
@@ -989,7 +989,7 @@
         },
         {
           "nombre": "Primeros auxilios",
-          "nivel": 287,
+          "nivel": 289,
           "max": 300
         }
       ]
@@ -1055,7 +1055,7 @@
       "profesiones": [
         {
           "nombre": "Sastrería",
-          "nivel": 177,
+          "nivel": 192,
           "max": 225
         },
         {
@@ -1082,12 +1082,12 @@
         },
         {
           "nombre": "Herrería",
-          "nivel": 235,
+          "nivel": 244,
           "max": 300
         },
         {
           "nombre": "Cocina",
-          "nivel": 225,
+          "nivel": 290,
           "max": 300
         },
         {
@@ -1210,7 +1210,7 @@
         },
         {
           "nombre": "Herrería",
-          "nivel": 205,
+          "nivel": 211,
           "max": 300
         },
         {
@@ -1333,17 +1333,17 @@
       "profesiones": [
         {
           "nombre": "Minería",
-          "nivel": 218,
+          "nivel": 225,
           "max": 300
         },
         {
           "nombre": "Herrería",
-          "nivel": 193,
+          "nivel": 195,
           "max": 225
         },
         {
           "nombre": "Cocina",
-          "nivel": 282,
+          "nivel": 296,
           "max": 300
         },
         {
@@ -1419,7 +1419,7 @@
         },
         {
           "nombre": "Cocina",
-          "nivel": 157,
+          "nivel": 163,
           "max": 225
         },
         {
@@ -1527,13 +1527,13 @@
       "profesiones": [
         {
           "nombre": "Sastrería",
-          "nivel": 210,
+          "nivel": 225,
           "max": 225
         },
         {
           "nombre": "Encantamiento",
-          "nivel": 60,
-          "max": 75
+          "nivel": 150,
+          "max": 150
         },
         {
           "nombre": "Cocina",
@@ -2198,6 +2198,14 @@
       ]
     },
     {
+      "nombre": "Draught of Dream Vision",
+      "profesion": "Alquimia",
+      "calidad": "common",
+      "personajes": [
+        "Sugar Papy"
+      ]
+    },
+    {
       "nombre": "Draught of Greater Water Breathing",
       "profesion": "Alquimia",
       "calidad": "common",
@@ -2306,7 +2314,16 @@
       "profesion": "Alquimia",
       "calidad": "common",
       "personajes": [
-        "Betadine Pervinox"
+        "Betadine Pervinox",
+        "Sugar Papy"
+      ]
+    },
+    {
+      "nombre": "Elixir of Giant Growth",
+      "profesion": "Alquimia",
+      "calidad": "common",
+      "personajes": [
+        "Sugar Papy"
       ]
     },
     {
@@ -2346,7 +2363,8 @@
       "calidad": "common",
       "personajes": [
         "Fran Furion",
-        "Layrela Rondanit"
+        "Layrela Rondanit",
+        "Sugar Papy"
       ]
     },
     {
@@ -2357,7 +2375,17 @@
         "Betadine Pervinox",
         "Dio Hotmetal",
         "Fran Furion",
-        "Layrela Rondanit"
+        "Layrela Rondanit",
+        "Sugar Papy"
+      ]
+    },
+    {
+      "nombre": "Elixir of Lesser Agility",
+      "profesion": "Alquimia",
+      "calidad": "common",
+      "personajes": [
+        "Dio Hotmetal",
+        "Sugar Papy"
       ]
     },
     {
@@ -2397,7 +2425,8 @@
       "profesion": "Alquimia",
       "calidad": "common",
       "personajes": [
-        "Layrela Rondanit"
+        "Layrela Rondanit",
+        "Sugar Papy"
       ]
     },
     {
@@ -2478,6 +2507,7 @@
       "calidad": "common",
       "personajes": [
         "Betadine Pervinox",
+        "Dio Hotmetal",
         "Sugar Papy"
       ]
     },
@@ -2487,7 +2517,16 @@
       "calidad": "common",
       "personajes": [
         "Dio Hotmetal",
-        "Layrela Rondanit"
+        "Layrela Rondanit",
+        "Sugar Papy"
+      ]
+    },
+    {
+      "nombre": "Elixir of Spirit",
+      "profesion": "Alquimia",
+      "calidad": "common",
+      "personajes": [
+        "Sugar Papy"
       ]
     },
     {
@@ -2563,7 +2602,8 @@
       "calidad": "common",
       "personajes": [
         "Fran Furion",
-        "Layrela Rondanit"
+        "Layrela Rondanit",
+        "Sugar Papy"
       ]
     },
     {
@@ -2615,7 +2655,8 @@
         "Betadine Pervinox",
         "Dio Hotmetal",
         "Fran Furion",
-        "Layrela Rondanit"
+        "Layrela Rondanit",
+        "Sugar Papy"
       ]
     },
     {
@@ -2644,7 +2685,8 @@
       "profesion": "Alquimia",
       "calidad": "common",
       "personajes": [
-        "Betadine Pervinox"
+        "Betadine Pervinox",
+        "Sugar Papy"
       ]
     },
     {
@@ -2784,6 +2826,22 @@
       ]
     },
     {
+      "nombre": "Lesser Mender's Potion",
+      "profesion": "Alquimia",
+      "calidad": "common",
+      "personajes": [
+        "Sugar Papy"
+      ]
+    },
+    {
+      "nombre": "Lesser Spellblasting Potion",
+      "profesion": "Alquimia",
+      "calidad": "common",
+      "personajes": [
+        "Sugar Papy"
+      ]
+    },
+    {
       "nombre": "Lesser Stoneshield Potion",
       "profesion": "Alquimia",
       "calidad": "common",
@@ -2843,7 +2901,8 @@
         "Dio Hotmetal",
         "Fran Furion",
         "Ibu Profenus",
-        "Layrela Rondanit"
+        "Layrela Rondanit",
+        "Sugar Papy"
       ]
     },
     {
@@ -2917,6 +2976,7 @@
       "profesion": "Alquimia",
       "calidad": "common",
       "personajes": [
+        "Dio Hotmetal",
         "Fran Furion",
         "Sugar Papy"
       ]
@@ -2946,7 +3006,8 @@
       "personajes": [
         "Dio Hotmetal",
         "Layrela Rondanit",
-        "Señor Ollivander"
+        "Señor Ollivander",
+        "Sugar Papy"
       ]
     },
     {
@@ -2964,6 +3025,7 @@
       "profesion": "Alquimia",
       "calidad": "common",
       "personajes": [
+        "Dio Hotmetal",
         "Vamagu Xysy"
       ]
     },
@@ -2973,6 +3035,7 @@
       "calidad": "common",
       "personajes": [
         "Layrela Rondanit",
+        "Sugar Papy",
         "Vamagu Xysy"
       ]
     },
@@ -2982,7 +3045,9 @@
       "calidad": "common",
       "personajes": [
         "Betadine Pervinox",
-        "Fran Furion"
+        "Dio Hotmetal",
+        "Fran Furion",
+        "Sugar Papy"
       ]
     },
     {
@@ -3008,7 +3073,8 @@
       "profesion": "Alquimia",
       "calidad": "common",
       "personajes": [
-        "Genethika Brisaveloz"
+        "Genethika Brisaveloz",
+        "Sugar Papy"
       ]
     },
     {
@@ -3033,7 +3099,8 @@
       "profesion": "Alquimia",
       "calidad": "common",
       "personajes": [
-        "Layrela Rondanit"
+        "Layrela Rondanit",
+        "Sugar Papy"
       ]
     },
     {
@@ -3108,7 +3175,8 @@
       "profesion": "Alquimia",
       "calidad": "common",
       "personajes": [
-        "Fran Furion"
+        "Fran Furion",
+        "Sugar Papy"
       ]
     },
     {
@@ -3124,7 +3192,8 @@
       "profesion": "Alquimia",
       "calidad": "common",
       "personajes": [
-        "Layrela Rondanit"
+        "Layrela Rondanit",
+        "Sugar Papy"
       ]
     },
     {
@@ -3133,9 +3202,11 @@
       "calidad": "common",
       "personajes": [
         "Betadine Pervinox",
+        "Dio Hotmetal",
         "Fran Furion",
         "Genethika Brisaveloz",
-        "Layrela Rondanit"
+        "Layrela Rondanit",
+        "Sugar Papy"
       ]
     },
     {
@@ -3222,7 +3293,9 @@
       "calidad": "common",
       "personajes": [
         "Betadine Pervinox",
-        "Ibu Profenus"
+        "Dio Hotmetal",
+        "Ibu Profenus",
+        "Sugar Papy"
       ]
     },
     {
@@ -3348,7 +3421,8 @@
       "personajes": [
         "Betadine Pervinox",
         "Dio Hotmetal",
-        "Fran Furion"
+        "Fran Furion",
+        "Sugar Papy"
       ]
     },
     {
@@ -3477,6 +3551,7 @@
         "Brujito Doteador",
         "Coloso Tempestad",
         "Dum Bo",
+        "Edoras Duskranger",
         "Hugo Forjaluz",
         "Jonaver Legends",
         "Kadeharz Apsus",
@@ -3520,6 +3595,7 @@
         "Brujito Doteador",
         "Coloso Tempestad",
         "Dum Bo",
+        "Edoras Duskranger",
         "Espartaco Gladiador",
         "Hugo Forjaluz",
         "Ibu Profenus",
@@ -3801,6 +3877,7 @@
       "personajes": [
         "Arthas Yevon",
         "Betadine Pervinox",
+        "Dum Bo",
         "Kroketa Torreja",
         "Mosu Warryn",
         "Rosaleda Malaguista",
@@ -3830,6 +3907,7 @@
         "Coloso Tempestad",
         "Dio Hotmetal",
         "Dum Bo",
+        "Edoras Duskranger",
         "Finn Felagund",
         "Flexita Shadowsoul",
         "Hugo Forjaluz",
@@ -3960,6 +4038,14 @@
       ]
     },
     {
+      "nombre": "Crispy Bat Wing",
+      "profesion": "Cocina",
+      "calidad": "common",
+      "personajes": [
+        "Dum Bo"
+      ]
+    },
+    {
       "nombre": "Crocolisk Gumbo",
       "profesion": "Cocina",
       "calidad": "common",
@@ -4005,6 +4091,7 @@
         "Breezy Reaver",
         "Coloso Tempestad",
         "Dum Bo",
+        "Edoras Duskranger",
         "Hugo Forjaluz",
         "Kroketa Torreja",
         "Manelhon Gargon",
@@ -4117,6 +4204,7 @@
       "personajes": [
         "Betadine Pervinox",
         "Dio Hotmetal",
+        "Dum Bo",
         "Edoras Duskranger",
         "Ildaren Belisar",
         "Kroketa Torreja",
@@ -4616,6 +4704,7 @@
         "Cuzcu Aker",
         "Dio Hotmetal",
         "Dum Bo",
+        "Edoras Duskranger",
         "Espartaco Gladiador",
         "Finn Felagund",
         "Flexita Shadowsoul",
@@ -4800,6 +4889,7 @@
         "Coloso Tempestad",
         "Dio Hotmetal",
         "Dum Bo",
+        "Edoras Duskranger",
         "Flexita Shadowsoul",
         "Hugo Forjaluz",
         "Jonaver Legends",
@@ -5034,6 +5124,7 @@
         "Chaca Choochoo",
         "Coloso Tempestad",
         "Cuzcu Aker",
+        "Dio Hotmetal",
         "Dum Bo",
         "Edoras Duskranger",
         "Espartaco Gladiador",
@@ -5327,6 +5418,7 @@
         "Coloso Tempestad",
         "Cuzcu Aker",
         "Dum Bo",
+        "Edoras Duskranger",
         "Espartaco Gladiador",
         "Hugo Forjaluz",
         "Ibu Profenus",
@@ -5720,6 +5812,14 @@
       ]
     },
     {
+      "nombre": "Enchant 2H Weapon - Major Spirit",
+      "profesion": "Encantamiento",
+      "calidad": "common",
+      "personajes": [
+        "Dum Bo"
+      ]
+    },
+    {
       "nombre": "Enchant 2H Weapon - Mighty Healing Power",
       "profesion": "Encantamiento",
       "calidad": "common",
@@ -5745,6 +5845,7 @@
         "Finn Felagund",
         "Kadeharz Apsus",
         "Nimassus Pater",
+        "Rhyomen Sukuna",
         "Saint Peligroxa",
         "Sr Byron",
         "Vichyssoise Velon"
@@ -5799,7 +5900,8 @@
       "profesion": "Encantamiento",
       "calidad": "common",
       "personajes": [
-        "Finn Felagund"
+        "Finn Felagund",
+        "Nimassus Pater"
       ]
     },
     {
@@ -5870,6 +5972,7 @@
         "Finn Felagund",
         "Kadeharz Apsus",
         "Nimassus Pater",
+        "Rhyomen Sukuna",
         "Saint Peligroxa",
         "Sr Byron",
         "Vichyssoise Velon"
@@ -5890,7 +5993,8 @@
       "calidad": "common",
       "personajes": [
         "Dum Bo",
-        "Finn Felagund"
+        "Finn Felagund",
+        "Nimassus Pater"
       ]
     },
     {
@@ -5927,6 +6031,7 @@
       "profesion": "Encantamiento",
       "calidad": "common",
       "personajes": [
+        "Dum Bo",
         "Finn Felagund",
         "Nimassus Pater"
       ]
@@ -6034,6 +6139,7 @@
         "Finn Felagund",
         "Kadeharz Apsus",
         "Nimassus Pater",
+        "Rhyomen Sukuna",
         "Saint Peligroxa",
         "Sr Byron",
         "Vichyssoise Velon"
@@ -6068,6 +6174,7 @@
         "Finn Felagund",
         "Kadeharz Apsus",
         "Nimassus Pater",
+        "Rhyomen Sukuna",
         "Sr Byron",
         "Vichyssoise Velon"
       ]
@@ -6114,6 +6221,7 @@
         "Finn Felagund",
         "Kadeharz Apsus",
         "Nimassus Pater",
+        "Rhyomen Sukuna",
         "Sr Byron",
         "Vaporeta Pizpireta",
         "Vichyssoise Velon"
@@ -6279,6 +6387,7 @@
         "Finn Felagund",
         "Kadeharz Apsus",
         "Nimassus Pater",
+        "Rhyomen Sukuna",
         "Sr Byron",
         "Vichyssoise Velon"
       ]
@@ -6307,6 +6416,7 @@
         "Finn Felagund",
         "Kadeharz Apsus",
         "Nimassus Pater",
+        "Rhyomen Sukuna",
         "Saint Peligroxa",
         "Sr Byron",
         "Vichyssoise Velon"
@@ -6346,6 +6456,7 @@
         "Finn Felagund",
         "Kadeharz Apsus",
         "Nimassus Pater",
+        "Rhyomen Sukuna",
         "Saint Peligroxa",
         "Sr Byron",
         "Vaporeta Pizpireta",
@@ -6363,6 +6474,7 @@
         "Finn Felagund",
         "Kadeharz Apsus",
         "Nimassus Pater",
+        "Rhyomen Sukuna",
         "Saint Peligroxa",
         "Sr Byron",
         "Tio Richard",
@@ -6394,6 +6506,7 @@
         "Finn Felagund",
         "Kadeharz Apsus",
         "Nimassus Pater",
+        "Rhyomen Sukuna",
         "Saint Peligroxa",
         "Sr Byron",
         "Vichyssoise Velon"
@@ -6500,6 +6613,7 @@
         "Finn Felagund",
         "Kadeharz Apsus",
         "Nimassus Pater",
+        "Rhyomen Sukuna",
         "Sr Byron",
         "Vichyssoise Velon"
       ]
@@ -6514,6 +6628,7 @@
         "Finn Felagund",
         "Kadeharz Apsus",
         "Nimassus Pater",
+        "Rhyomen Sukuna",
         "Saint Peligroxa",
         "Sr Byron",
         "Vichyssoise Velon"
@@ -6549,6 +6664,7 @@
         "Finn Felagund",
         "Kadeharz Apsus",
         "Nimassus Pater",
+        "Rhyomen Sukuna",
         "Sr Byron",
         "Vichyssoise Velon"
       ]
@@ -6564,6 +6680,7 @@
         "Finn Felagund",
         "Kadeharz Apsus",
         "Nimassus Pater",
+        "Rhyomen Sukuna",
         "Saint Peligroxa",
         "Sr Byron",
         "Vaporeta Pizpireta",
@@ -6628,6 +6745,7 @@
         "Dum Bo",
         "Finn Felagund",
         "Nimassus Pater",
+        "Rhyomen Sukuna",
         "Vichyssoise Velon"
       ]
     },
@@ -6663,6 +6781,7 @@
       "calidad": "common",
       "personajes": [
         "Bartolo Tololo",
+        "Dum Bo",
         "Finn Felagund",
         "Kadeharz Apsus",
         "Sr Byron"
@@ -6812,6 +6931,7 @@
         "Finn Felagund",
         "Kadeharz Apsus",
         "Nimassus Pater",
+        "Rhyomen Sukuna",
         "Sr Byron",
         "Vichyssoise Velon"
       ]
@@ -6838,6 +6958,7 @@
         "Finn Felagund",
         "Kadeharz Apsus",
         "Nimassus Pater",
+        "Rhyomen Sukuna",
         "Saint Peligroxa",
         "Sr Byron",
         "Vichyssoise Velon"
@@ -6896,7 +7017,9 @@
       "profesion": "Encantamiento",
       "calidad": "common",
       "personajes": [
+        "Dum Bo",
         "Finn Felagund",
+        "Nimassus Pater",
         "Sr Byron"
       ]
     },
@@ -6925,6 +7048,7 @@
       "profesion": "Encantamiento",
       "calidad": "common",
       "personajes": [
+        "Dum Bo",
         "Nimassus Pater"
       ]
     },
@@ -6963,6 +7087,7 @@
         "Finn Felagund",
         "Kadeharz Apsus",
         "Nimassus Pater",
+        "Rhyomen Sukuna",
         "Saint Peligroxa",
         "Sr Byron",
         "Vichyssoise Velon"
@@ -7050,6 +7175,7 @@
         "Finn Felagund",
         "Kadeharz Apsus",
         "Nimassus Pater",
+        "Rhyomen Sukuna",
         "Saint Peligroxa",
         "Sr Byron",
         "Vichyssoise Velon"
@@ -7143,6 +7269,7 @@
         "Finn Felagund",
         "Kadeharz Apsus",
         "Nimassus Pater",
+        "Rhyomen Sukuna",
         "Sr Byron",
         "Thundrik Volgrim",
         "Tio Richard",
@@ -7154,6 +7281,7 @@
       "profesion": "Encantamiento",
       "calidad": "rare",
       "personajes": [
+        "Finn Felagund",
         "Sr Byron"
       ]
     },
@@ -7236,6 +7364,7 @@
         "Finn Felagund",
         "Kadeharz Apsus",
         "Nimassus Pater",
+        "Rhyomen Sukuna",
         "Saint Peligroxa",
         "Sr Byron",
         "Vichyssoise Velon"
@@ -8009,6 +8138,7 @@
         "Coloso Tempestad",
         "Espartaco Gladiador",
         "Españoleitor Españoleitor",
+        "Hugo Forjaluz",
         "Khyoraku Shunsui",
         "Llamas Xx",
         "Miakkes Shadowbow",
@@ -8388,7 +8518,8 @@
       "profesion": "Herrería",
       "calidad": "common",
       "personajes": [
-        "Espartaco Gladiador"
+        "Espartaco Gladiador",
+        "Khyoraku Shunsui"
       ]
     },
     {
@@ -9190,6 +9321,14 @@
       ]
     },
     {
+      "nombre": "The Shatterer",
+      "profesion": "Herrería",
+      "calidad": "rare",
+      "personajes": [
+        "Llamas Xx"
+      ]
+    },
+    {
       "nombre": "Thick War Axe",
       "profesion": "Herrería",
       "calidad": "uncommon",
@@ -9552,6 +9691,7 @@
       "profesion": "Ingeniería",
       "calidad": "common",
       "personajes": [
+        "Cuzcu Aker",
         "Flexita Shadowsoul",
         "La Pety",
         "Tanki Llo"
@@ -9562,6 +9702,7 @@
       "profesion": "Ingeniería",
       "calidad": "common",
       "personajes": [
+        "Cuzcu Aker",
         "Flexita Shadowsoul",
         "Tanki Llo"
       ]
@@ -9627,6 +9768,7 @@
       "profesion": "Ingeniería",
       "calidad": "uncommon",
       "personajes": [
+        "Cuzcu Aker",
         "Flexita Shadowsoul",
         "Jonaver Legends",
         "Tanki Llo"
@@ -9660,6 +9802,7 @@
       "profesion": "Ingeniería",
       "calidad": "common",
       "personajes": [
+        "Cuzcu Aker",
         "Flexita Shadowsoul",
         "La Pety",
         "Tanki Llo"
@@ -9670,6 +9813,7 @@
       "profesion": "Ingeniería",
       "calidad": "uncommon",
       "personajes": [
+        "Cuzcu Aker",
         "Flexita Shadowsoul",
         "La Pety",
         "Tanki Llo"
@@ -9680,6 +9824,7 @@
       "profesion": "Ingeniería",
       "calidad": "uncommon",
       "personajes": [
+        "Cuzcu Aker",
         "Flexita Shadowsoul",
         "La Pety",
         "Tanki Llo"
@@ -9770,6 +9915,7 @@
       "profesion": "Ingeniería",
       "calidad": "rare",
       "personajes": [
+        "Cuzcu Aker",
         "Flexita Shadowsoul",
         "Tanki Llo"
       ]
@@ -9794,6 +9940,14 @@
         "Cuzcu Aker",
         "Flexita Shadowsoul",
         "Jonaver Legends"
+      ]
+    },
+    {
+      "nombre": "Gyrofreeze Ice Reflector",
+      "profesion": "Ingeniería",
+      "calidad": "rare",
+      "personajes": [
+        "Cuzcu Aker"
       ]
     },
     {
@@ -9962,6 +10116,7 @@
       "profesion": "Ingeniería",
       "calidad": "common",
       "personajes": [
+        "Cuzcu Aker",
         "Flexita Shadowsoul",
         "Jonaver Legends",
         "Tanki Llo"
@@ -9989,6 +10144,7 @@
       "profesion": "Ingeniería",
       "calidad": "uncommon",
       "personajes": [
+        "Cuzcu Aker",
         "Flexita Shadowsoul",
         "Jonaver Legends",
         "Tanki Llo"
@@ -10020,6 +10176,7 @@
       "profesion": "Ingeniería",
       "calidad": "uncommon",
       "personajes": [
+        "Cuzcu Aker",
         "Flexita Shadowsoul",
         "Tanki Llo"
       ]
@@ -10030,6 +10187,14 @@
       "calidad": "uncommon",
       "personajes": [
         "Tanki Llo"
+      ]
+    },
+    {
+      "nombre": "Mithril Mechanical Dragonling",
+      "profesion": "Ingeniería",
+      "calidad": "common",
+      "personajes": [
+        "Cuzcu Aker"
       ]
     },
     {
@@ -10050,6 +10215,7 @@
       "calidad": "common",
       "personajes": [
         "Chaca Choochoo",
+        "Cuzcu Aker",
         "Flexita Shadowsoul",
         "Jonaver Legends"
       ]
@@ -10155,6 +10321,7 @@
       "profesion": "Ingeniería",
       "calidad": "common",
       "personajes": [
+        "Cuzcu Aker",
         "Flexita Shadowsoul",
         "Tanki Llo"
       ]
@@ -10218,6 +10385,14 @@
       ]
     },
     {
+      "nombre": "Sniper Scope",
+      "profesion": "Ingeniería",
+      "calidad": "common",
+      "personajes": [
+        "Cuzcu Aker"
+      ]
+    },
+    {
       "nombre": "Solid Blasting Powder",
       "profesion": "Ingeniería",
       "calidad": "common",
@@ -10253,6 +10428,7 @@
       "calidad": "common",
       "personajes": [
         "Chaca Choochoo",
+        "Cuzcu Aker",
         "Flexita Shadowsoul",
         "Jonaver Legends"
       ]
@@ -10273,6 +10449,7 @@
       "profesion": "Ingeniería",
       "calidad": "common",
       "personajes": [
+        "Cuzcu Aker",
         "Flexita Shadowsoul",
         "Tanki Llo"
       ]
@@ -10309,6 +10486,7 @@
       "profesion": "Ingeniería",
       "calidad": "common",
       "personajes": [
+        "Cuzcu Aker",
         "Flexita Shadowsoul",
         "La Pety",
         "Tanki Llo"
@@ -10328,6 +10506,14 @@
       "calidad": "common",
       "personajes": [
         "Flexita Shadowsoul"
+      ]
+    },
+    {
+      "nombre": "Unsanctified Grenade",
+      "profesion": "Ingeniería",
+      "calidad": "common",
+      "personajes": [
+        "Cuzcu Aker"
       ]
     },
     {
@@ -10399,6 +10585,7 @@
         "Españoleitor Españoleitor",
         "Farhan Ironbeard",
         "Flexita Shadowsoul",
+        "Grimmjow Jaegerjakez",
         "Hugo Forjaluz",
         "Jonaver Legends",
         "Khyoraku Shunsui",
@@ -10430,14 +10617,6 @@
         "Miakkes Shadowbow",
         "Mosu Warryn",
         "Tanki Llo"
-      ]
-    },
-    {
-      "nombre": "Mining",
-      "profesion": "Minería",
-      "calidad": "common",
-      "personajes": [
-        "Grimmjow Jaegerjakez"
       ]
     },
     {
@@ -10489,6 +10668,7 @@
         "Españoleitor Españoleitor",
         "Farhan Ironbeard",
         "Flexita Shadowsoul",
+        "Grimmjow Jaegerjakez",
         "Hugo Forjaluz",
         "Jonaver Legends",
         "Khyoraku Shunsui",
@@ -10622,6 +10802,7 @@
         "Españoleitor Españoleitor",
         "Farhan Ironbeard",
         "Flexita Shadowsoul",
+        "Grimmjow Jaegerjakez",
         "Hugo Forjaluz",
         "Jonaver Legends",
         "Khyoraku Shunsui",
@@ -10684,6 +10865,7 @@
         "Españoleitor Españoleitor",
         "Farhan Ironbeard",
         "Flexita Shadowsoul",
+        "Grimmjow Jaegerjakez",
         "Hugo Forjaluz",
         "Jonaver Legends",
         "Khyoraku Shunsui",
@@ -13631,6 +13813,7 @@
       "profesion": "Primeros auxilios",
       "calidad": "common",
       "personajes": [
+        "Dum Bo",
         "Edoras Duskranger",
         "Flexita Shadowsoul",
         "Runa Ruina"
@@ -14023,6 +14206,7 @@
         "Bartolo Tololo",
         "Dum Bo",
         "Finn Felagund",
+        "Kadeharz Apsus",
         "Nimassus Pater",
         "Rhyomen Sukuna",
         "Señor Ollivander",
@@ -14184,6 +14368,7 @@
         "Bartolo Tololo",
         "Dum Bo",
         "Finn Felagund",
+        "Kadeharz Apsus",
         "Vichyssoise Velon"
       ]
     },
@@ -14316,6 +14501,14 @@
       "personajes": [
         "Dum Bo",
         "Finn Felagund"
+      ]
+    },
+    {
+      "nombre": "Brightcloth Robe",
+      "profesion": "Sastrería",
+      "calidad": "uncommon",
+      "personajes": [
+        "Dum Bo"
       ]
     },
     {
@@ -14662,6 +14855,7 @@
       "profesion": "Sastrería",
       "calidad": "uncommon",
       "personajes": [
+        "Dum Bo",
         "Finn Felagund"
       ]
     },
@@ -14925,6 +15119,22 @@
       ]
     },
     {
+      "nombre": "Frostweave Gloves",
+      "profesion": "Sastrería",
+      "calidad": "uncommon",
+      "personajes": [
+        "Dum Bo"
+      ]
+    },
+    {
+      "nombre": "Frostweave Robe",
+      "profesion": "Sastrería",
+      "calidad": "uncommon",
+      "personajes": [
+        "Dum Bo"
+      ]
+    },
+    {
       "nombre": "Frostweave Tunic",
       "profesion": "Sastrería",
       "calidad": "uncommon",
@@ -14971,6 +15181,7 @@
       "calidad": "uncommon",
       "personajes": [
         "Dum Bo",
+        "Rhyomen Sukuna",
         "Vichyssoise Velon"
       ]
     },
@@ -15132,6 +15343,7 @@
       "profesion": "Sastrería",
       "calidad": "uncommon",
       "personajes": [
+        "Dum Bo",
         "Sr Byron"
       ]
     },
@@ -15321,6 +15533,7 @@
       "profesion": "Sastrería",
       "calidad": "common",
       "personajes": [
+        "Dum Bo",
         "Vichyssoise Velon"
       ]
     },
@@ -15566,6 +15779,7 @@
         "Bartolo Tololo",
         "Dum Bo",
         "Finn Felagund",
+        "Kadeharz Apsus",
         "Nimassus Pater",
         "Señor Ollivander",
         "Sr Byron",
@@ -15729,6 +15943,7 @@
       "profesion": "Sastrería",
       "calidad": "uncommon",
       "personajes": [
+        "Dum Bo",
         "Nimassus Pater",
         "Sr Byron"
       ]
@@ -15738,6 +15953,7 @@
       "profesion": "Sastrería",
       "calidad": "uncommon",
       "personajes": [
+        "Dum Bo",
         "Finn Felagund"
       ]
     },
@@ -15754,6 +15970,7 @@
       "profesion": "Sastrería",
       "calidad": "uncommon",
       "personajes": [
+        "Dum Bo",
         "Sr Byron"
       ]
     },
@@ -15762,6 +15979,7 @@
       "profesion": "Sastrería",
       "calidad": "uncommon",
       "personajes": [
+        "Dum Bo",
         "Señor Ollivander"
       ]
     },
@@ -15876,6 +16094,7 @@
       "personajes": [
         "Dum Bo",
         "Finn Felagund",
+        "Rhyomen Sukuna",
         "Sr Byron",
         "Vichyssoise Velon"
       ]
@@ -16232,11 +16451,27 @@
       ]
     },
     {
+      "nombre": "Stormcloth Boots",
+      "profesion": "Sastrería",
+      "calidad": "uncommon",
+      "personajes": [
+        "Dum Bo"
+      ]
+    },
+    {
       "nombre": "Stormcloth Gloves",
       "profesion": "Sastrería",
       "calidad": "uncommon",
       "personajes": [
         "Vichyssoise Velon"
+      ]
+    },
+    {
+      "nombre": "Stormcloth Shoulders",
+      "profesion": "Sastrería",
+      "calidad": "uncommon",
+      "personajes": [
+        "Dum Bo"
       ]
     },
     {

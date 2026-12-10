@@ -95,7 +95,7 @@
       "personaje": "Miakkes Shadowbow",
       "clase": "hunter",
       "raider": false,
-      "nivel": 218,
+      "nivel": 225,
       "max": 300,
       "pct": 53
     },
@@ -103,7 +103,7 @@
       "personaje": "Españoleitor Españoleitor",
       "clase": "warrior",
       "raider": false,
-      "nivel": 190,
+      "nivel": 191,
       "max": 225,
       "pct": 53
     },
@@ -127,7 +127,7 @@
       "personaje": "Arthas Yevon",
       "clase": "paladin",
       "raider": false,
-      "nivel": 171,
+      "nivel": 172,
       "max": 225,
       "pct": 47
     },
@@ -164,6 +164,14 @@
       "pct": 35
     },
     {
+      "personaje": "Grimmjow Jaegerjakez",
+      "clase": "druid",
+      "raider": false,
+      "nivel": 110,
+      "max": 150,
+      "pct": 29
+    },
+    {
       "personaje": "Farhan Ironbeard",
       "clase": "warrior",
       "raider": false,
@@ -178,14 +186,6 @@
       "nivel": 82,
       "max": 150,
       "pct": 29
-    },
-    {
-      "personaje": "Grimmjow Jaegerjakez",
-      "clase": "druid",
-      "raider": false,
-      "nivel": 75,
-      "max": 75,
-      "pct": 12
     }
   ],
   "categorias": [
@@ -237,7 +237,8 @@
             18,
             19,
             20,
-            21
+            21,
+            22
           ]
         },
         {
@@ -290,7 +291,8 @@
             18,
             19,
             20,
-            21
+            21,
+            22
           ]
         },
         {
@@ -423,7 +425,8 @@
             18,
             19,
             20,
-            21
+            21,
+            22
           ]
         },
         {
