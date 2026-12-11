@@ -1,5 +1,5 @@
 {
-  "actualizado": "2026-12-10",
+  "actualizado": "2026-12-11",
   "recetas": [
     {
       "id": 10444,
@@ -285,11 +285,11 @@
           "clase": "paladin"
         },
         {
-          "n": "Llamas Xx",
+          "n": "Mosu Warryn",
           "clase": "warrior"
         },
         {
-          "n": "Mosu Warryn",
+          "n": "Llamas Xx",
           "clase": "warrior"
         },
         {
@@ -970,11 +970,11 @@
           "clase": "warrior"
         },
         {
-          "n": "Llamas Xx",
+          "n": "Mosu Warryn",
           "clase": "warrior"
         },
         {
-          "n": "Mosu Warryn",
+          "n": "Llamas Xx",
           "clase": "warrior"
         },
         {
@@ -1886,16 +1886,16 @@
       "profesion": "Ingeniería",
       "personajes": [
         {
+          "n": "Cuzcu Aker",
+          "clase": "paladin"
+        },
+        {
           "n": "Tanki Llo",
           "clase": "warlock"
         },
         {
           "n": "Flexita Shadowsoul",
           "clase": "hunter"
-        },
-        {
-          "n": "Cuzcu Aker",
-          "clase": "paladin"
         }
       ]
     },
@@ -2266,16 +2266,16 @@
           "clase": "shaman"
         },
         {
+          "n": "Edoras Duskranger",
+          "clase": "hunter"
+        },
+        {
           "n": "Palmira Natblida",
           "clase": "rogue"
         },
         {
           "n": "Ildaren Belisar",
           "clase": "rogue"
-        },
-        {
-          "n": "Edoras Duskranger",
-          "clase": "hunter"
         },
         {
           "n": "Runa Ruina",
@@ -2774,16 +2774,16 @@
           "clase": "shaman"
         },
         {
+          "n": "Edoras Duskranger",
+          "clase": "hunter"
+        },
+        {
           "n": "Palmira Natblida",
           "clase": "rogue"
         },
         {
           "n": "Ildaren Belisar",
           "clase": "rogue"
-        },
-        {
-          "n": "Edoras Duskranger",
-          "clase": "hunter"
         },
         {
           "n": "Kroketa Torreja",
@@ -3245,16 +3245,16 @@
           "clase": "shaman"
         },
         {
+          "n": "Edoras Duskranger",
+          "clase": "hunter"
+        },
+        {
           "n": "Palmira Natblida",
           "clase": "rogue"
         },
         {
           "n": "Ildaren Belisar",
           "clase": "rogue"
-        },
-        {
-          "n": "Edoras Duskranger",
-          "clase": "hunter"
         },
         {
           "n": "Kroketa Torreja",
@@ -3313,12 +3313,12 @@
           "clase": "shaman"
         },
         {
-          "n": "Palmira Natblida",
-          "clase": "rogue"
-        },
-        {
           "n": "Edoras Duskranger",
           "clase": "hunter"
+        },
+        {
+          "n": "Palmira Natblida",
+          "clase": "rogue"
         },
         {
           "n": "Kroketa Torreja",
@@ -3873,12 +3873,12 @@
           "clase": "shaman"
         },
         {
-          "n": "Palmira Natblida",
-          "clase": "rogue"
-        },
-        {
           "n": "Edoras Duskranger",
           "clase": "hunter"
+        },
+        {
+          "n": "Palmira Natblida",
+          "clase": "rogue"
         },
         {
           "n": "Kroketa Torreja",
@@ -3995,12 +3995,12 @@
       "profesion": "Peletería",
       "personajes": [
         {
-          "n": "Palmira Natblida",
-          "clase": "rogue"
-        },
-        {
           "n": "Edoras Duskranger",
           "clase": "hunter"
+        },
+        {
+          "n": "Palmira Natblida",
+          "clase": "rogue"
         }
       ]
     },
@@ -5026,6 +5026,52 @@
       ]
     },
     {
+      "id": 13398,
+      "n": "Bolsa de tela de inferi",
+      "q": "rare",
+      "ico": "133667",
+      "reac": [
+        [
+          "Tela de inferi",
+          12
+        ],
+        [
+          "Cuero encantado",
+          6
+        ],
+        [
+          "Runa oscura",
+          2
+        ],
+        [
+          "Seda de araña Tejehierro",
+          4
+        ]
+      ],
+      "obj": {
+        "id": 21341,
+        "ilvl": 57,
+        "lig": "Se liga al equiparlo",
+        "n": "Bolsa de tela de inferi",
+        "q": "rare",
+        "ranura": "Bolsas",
+        "slots": "Bolsa de almas de 32 casillas",
+        "sub": "Bolsa de almas",
+        "venta": [
+          "2",
+          "0",
+          "0"
+        ]
+      },
+      "profesion": "Sastrería",
+      "personajes": [
+        {
+          "n": "Dum Bo",
+          "clase": "mage"
+        }
+      ]
+    },
+    {
       "id": 12689,
       "n": "Botas Argenta",
       "q": "rare",
@@ -5581,6 +5627,10 @@
       },
       "profesion": "Sastrería",
       "personajes": [
+        {
+          "n": "Sr Byron",
+          "clase": "warlock"
+        },
         {
           "n": "Finn Felagund",
           "clase": "priest"

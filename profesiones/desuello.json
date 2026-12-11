@@ -71,7 +71,7 @@
       "personaje": "Reaper Dead",
       "clase": "paladin",
       "raider": false,
-      "nivel": 278,
+      "nivel": 282,
       "max": 300,
       "pct": 33
     },
@@ -95,7 +95,7 @@
       "personaje": "Breezy Reaver",
       "clase": "shaman",
       "raider": false,
-      "nivel": 225,
+      "nivel": 235,
       "max": 300,
       "pct": 33
     },

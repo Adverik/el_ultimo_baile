@@ -1,5 +1,5 @@
 {
-  "actualizado": "2026-12-10",
+  "actualizado": "2026-12-11",
   "artesanos": [
     {
       "personaje": "Aeloria Shadowsoul",
@@ -131,7 +131,7 @@
         },
         {
           "nombre": "Cocina",
-          "nivel": 165,
+          "nivel": 180,
           "max": 225
         },
         {
@@ -320,7 +320,7 @@
         },
         {
           "nombre": "Desuello",
-          "nivel": 225,
+          "nivel": 235,
           "max": 300
         },
         {
@@ -330,7 +330,7 @@
         },
         {
           "nombre": "Pesca",
-          "nivel": 114,
+          "nivel": 120,
           "max": 150
         },
         {
@@ -448,7 +448,7 @@
         },
         {
           "nombre": "Ingeniería",
-          "nivel": 266,
+          "nivel": 300,
           "max": 300
         },
         {
@@ -529,7 +529,7 @@
       "profesiones": [
         {
           "nombre": "Sastrería",
-          "nivel": 291,
+          "nivel": 292,
           "max": 300
         },
         {
@@ -561,7 +561,7 @@
       "profesiones": [
         {
           "nombre": "Peletería",
-          "nivel": 231,
+          "nivel": 239,
           "max": 300
         },
         {
@@ -807,7 +807,7 @@
         },
         {
           "nombre": "Pesca",
-          "nivel": 132,
+          "nivel": 133,
           "max": 150
         },
         {
@@ -942,12 +942,12 @@
       "profesiones": [
         {
           "nombre": "Alquimia",
-          "nivel": 235,
+          "nivel": 240,
           "max": 300
         },
         {
           "nombre": "Herboristería",
-          "nivel": 235,
+          "nivel": 251,
           "max": 300
         },
         {
@@ -957,7 +957,7 @@
         },
         {
           "nombre": "Pesca",
-          "nivel": 173,
+          "nivel": 175,
           "max": 225
         }
       ]
@@ -979,7 +979,7 @@
         },
         {
           "nombre": "Cocina",
-          "nivel": 203,
+          "nivel": 223,
           "max": 225
         },
         {
@@ -989,7 +989,7 @@
         },
         {
           "nombre": "Primeros auxilios",
-          "nivel": 289,
+          "nivel": 300,
           "max": 300
         }
       ]
@@ -1097,8 +1097,8 @@
         },
         {
           "nombre": "Primeros auxilios",
-          "nivel": 25,
-          "max": 75
+          "nivel": 216,
+          "max": 225
         }
       ]
     },
@@ -1377,12 +1377,12 @@
       "profesiones": [
         {
           "nombre": "Minería",
-          "nivel": 247,
+          "nivel": 259,
           "max": 300
         },
         {
           "nombre": "Herrería",
-          "nivel": 208,
+          "nivel": 212,
           "max": 300
         },
         {
@@ -1483,7 +1483,7 @@
         },
         {
           "nombre": "Pesca",
-          "nivel": 220,
+          "nivel": 225,
           "max": 225
         },
         {
@@ -1500,12 +1500,12 @@
       "profesiones": [
         {
           "nombre": "Desuello",
-          "nivel": 278,
+          "nivel": 282,
           "max": 300
         },
         {
           "nombre": "Herboristería",
-          "nivel": 177,
+          "nivel": 178,
           "max": 225
         },
         {
@@ -1645,17 +1645,17 @@
         },
         {
           "nombre": "Minería",
-          "nivel": 180,
+          "nivel": 182,
           "max": 225
         },
         {
           "nombre": "Cocina",
-          "nivel": 139,
+          "nivel": 163,
           "max": 225
         },
         {
           "nombre": "Pesca",
-          "nivel": 153,
+          "nivel": 154,
           "max": 225
         },
         {
@@ -1827,7 +1827,7 @@
       "profesiones": [
         {
           "nombre": "Minería",
-          "nivel": 231,
+          "nivel": 234,
           "max": 300
         },
         {
@@ -1977,12 +1977,12 @@
       "profesiones": [
         {
           "nombre": "Minería",
-          "nivel": 171,
+          "nivel": 177,
           "max": 225
         },
         {
           "nombre": "Herboristería",
-          "nivel": 275,
+          "nivel": 282,
           "max": 300
         },
         {
@@ -2073,7 +2073,7 @@
         },
         {
           "nombre": "Encantamiento",
-          "nivel": 200,
+          "nivel": 201,
           "max": 225
         },
         {
@@ -3731,6 +3731,7 @@
       "personajes": [
         "Althez Sendagris",
         "Archi Amnesia",
+        "Bartolo Tololo",
         "Betadine Pervinox",
         "Chaca Choochoo",
         "Cuzcu Aker",
@@ -5203,6 +5204,7 @@
       "calidad": "common",
       "personajes": [
         "Dum Bo",
+        "Ibu Profenus",
         "Manelhon Gargon",
         "Miakkes Shadowbow",
         "Tanki Llo",
@@ -5356,6 +5358,7 @@
         "Finn Felagund",
         "Flexita Shadowsoul",
         "Ibu Profenus",
+        "Ildaren Belisar",
         "Khyoraku Shunsui",
         "Kroketa Torreja",
         "La Pety",
@@ -5391,6 +5394,7 @@
       "profesion": "Cocina",
       "calidad": "common",
       "personajes": [
+        "Cuzcu Aker",
         "Layrela Rondanit"
       ]
     },
@@ -5431,6 +5435,7 @@
       "profesion": "Cocina",
       "calidad": "common",
       "personajes": [
+        "Kroketa Torreja",
         "Runa Ruina"
       ]
     },
@@ -9683,6 +9688,7 @@
       "profesion": "Ingeniería",
       "calidad": "common",
       "personajes": [
+        "Cuzcu Aker",
         "Flexita Shadowsoul"
       ]
     },
@@ -9705,6 +9711,14 @@
         "Cuzcu Aker",
         "Flexita Shadowsoul",
         "Tanki Llo"
+      ]
+    },
+    {
+      "nombre": "Dimensional Transporter - Mt. Hyjal",
+      "profesion": "Ingeniería",
+      "calidad": "uncommon",
+      "personajes": [
+        "Cuzcu Aker"
       ]
     },
     {
@@ -10477,6 +10491,7 @@
       "profesion": "Ingeniería",
       "calidad": "common",
       "personajes": [
+        "Cuzcu Aker",
         "Flexita Shadowsoul",
         "Tanki Llo"
       ]
@@ -10847,7 +10862,8 @@
         "Cuzcu Aker",
         "Flexita Shadowsoul",
         "La Pety",
-        "Llamas Xx"
+        "Llamas Xx",
+        "Mosu Warryn"
       ]
     },
     {
@@ -11948,6 +11964,7 @@
       "profesion": "Peletería",
       "calidad": "common",
       "personajes": [
+        "Ildaren Belisar",
         "Kroketa Torreja",
         "Manelhon Gargon",
         "Runa Ruina"
@@ -12847,6 +12864,7 @@
       "profesion": "Peletería",
       "calidad": "uncommon",
       "personajes": [
+        "Kroketa Torreja",
         "Manelhon Gargon"
       ]
     },
@@ -13276,6 +13294,7 @@
         "Hugo Forjaluz",
         "Ildaren Belisar",
         "Jonaver Legends",
+        "Khyoraku Shunsui",
         "Kroketa Torreja",
         "Layrela Rondanit",
         "Llamas Xx",
@@ -13369,6 +13388,7 @@
         "Dum Bo",
         "Genethika Brisaveloz",
         "Ildaren Belisar",
+        "Khyoraku Shunsui",
         "Kroketa Torreja",
         "Miakkes Shadowbow",
         "Mosu Warryn",
@@ -13394,6 +13414,7 @@
         "Hugo Forjaluz",
         "Ildaren Belisar",
         "Jonaver Legends",
+        "Khyoraku Shunsui",
         "Kroketa Torreja",
         "Layrela Rondanit",
         "Llamas Xx",
@@ -13436,6 +13457,7 @@
         "Hugo Forjaluz",
         "Ildaren Belisar",
         "Jonaver Legends",
+        "Khyoraku Shunsui",
         "Kroketa Torreja",
         "La Pety",
         "Layrela Rondanit",
@@ -13487,6 +13509,7 @@
         "Coloso Tempestad",
         "Edoras Duskranger",
         "Flexita Shadowsoul",
+        "Ildaren Belisar",
         "La Pety",
         "Layrela Rondanit",
         "Llamas Xx",
@@ -13512,6 +13535,7 @@
         "Genethika Brisaveloz",
         "Ildaren Belisar",
         "Jonaver Legends",
+        "Khyoraku Shunsui",
         "Kroketa Torreja",
         "La Pety",
         "Layrela Rondanit",
@@ -13549,6 +13573,7 @@
         "Hugo Forjaluz",
         "Ildaren Belisar",
         "Jonaver Legends",
+        "Khyoraku Shunsui",
         "Kroketa Torreja",
         "La Pety",
         "Layrela Rondanit",
@@ -13609,6 +13634,7 @@
         "Hugo Forjaluz",
         "Ildaren Belisar",
         "Jonaver Legends",
+        "Khyoraku Shunsui",
         "Kroketa Torreja",
         "La Pety",
         "Layrela Rondanit",
@@ -13709,6 +13735,7 @@
         "Genethika Brisaveloz",
         "Ildaren Belisar",
         "Jonaver Legends",
+        "Khyoraku Shunsui",
         "Kroketa Torreja",
         "La Pety",
         "Layrela Rondanit",
@@ -13858,6 +13885,7 @@
         "Genethika Brisaveloz",
         "Ildaren Belisar",
         "Jonaver Legends",
+        "Khyoraku Shunsui",
         "Kroketa Torreja",
         "La Pety",
         "Layrela Rondanit",
@@ -13891,6 +13919,7 @@
         "Hugo Forjaluz",
         "Ildaren Belisar",
         "Jonaver Legends",
+        "Khyoraku Shunsui",
         "Kroketa Torreja",
         "Layrela Rondanit",
         "Llamas Xx",
@@ -13927,6 +13956,7 @@
         "Coloso Tempestad",
         "Dum Bo",
         "Genethika Brisaveloz",
+        "Khyoraku Shunsui",
         "Layrela Rondanit",
         "Manelhon Gargon",
         "Mosu Warryn",
@@ -13984,6 +14014,7 @@
         "Hugo Forjaluz",
         "Ildaren Belisar",
         "Jonaver Legends",
+        "Khyoraku Shunsui",
         "Kroketa Torreja",
         "La Pety",
         "Layrela Rondanit",
@@ -14022,6 +14053,7 @@
         "Hugo Forjaluz",
         "Ildaren Belisar",
         "Jonaver Legends",
+        "Khyoraku Shunsui",
         "Kroketa Torreja",
         "Layrela Rondanit",
         "Llamas Xx",
@@ -14946,6 +14978,14 @@
       ]
     },
     {
+      "nombre": "Felcloth Bag",
+      "profesion": "Sastrería",
+      "calidad": "rare",
+      "personajes": [
+        "Dum Bo"
+      ]
+    },
+    {
       "nombre": "Felcloth Boots",
       "profesion": "Sastrería",
       "calidad": "uncommon",
@@ -15073,7 +15113,8 @@
       "calidad": "rare",
       "personajes": [
         "Brujito Doteador",
-        "Finn Felagund"
+        "Finn Felagund",
+        "Sr Byron"
       ]
     },
     {

@@ -47,7 +47,7 @@
       "personaje": "Tommy Durum",
       "clase": "druid",
       "raider": false,
-      "nivel": 275,
+      "nivel": 282,
       "max": 300,
       "pct": 33
     },
@@ -55,7 +55,7 @@
       "personaje": "Ibu Profenus",
       "clase": "shaman",
       "raider": false,
-      "nivel": 235,
+      "nivel": 251,
       "max": 300,
       "pct": 33
     },
@@ -79,7 +79,7 @@
       "personaje": "Reaper Dead",
       "clase": "paladin",
       "raider": false,
-      "nivel": 177,
+      "nivel": 178,
       "max": 225,
       "pct": 33
     },

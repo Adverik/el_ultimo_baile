@@ -23,9 +23,9 @@
       "personaje": "Dum Bo",
       "clase": "mage",
       "raider": true,
-      "nivel": 291,
+      "nivel": 292,
       "max": 300,
-      "pct": 35
+      "pct": 36
     },
     {
       "personaje": "Señor Ollivander",
@@ -15398,6 +15398,7 @@
             ]
           },
           "quien": [
+            0,
             1,
             11
           ]
@@ -18723,7 +18724,9 @@
               "0"
             ]
           },
-          "quien": []
+          "quien": [
+            2
+          ]
         },
         {
           "id": 13399,

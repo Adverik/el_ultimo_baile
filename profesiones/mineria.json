@@ -71,15 +71,15 @@
       "personaje": "Mosu Warryn",
       "clase": "warrior",
       "raider": false,
-      "nivel": 247,
+      "nivel": 259,
       "max": 300,
-      "pct": 59
+      "pct": 65
     },
     {
       "personaje": "Tanki Llo",
       "clase": "warlock",
       "raider": true,
-      "nivel": 231,
+      "nivel": 234,
       "max": 300,
       "pct": 41
     },
@@ -119,9 +119,17 @@
       "personaje": "Samael Thallanor",
       "clase": "hunter",
       "raider": true,
-      "nivel": 180,
+      "nivel": 182,
       "max": 225,
       "pct": 35
+    },
+    {
+      "personaje": "Tommy Durum",
+      "clase": "druid",
+      "raider": false,
+      "nivel": 177,
+      "max": 225,
+      "pct": 12
     },
     {
       "personaje": "Arthas Yevon",
@@ -130,14 +138,6 @@
       "nivel": 172,
       "max": 225,
       "pct": 47
-    },
-    {
-      "personaje": "Tommy Durum",
-      "clase": "druid",
-      "raider": false,
-      "nivel": 171,
-      "max": 225,
-      "pct": 12
     },
     {
       "personaje": "Hugo Forjaluz",
@@ -232,7 +232,7 @@
             12,
             13,
             14,
-            15,
+            16,
             17,
             18,
             19,
@@ -286,7 +286,7 @@
             12,
             13,
             14,
-            15,
+            16,
             17,
             18,
             19,
@@ -331,7 +331,7 @@
             11,
             12,
             13,
-            15
+            16
           ]
         },
         {
@@ -374,7 +374,7 @@
             12,
             13,
             14,
-            15,
+            16,
             17,
             18,
             19
@@ -420,7 +420,7 @@
             12,
             13,
             14,
-            15,
+            16,
             17,
             18,
             19,
@@ -471,7 +471,7 @@
             11,
             12,
             13,
-            15
+            16
           ]
         },
         {
@@ -654,7 +654,8 @@
             3,
             4,
             6,
-            7
+            7,
+            8
           ]
         },
         {
