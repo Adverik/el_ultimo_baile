@@ -63,7 +63,7 @@
       "personaje": "Llamas Xx",
       "clase": "warrior",
       "raider": true,
-      "nivel": 294,
+      "nivel": 297,
       "max": 300,
       "pct": 65
     },
@@ -71,7 +71,7 @@
       "personaje": "Mosu Warryn",
       "clase": "warrior",
       "raider": false,
-      "nivel": 259,
+      "nivel": 285,
       "max": 300,
       "pct": 65
     },
@@ -79,7 +79,7 @@
       "personaje": "Tanki Llo",
       "clase": "warlock",
       "raider": true,
-      "nivel": 234,
+      "nivel": 237,
       "max": 300,
       "pct": 41
     },
@@ -95,7 +95,7 @@
       "personaje": "Miakkes Shadowbow",
       "clase": "hunter",
       "raider": false,
-      "nivel": 225,
+      "nivel": 226,
       "max": 300,
       "pct": 53
     },
@@ -103,7 +103,7 @@
       "personaje": "Españoleitor Españoleitor",
       "clase": "warrior",
       "raider": false,
-      "nivel": 191,
+      "nivel": 192,
       "max": 225,
       "pct": 53
     },
@@ -119,7 +119,7 @@
       "personaje": "Samael Thallanor",
       "clase": "hunter",
       "raider": true,
-      "nivel": 182,
+      "nivel": 185,
       "max": 225,
       "pct": 35
     },
@@ -127,7 +127,7 @@
       "personaje": "Tommy Durum",
       "clase": "druid",
       "raider": false,
-      "nivel": 177,
+      "nivel": 182,
       "max": 225,
       "pct": 12
     },

@@ -2751,6 +2751,10 @@
     "calidad": "common",
     "objeto": true
   },
+  "9940": {
+    "calidad": "common",
+    "objeto": true
+  },
   "9944": {
     "calidad": "uncommon",
     "objeto": true
@@ -2919,12 +2923,20 @@
     "calidad": "uncommon",
     "objeto": true
   },
+  "10436": {
+    "calidad": "uncommon",
+    "objeto": true
+  },
   "10437": {
     "calidad": "uncommon",
     "objeto": true
   },
   "10439": {
     "calidad": "uncommon",
+    "objeto": true
+  },
+  "10443": {
+    "calidad": "epic",
     "objeto": true
   },
   "10444": {
@@ -2961,6 +2973,10 @@
   },
   "10760": {
     "calidad": "rare",
+    "objeto": true
+  },
+  "10762": {
+    "calidad": "uncommon",
     "objeto": true
   },
   "10765": {
@@ -3131,6 +3147,10 @@
     "calidad": "common",
     "objeto": true
   },
+  "12296": {
+    "calidad": "common",
+    "objeto": true
+  },
   "12322": {
     "calidad": "common",
     "objeto": true
@@ -3169,6 +3189,10 @@
   },
   "12559": {
     "calidad": "rare",
+    "objeto": true
+  },
+  "12617": {
+    "calidad": "uncommon",
     "objeto": true
   },
   "12688": {
@@ -3362,6 +3386,10 @@
   "54117": {
     "calidad": "common",
     "objeto": false
+  },
+  "54190": {
+    "calidad": "common",
+    "objeto": true
   },
   "54191": {
     "calidad": "common",
@@ -3607,11 +3635,23 @@
     "calidad": "common",
     "objeto": true
   },
+  "54540": {
+    "calidad": "common",
+    "objeto": true
+  },
   "54541": {
     "calidad": "common",
     "objeto": true
   },
   "54546": {
+    "calidad": "common",
+    "objeto": true
+  },
+  "54549": {
+    "calidad": "common",
+    "objeto": true
+  },
+  "54551": {
     "calidad": "common",
     "objeto": true
   },
@@ -3632,6 +3672,10 @@
     "objeto": true
   },
   "54657": {
+    "calidad": "common",
+    "objeto": true
+  },
+  "54659": {
     "calidad": "common",
     "objeto": true
   },
@@ -3664,6 +3708,10 @@
     "objeto": true
   },
   "54672": {
+    "calidad": "common",
+    "objeto": true
+  },
+  "54674": {
     "calidad": "common",
     "objeto": true
   },
