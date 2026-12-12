@@ -71,7 +71,7 @@
       "personaje": "Reaper Dead",
       "clase": "paladin",
       "raider": false,
-      "nivel": 282,
+      "nivel": 283,
       "max": 300,
       "pct": 33
     },
@@ -87,7 +87,7 @@
       "personaje": "Samael Thallanor",
       "clase": "hunter",
       "raider": true,
-      "nivel": 243,
+      "nivel": 252,
       "max": 300,
       "pct": 33
     },
@@ -108,18 +108,10 @@
       "pct": 33
     },
     {
-      "personaje": "Tom Kha",
-      "clase": "shaman",
-      "raider": false,
-      "nivel": 186,
-      "max": 225,
-      "pct": 33
-    },
-    {
       "personaje": "Rosaleda Malaguista",
       "clase": "hunter",
       "raider": false,
-      "nivel": 149,
+      "nivel": 155,
       "max": 225,
       "pct": 33
     },
@@ -144,6 +136,14 @@
       "clase": "hunter",
       "raider": false,
       "nivel": 100,
+      "max": 150,
+      "pct": 33
+    },
+    {
+      "personaje": "Srta Demente",
+      "clase": "rogue",
+      "raider": false,
+      "nivel": 95,
       "max": 150,
       "pct": 33
     },
@@ -202,7 +202,7 @@
             12,
             13,
             14,
-            15,
+            16,
             17,
             18
           ]

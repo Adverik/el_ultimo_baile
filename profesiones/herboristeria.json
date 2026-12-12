@@ -55,7 +55,7 @@
       "personaje": "Ibu Profenus",
       "clase": "shaman",
       "raider": false,
-      "nivel": 255,
+      "nivel": 256,
       "max": 300,
       "pct": 33
     },
@@ -63,8 +63,8 @@
       "personaje": "Genethika Brisaveloz",
       "clase": "hunter",
       "raider": false,
-      "nivel": 225,
-      "max": 225,
+      "nivel": 226,
+      "max": 300,
       "pct": 33
     },
     {
@@ -84,18 +84,18 @@
       "pct": 33
     },
     {
-      "personaje": "Grimmjow Jaegerjakez",
+      "personaje": "Vamagu Xysy",
       "clase": "druid",
       "raider": false,
-      "nivel": 113,
+      "nivel": 122,
       "max": 150,
       "pct": 33
     },
     {
-      "personaje": "Vamagu Xysy",
+      "personaje": "Grimmjow Jaegerjakez",
       "clase": "druid",
       "raider": false,
-      "nivel": 111,
+      "nivel": 113,
       "max": 150,
       "pct": 33
     },

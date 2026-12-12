@@ -76,6 +76,14 @@
       "pct": 56
     },
     {
+      "personaje": "Mosu Warryn",
+      "clase": "warrior",
+      "raider": false,
+      "nivel": 300,
+      "max": 300,
+      "pct": 69
+    },
+    {
       "personaje": "Palmira Natblida",
       "clase": "rogue",
       "raider": true,
@@ -92,14 +100,6 @@
       "pct": 62
     },
     {
-      "personaje": "Mosu Warryn",
-      "clase": "warrior",
-      "raider": false,
-      "nivel": 293,
-      "max": 300,
-      "pct": 69
-    },
-    {
       "personaje": "Runa Ruina",
       "clase": "shaman",
       "raider": false,
@@ -108,20 +108,20 @@
       "pct": 59
     },
     {
-      "personaje": "Españoleitor Españoleitor",
-      "clase": "warrior",
-      "raider": false,
-      "nivel": 261,
-      "max": 300,
-      "pct": 47
-    },
-    {
       "personaje": "Manelhon Gargon",
       "clase": "shaman",
       "raider": true,
-      "nivel": 261,
+      "nivel": 264,
       "max": 300,
       "pct": 53
+    },
+    {
+      "personaje": "Españoleitor Españoleitor",
+      "clase": "warrior",
+      "raider": false,
+      "nivel": 262,
+      "max": 300,
+      "pct": 47
     },
     {
       "personaje": "Miakkes Shadowbow",
@@ -215,7 +215,7 @@
       "personaje": "Arthas Yevon",
       "clase": "paladin",
       "raider": false,
-      "nivel": 173,
+      "nivel": 189,
       "max": 225,
       "pct": 41
     },
@@ -388,6 +388,14 @@
       "pct": 6
     },
     {
+      "personaje": "Elf Alico",
+      "clase": "hunter",
+      "raider": false,
+      "nivel": 10,
+      "max": 75,
+      "pct": 6
+    },
+    {
       "personaje": "Aeloria Shadowsoul",
       "clase": "priest",
       "raider": false,
@@ -511,7 +519,8 @@
             49,
             50,
             51,
-            52
+            52,
+            53
           ]
         },
         {
@@ -917,7 +926,7 @@
             10,
             11,
             12,
-            14
+            13
           ]
         },
         {
@@ -998,7 +1007,7 @@
             7,
             8,
             9,
-            11,
+            10,
             12
           ]
         },
@@ -1158,7 +1167,7 @@
           "quien": [
             2,
             12,
-            13
+            14
           ]
         },
         {
@@ -1378,7 +1387,7 @@
             3,
             4,
             7,
-            10,
+            11,
             12
           ]
         },
@@ -1421,7 +1430,7 @@
             2,
             4,
             5,
-            10,
+            9,
             11
           ]
         },
@@ -1563,8 +1572,8 @@
           "quien": [
             1,
             2,
-            11,
-            14,
+            9,
+            13,
             20
           ]
         }
@@ -1802,7 +1811,8 @@
             45,
             46,
             47,
-            48
+            48,
+            49
           ]
         },
         {
@@ -1987,7 +1997,7 @@
             1,
             2,
             5,
-            11,
+            9,
             15,
             16,
             17,
@@ -2038,8 +2048,8 @@
             1,
             2,
             7,
-            11,
-            14,
+            9,
+            13,
             17,
             21,
             23
@@ -2083,7 +2093,7 @@
           "quien": [
             2,
             8,
-            10
+            11
           ]
         }
       ]

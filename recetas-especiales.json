@@ -276,12 +276,12 @@
           "clase": "warrior"
         },
         {
-          "n": "Althez Sendagris",
-          "clase": "paladin"
-        },
-        {
           "n": "Mosu Warryn",
           "clase": "warrior"
+        },
+        {
+          "n": "Althez Sendagris",
+          "clase": "paladin"
         },
         {
           "n": "Llamas Xx",
@@ -2285,10 +2285,6 @@
           "clase": "druid"
         },
         {
-          "n": "Tom Kha",
-          "clase": "shaman"
-        },
-        {
           "n": "Rosaleda Malaguista",
           "clase": "hunter"
         },
@@ -2583,10 +2579,6 @@
         {
           "n": "Tankesito Khrih",
           "clase": "druid"
-        },
-        {
-          "n": "Tom Kha",
-          "clase": "shaman"
         },
         {
           "n": "Rosaleda Malaguista",
@@ -3318,10 +3310,6 @@
         {
           "n": "Kroketa Torreja",
           "clase": "druid"
-        },
-        {
-          "n": "Tom Kha",
-          "clase": "shaman"
         }
       ]
     },
@@ -4635,10 +4623,6 @@
           "clase": "druid"
         },
         {
-          "n": "Tom Kha",
-          "clase": "shaman"
-        },
-        {
           "n": "Rosaleda Malaguista",
           "clase": "hunter"
         },
@@ -4925,10 +4909,6 @@
         {
           "n": "Tankesito Khrih",
           "clase": "druid"
-        },
-        {
-          "n": "Tom Kha",
-          "clase": "shaman"
         },
         {
           "n": "Rosaleda Malaguista",
@@ -5850,16 +5830,16 @@
           "clase": "priest"
         },
         {
+          "n": "Kadeharz Apsus",
+          "clase": "mage"
+        },
+        {
           "n": "Archi Amnesia",
           "clase": "priest"
         },
         {
           "n": "Bartolo Tololo",
           "clase": "priest"
-        },
-        {
-          "n": "Kadeharz Apsus",
-          "clase": "mage"
         },
         {
           "n": "Aeloria Shadowsoul",
@@ -5955,16 +5935,16 @@
           "clase": "priest"
         },
         {
+          "n": "Kadeharz Apsus",
+          "clase": "mage"
+        },
+        {
           "n": "Archi Amnesia",
           "clase": "priest"
         },
         {
           "n": "Bartolo Tololo",
           "clase": "priest"
-        },
-        {
-          "n": "Kadeharz Apsus",
-          "clase": "mage"
         },
         {
           "n": "Aeloria Shadowsoul",

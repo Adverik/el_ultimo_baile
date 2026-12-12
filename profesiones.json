@@ -126,7 +126,7 @@
         },
         {
           "nombre": "Herrería",
-          "nivel": 157,
+          "nivel": 163,
           "max": 225
         },
         {
@@ -141,7 +141,7 @@
         },
         {
           "nombre": "Primeros auxilios",
-          "nivel": 173,
+          "nivel": 189,
           "max": 225
         }
       ]
@@ -587,6 +587,38 @@
       ]
     },
     {
+      "personaje": "Elf Alico",
+      "clase": "hunter",
+      "raider": false,
+      "profesiones": [
+        {
+          "nombre": "Minería",
+          "nivel": 105,
+          "max": 150
+        },
+        {
+          "nombre": "Ingeniería",
+          "nivel": 75,
+          "max": 75
+        },
+        {
+          "nombre": "Cocina",
+          "nivel": 18,
+          "max": 75
+        },
+        {
+          "nombre": "Pesca",
+          "nivel": 1,
+          "max": 75
+        },
+        {
+          "nombre": "Primeros auxilios",
+          "nivel": 10,
+          "max": 75
+        }
+      ]
+    },
+    {
       "personaje": "Espartaco Gladiador",
       "clase": "warrior",
       "raider": false,
@@ -625,7 +657,7 @@
       "profesiones": [
         {
           "nombre": "Minería",
-          "nivel": 192,
+          "nivel": 193,
           "max": 225
         },
         {
@@ -645,7 +677,7 @@
         },
         {
           "nombre": "Primeros auxilios",
-          "nivel": 261,
+          "nivel": 262,
           "max": 300
         }
       ]
@@ -797,7 +829,7 @@
         },
         {
           "nombre": "Ingeniería",
-          "nivel": 285,
+          "nivel": 290,
           "max": 300
         },
         {
@@ -856,12 +888,17 @@
         },
         {
           "nombre": "Herboristería",
-          "nivel": 225,
-          "max": 225
+          "nivel": 226,
+          "max": 300
         },
         {
           "nombre": "Cocina",
           "nivel": 52,
+          "max": 75
+        },
+        {
+          "nombre": "Pesca",
+          "nivel": 1,
           "max": 75
         },
         {
@@ -910,7 +947,7 @@
       "profesiones": [
         {
           "nombre": "Minería",
-          "nivel": 148,
+          "nivel": 151,
           "max": 225
         },
         {
@@ -947,7 +984,7 @@
         },
         {
           "nombre": "Herboristería",
-          "nivel": 255,
+          "nivel": 256,
           "max": 300
         },
         {
@@ -957,7 +994,7 @@
         },
         {
           "nombre": "Pesca",
-          "nivel": 205,
+          "nivel": 220,
           "max": 225
         }
       ]
@@ -1055,12 +1092,12 @@
       "profesiones": [
         {
           "nombre": "Sastrería",
-          "nivel": 192,
+          "nivel": 198,
           "max": 225
         },
         {
           "nombre": "Encantamiento",
-          "nivel": 190,
+          "nivel": 202,
           "max": 225
         },
         {
@@ -1092,8 +1129,8 @@
         },
         {
           "nombre": "Pesca",
-          "nivel": 196,
-          "max": 225
+          "nivel": 226,
+          "max": 300
         },
         {
           "nombre": "Primeros auxilios",
@@ -1109,7 +1146,7 @@
       "profesiones": [
         {
           "nombre": "Peletería",
-          "nivel": 217,
+          "nivel": 218,
           "max": 300
         },
         {
@@ -1205,7 +1242,7 @@
       "profesiones": [
         {
           "nombre": "Minería",
-          "nivel": 297,
+          "nivel": 299,
           "max": 300
         },
         {
@@ -1289,7 +1326,7 @@
         },
         {
           "nombre": "Primeros auxilios",
-          "nivel": 261,
+          "nivel": 264,
           "max": 300
         }
       ]
@@ -1377,12 +1414,12 @@
       "profesiones": [
         {
           "nombre": "Minería",
-          "nivel": 285,
+          "nivel": 300,
           "max": 300
         },
         {
           "nombre": "Herrería",
-          "nivel": 219,
+          "nivel": 239,
           "max": 300
         },
         {
@@ -1397,7 +1434,7 @@
         },
         {
           "nombre": "Primeros auxilios",
-          "nivel": 293,
+          "nivel": 300,
           "max": 300
         }
       ]
@@ -1500,7 +1537,7 @@
       "profesiones": [
         {
           "nombre": "Desuello",
-          "nivel": 282,
+          "nivel": 283,
           "max": 300
         },
         {
@@ -1549,17 +1586,17 @@
       "profesiones": [
         {
           "nombre": "Peletería",
-          "nivel": 91,
+          "nivel": 107,
           "max": 150
         },
         {
           "nombre": "Desuello",
-          "nivel": 149,
+          "nivel": 155,
           "max": 225
         },
         {
           "nombre": "Cocina",
-          "nivel": 146,
+          "nivel": 153,
           "max": 225
         },
         {
@@ -1640,7 +1677,7 @@
       "profesiones": [
         {
           "nombre": "Desuello",
-          "nivel": 243,
+          "nivel": 252,
           "max": 300
         },
         {
@@ -1694,6 +1731,28 @@
           "nombre": "Primeros auxilios",
           "nivel": 150,
           "max": 150
+        }
+      ]
+    },
+    {
+      "personaje": "Srta Demente",
+      "clase": "rogue",
+      "raider": false,
+      "profesiones": [
+        {
+          "nombre": "Desuello",
+          "nivel": 95,
+          "max": 150
+        },
+        {
+          "nombre": "Minería",
+          "nivel": 3,
+          "max": 75
+        },
+        {
+          "nombre": "Cocina",
+          "nivel": 1,
+          "max": 75
         }
       ]
     },
@@ -1795,7 +1854,7 @@
       "profesiones": [
         {
           "nombre": "Minería",
-          "nivel": 237,
+          "nivel": 238,
           "max": 300
         },
         {
@@ -1912,33 +1971,6 @@
       ]
     },
     {
-      "personaje": "Tom Kha",
-      "clase": "shaman",
-      "raider": false,
-      "profesiones": [
-        {
-          "nombre": "Peletería",
-          "nivel": 96,
-          "max": 150
-        },
-        {
-          "nombre": "Desuello",
-          "nivel": 186,
-          "max": 225
-        },
-        {
-          "nombre": "Cocina",
-          "nivel": 77,
-          "max": 150
-        },
-        {
-          "nombre": "Pesca",
-          "nivel": 78,
-          "max": 150
-        }
-      ]
-    },
-    {
       "personaje": "Tommy Durum",
       "clase": "druid",
       "raider": false,
@@ -1972,12 +2004,12 @@
       "profesiones": [
         {
           "nombre": "Alquimia",
-          "nivel": 133,
-          "max": 150
+          "nivel": 156,
+          "max": 225
         },
         {
           "nombre": "Herboristería",
-          "nivel": 111,
+          "nivel": 122,
           "max": 150
         },
         {
@@ -2608,6 +2640,14 @@
       ]
     },
     {
+      "nombre": "Flask of Distilled Wisdom",
+      "profesion": "Alquimia",
+      "calidad": "common",
+      "personajes": [
+        "Sugar Papy"
+      ]
+    },
+    {
       "nombre": "Flask of Supreme Power",
       "profesion": "Alquimia",
       "calidad": "common",
@@ -3067,7 +3107,8 @@
         "Betadine Pervinox",
         "Dio Hotmetal",
         "Fran Furion",
-        "Sugar Papy"
+        "Sugar Papy",
+        "Vamagu Xysy"
       ]
     },
     {
@@ -3508,6 +3549,7 @@
         "Don Josechu",
         "Dum Bo",
         "Edoras Duskranger",
+        "Elf Alico",
         "Espartaco Gladiador",
         "Españoleitor Españoleitor",
         "Farhan Ironbeard",
@@ -3545,6 +3587,7 @@
         "Saint Peligroxa",
         "Samael Thallanor",
         "Señor Ollivander",
+        "Srta Demente",
         "Sugar Papy",
         "Takkaao Valengri",
         "Tankesito Khrih",
@@ -3552,7 +3595,6 @@
         "Tharindel Magnaluz",
         "Thundrik Volgrim",
         "Tio Richard",
-        "Tom Kha",
         "Tommy Durum",
         "Vamagu Xysy",
         "Vaporeta Pizpireta",
@@ -3593,7 +3635,6 @@
         "Runa Ruina",
         "Samael Thallanor",
         "Tharindel Magnaluz",
-        "Tom Kha",
         "Vichyssoise Velon"
       ]
     },
@@ -3636,7 +3677,6 @@
         "Runa Ruina",
         "Samael Thallanor",
         "Tharindel Magnaluz",
-        "Tom Kha",
         "Vichyssoise Velon"
       ]
     },
@@ -3687,7 +3727,6 @@
         "Tankesito Khrih",
         "Tanki Llo",
         "Tharindel Magnaluz",
-        "Tom Kha",
         "Vichyssoise Velon"
       ]
     },
@@ -3745,7 +3784,6 @@
         "Sugar Papy",
         "Tankesito Khrih",
         "Tharindel Magnaluz",
-        "Tom Kha",
         "Vichyssoise Velon"
       ]
     },
@@ -3847,6 +3885,7 @@
         "Don Josechu",
         "Dum Bo",
         "Edoras Duskranger",
+        "Elf Alico",
         "Espartaco Gladiador",
         "Españoleitor Españoleitor",
         "Farhan Ironbeard",
@@ -3884,6 +3923,7 @@
         "Saint Peligroxa",
         "Samael Thallanor",
         "Señor Ollivander",
+        "Srta Demente",
         "Sugar Papy",
         "Takkaao Valengri",
         "Tankesito Khrih",
@@ -3891,7 +3931,6 @@
         "Tharindel Magnaluz",
         "Thundrik Volgrim",
         "Tio Richard",
-        "Tom Kha",
         "Tommy Durum",
         "Vamagu Xysy",
         "Vaporeta Pizpireta",
@@ -4012,7 +4051,6 @@
         "Tankesito Khrih",
         "Tanki Llo",
         "Tharindel Magnaluz",
-        "Tom Kha",
         "Vichyssoise Velon"
       ]
     },
@@ -4236,7 +4274,6 @@
         "Runa Ruina",
         "Samael Thallanor",
         "Tharindel Magnaluz",
-        "Tom Kha",
         "Vichyssoise Velon"
       ]
     },
@@ -4440,6 +4477,7 @@
         "Don Josechu",
         "Dum Bo",
         "Edoras Duskranger",
+        "Elf Alico",
         "Espartaco Gladiador",
         "Españoleitor Españoleitor",
         "Farhan Ironbeard",
@@ -4477,6 +4515,7 @@
         "Saint Peligroxa",
         "Samael Thallanor",
         "Señor Ollivander",
+        "Srta Demente",
         "Sugar Papy",
         "Takkaao Valengri",
         "Tankesito Khrih",
@@ -4484,7 +4523,6 @@
         "Tharindel Magnaluz",
         "Thundrik Volgrim",
         "Tio Richard",
-        "Tom Kha",
         "Tommy Durum",
         "Vamagu Xysy",
         "Vaporeta Pizpireta",
@@ -4874,7 +4912,6 @@
         "Samael Thallanor",
         "Sugar Papy",
         "Tanki Llo",
-        "Tom Kha",
         "Vichyssoise Velon"
       ]
     },
@@ -4963,6 +5000,7 @@
         "Don Josechu",
         "Dum Bo",
         "Edoras Duskranger",
+        "Elf Alico",
         "Espartaco Gladiador",
         "Españoleitor Españoleitor",
         "Farhan Ironbeard",
@@ -5000,6 +5038,7 @@
         "Saint Peligroxa",
         "Samael Thallanor",
         "Señor Ollivander",
+        "Srta Demente",
         "Sugar Papy",
         "Takkaao Valengri",
         "Tankesito Khrih",
@@ -5007,7 +5046,6 @@
         "Tharindel Magnaluz",
         "Thundrik Volgrim",
         "Tio Richard",
-        "Tom Kha",
         "Tommy Durum",
         "Vamagu Xysy",
         "Vaporeta Pizpireta",
@@ -5020,6 +5058,7 @@
       "calidad": "common",
       "personajes": [
         "Archi Amnesia",
+        "Arthas Yevon",
         "Betadine Pervinox",
         "Coloso Tempestad",
         "Dum Bo",
@@ -5076,6 +5115,7 @@
       "calidad": "common",
       "personajes": [
         "Archi Amnesia",
+        "Arthas Yevon",
         "Betadine Pervinox",
         "Coloso Tempestad",
         "Cuzcu Aker",
@@ -5201,7 +5241,6 @@
         "Rosaleda Malaguista",
         "Samael Thallanor",
         "Tharindel Magnaluz",
-        "Tom Kha",
         "Vamagu Xysy",
         "Vichyssoise Velon"
       ]
@@ -5234,6 +5273,7 @@
       "calidad": "common",
       "personajes": [
         "Archi Amnesia",
+        "Arthas Yevon",
         "Bartolo Tololo",
         "Betadine Pervinox",
         "Breezy Reaver",
@@ -5271,6 +5311,7 @@
       "personajes": [
         "Althez Sendagris",
         "Archi Amnesia",
+        "Arthas Yevon",
         "Bartolo Tololo",
         "Betadine Pervinox",
         "Chaca Choochoo",
@@ -5343,7 +5384,6 @@
         "Takkaao Valengri",
         "Tankesito Khrih",
         "Tharindel Magnaluz",
-        "Tom Kha",
         "Tommy Durum",
         "Vichyssoise Velon"
       ]
@@ -5416,7 +5456,6 @@
         "Layrela Rondanit",
         "Miakkes Shadowbow",
         "Rosaleda Malaguista",
-        "Tom Kha",
         "Vichyssoise Velon"
       ]
     },
@@ -5521,6 +5560,7 @@
         "Edoras Duskranger",
         "Finn Felagund",
         "Flexita Shadowsoul",
+        "Ibu Profenus",
         "Khyoraku Shunsui",
         "Kroketa Torreja",
         "Layrela Rondanit",
@@ -5562,6 +5602,7 @@
         "Dum Bo",
         "Espartaco Gladiador",
         "Flexita Shadowsoul",
+        "Ibu Profenus",
         "Kroketa Torreja",
         "Layrela Rondanit",
         "Manelhon Gargon",
@@ -5625,8 +5666,8 @@
         "Rosaleda Malaguista",
         "Runa Ruina",
         "Samael Thallanor",
-        "Tankesito Khrih",
-        "Tom Kha"
+        "Srta Demente",
+        "Tankesito Khrih"
       ]
     },
     {
@@ -5665,7 +5706,8 @@
         "Fifi Fififran",
         "Filps Pachamamamon",
         "Lyriana Shadowsoul",
-        "Nindalf Pizpireta"
+        "Nindalf Pizpireta",
+        "Srta Demente"
       ]
     },
     {
@@ -5674,8 +5716,7 @@
       "calidad": "common",
       "personajes": [
         "Fitipaldi Sendaumbria",
-        "Rosaleda Malaguista",
-        "Tom Kha"
+        "Rosaleda Malaguista"
       ]
     },
     {
@@ -6536,7 +6577,8 @@
       "calidad": "common",
       "personajes": [
         "Bartolo Tololo",
-        "Dum Bo"
+        "Dum Bo",
+        "Nimassus Pater"
       ]
     },
     {
@@ -7180,6 +7222,7 @@
         "Dio Hotmetal",
         "Don Josechu",
         "Fran Furion",
+        "Genethika Brisaveloz",
         "Ibu Profenus",
         "Layrela Rondanit",
         "Sugar Papy",
@@ -7215,6 +7258,7 @@
         "Dio Hotmetal",
         "Don Josechu",
         "Fran Furion",
+        "Genethika Brisaveloz",
         "Ibu Profenus",
         "Layrela Rondanit",
         "Sugar Papy",
@@ -7258,7 +7302,6 @@
       "profesion": "Herboristería",
       "calidad": "common",
       "personajes": [
-        "Genethika Brisaveloz",
         "Reaper Dead"
       ]
     },
@@ -7267,7 +7310,6 @@
       "profesion": "Herboristería",
       "calidad": "common",
       "personajes": [
-        "Genethika Brisaveloz",
         "Reaper Dead"
       ]
     },
@@ -7737,7 +7779,8 @@
       "personajes": [
         "Althez Sendagris",
         "Coloso Tempestad",
-        "Khyoraku Shunsui"
+        "Khyoraku Shunsui",
+        "Mosu Warryn"
       ]
     },
     {
@@ -7747,7 +7790,8 @@
       "personajes": [
         "Althez Sendagris",
         "Coloso Tempestad",
-        "Khyoraku Shunsui"
+        "Khyoraku Shunsui",
+        "Mosu Warryn"
       ]
     },
     {
@@ -7756,7 +7800,8 @@
       "calidad": "common",
       "personajes": [
         "Coloso Tempestad",
-        "Khyoraku Shunsui"
+        "Khyoraku Shunsui",
+        "Mosu Warryn"
       ]
     },
     {
@@ -8396,7 +8441,8 @@
       "calidad": "uncommon",
       "personajes": [
         "Coloso Tempestad",
-        "Khyoraku Shunsui"
+        "Khyoraku Shunsui",
+        "Mosu Warryn"
       ]
     },
     {
@@ -9114,6 +9160,14 @@
       ]
     },
     {
+      "nombre": "Thorium Armor",
+      "profesion": "Herrería",
+      "calidad": "uncommon",
+      "personajes": [
+        "Mosu Warryn"
+      ]
+    },
+    {
       "nombre": "Truesilver Rod",
       "profesion": "Herrería",
       "calidad": "common",
@@ -9238,6 +9292,7 @@
       "personajes": [
         "Chaca Choochoo",
         "Cuzcu Aker",
+        "Elf Alico",
         "Flexita Shadowsoul",
         "Jonaver Legends",
         "La Pety",
@@ -9315,6 +9370,7 @@
       "personajes": [
         "Chaca Choochoo",
         "Cuzcu Aker",
+        "Elf Alico",
         "Flexita Shadowsoul",
         "Jonaver Legends",
         "La Pety",
@@ -9328,6 +9384,7 @@
       "personajes": [
         "Chaca Choochoo",
         "Cuzcu Aker",
+        "Elf Alico",
         "Flexita Shadowsoul",
         "Jonaver Legends",
         "La Pety",
@@ -9350,6 +9407,7 @@
       "personajes": [
         "Chaca Choochoo",
         "Cuzcu Aker",
+        "Elf Alico",
         "Flexita Shadowsoul",
         "Jonaver Legends"
       ]
@@ -9361,6 +9419,7 @@
       "personajes": [
         "Chaca Choochoo",
         "Cuzcu Aker",
+        "Elf Alico",
         "Flexita Shadowsoul",
         "Jonaver Legends"
       ]
@@ -9372,6 +9431,7 @@
       "personajes": [
         "Chaca Choochoo",
         "Cuzcu Aker",
+        "Elf Alico",
         "Flexita Shadowsoul",
         "Jonaver Legends",
         "La Pety"
@@ -9384,6 +9444,7 @@
       "personajes": [
         "Chaca Choochoo",
         "Cuzcu Aker",
+        "Elf Alico",
         "Flexita Shadowsoul",
         "Jonaver Legends",
         "La Pety",
@@ -9408,6 +9469,7 @@
       "personajes": [
         "Chaca Choochoo",
         "Cuzcu Aker",
+        "Elf Alico",
         "Flexita Shadowsoul",
         "Jonaver Legends"
       ]
@@ -9754,6 +9816,7 @@
       "personajes": [
         "Chaca Choochoo",
         "Cuzcu Aker",
+        "Elf Alico",
         "Flexita Shadowsoul",
         "Jonaver Legends",
         "La Pety",
@@ -9883,6 +9946,14 @@
     },
     {
       "nombre": "Lovingly Crafted Boomstick",
+      "profesion": "Ingeniería",
+      "calidad": "uncommon",
+      "personajes": [
+        "Flexita Shadowsoul"
+      ]
+    },
+    {
+      "nombre": "Master Engineer's Goggles",
       "profesion": "Ingeniería",
       "calidad": "uncommon",
       "personajes": [
@@ -10024,6 +10095,7 @@
       "personajes": [
         "Chaca Choochoo",
         "Cuzcu Aker",
+        "Elf Alico",
         "Flexita Shadowsoul",
         "Jonaver Legends",
         "La Pety"
@@ -10054,6 +10126,7 @@
       "personajes": [
         "Chaca Choochoo",
         "Cuzcu Aker",
+        "Elf Alico",
         "Flexita Shadowsoul",
         "Jonaver Legends",
         "La Pety",
@@ -10065,6 +10138,7 @@
       "profesion": "Ingeniería",
       "calidad": "uncommon",
       "personajes": [
+        "Elf Alico",
         "Flexita Shadowsoul",
         "Jonaver Legends"
       ]
@@ -10075,6 +10149,7 @@
       "calidad": "common",
       "personajes": [
         "Chaca Choochoo",
+        "Elf Alico",
         "Flexita Shadowsoul",
         "Jonaver Legends",
         "La Pety",
@@ -10088,9 +10163,18 @@
       "personajes": [
         "Chaca Choochoo",
         "Cuzcu Aker",
+        "Elf Alico",
         "Flexita Shadowsoul",
         "Jonaver Legends",
         "La Pety",
+        "Tanki Llo"
+      ]
+    },
+    {
+      "nombre": "SAF-T Bell",
+      "profesion": "Ingeniería",
+      "calidad": "common",
+      "personajes": [
         "Tanki Llo"
       ]
     },
@@ -10376,6 +10460,7 @@
         "Chaca Choochoo",
         "Coloso Tempestad",
         "Cuzcu Aker",
+        "Elf Alico",
         "Espartaco Gladiador",
         "Españoleitor Españoleitor",
         "Farhan Ironbeard",
@@ -10427,6 +10512,14 @@
         "Samael Thallanor",
         "Tharindel Magnaluz",
         "Tommy Durum"
+      ]
+    },
+    {
+      "nombre": "Mining",
+      "profesion": "Minería",
+      "calidad": "common",
+      "personajes": [
+        "Srta Demente"
       ]
     },
     {
@@ -10488,6 +10581,7 @@
         "Chaca Choochoo",
         "Coloso Tempestad",
         "Cuzcu Aker",
+        "Elf Alico",
         "Espartaco Gladiador",
         "Españoleitor Españoleitor",
         "Farhan Ironbeard",
@@ -10501,6 +10595,7 @@
         "Miakkes Shadowbow",
         "Mosu Warryn",
         "Samael Thallanor",
+        "Srta Demente",
         "Tanki Llo",
         "Tharindel Magnaluz",
         "Tio Richard",
@@ -10593,6 +10688,7 @@
         "Chaca Choochoo",
         "Coloso Tempestad",
         "Cuzcu Aker",
+        "Elf Alico",
         "Espartaco Gladiador",
         "Españoleitor Españoleitor",
         "Farhan Ironbeard",
@@ -10657,6 +10753,7 @@
         "Chaca Choochoo",
         "Coloso Tempestad",
         "Cuzcu Aker",
+        "Elf Alico",
         "Espartaco Gladiador",
         "Españoleitor Españoleitor",
         "Farhan Ironbeard",
@@ -10798,8 +10895,7 @@
         "Palmira Natblida",
         "Rosaleda Malaguista",
         "Runa Ruina",
-        "Tankesito Khrih",
-        "Tom Kha"
+        "Tankesito Khrih"
       ]
     },
     {
@@ -10907,8 +11003,7 @@
         "Palmira Natblida",
         "Rosaleda Malaguista",
         "Runa Ruina",
-        "Tankesito Khrih",
-        "Tom Kha"
+        "Tankesito Khrih"
       ]
     },
     {
@@ -10946,8 +11041,7 @@
         "Palmira Natblida",
         "Rosaleda Malaguista",
         "Runa Ruina",
-        "Tankesito Khrih",
-        "Tom Kha"
+        "Tankesito Khrih"
       ]
     },
     {
@@ -10964,8 +11058,7 @@
         "Palmira Natblida",
         "Rosaleda Malaguista",
         "Runa Ruina",
-        "Tankesito Khrih",
-        "Tom Kha"
+        "Tankesito Khrih"
       ]
     },
     {
@@ -11009,6 +11102,7 @@
         "Manelhon Gargon",
         "Memas Tour",
         "Palmira Natblida",
+        "Rosaleda Malaguista",
         "Runa Ruina",
         "Tankesito Khrih"
       ]
@@ -11029,8 +11123,7 @@
         "Palmira Natblida",
         "Rosaleda Malaguista",
         "Runa Ruina",
-        "Tankesito Khrih",
-        "Tom Kha"
+        "Tankesito Khrih"
       ]
     },
     {
@@ -11044,8 +11137,7 @@
         "Memas Tour",
         "Palmira Natblida",
         "Rosaleda Malaguista",
-        "Tankesito Khrih",
-        "Tom Kha"
+        "Tankesito Khrih"
       ]
     },
     {
@@ -11069,8 +11161,7 @@
         "Palmira Natblida",
         "Rosaleda Malaguista",
         "Runa Ruina",
-        "Tankesito Khrih",
-        "Tom Kha"
+        "Tankesito Khrih"
       ]
     },
     {
@@ -11115,8 +11206,7 @@
         "Edoras Duskranger",
         "Kroketa Torreja",
         "Memas Tour",
-        "Palmira Natblida",
-        "Tom Kha"
+        "Palmira Natblida"
       ]
     },
     {
@@ -11221,8 +11311,7 @@
         "Palmira Natblida",
         "Rosaleda Malaguista",
         "Runa Ruina",
-        "Tankesito Khrih",
-        "Tom Kha"
+        "Tankesito Khrih"
       ]
     },
     {
@@ -11241,8 +11330,7 @@
         "Palmira Natblida",
         "Rosaleda Malaguista",
         "Runa Ruina",
-        "Tankesito Khrih",
-        "Tom Kha"
+        "Tankesito Khrih"
       ]
     },
     {
@@ -11262,8 +11350,7 @@
         "Palmira Natblida",
         "Rosaleda Malaguista",
         "Runa Ruina",
-        "Tankesito Khrih",
-        "Tom Kha"
+        "Tankesito Khrih"
       ]
     },
     {
@@ -11280,8 +11367,7 @@
         "Palmira Natblida",
         "Rosaleda Malaguista",
         "Runa Ruina",
-        "Tankesito Khrih",
-        "Tom Kha"
+        "Tankesito Khrih"
       ]
     },
     {
@@ -11301,8 +11387,7 @@
         "Palmira Natblida",
         "Rosaleda Malaguista",
         "Runa Ruina",
-        "Tankesito Khrih",
-        "Tom Kha"
+        "Tankesito Khrih"
       ]
     },
     {
@@ -11318,8 +11403,7 @@
         "Memas Tour",
         "Palmira Natblida",
         "Rosaleda Malaguista",
-        "Tankesito Khrih",
-        "Tom Kha"
+        "Tankesito Khrih"
       ]
     },
     {
@@ -11344,8 +11428,7 @@
         "Memas Tour",
         "Palmira Natblida",
         "Rosaleda Malaguista",
-        "Tankesito Khrih",
-        "Tom Kha"
+        "Tankesito Khrih"
       ]
     },
     {
@@ -11376,8 +11459,7 @@
         "Memas Tour",
         "Palmira Natblida",
         "Rosaleda Malaguista",
-        "Tankesito Khrih",
-        "Tom Kha"
+        "Tankesito Khrih"
       ]
     },
     {
@@ -11458,8 +11540,7 @@
         "Memas Tour",
         "Palmira Natblida",
         "Rosaleda Malaguista",
-        "Tankesito Khrih",
-        "Tom Kha"
+        "Tankesito Khrih"
       ]
     },
     {
@@ -11579,8 +11660,7 @@
         "Palmira Natblida",
         "Rosaleda Malaguista",
         "Runa Ruina",
-        "Tankesito Khrih",
-        "Tom Kha"
+        "Tankesito Khrih"
       ]
     },
     {
@@ -11602,8 +11682,7 @@
         "Palmira Natblida",
         "Rosaleda Malaguista",
         "Runa Ruina",
-        "Tankesito Khrih",
-        "Tom Kha"
+        "Tankesito Khrih"
       ]
     },
     {
@@ -11625,8 +11704,7 @@
         "Palmira Natblida",
         "Rosaleda Malaguista",
         "Runa Ruina",
-        "Tankesito Khrih",
-        "Tom Kha"
+        "Tankesito Khrih"
       ]
     },
     {
@@ -11648,8 +11726,7 @@
         "Palmira Natblida",
         "Rosaleda Malaguista",
         "Runa Ruina",
-        "Tankesito Khrih",
-        "Tom Kha"
+        "Tankesito Khrih"
       ]
     },
     {
@@ -11671,8 +11748,7 @@
         "Palmira Natblida",
         "Rosaleda Malaguista",
         "Runa Ruina",
-        "Tankesito Khrih",
-        "Tom Kha"
+        "Tankesito Khrih"
       ]
     },
     {
@@ -11694,8 +11770,7 @@
         "Palmira Natblida",
         "Rosaleda Malaguista",
         "Runa Ruina",
-        "Tankesito Khrih",
-        "Tom Kha"
+        "Tankesito Khrih"
       ]
     },
     {
@@ -11850,6 +11925,7 @@
         "Manelhon Gargon",
         "Memas Tour",
         "Palmira Natblida",
+        "Rosaleda Malaguista",
         "Tankesito Khrih"
       ]
     },
@@ -11872,8 +11948,7 @@
         "Palmira Natblida",
         "Rosaleda Malaguista",
         "Runa Ruina",
-        "Tankesito Khrih",
-        "Tom Kha"
+        "Tankesito Khrih"
       ]
     },
     {
@@ -11895,8 +11970,7 @@
         "Palmira Natblida",
         "Rosaleda Malaguista",
         "Runa Ruina",
-        "Tankesito Khrih",
-        "Tom Kha"
+        "Tankesito Khrih"
       ]
     },
     {
@@ -11914,8 +11988,7 @@
         "Palmira Natblida",
         "Rosaleda Malaguista",
         "Runa Ruina",
-        "Tankesito Khrih",
-        "Tom Kha"
+        "Tankesito Khrih"
       ]
     },
     {
@@ -11932,8 +12005,7 @@
         "Palmira Natblida",
         "Rosaleda Malaguista",
         "Runa Ruina",
-        "Tankesito Khrih",
-        "Tom Kha"
+        "Tankesito Khrih"
       ]
     },
     {
@@ -11953,8 +12025,7 @@
         "Palmira Natblida",
         "Rosaleda Malaguista",
         "Runa Ruina",
-        "Tankesito Khrih",
-        "Tom Kha"
+        "Tankesito Khrih"
       ]
     },
     {
@@ -11984,8 +12055,7 @@
         "Palmira Natblida",
         "Rosaleda Malaguista",
         "Runa Ruina",
-        "Tankesito Khrih",
-        "Tom Kha"
+        "Tankesito Khrih"
       ]
     },
     {
@@ -12002,8 +12072,7 @@
         "Palmira Natblida",
         "Rosaleda Malaguista",
         "Runa Ruina",
-        "Tankesito Khrih",
-        "Tom Kha"
+        "Tankesito Khrih"
       ]
     },
     {
@@ -12068,8 +12137,7 @@
         "Palmira Natblida",
         "Rosaleda Malaguista",
         "Runa Ruina",
-        "Tankesito Khrih",
-        "Tom Kha"
+        "Tankesito Khrih"
       ]
     },
     {
@@ -12091,8 +12159,7 @@
         "Edoras Duskranger",
         "Ildaren Belisar",
         "Kroketa Torreja",
-        "Memas Tour",
-        "Tom Kha"
+        "Memas Tour"
       ]
     },
     {
@@ -12117,8 +12184,7 @@
         "Ildaren Belisar",
         "Kroketa Torreja",
         "Memas Tour",
-        "Rosaleda Malaguista",
-        "Tom Kha"
+        "Rosaleda Malaguista"
       ]
     },
     {
@@ -12135,8 +12201,7 @@
         "Palmira Natblida",
         "Rosaleda Malaguista",
         "Runa Ruina",
-        "Tankesito Khrih",
-        "Tom Kha"
+        "Tankesito Khrih"
       ]
     },
     {
@@ -12474,8 +12539,7 @@
         "Palmira Natblida",
         "Rosaleda Malaguista",
         "Runa Ruina",
-        "Tankesito Khrih",
-        "Tom Kha"
+        "Tankesito Khrih"
       ]
     },
     {
@@ -12592,6 +12656,14 @@
         "Memas Tour",
         "Palmira Natblida",
         "Tankesito Khrih"
+      ]
+    },
+    {
+      "nombre": "Tooled Leather Boots",
+      "profesion": "Peletería",
+      "calidad": "uncommon",
+      "personajes": [
+        "Edoras Duskranger"
       ]
     },
     {
@@ -12873,6 +12945,7 @@
       "profesion": "Peletería",
       "calidad": "uncommon",
       "personajes": [
+        "Kroketa Torreja",
         "Manelhon Gargon",
         "Palmira Natblida",
         "Runa Ruina"
@@ -12893,6 +12966,7 @@
       "calidad": "uncommon",
       "personajes": [
         "Ildaren Belisar",
+        "Kroketa Torreja",
         "Manelhon Gargon",
         "Palmira Natblida",
         "Runa Ruina"
@@ -12965,7 +13039,6 @@
         "Sugar Papy",
         "Tankesito Khrih",
         "Tharindel Magnaluz",
-        "Tom Kha",
         "Vamagu Xysy",
         "Vaporeta Pizpireta",
         "Vichyssoise Velon"
@@ -12979,6 +13052,7 @@
         "Coloso Tempestad",
         "Dum Bo",
         "Finn Felagund",
+        "Khyoraku Shunsui",
         "Memas Tour",
         "Mosu Warryn"
       ]
@@ -12995,7 +13069,6 @@
         "Espartaco Gladiador",
         "Ibu Profenus",
         "Jonaver Legends",
-        "Khyoraku Shunsui",
         "Layrela Rondanit",
         "Llamas Xx",
         "Palmira Natblida",
@@ -13021,7 +13094,6 @@
         "Rosaleda Malaguista",
         "Sugar Papy",
         "Tharindel Magnaluz",
-        "Tom Kha",
         "Vamagu Xysy",
         "Vichyssoise Velon"
       ]
@@ -13038,8 +13110,10 @@
         "Bartolo Tololo",
         "Blind Minds",
         "Chaca Choochoo",
+        "Elf Alico",
         "Españoleitor Españoleitor",
         "Farhan Ironbeard",
+        "Genethika Brisaveloz",
         "Grimmjow Jaegerjakez",
         "Ildaren Belisar",
         "Joaquin Bollos",
@@ -13471,6 +13545,7 @@
         "Dio Hotmetal",
         "Dum Bo",
         "Edoras Duskranger",
+        "Elf Alico",
         "Espartaco Gladiador",
         "Españoleitor Españoleitor",
         "Farhan Ironbeard",
@@ -13573,6 +13648,7 @@
         "Dio Hotmetal",
         "Dum Bo",
         "Edoras Duskranger",
+        "Elf Alico",
         "Españoleitor Españoleitor",
         "Farhan Ironbeard",
         "Filps Pachamamamon",
@@ -15386,6 +15462,7 @@
         "Bartolo Tololo",
         "Dum Bo",
         "Finn Felagund",
+        "Kadeharz Apsus",
         "Rhyomen Sukuna",
         "Señor Ollivander",
         "Vichyssoise Velon"
