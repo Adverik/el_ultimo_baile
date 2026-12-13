@@ -84,6 +84,14 @@
       "pct": 41
     },
     {
+      "personaje": "Miakkes Shadowbow",
+      "clase": "hunter",
+      "raider": false,
+      "nivel": 236,
+      "max": 300,
+      "pct": 53
+    },
+    {
       "personaje": "Espartaco Gladiador",
       "clase": "warrior",
       "raider": false,
@@ -92,12 +100,12 @@
       "pct": 59
     },
     {
-      "personaje": "Miakkes Shadowbow",
-      "clase": "hunter",
+      "personaje": "Tommy Durum",
+      "clase": "druid",
       "raider": false,
-      "nivel": 226,
-      "max": 300,
-      "pct": 53
+      "nivel": 195,
+      "max": 225,
+      "pct": 12
     },
     {
       "personaje": "Españoleitor Españoleitor",
@@ -124,14 +132,6 @@
       "pct": 35
     },
     {
-      "personaje": "Tommy Durum",
-      "clase": "druid",
-      "raider": false,
-      "nivel": 182,
-      "max": 225,
-      "pct": 12
-    },
-    {
       "personaje": "Arthas Yevon",
       "clase": "paladin",
       "raider": false,
@@ -146,6 +146,14 @@
       "nivel": 151,
       "max": 225,
       "pct": 35
+    },
+    {
+      "personaje": "Elf Alico",
+      "clase": "hunter",
+      "raider": false,
+      "nivel": 150,
+      "max": 225,
+      "pct": 18
     },
     {
       "personaje": "Tharindel Magnaluz",
@@ -172,14 +180,6 @@
       "pct": 29
     },
     {
-      "personaje": "Elf Alico",
-      "clase": "hunter",
-      "raider": false,
-      "nivel": 105,
-      "max": 150,
-      "pct": 18
-    },
-    {
       "personaje": "Farhan Ironbeard",
       "clase": "warrior",
       "raider": false,
@@ -199,7 +199,7 @@
       "personaje": "Srta Demente",
       "clase": "rogue",
       "raider": false,
-      "nivel": 3,
+      "nivel": 4,
       "max": 75,
       "pct": 6
     }
@@ -245,9 +245,9 @@
             9,
             10,
             11,
-            12,
             13,
             14,
+            15,
             16,
             17,
             18,
@@ -300,14 +300,14 @@
             9,
             10,
             11,
-            12,
             13,
             14,
+            15,
             16,
             17,
-            18,
             19,
             20,
+            21,
             22,
             23
           ]
@@ -346,8 +346,8 @@
             8,
             10,
             11,
-            12,
             13,
+            14,
             16
           ]
         },
@@ -388,13 +388,13 @@
             9,
             10,
             11,
-            12,
             13,
             14,
+            15,
             16,
             17,
-            18,
-            19
+            19,
+            20
           ]
         },
         {
@@ -434,9 +434,9 @@
             9,
             10,
             11,
-            12,
             13,
             14,
+            15,
             16,
             17,
             18,
@@ -487,8 +487,8 @@
             9,
             10,
             11,
-            12,
             13,
+            14,
             16
           ]
         },
@@ -614,8 +614,8 @@
             9,
             10,
             11,
-            12,
-            13
+            13,
+            14
           ]
         },
         {
@@ -822,9 +822,9 @@
             15,
             16,
             17,
-            18,
             19,
             20,
+            21,
             22,
             23
           ]
@@ -860,7 +860,7 @@
             "sub": "Otros"
           },
           "quien": [
-            10
+            11
           ]
         },
         {

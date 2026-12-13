@@ -1,6 +1,70 @@
 {
-  "actualizado": "2026-12-12",
+  "actualizado": "2026-12-13",
   "recetas": [
+    {
+      "id": 55073,
+      "n": "Leotardos Plumahierro",
+      "q": "epic",
+      "ico": "134651",
+      "reac": [
+        [
+          "Cuero basto",
+          20
+        ],
+        [
+          "Plumahierro",
+          120
+        ],
+        [
+          "Jade",
+          4
+        ],
+        [
+          "Pellejo basto curado",
+          2
+        ],
+        [
+          "Hilo rúnico",
+          4
+        ],
+        [
+          "Escama prístina",
+          10
+        ],
+        [
+          "Cuero vil",
+          20
+        ]
+      ],
+      "obj": {
+        "arm": "164 armadura",
+        "id": 252486,
+        "ilvl": 61,
+        "lig": "Se liga al equiparlo",
+        "n": "Leotardos Plumahierro",
+        "q": "epic",
+        "ranura": "Piernas",
+        "req": 56,
+        "stats": [
+          "+18 intelecto",
+          "+14 golpe crítico",
+          "+38 poder con hechizos"
+        ],
+        "sub": "Cuero",
+        "venta": [
+          "3",
+          "36",
+          "39"
+        ]
+      },
+      "profesion": "Peletería",
+      "personajes": [
+        {
+          "n": "Manelhon Gargon",
+          "clase": "shaman"
+        }
+      ]
+    },
     {
       "id": 10443,
       "n": "Toga del archimago",
@@ -2253,15 +2317,15 @@
           "clase": "shaman"
         },
         {
+          "n": "Runa Ruina",
+          "clase": "shaman"
+        },
+        {
           "n": "Aurelio Amador",
           "clase": "rogue"
         },
         {
           "n": "Memas Tour",
-          "clase": "shaman"
-        },
-        {
-          "n": "Runa Ruina",
           "clase": "shaman"
         },
         {
@@ -2557,11 +2621,11 @@
           "clase": "shaman"
         },
         {
-          "n": "Memas Tour",
+          "n": "Runa Ruina",
           "clase": "shaman"
         },
         {
-          "n": "Runa Ruina",
+          "n": "Memas Tour",
           "clase": "shaman"
         },
         {
@@ -3025,11 +3089,11 @@
           "clase": "shaman"
         },
         {
-          "n": "Memas Tour",
+          "n": "Runa Ruina",
           "clase": "shaman"
         },
         {
-          "n": "Runa Ruina",
+          "n": "Memas Tour",
           "clase": "shaman"
         },
         {
@@ -3416,6 +3480,55 @@
         {
           "n": "Aurelio Amador",
           "clase": "rogue"
+        }
+      ]
+    },
+    {
+      "id": 55098,
+      "n": "Guanteletes de cuero de clamacielos",
+      "q": "rare",
+      "ico": "132964",
+      "reac": [
+        [
+          "Cuero grueso",
+          16
+        ],
+        [
+          "Pellejo grueso curado",
+          2
+        ],
+        [
+          "Elemental de agua",
+          4
+        ]
+      ],
+      "obj": {
+        "arm": "99 armadura",
+        "id": 252550,
+        "ilvl": 55,
+        "lig": "Se liga al recogerlo",
+        "n": "Guanteletes de cuero de clamacielos",
+        "q": "rare",
+        "ranura": "Manos",
+        "req": 50,
+        "stats": [
+          "+9 intelecto",
+          "+9 aguante",
+          "+16 poder con hechizos",
+          "+6 espíritu"
+        ],
+        "sub": "Cuero",
+        "venta": [
+          "0",
+          "96",
+          "12"
+        ]
+      },
+      "profesion": "Peletería",
+      "personajes": [
+        {
+          "n": "Runa Ruina",
+          "clase": "shaman"
         }
       ]
     },
@@ -4599,11 +4712,11 @@
           "clase": "shaman"
         },
         {
-          "n": "Memas Tour",
+          "n": "Runa Ruina",
           "clase": "shaman"
         },
         {
-          "n": "Runa Ruina",
+          "n": "Memas Tour",
           "clase": "shaman"
         },
         {
@@ -4887,11 +5000,11 @@
           "clase": "shaman"
         },
         {
-          "n": "Memas Tour",
+          "n": "Runa Ruina",
           "clase": "shaman"
         },
         {
-          "n": "Runa Ruina",
+          "n": "Memas Tour",
           "clase": "shaman"
         },
         {
@@ -4992,6 +5105,52 @@
         },
         {
           "n": "Vichyssoise Velon",
+          "clase": "priest"
+        }
+      ]
+    },
+    {
+      "id": 49305,
+      "n": "Ataduras de Fénix",
+      "q": "rare",
+      "ico": "236968",
+      "reac": [
+        [
+          "Madeja de paño de lana",
+          6
+        ],
+        [
+          "Botella de aceite",
+          2
+        ],
+        [
+          "Hilo refinado",
+          2
+        ]
+      ],
+      "obj": {
+        "arm": "21 armadura",
+        "id": 210781,
+        "ilvl": 30,
+        "lig": "Se liga al equiparlo",
+        "n": "Ataduras de Fénix",
+        "q": "rare",
+        "ranura": "Muñeca",
+        "req": 25,
+        "stats": [
+          "+13 Daño de Fuego"
+        ],
+        "sub": "Tela",
+        "venta": [
+          "0",
+          "7",
+          "44"
+        ]
+      },
+      "profesion": "Sastrería",
+      "personajes": [
+        {
+          "n": "Bartolo Tololo",
           "clase": "priest"
         }
       ]
@@ -5157,23 +5316,27 @@
           "clase": "mage"
         },
         {
+          "n": "Vichyssoise Velon",
+          "clase": "priest"
+        },
+        {
           "n": "Rhyomen Sukuna",
           "clase": "warlock"
         },
         {
-          "n": "Vichyssoise Velon",
-          "clase": "priest"
+          "n": "Kadeharz Apsus",
+          "clase": "mage"
         },
         {
           "n": "Nimassus Pater",
           "clase": "priest"
         },
         {
-          "n": "Archi Amnesia",
+          "n": "Bartolo Tololo",
           "clase": "priest"
         },
         {
-          "n": "Bartolo Tololo",
+          "n": "Archi Amnesia",
           "clase": "priest"
         },
         {
@@ -5822,23 +5985,23 @@
           "clase": "mage"
         },
         {
-          "n": "Rhyomen Sukuna",
-          "clase": "warlock"
-        },
-        {
           "n": "Vichyssoise Velon",
           "clase": "priest"
+        },
+        {
+          "n": "Rhyomen Sukuna",
+          "clase": "warlock"
         },
         {
           "n": "Kadeharz Apsus",
           "clase": "mage"
         },
         {
-          "n": "Archi Amnesia",
+          "n": "Bartolo Tololo",
           "clase": "priest"
         },
         {
-          "n": "Bartolo Tololo",
+          "n": "Archi Amnesia",
           "clase": "priest"
         },
         {
@@ -5923,27 +6086,27 @@
           "clase": "mage"
         },
         {
-          "n": "Rhyomen Sukuna",
-          "clase": "warlock"
-        },
-        {
           "n": "Vichyssoise Velon",
           "clase": "priest"
         },
         {
-          "n": "Nimassus Pater",
-          "clase": "priest"
+          "n": "Rhyomen Sukuna",
+          "clase": "warlock"
         },
         {
           "n": "Kadeharz Apsus",
           "clase": "mage"
         },
         {
-          "n": "Archi Amnesia",
+          "n": "Nimassus Pater",
           "clase": "priest"
         },
         {
           "n": "Bartolo Tololo",
+          "clase": "priest"
+        },
+        {
+          "n": "Archi Amnesia",
           "clase": "priest"
         },
         {
@@ -6264,11 +6427,15 @@
           "clase": "priest"
         },
         {
-          "n": "Archi Amnesia",
-          "clase": "priest"
+          "n": "Kadeharz Apsus",
+          "clase": "mage"
         },
         {
           "n": "Bartolo Tololo",
+          "clase": "priest"
+        },
+        {
+          "n": "Archi Amnesia",
           "clase": "priest"
         }
       ]
@@ -6497,6 +6664,64 @@
       ]
     },
     {
+      "id": 55528,
+      "n": "Guantes áureos",
+      "q": "rare",
+      "ico": "132945",
+      "reac": [
+        [
+          "Madeja de paño rúnico",
+          8
+        ],
+        [
+          "Hilo de seda pesada",
+          4
+        ],
+        [
+          "Tinte magenta",
+          4
+        ],
+        [
+          "Tinte cerúleo",
+          4
+        ],
+        [
+          "Lingote de oro",
+          4
+        ]
+      ],
+      "obj": {
+        "arm": "49 armadura",
+        "id": 254095,
+        "ilvl": 55,
+        "lig": "Se liga al recogerlo",
+        "n": "Guantes áureos",
+        "q": "rare",
+        "ranura": "Manos",
+        "req": 50,
+        "stats": [
+          "+10 intelecto",
+          "+9 aguante",
+          "+10 Daño con hechizos",
+          "+29 Sanación con hechizos",
+          "+8 espíritu"
+        ],
+        "sub": "Tela",
+        "venta": [
+          "0",
+          "79",
+          "15"
+        ]
+      },
+      "profesion": "Sastrería",
+      "personajes": [
+        {
+          "n": "Vichyssoise Velon",
+          "clase": "priest"
+        }
+      ]
+    },
+    {
       "id": 55530,
       "n": "Guantes ígneos",
       "q": "rare",
@@ -6620,11 +6845,15 @@
           "clase": "priest"
         },
         {
-          "n": "Archi Amnesia",
-          "clase": "priest"
+          "n": "Kadeharz Apsus",
+          "clase": "mage"
         },
         {
           "n": "Bartolo Tololo",
+          "clase": "priest"
+        },
+        {
+          "n": "Archi Amnesia",
           "clase": "priest"
         }
       ]
@@ -6925,15 +7154,19 @@
           "clase": "priest"
         },
         {
+          "n": "Kadeharz Apsus",
+          "clase": "mage"
+        },
+        {
           "n": "Nimassus Pater",
           "clase": "priest"
         },
         {
-          "n": "Archi Amnesia",
+          "n": "Bartolo Tololo",
           "clase": "priest"
         },
         {
-          "n": "Bartolo Tololo",
+          "n": "Archi Amnesia",
           "clase": "priest"
         }
       ]
@@ -7002,11 +7235,15 @@
           "clase": "priest"
         },
         {
-          "n": "Archi Amnesia",
-          "clase": "priest"
+          "n": "Kadeharz Apsus",
+          "clase": "mage"
         },
         {
           "n": "Bartolo Tololo",
+          "clase": "priest"
+        },
+        {
+          "n": "Archi Amnesia",
           "clase": "priest"
         },
         {
@@ -7079,23 +7316,27 @@
           "clase": "mage"
         },
         {
+          "n": "Vichyssoise Velon",
+          "clase": "priest"
+        },
+        {
           "n": "Rhyomen Sukuna",
           "clase": "warlock"
         },
         {
-          "n": "Vichyssoise Velon",
-          "clase": "priest"
+          "n": "Kadeharz Apsus",
+          "clase": "mage"
         },
         {
           "n": "Nimassus Pater",
           "clase": "priest"
         },
         {
-          "n": "Archi Amnesia",
+          "n": "Bartolo Tololo",
           "clase": "priest"
         },
         {
-          "n": "Bartolo Tololo",
+          "n": "Archi Amnesia",
           "clase": "priest"
         },
         {
@@ -7168,11 +7409,15 @@
           "clase": "priest"
         },
         {
-          "n": "Archi Amnesia",
-          "clase": "priest"
+          "n": "Kadeharz Apsus",
+          "clase": "mage"
         },
         {
           "n": "Bartolo Tololo",
+          "clase": "priest"
+        },
+        {
+          "n": "Archi Amnesia",
           "clase": "priest"
         },
         {
@@ -7249,11 +7494,15 @@
           "clase": "priest"
         },
         {
-          "n": "Archi Amnesia",
-          "clase": "priest"
+          "n": "Kadeharz Apsus",
+          "clase": "mage"
         },
         {
           "n": "Bartolo Tololo",
+          "clase": "priest"
+        },
+        {
+          "n": "Archi Amnesia",
           "clase": "priest"
         },
         {
@@ -7331,15 +7580,19 @@
           "clase": "priest"
         },
         {
+          "n": "Kadeharz Apsus",
+          "clase": "mage"
+        },
+        {
           "n": "Nimassus Pater",
           "clase": "priest"
         },
         {
-          "n": "Archi Amnesia",
+          "n": "Bartolo Tololo",
           "clase": "priest"
         },
         {
-          "n": "Bartolo Tololo",
+          "n": "Archi Amnesia",
           "clase": "priest"
         },
         {
@@ -7412,11 +7665,15 @@
           "clase": "priest"
         },
         {
-          "n": "Archi Amnesia",
-          "clase": "priest"
+          "n": "Kadeharz Apsus",
+          "clase": "mage"
         },
         {
           "n": "Bartolo Tololo",
+          "clase": "priest"
+        },
+        {
+          "n": "Archi Amnesia",
           "clase": "priest"
         },
         {

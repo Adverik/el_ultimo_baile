@@ -41,13 +41,13 @@
       "raider": false,
       "nivel": 300,
       "max": 300,
-      "pct": 33
+      "pct": 67
     },
     {
       "personaje": "Tommy Durum",
       "clase": "druid",
       "raider": false,
-      "nivel": 290,
+      "nivel": 300,
       "max": 300,
       "pct": 33
     },
@@ -55,7 +55,7 @@
       "personaje": "Ibu Profenus",
       "clase": "shaman",
       "raider": false,
-      "nivel": 256,
+      "nivel": 258,
       "max": 300,
       "pct": 33
     },
@@ -63,7 +63,7 @@
       "personaje": "Genethika Brisaveloz",
       "clase": "hunter",
       "raider": false,
-      "nivel": 226,
+      "nivel": 232,
       "max": 300,
       "pct": 33
     },
@@ -248,7 +248,9 @@
             "q": "common",
             "sub": "Otros"
           },
-          "quien": []
+          "quien": [
+            4
+          ]
         }
       ]
     }

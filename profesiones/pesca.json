@@ -20,6 +20,14 @@
       "pct": 33
     },
     {
+      "personaje": "Khyoraku Shunsui",
+      "clase": "warrior",
+      "raider": true,
+      "nivel": 276,
+      "max": 300,
+      "pct": 33
+    },
+    {
       "personaje": "Finn Felagund",
       "clase": "priest",
       "raider": true,
@@ -36,11 +44,11 @@
       "pct": 33
     },
     {
-      "personaje": "Khyoraku Shunsui",
-      "clase": "warrior",
-      "raider": true,
-      "nivel": 226,
-      "max": 300,
+      "personaje": "Ibu Profenus",
+      "clase": "shaman",
+      "raider": false,
+      "nivel": 225,
+      "max": 225,
       "pct": 33
     },
     {
@@ -56,7 +64,7 @@
       "clase": "rogue",
       "raider": true,
       "nivel": 225,
-      "max": 225,
+      "max": 300,
       "pct": 33
     },
     {
@@ -64,14 +72,6 @@
       "clase": "warrior",
       "raider": false,
       "nivel": 221,
-      "max": 225,
-      "pct": 33
-    },
-    {
-      "personaje": "Ibu Profenus",
-      "clase": "shaman",
-      "raider": false,
-      "nivel": 220,
       "max": 225,
       "pct": 33
     },

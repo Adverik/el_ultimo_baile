@@ -23,7 +23,7 @@
       "personaje": "Mosu Warryn",
       "clase": "warrior",
       "raider": false,
-      "nivel": 239,
+      "nivel": 241,
       "max": 300,
       "pct": 12
     },
@@ -55,7 +55,7 @@
       "personaje": "Miakkes Shadowbow",
       "clase": "hunter",
       "raider": false,
-      "nivel": 195,
+      "nivel": 199,
       "max": 225,
       "pct": 9
     },
@@ -21366,6 +21366,7 @@
             4,
             5,
             6,
+            7,
             8,
             9,
             10,
