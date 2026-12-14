@@ -116,20 +116,20 @@
       "pct": 59
     },
     {
+      "personaje": "Españoleitor Españoleitor",
+      "clase": "warrior",
+      "raider": false,
+      "nivel": 265,
+      "max": 300,
+      "pct": 47
+    },
+    {
       "personaje": "Manelhon Gargon",
       "clase": "shaman",
       "raider": true,
       "nivel": 264,
       "max": 300,
       "pct": 53
-    },
-    {
-      "personaje": "Españoleitor Españoleitor",
-      "clase": "warrior",
-      "raider": false,
-      "nivel": 263,
-      "max": 300,
-      "pct": 47
     },
     {
       "personaje": "Miakkes Shadowbow",
@@ -910,7 +910,7 @@
             11,
             12,
             13,
-            14
+            15
           ]
         },
         {
@@ -1154,7 +1154,7 @@
           "quien": [
             2,
             13,
-            15
+            14
           ]
         },
         {
@@ -1563,7 +1563,7 @@
             1,
             2,
             10,
-            14,
+            15,
             21
           ]
         }
@@ -2039,7 +2039,7 @@
             6,
             8,
             10,
-            14,
+            15,
             18,
             22
           ]

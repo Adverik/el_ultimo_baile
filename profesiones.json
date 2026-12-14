@@ -121,7 +121,7 @@
       "profesiones": [
         {
           "nombre": "Minería",
-          "nivel": 173,
+          "nivel": 174,
           "max": 225
         },
         {
@@ -320,7 +320,7 @@
         },
         {
           "nombre": "Desuello",
-          "nivel": 242,
+          "nivel": 243,
           "max": 300
         },
         {
@@ -625,7 +625,7 @@
       "profesiones": [
         {
           "nombre": "Minería",
-          "nivel": 194,
+          "nivel": 204,
           "max": 225
         },
         {
@@ -645,7 +645,7 @@
         },
         {
           "nombre": "Primeros auxilios",
-          "nivel": 263,
+          "nivel": 265,
           "max": 300
         }
       ]
@@ -856,7 +856,7 @@
         },
         {
           "nombre": "Herboristería",
-          "nivel": 243,
+          "nivel": 245,
           "max": 300
         },
         {
@@ -984,8 +984,8 @@
         },
         {
           "nombre": "Cocina",
-          "nivel": 225,
-          "max": 225
+          "nivel": 237,
+          "max": 300
         },
         {
           "nombre": "Pesca",
@@ -1215,7 +1215,7 @@
         },
         {
           "nombre": "Herrería",
-          "nivel": 211,
+          "nivel": 214,
           "max": 300
         },
         {
@@ -1306,7 +1306,7 @@
       "profesiones": [
         {
           "nombre": "Minería",
-          "nivel": 251,
+          "nivel": 252,
           "max": 300
         },
         {
@@ -1613,12 +1613,12 @@
       "profesiones": [
         {
           "nombre": "Desuello",
-          "nivel": 252,
+          "nivel": 259,
           "max": 300
         },
         {
           "nombre": "Minería",
-          "nivel": 185,
+          "nivel": 192,
           "max": 225
         },
         {
@@ -1628,7 +1628,7 @@
         },
         {
           "nombre": "Pesca",
-          "nivel": 154,
+          "nivel": 155,
           "max": 225
         },
         {
@@ -1790,7 +1790,7 @@
       "profesiones": [
         {
           "nombre": "Minería",
-          "nivel": 240,
+          "nivel": 244,
           "max": 300
         },
         {
@@ -1913,7 +1913,7 @@
       "profesiones": [
         {
           "nombre": "Minería",
-          "nivel": 208,
+          "nivel": 209,
           "max": 225
         },
         {
@@ -3934,6 +3934,7 @@
       "calidad": "common",
       "personajes": [
         "Dum Bo",
+        "Edoras Duskranger",
         "Espartaco Gladiador",
         "Layrela Rondanit"
       ]
@@ -4189,6 +4190,7 @@
       "calidad": "common",
       "personajes": [
         "Dum Bo",
+        "Edoras Duskranger",
         "Layrela Rondanit",
         "Palmira Natblida",
         "Sugar Papy"
@@ -4219,6 +4221,7 @@
       "personajes": [
         "Betadine Pervinox",
         "Dum Bo",
+        "Edoras Duskranger",
         "Espartaco Gladiador",
         "Ibu Profenus",
         "Ildaren Belisar",
@@ -4369,10 +4372,19 @@
       ]
     },
     {
+      "nombre": "Heavy Crocolisk Stew",
+      "profesion": "Cocina",
+      "calidad": "common",
+      "personajes": [
+        "Ildaren Belisar"
+      ]
+    },
+    {
       "nombre": "Heavy Kodo Stew",
       "profesion": "Cocina",
       "calidad": "common",
       "personajes": [
+        "Bartolo Tololo",
         "Edoras Duskranger",
         "Flexita Shadowsoul",
         "Ibu Profenus",
@@ -4475,6 +4487,7 @@
       "calidad": "common",
       "personajes": [
         "Dum Bo",
+        "Edoras Duskranger",
         "Layrela Rondanit",
         "Llamas Xx"
       ]
@@ -4708,6 +4721,7 @@
       "profesion": "Cocina",
       "calidad": "common",
       "personajes": [
+        "Bartolo Tololo",
         "Dum Bo",
         "Edoras Duskranger",
         "Espartaco Gladiador",
@@ -5490,6 +5504,7 @@
         "Finn Felagund",
         "Flexita Shadowsoul",
         "Ibu Profenus",
+        "Ildaren Belisar",
         "Khyoraku Shunsui",
         "Kroketa Torreja",
         "Layrela Rondanit",
@@ -10123,6 +10138,14 @@
       ]
     },
     {
+      "nombre": "SAF-T Emergency Ripper: Everlook",
+      "profesion": "Ingeniería",
+      "calidad": "uncommon",
+      "personajes": [
+        "Flexita Shadowsoul"
+      ]
+    },
+    {
       "nombre": "Salt Shaker",
       "profesion": "Ingeniería",
       "calidad": "common",
@@ -10554,7 +10577,8 @@
         "La Pety",
         "Llamas Xx",
         "Miakkes Shadowbow",
-        "Mosu Warryn"
+        "Mosu Warryn",
+        "Samael Thallanor"
       ]
     },
     {
@@ -10610,6 +10634,7 @@
         "Llamas Xx",
         "Miakkes Shadowbow",
         "Mosu Warryn",
+        "Samael Thallanor",
         "Tanki Llo"
       ]
     },
@@ -10660,6 +10685,7 @@
         "Llamas Xx",
         "Miakkes Shadowbow",
         "Mosu Warryn",
+        "Samael Thallanor",
         "Tanki Llo"
       ]
     },

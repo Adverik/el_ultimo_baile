@@ -87,7 +87,7 @@
       "personaje": "Miakkes Shadowbow",
       "clase": "hunter",
       "raider": false,
-      "nivel": 251,
+      "nivel": 252,
       "max": 300,
       "pct": 65
     },
@@ -95,7 +95,7 @@
       "personaje": "Tanki Llo",
       "clase": "warlock",
       "raider": true,
-      "nivel": 240,
+      "nivel": 244,
       "max": 300,
       "pct": 47
     },
@@ -103,7 +103,7 @@
       "personaje": "Tommy Durum",
       "clase": "druid",
       "raider": false,
-      "nivel": 208,
+      "nivel": 209,
       "max": 225,
       "pct": 12
     },
@@ -111,7 +111,15 @@
       "personaje": "Españoleitor Españoleitor",
       "clase": "warrior",
       "raider": false,
-      "nivel": 194,
+      "nivel": 204,
+      "max": 225,
+      "pct": 53
+    },
+    {
+      "personaje": "Samael Thallanor",
+      "clase": "hunter",
+      "raider": true,
+      "nivel": 192,
       "max": 225,
       "pct": 53
     },
@@ -124,18 +132,10 @@
       "pct": 53
     },
     {
-      "personaje": "Samael Thallanor",
-      "clase": "hunter",
-      "raider": true,
-      "nivel": 185,
-      "max": 225,
-      "pct": 35
-    },
-    {
       "personaje": "Arthas Yevon",
       "clase": "paladin",
       "raider": false,
-      "nivel": 173,
+      "nivel": 174,
       "max": 225,
       "pct": 47
     },
@@ -339,6 +339,7 @@
             10,
             13,
             14,
+            15,
             16
           ]
         },
@@ -479,6 +480,7 @@
             11,
             13,
             14,
+            15,
             16
           ]
         },
@@ -608,7 +610,8 @@
             10,
             11,
             13,
-            14
+            14,
+            15
           ]
         },
         {
