@@ -12,18 +12,10 @@
       "pct": 100
     },
     {
-      "personaje": "Memas Tour",
-      "clase": "shaman",
-      "raider": false,
-      "nivel": 300,
-      "max": 300,
-      "pct": 33
-    },
-    {
       "personaje": "Khyoraku Shunsui",
       "clase": "warrior",
       "raider": true,
-      "nivel": 276,
+      "nivel": 300,
       "max": 300,
       "pct": 33
     },
@@ -41,6 +33,14 @@
       "raider": false,
       "nivel": 235,
       "max": 300,
+      "pct": 33
+    },
+    {
+      "personaje": "Espartaco Gladiador",
+      "clase": "warrior",
+      "raider": false,
+      "nivel": 225,
+      "max": 225,
       "pct": 33
     },
     {
@@ -65,14 +65,6 @@
       "raider": true,
       "nivel": 225,
       "max": 300,
-      "pct": 33
-    },
-    {
-      "personaje": "Espartaco Gladiador",
-      "clase": "warrior",
-      "raider": false,
-      "nivel": 221,
-      "max": 225,
       "pct": 33
     },
     {
@@ -103,15 +95,7 @@
       "personaje": "Llamas Xx",
       "clase": "warrior",
       "raider": true,
-      "nivel": 168,
-      "max": 225,
-      "pct": 33
-    },
-    {
-      "personaje": "Betadine Pervinox",
-      "clase": "paladin",
-      "raider": false,
-      "nivel": 158,
+      "nivel": 172,
       "max": 225,
       "pct": 33
     },
@@ -119,6 +103,14 @@
       "personaje": "Edoras Duskranger",
       "clase": "hunter",
       "raider": true,
+      "nivel": 159,
+      "max": 225,
+      "pct": 33
+    },
+    {
+      "personaje": "Betadine Pervinox",
+      "clase": "paladin",
+      "raider": false,
       "nivel": 158,
       "max": 225,
       "pct": 33
@@ -175,8 +167,8 @@
       "personaje": "Flexita Shadowsoul",
       "clase": "hunter",
       "raider": false,
-      "nivel": 133,
-      "max": 150,
+      "nivel": 135,
+      "max": 225,
       "pct": 33
     },
     {
@@ -201,6 +193,14 @@
       "raider": false,
       "nivel": 129,
       "max": 150,
+      "pct": 33
+    },
+    {
+      "personaje": "Manelhon Gargon",
+      "clase": "shaman",
+      "raider": true,
+      "nivel": 129,
+      "max": 225,
       "pct": 33
     },
     {
@@ -236,26 +236,18 @@
       "pct": 33
     },
     {
+      "personaje": "Vichyssoise Velon",
+      "clase": "priest",
+      "raider": false,
+      "nivel": 106,
+      "max": 150,
+      "pct": 33
+    },
+    {
       "personaje": "Miakkes Shadowbow",
       "clase": "hunter",
       "raider": false,
       "nivel": 100,
-      "max": 150,
-      "pct": 33
-    },
-    {
-      "personaje": "Vichyssoise Velon",
-      "clase": "priest",
-      "raider": false,
-      "nivel": 96,
-      "max": 150,
-      "pct": 33
-    },
-    {
-      "personaje": "Manelhon Gargon",
-      "clase": "shaman",
-      "raider": true,
-      "nivel": 86,
       "max": 150,
       "pct": 33
     },
@@ -388,14 +380,6 @@
       "pct": 0
     },
     {
-      "personaje": "Elf Alico",
-      "clase": "hunter",
-      "raider": false,
-      "nivel": 1,
-      "max": 75,
-      "pct": 0
-    },
-    {
       "personaje": "Españoleitor Españoleitor",
       "clase": "warrior",
       "raider": false,
@@ -499,7 +483,7 @@
             5,
             6,
             7,
-            8,
+            9,
             10,
             11,
             12,
@@ -529,8 +513,7 @@
             36,
             37,
             38,
-            39,
-            40
+            39
           ]
         },
         {

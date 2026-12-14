@@ -44,14 +44,6 @@
       "pct": 67
     },
     {
-      "personaje": "Memas Tour",
-      "clase": "shaman",
-      "raider": false,
-      "nivel": 300,
-      "max": 300,
-      "pct": 33
-    },
-    {
       "personaje": "Palmira Natblida",
       "clase": "rogue",
       "raider": true,
@@ -71,7 +63,7 @@
       "personaje": "Reaper Dead",
       "clase": "paladin",
       "raider": false,
-      "nivel": 283,
+      "nivel": 284,
       "max": 300,
       "pct": 33
     },
@@ -95,7 +87,7 @@
       "personaje": "Breezy Reaver",
       "clase": "shaman",
       "raider": false,
-      "nivel": 239,
+      "nivel": 242,
       "max": 300,
       "pct": 33
     },
@@ -111,7 +103,7 @@
       "personaje": "Rosaleda Malaguista",
       "clase": "hunter",
       "raider": false,
-      "nivel": 155,
+      "nivel": 189,
       "max": 225,
       "pct": 33
     },
@@ -143,7 +135,7 @@
       "personaje": "Srta Demente",
       "clase": "rogue",
       "raider": false,
-      "nivel": 95,
+      "nivel": 99,
       "max": 150,
       "pct": 33
     },
@@ -201,10 +193,9 @@
             11,
             12,
             13,
-            14,
+            15,
             16,
-            17,
-            18
+            17
           ]
         },
         {

@@ -23,7 +23,7 @@
       "personaje": "Nimassus Pater",
       "clase": "priest",
       "raider": true,
-      "nivel": 275,
+      "nivel": 283,
       "max": 300,
       "pct": 26
     },
@@ -611,6 +611,7 @@
           ],
           "desc": "Encanta permanentemente unos brazales para que restauren 4 de maná cada 5 s.",
           "quien": [
+            0,
             1
           ]
         },
@@ -4995,7 +4996,8 @@
             ]
           },
           "quien": [
-            0
+            0,
+            2
           ]
         },
         {

@@ -1,5 +1,5 @@
 {
-  "actualizado": "2026-12-13",
+  "actualizado": "2026-12-14",
   "recetas": [
     {
       "id": 55073,
@@ -336,11 +336,11 @@
           "clase": "warrior"
         },
         {
-          "n": "Coloso Tempestad",
+          "n": "Mosu Warryn",
           "clase": "warrior"
         },
         {
-          "n": "Mosu Warryn",
+          "n": "Coloso Tempestad",
           "clase": "warrior"
         },
         {
@@ -1025,11 +1025,11 @@
       "profesion": "Herrería",
       "personajes": [
         {
-          "n": "Coloso Tempestad",
+          "n": "Mosu Warryn",
           "clase": "warrior"
         },
         {
-          "n": "Mosu Warryn",
+          "n": "Coloso Tempestad",
           "clase": "warrior"
         },
         {
@@ -1949,12 +1949,12 @@
           "clase": "paladin"
         },
         {
-          "n": "Tanki Llo",
-          "clase": "warlock"
-        },
-        {
           "n": "Flexita Shadowsoul",
           "clase": "hunter"
+        },
+        {
+          "n": "Tanki Llo",
+          "clase": "warlock"
         }
       ]
     },
@@ -2064,10 +2064,6 @@
         {
           "n": "Manelhon Gargon",
           "clase": "shaman"
-        },
-        {
-          "n": "Memas Tour",
-          "clase": "shaman"
         }
       ]
     },
@@ -2121,55 +2117,6 @@
       ]
     },
     {
-      "id": 55193,
-      "n": "Armadura de cuero de jinete de la tormenta",
-      "q": "rare",
-      "ico": "132718",
-      "reac": [
-        [
-          "Cuero ligero",
-          16
-        ],
-        [
-          "Pellejo ligero curado",
-          2
-        ],
-        [
-          "Tinte cerúleo",
-          1
-        ]
-      ],
-      "obj": {
-        "arm": "85 armadura",
-        "id": 252492,
-        "ilvl": 20,
-        "lig": "Se liga al recogerlo",
-        "n": "Armadura de cuero de jinete de la tormenta",
-        "q": "rare",
-        "ranura": "Pecho",
-        "req": 15,
-        "stats": [
-          "+5 intelecto",
-          "+3 aguante",
-          "+8 poder con hechizos",
-          "+3 espíritu"
-        ],
-        "sub": "Cuero",
-        "venta": [
-          "0",
-          "8",
-          "66"
-        ]
-      },
-      "profesion": "Peletería",
-      "personajes": [
-        {
-          "n": "Memas Tour",
-          "clase": "shaman"
-        }
-      ]
-    },
-    {
       "id": 55196,
       "n": "Armadura de cuero de trampero",
       "q": "rare",
@@ -2215,10 +2162,6 @@
         {
           "n": "Aurelio Amador",
           "clase": "rogue"
-        },
-        {
-          "n": "Memas Tour",
-          "clase": "shaman"
         }
       ]
     },
@@ -2321,12 +2264,12 @@
           "clase": "shaman"
         },
         {
-          "n": "Aurelio Amador",
+          "n": "Ildaren Belisar",
           "clase": "rogue"
         },
         {
-          "n": "Memas Tour",
-          "clase": "shaman"
+          "n": "Aurelio Amador",
+          "clase": "rogue"
         },
         {
           "n": "Edoras Duskranger",
@@ -2334,10 +2277,6 @@
         },
         {
           "n": "Palmira Natblida",
-          "clase": "rogue"
-        },
-        {
-          "n": "Ildaren Belisar",
           "clase": "rogue"
         },
         {
@@ -2410,10 +2349,6 @@
           "clase": "shaman"
         },
         {
-          "n": "Memas Tour",
-          "clase": "shaman"
-        },
-        {
           "n": "Kroketa Torreja",
           "clase": "druid"
         }
@@ -2462,10 +2397,6 @@
       },
       "profesion": "Peletería",
       "personajes": [
-        {
-          "n": "Memas Tour",
-          "clase": "shaman"
-        },
         {
           "n": "Kroketa Torreja",
           "clase": "druid"
@@ -2625,15 +2556,11 @@
           "clase": "shaman"
         },
         {
-          "n": "Memas Tour",
-          "clase": "shaman"
-        },
-        {
-          "n": "Palmira Natblida",
+          "n": "Ildaren Belisar",
           "clase": "rogue"
         },
         {
-          "n": "Ildaren Belisar",
+          "n": "Palmira Natblida",
           "clase": "rogue"
         },
         {
@@ -2821,8 +2748,8 @@
           "clase": "shaman"
         },
         {
-          "n": "Memas Tour",
-          "clase": "shaman"
+          "n": "Ildaren Belisar",
+          "clase": "rogue"
         },
         {
           "n": "Edoras Duskranger",
@@ -2830,10 +2757,6 @@
         },
         {
           "n": "Palmira Natblida",
-          "clase": "rogue"
-        },
-        {
-          "n": "Ildaren Belisar",
           "clase": "rogue"
         },
         {
@@ -2954,15 +2877,11 @@
           "clase": "shaman"
         },
         {
-          "n": "Memas Tour",
-          "clase": "shaman"
-        },
-        {
-          "n": "Palmira Natblida",
+          "n": "Ildaren Belisar",
           "clase": "rogue"
         },
         {
-          "n": "Ildaren Belisar",
+          "n": "Palmira Natblida",
           "clase": "rogue"
         },
         {
@@ -3020,10 +2939,6 @@
       "personajes": [
         {
           "n": "Manelhon Gargon",
-          "clase": "shaman"
-        },
-        {
-          "n": "Memas Tour",
           "clase": "shaman"
         },
         {
@@ -3093,10 +3008,6 @@
           "clase": "shaman"
         },
         {
-          "n": "Memas Tour",
-          "clase": "shaman"
-        },
-        {
           "n": "Palmira Natblida",
           "clase": "rogue"
         },
@@ -3155,10 +3066,6 @@
       "personajes": [
         {
           "n": "Manelhon Gargon",
-          "clase": "shaman"
-        },
-        {
-          "n": "Memas Tour",
           "clase": "shaman"
         },
         {
@@ -3223,10 +3130,6 @@
           "clase": "shaman"
         },
         {
-          "n": "Memas Tour",
-          "clase": "shaman"
-        },
-        {
           "n": "Palmira Natblida",
           "clase": "rogue"
         },
@@ -3288,12 +3191,12 @@
           "clase": "shaman"
         },
         {
-          "n": "Aurelio Amador",
+          "n": "Ildaren Belisar",
           "clase": "rogue"
         },
         {
-          "n": "Memas Tour",
-          "clase": "shaman"
+          "n": "Aurelio Amador",
+          "clase": "rogue"
         },
         {
           "n": "Edoras Duskranger",
@@ -3301,10 +3204,6 @@
         },
         {
           "n": "Palmira Natblida",
-          "clase": "rogue"
-        },
-        {
-          "n": "Ildaren Belisar",
           "clase": "rogue"
         },
         {
@@ -3359,10 +3258,6 @@
       },
       "profesion": "Peletería",
       "personajes": [
-        {
-          "n": "Memas Tour",
-          "clase": "shaman"
-        },
         {
           "n": "Edoras Duskranger",
           "clase": "hunter"
@@ -3533,10 +3428,10 @@
       ]
     },
     {
-      "id": 55097,
-      "n": "Guanteletes de cuero de ensalmador",
+      "id": 55100,
+      "n": "Guanteletes de cuero de vagador",
       "q": "rare",
-      "ico": "132963",
+      "ico": "136235",
       "reac": [
         [
           "Cuero grueso",
@@ -3547,38 +3442,37 @@
           2
         ],
         [
-          "Perla iridiscente",
+          "Seda de araña",
           4
         ]
       ],
       "obj": {
         "arm": "99 armadura",
-        "id": 252551,
+        "id": 252548,
         "ilvl": 55,
         "lig": "Se liga al recogerlo",
-        "n": "Guanteletes de cuero de ensalmador",
+        "n": "Guanteletes de cuero de vagador",
         "q": "rare",
         "ranura": "Manos",
         "req": 50,
         "stats": [
-          "+9 intelecto",
-          "+6 aguante",
-          "+10 Daño con hechizos",
-          "+31 Sanación con hechizos",
-          "+9 espíritu"
+          "+14 agilidad",
+          "+9 fuerza",
+          "+9 aguante",
+          "+6 espíritu"
         ],
         "sub": "Cuero",
         "venta": [
           "0",
-          "99",
-          "0"
+          "95",
+          "42"
         ]
       },
       "profesion": "Peletería",
       "personajes": [
         {
-          "n": "Memas Tour",
-          "clase": "shaman"
+          "n": "Ildaren Belisar",
+          "clase": "rogue"
         }
       ]
     },
@@ -3732,10 +3626,6 @@
         {
           "n": "Manelhon Gargon",
           "clase": "shaman"
-        },
-        {
-          "n": "Memas Tour",
-          "clase": "shaman"
         }
       ]
     },
@@ -3790,59 +3680,6 @@
         {
           "n": "Aurelio Amador",
           "clase": "rogue"
-        },
-        {
-          "n": "Memas Tour",
-          "clase": "shaman"
-        }
-      ]
-    },
-    {
-      "id": 55048,
-      "n": "Guanteletes de malla de hostigador",
-      "q": "rare",
-      "ico": "136235",
-      "reac": [
-        [
-          "Cuero grueso",
-          16
-        ],
-        [
-          "Pellejo grueso curado",
-          2
-        ],
-        [
-          "Citrino",
-          4
-        ]
-      ],
-      "obj": {
-        "arm": "205 armadura",
-        "id": 252586,
-        "ilvl": 55,
-        "lig": "Se liga al recogerlo",
-        "n": "Guanteletes de malla de hostigador",
-        "q": "rare",
-        "ranura": "Manos",
-        "req": 50,
-        "stats": [
-          "+6 intelecto",
-          "+14 fuerza",
-          "+9 aguante",
-          "+11 poder con hechizos"
-        ],
-        "sub": "Mallas",
-        "venta": [
-          "1",
-          "15",
-          "74"
-        ]
-      },
-      "profesion": "Peletería",
-      "personajes": [
-        {
-          "n": "Memas Tour",
-          "clase": "shaman"
         }
       ]
     },
@@ -3963,10 +3800,6 @@
         {
           "n": "Aurelio Amador",
           "clase": "rogue"
-        },
-        {
-          "n": "Memas Tour",
-          "clase": "shaman"
         },
         {
           "n": "Edoras Duskranger",
@@ -4097,56 +3930,6 @@
         {
           "n": "Palmira Natblida",
           "clase": "rogue"
-        }
-      ]
-    },
-    {
-      "id": 55171,
-      "n": "Pantalones de cuero de la sabiduría",
-      "q": "rare",
-      "ico": "134586",
-      "reac": [
-        [
-          "Cuero medio",
-          8
-        ],
-        [
-          "Pellejo ligero curado",
-          4
-        ],
-        [
-          "Perla lustrosa pequeña",
-          2
-        ]
-      ],
-      "obj": {
-        "arm": "82 armadura",
-        "id": 252503,
-        "ilvl": 25,
-        "lig": "Se liga al recogerlo",
-        "n": "Pantalones de cuero de la sabiduría",
-        "q": "rare",
-        "ranura": "Piernas",
-        "req": 20,
-        "stats": [
-          "+6 intelecto",
-          "+4 aguante",
-          "+7 Daño con hechizos",
-          "+20 Sanación con hechizos",
-          "+4 espíritu"
-        ],
-        "sub": "Cuero",
-        "venta": [
-          "0",
-          "15",
-          "98"
-        ]
-      },
-      "profesion": "Peletería",
-      "personajes": [
-        {
-          "n": "Memas Tour",
-          "clase": "shaman"
         }
       ]
     },
@@ -4554,11 +4337,11 @@
       "profesion": "Peletería",
       "personajes": [
         {
-          "n": "Palmira Natblida",
+          "n": "Ildaren Belisar",
           "clase": "rogue"
         },
         {
-          "n": "Ildaren Belisar",
+          "n": "Palmira Natblida",
           "clase": "rogue"
         },
         {
@@ -4610,10 +4393,6 @@
       "personajes": [
         {
           "n": "Manelhon Gargon",
-          "clase": "shaman"
-        },
-        {
-          "n": "Memas Tour",
           "clase": "shaman"
         }
       ]
@@ -4716,15 +4495,11 @@
           "clase": "shaman"
         },
         {
-          "n": "Memas Tour",
-          "clase": "shaman"
-        },
-        {
-          "n": "Palmira Natblida",
+          "n": "Ildaren Belisar",
           "clase": "rogue"
         },
         {
-          "n": "Ildaren Belisar",
+          "n": "Palmira Natblida",
           "clase": "rogue"
         },
         {
@@ -4792,10 +4567,6 @@
       },
       "profesion": "Peletería",
       "personajes": [
-        {
-          "n": "Memas Tour",
-          "clase": "shaman"
-        },
         {
           "n": "Ildaren Belisar",
           "clase": "rogue"
@@ -5004,15 +4775,11 @@
           "clase": "shaman"
         },
         {
-          "n": "Memas Tour",
-          "clase": "shaman"
-        },
-        {
-          "n": "Palmira Natblida",
+          "n": "Ildaren Belisar",
           "clase": "rogue"
         },
         {
-          "n": "Ildaren Belisar",
+          "n": "Palmira Natblida",
           "clase": "rogue"
         },
         {
