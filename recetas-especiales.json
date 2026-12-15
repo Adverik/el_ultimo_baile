@@ -1,5 +1,5 @@
 {
-  "actualizado": "2026-12-14",
+  "actualizado": "2026-12-15",
   "recetas": [
     {
       "id": 55073,
@@ -2560,6 +2560,10 @@
           "clase": "rogue"
         },
         {
+          "n": "Edoras Duskranger",
+          "clase": "hunter"
+        },
+        {
           "n": "Palmira Natblida",
           "clase": "rogue"
         },
@@ -2881,6 +2885,10 @@
           "clase": "rogue"
         },
         {
+          "n": "Edoras Duskranger",
+          "clase": "hunter"
+        },
+        {
           "n": "Palmira Natblida",
           "clase": "rogue"
         },
@@ -2940,6 +2948,10 @@
         {
           "n": "Manelhon Gargon",
           "clase": "shaman"
+        },
+        {
+          "n": "Edoras Duskranger",
+          "clase": "hunter"
         },
         {
           "n": "Palmira Natblida",
@@ -3008,6 +3020,10 @@
           "clase": "shaman"
         },
         {
+          "n": "Edoras Duskranger",
+          "clase": "hunter"
+        },
+        {
           "n": "Palmira Natblida",
           "clase": "rogue"
         },
@@ -3069,6 +3085,10 @@
           "clase": "shaman"
         },
         {
+          "n": "Edoras Duskranger",
+          "clase": "hunter"
+        },
+        {
           "n": "Palmira Natblida",
           "clase": "rogue"
         },
@@ -3128,6 +3148,10 @@
         {
           "n": "Manelhon Gargon",
           "clase": "shaman"
+        },
+        {
+          "n": "Edoras Duskranger",
+          "clase": "hunter"
         },
         {
           "n": "Palmira Natblida",
@@ -4499,6 +4523,10 @@
           "clase": "rogue"
         },
         {
+          "n": "Edoras Duskranger",
+          "clase": "hunter"
+        },
+        {
           "n": "Palmira Natblida",
           "clase": "rogue"
         },
@@ -4777,6 +4805,10 @@
         {
           "n": "Ildaren Belisar",
           "clase": "rogue"
+        },
+        {
+          "n": "Edoras Duskranger",
+          "clase": "hunter"
         },
         {
           "n": "Palmira Natblida",

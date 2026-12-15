@@ -1,5 +1,5 @@
 {
-  "actualizado": "2026-12-14",
+  "actualizado": "2026-12-15",
   "artesanos": [
     {
       "personaje": "Aeloria Shadowsoul",
@@ -13,7 +13,7 @@
         },
         {
           "nombre": "Encantamiento",
-          "nivel": 91,
+          "nivel": 92,
           "max": 150
         },
         {
@@ -121,7 +121,7 @@
       "profesiones": [
         {
           "nombre": "Minería",
-          "nivel": 174,
+          "nivel": 179,
           "max": 225
         },
         {
@@ -320,7 +320,7 @@
         },
         {
           "nombre": "Desuello",
-          "nivel": 243,
+          "nivel": 244,
           "max": 300
         },
         {
@@ -529,7 +529,7 @@
       "profesiones": [
         {
           "nombre": "Sastrería",
-          "nivel": 298,
+          "nivel": 299,
           "max": 300
         },
         {
@@ -593,12 +593,12 @@
       "profesiones": [
         {
           "nombre": "Minería",
-          "nivel": 275,
+          "nivel": 276,
           "max": 300
         },
         {
           "nombre": "Herrería",
-          "nivel": 206,
+          "nivel": 213,
           "max": 300
         },
         {
@@ -625,7 +625,7 @@
       "profesiones": [
         {
           "nombre": "Minería",
-          "nivel": 204,
+          "nivel": 206,
           "max": 225
         },
         {
@@ -856,7 +856,7 @@
         },
         {
           "nombre": "Herboristería",
-          "nivel": 245,
+          "nivel": 248,
           "max": 300
         },
         {
@@ -893,7 +893,7 @@
         },
         {
           "nombre": "Cocina",
-          "nivel": 77,
+          "nivel": 121,
           "max": 150
         },
         {
@@ -1087,7 +1087,7 @@
         },
         {
           "nombre": "Herrería",
-          "nivel": 245,
+          "nivel": 246,
           "max": 300
         },
         {
@@ -1114,7 +1114,7 @@
       "profesiones": [
         {
           "nombre": "Peletería",
-          "nivel": 218,
+          "nivel": 230,
           "max": 300
         },
         {
@@ -1284,12 +1284,12 @@
         },
         {
           "nombre": "Cocina",
-          "nivel": 258,
+          "nivel": 288,
           "max": 300
         },
         {
           "nombre": "Pesca",
-          "nivel": 129,
+          "nivel": 142,
           "max": 225
         },
         {
@@ -1306,17 +1306,17 @@
       "profesiones": [
         {
           "nombre": "Minería",
-          "nivel": 252,
+          "nivel": 257,
           "max": 300
         },
         {
           "nombre": "Herrería",
-          "nivel": 212,
-          "max": 225
+          "nivel": 226,
+          "max": 300
         },
         {
           "nombre": "Cocina",
-          "nivel": 296,
+          "nivel": 297,
           "max": 300
         },
         {
@@ -1554,7 +1554,7 @@
       "profesiones": [
         {
           "nombre": "Peletería",
-          "nivel": 271,
+          "nivel": 281,
           "max": 300
         },
         {
@@ -1613,12 +1613,12 @@
       "profesiones": [
         {
           "nombre": "Desuello",
-          "nivel": 259,
+          "nivel": 270,
           "max": 300
         },
         {
           "nombre": "Minería",
-          "nivel": 192,
+          "nivel": 203,
           "max": 225
         },
         {
@@ -1790,7 +1790,7 @@
       "profesiones": [
         {
           "nombre": "Minería",
-          "nivel": 244,
+          "nivel": 250,
           "max": 300
         },
         {
@@ -2004,12 +2004,12 @@
       "profesiones": [
         {
           "nombre": "Sastrería",
-          "nivel": 235,
+          "nivel": 236,
           "max": 300
         },
         {
           "nombre": "Encantamiento",
-          "nivel": 203,
+          "nivel": 219,
           "max": 225
         },
         {
@@ -4152,6 +4152,7 @@
         "Finn Felagund",
         "Flexita Shadowsoul",
         "Fran Furion",
+        "Grimmjow Jaegerjakez",
         "Hugo Forjaluz",
         "Ibu Profenus",
         "Ildaren Belisar",
@@ -4174,6 +4175,18 @@
         "Tanki Llo",
         "Tharindel Magnaluz",
         "Vichyssoise Velon"
+      ]
+    },
+    {
+      "nombre": "Egg Nog",
+      "profesion": "Cocina",
+      "calidad": "common",
+      "personajes": [
+        "Breezy Reaver",
+        "Edoras Duskranger",
+        "Flexita Shadowsoul",
+        "Miakkes Shadowbow",
+        "Runa Ruina"
       ]
     },
     {
@@ -4237,6 +4250,18 @@
         "Kroketa Torreja",
         "Manelhon Gargon",
         "Sugar Papy"
+      ]
+    },
+    {
+      "nombre": "Gingerbread Cookie",
+      "profesion": "Cocina",
+      "calidad": "common",
+      "personajes": [
+        "Breezy Reaver",
+        "Edoras Duskranger",
+        "Flexita Shadowsoul",
+        "Miakkes Shadowbow",
+        "Runa Ruina"
       ]
     },
     {
@@ -5544,6 +5569,7 @@
         "Chaca Choochoo",
         "Coloso Tempestad",
         "Dum Bo",
+        "Edoras Duskranger",
         "Espartaco Gladiador",
         "Flexita Shadowsoul",
         "Ibu Profenus",
@@ -6993,7 +7019,8 @@
       "profesion": "Encantamiento",
       "calidad": "common",
       "personajes": [
-        "Dum Bo"
+        "Dum Bo",
+        "Nimassus Pater"
       ]
     },
     {
@@ -7739,6 +7766,7 @@
         "Althez Sendagris",
         "Coloso Tempestad",
         "Khyoraku Shunsui",
+        "Miakkes Shadowbow",
         "Mosu Warryn"
       ]
     },
@@ -7750,6 +7778,7 @@
         "Althez Sendagris",
         "Coloso Tempestad",
         "Khyoraku Shunsui",
+        "Miakkes Shadowbow",
         "Mosu Warryn"
       ]
     },
@@ -8132,6 +8161,7 @@
       "calidad": "uncommon",
       "personajes": [
         "Coloso Tempestad",
+        "Espartaco Gladiador",
         "Khyoraku Shunsui"
       ]
     },
@@ -8143,7 +8173,8 @@
         "Althez Sendagris",
         "Coloso Tempestad",
         "Espartaco Gladiador",
-        "Khyoraku Shunsui"
+        "Khyoraku Shunsui",
+        "Miakkes Shadowbow"
       ]
     },
     {
@@ -8230,7 +8261,16 @@
       "profesion": "Herrería",
       "calidad": "uncommon",
       "personajes": [
-        "Coloso Tempestad"
+        "Coloso Tempestad",
+        "Khyoraku Shunsui"
+      ]
+    },
+    {
+      "nombre": "Imperial Plate Bracers",
+      "profesion": "Herrería",
+      "calidad": "uncommon",
+      "personajes": [
+        "Khyoraku Shunsui"
       ]
     },
     {
@@ -8361,7 +8401,8 @@
         "Coloso Tempestad",
         "Espartaco Gladiador",
         "Khyoraku Shunsui",
-        "Llamas Xx"
+        "Llamas Xx",
+        "Miakkes Shadowbow"
       ]
     },
     {
@@ -8429,6 +8470,14 @@
       ]
     },
     {
+      "nombre": "Ornate Mithril Breastplate",
+      "profesion": "Herrería",
+      "calidad": "uncommon",
+      "personajes": [
+        "Espartaco Gladiador"
+      ]
+    },
+    {
       "nombre": "Ornate Mithril Gloves",
       "profesion": "Herrería",
       "calidad": "uncommon",
@@ -8442,7 +8491,8 @@
       "profesion": "Herrería",
       "calidad": "uncommon",
       "personajes": [
-        "Coloso Tempestad"
+        "Coloso Tempestad",
+        "Espartaco Gladiador"
       ]
     },
     {
@@ -8544,6 +8594,14 @@
       "calidad": "rare",
       "personajes": [
         "Espartaco Gladiador"
+      ]
+    },
+    {
+      "nombre": "Radiant Breastplate",
+      "profesion": "Herrería",
+      "calidad": "uncommon",
+      "personajes": [
+        "Khyoraku Shunsui"
       ]
     },
     {
@@ -9247,7 +9305,8 @@
         "Chaca Choochoo",
         "Cuzcu Aker",
         "Flexita Shadowsoul",
-        "Jonaver Legends"
+        "Jonaver Legends",
+        "Tanki Llo"
       ]
     },
     {
@@ -9271,7 +9330,8 @@
         "Chaca Choochoo",
         "Cuzcu Aker",
         "Flexita Shadowsoul",
-        "Jonaver Legends"
+        "Jonaver Legends",
+        "Tanki Llo"
       ]
     },
     {
@@ -9359,7 +9419,8 @@
       "calidad": "common",
       "personajes": [
         "Flexita Shadowsoul",
-        "Jonaver Legends"
+        "Jonaver Legends",
+        "Tanki Llo"
       ]
     },
     {
@@ -9370,7 +9431,8 @@
         "Chaca Choochoo",
         "Cuzcu Aker",
         "Flexita Shadowsoul",
-        "Jonaver Legends"
+        "Jonaver Legends",
+        "Tanki Llo"
       ]
     },
     {
@@ -9381,7 +9443,8 @@
         "Chaca Choochoo",
         "Cuzcu Aker",
         "Flexita Shadowsoul",
-        "Jonaver Legends"
+        "Jonaver Legends",
+        "Tanki Llo"
       ]
     },
     {
@@ -9393,7 +9456,8 @@
         "Cuzcu Aker",
         "Flexita Shadowsoul",
         "Jonaver Legends",
-        "La Pety"
+        "La Pety",
+        "Tanki Llo"
       ]
     },
     {
@@ -9417,7 +9481,8 @@
         "Chaca Choochoo",
         "Cuzcu Aker",
         "Flexita Shadowsoul",
-        "Jonaver Legends"
+        "Jonaver Legends",
+        "Tanki Llo"
       ]
     },
     {
@@ -9428,7 +9493,8 @@
         "Chaca Choochoo",
         "Cuzcu Aker",
         "Flexita Shadowsoul",
-        "Jonaver Legends"
+        "Jonaver Legends",
+        "Tanki Llo"
       ]
     },
     {
@@ -9446,7 +9512,8 @@
       "calidad": "uncommon",
       "personajes": [
         "Flexita Shadowsoul",
-        "Jonaver Legends"
+        "Jonaver Legends",
+        "Tanki Llo"
       ]
     },
     {
@@ -9565,7 +9632,8 @@
       "profesion": "Ingeniería",
       "calidad": "common",
       "personajes": [
-        "Cuzcu Aker"
+        "Cuzcu Aker",
+        "Flexita Shadowsoul"
       ]
     },
     {
@@ -9588,7 +9656,8 @@
         "Cuzcu Aker",
         "Flexita Shadowsoul",
         "Jonaver Legends",
-        "La Pety"
+        "La Pety",
+        "Tanki Llo"
       ]
     },
     {
@@ -9704,7 +9773,8 @@
       "personajes": [
         "Cuzcu Aker",
         "Flexita Shadowsoul",
-        "Jonaver Legends"
+        "Jonaver Legends",
+        "Tanki Llo"
       ]
     },
     {
@@ -9734,7 +9804,8 @@
         "Cuzcu Aker",
         "Flexita Shadowsoul",
         "Jonaver Legends",
-        "La Pety"
+        "La Pety",
+        "Tanki Llo"
       ]
     },
     {
@@ -9744,7 +9815,8 @@
       "personajes": [
         "Cuzcu Aker",
         "Flexita Shadowsoul",
-        "Jonaver Legends"
+        "Jonaver Legends",
+        "Tanki Llo"
       ]
     },
     {
@@ -9809,7 +9881,8 @@
         "Cuzcu Aker",
         "Flexita Shadowsoul",
         "Jonaver Legends",
-        "La Pety"
+        "La Pety",
+        "Tanki Llo"
       ]
     },
     {
@@ -9867,7 +9940,8 @@
       "personajes": [
         "Cuzcu Aker",
         "Flexita Shadowsoul",
-        "Jonaver Legends"
+        "Jonaver Legends",
+        "Tanki Llo"
       ]
     },
     {
@@ -9877,7 +9951,8 @@
       "personajes": [
         "Cuzcu Aker",
         "Flexita Shadowsoul",
-        "Jonaver Legends"
+        "Jonaver Legends",
+        "Tanki Llo"
       ]
     },
     {
@@ -9888,7 +9963,8 @@
         "Chaca Choochoo",
         "Cuzcu Aker",
         "Flexita Shadowsoul",
-        "Jonaver Legends"
+        "Jonaver Legends",
+        "Tanki Llo"
       ]
     },
     {
@@ -10030,7 +10106,8 @@
         "Chaca Choochoo",
         "Cuzcu Aker",
         "Flexita Shadowsoul",
-        "Jonaver Legends"
+        "Jonaver Legends",
+        "Tanki Llo"
       ]
     },
     {
@@ -10041,7 +10118,8 @@
         "Chaca Choochoo",
         "Cuzcu Aker",
         "Flexita Shadowsoul",
-        "Jonaver Legends"
+        "Jonaver Legends",
+        "Tanki Llo"
       ]
     },
     {
@@ -10053,7 +10131,8 @@
         "Cuzcu Aker",
         "Flexita Shadowsoul",
         "Jonaver Legends",
-        "La Pety"
+        "La Pety",
+        "Tanki Llo"
       ]
     },
     {
@@ -10093,7 +10172,8 @@
       "calidad": "uncommon",
       "personajes": [
         "Flexita Shadowsoul",
-        "Jonaver Legends"
+        "Jonaver Legends",
+        "Tanki Llo"
       ]
     },
     {
@@ -10162,7 +10242,8 @@
       "personajes": [
         "Chaca Choochoo",
         "Flexita Shadowsoul",
-        "Jonaver Legends"
+        "Jonaver Legends",
+        "Tanki Llo"
       ]
     },
     {
@@ -10192,7 +10273,8 @@
       "calidad": "uncommon",
       "personajes": [
         "Flexita Shadowsoul",
-        "Jonaver Legends"
+        "Jonaver Legends",
+        "Tanki Llo"
       ]
     },
     {
@@ -10202,7 +10284,8 @@
       "personajes": [
         "Chaca Choochoo",
         "Flexita Shadowsoul",
-        "Jonaver Legends"
+        "Jonaver Legends",
+        "Tanki Llo"
       ]
     },
     {
@@ -10240,7 +10323,8 @@
       "personajes": [
         "Cuzcu Aker",
         "Flexita Shadowsoul",
-        "Jonaver Legends"
+        "Jonaver Legends",
+        "Tanki Llo"
       ]
     },
     {
@@ -10259,7 +10343,8 @@
         "Chaca Choochoo",
         "Cuzcu Aker",
         "Flexita Shadowsoul",
-        "Jonaver Legends"
+        "Jonaver Legends",
+        "Tanki Llo"
       ]
     },
     {
@@ -10270,7 +10355,8 @@
         "Chaca Choochoo",
         "Cuzcu Aker",
         "Flexita Shadowsoul",
-        "Jonaver Legends"
+        "Jonaver Legends",
+        "Tanki Llo"
       ]
     },
     {
@@ -10849,6 +10935,7 @@
       "calidad": "rare",
       "personajes": [
         "Breezy Reaver",
+        "Edoras Duskranger",
         "Ildaren Belisar",
         "Kroketa Torreja",
         "Lyriana Shadowsoul",
@@ -11023,6 +11110,7 @@
       "calidad": "common",
       "personajes": [
         "Aurelio Amador",
+        "Edoras Duskranger",
         "Ildaren Belisar",
         "Manelhon Gargon",
         "Palmira Natblida",
@@ -11442,6 +11530,7 @@
       "profesion": "Peletería",
       "calidad": "uncommon",
       "personajes": [
+        "Edoras Duskranger",
         "Manelhon Gargon",
         "Palmira Natblida",
         "Runa Ruina"
@@ -11529,6 +11618,7 @@
       "personajes": [
         "Edoras Duskranger",
         "Ildaren Belisar",
+        "Kroketa Torreja",
         "Manelhon Gargon",
         "Palmira Natblida",
         "Runa Ruina"
@@ -11993,6 +12083,7 @@
       "profesion": "Peletería",
       "calidad": "rare",
       "personajes": [
+        "Edoras Duskranger",
         "Kroketa Torreja",
         "Manelhon Gargon",
         "Palmira Natblida",
@@ -12032,6 +12123,7 @@
       "calidad": "rare",
       "personajes": [
         "Breezy Reaver",
+        "Edoras Duskranger",
         "Ildaren Belisar",
         "Kroketa Torreja",
         "Lyriana Shadowsoul",
@@ -12092,6 +12184,7 @@
       "calidad": "rare",
       "personajes": [
         "Breezy Reaver",
+        "Edoras Duskranger",
         "Ildaren Belisar",
         "Kroketa Torreja",
         "Lyriana Shadowsoul",
@@ -12128,6 +12221,14 @@
         "Palmira Natblida",
         "Runa Ruina",
         "Tankesito Khrih"
+      ]
+    },
+    {
+      "nombre": "Mystic Rugged Armor Kit",
+      "profesion": "Peletería",
+      "calidad": "uncommon",
+      "personajes": [
+        "Runa Ruina"
       ]
     },
     {
@@ -12234,6 +12335,7 @@
       "profesion": "Peletería",
       "calidad": "rare",
       "personajes": [
+        "Edoras Duskranger",
         "Kroketa Torreja",
         "Manelhon Gargon",
         "Palmira Natblida",
@@ -12274,6 +12376,7 @@
       "calidad": "common",
       "personajes": [
         "Aurelio Amador",
+        "Edoras Duskranger",
         "Ildaren Belisar",
         "Manelhon Gargon",
         "Palmira Natblida",
@@ -12286,6 +12389,7 @@
       "calidad": "common",
       "personajes": [
         "Aurelio Amador",
+        "Edoras Duskranger",
         "Ildaren Belisar",
         "Manelhon Gargon",
         "Palmira Natblida",
@@ -12330,6 +12434,7 @@
       "profesion": "Peletería",
       "calidad": "rare",
       "personajes": [
+        "Edoras Duskranger",
         "Kroketa Torreja",
         "Manelhon Gargon",
         "Palmira Natblida",
@@ -12379,6 +12484,7 @@
       "profesion": "Peletería",
       "calidad": "rare",
       "personajes": [
+        "Edoras Duskranger",
         "Kroketa Torreja",
         "Manelhon Gargon",
         "Palmira Natblida",
@@ -12479,6 +12585,14 @@
       ]
     },
     {
+      "nombre": "Supple Scorpid Vest",
+      "profesion": "Peletería",
+      "calidad": "uncommon",
+      "personajes": [
+        "Runa Ruina"
+      ]
+    },
+    {
       "nombre": "Swift Boots",
       "profesion": "Peletería",
       "calidad": "uncommon",
@@ -12541,6 +12655,14 @@
       ]
     },
     {
+      "nombre": "Tooled Leather Armor",
+      "profesion": "Peletería",
+      "calidad": "uncommon",
+      "personajes": [
+        "Runa Ruina"
+      ]
+    },
+    {
       "nombre": "Tooled Leather Boots",
       "profesion": "Peletería",
       "calidad": "uncommon",
@@ -12578,6 +12700,7 @@
       "profesion": "Peletería",
       "calidad": "uncommon",
       "personajes": [
+        "Edoras Duskranger",
         "Manelhon Gargon",
         "Tankesito Khrih"
       ]
@@ -12598,6 +12721,7 @@
       "profesion": "Peletería",
       "calidad": "uncommon",
       "personajes": [
+        "Edoras Duskranger",
         "Palmira Natblida"
       ]
     },
@@ -12606,6 +12730,7 @@
       "profesion": "Peletería",
       "calidad": "uncommon",
       "personajes": [
+        "Edoras Duskranger",
         "Kroketa Torreja",
         "Manelhon Gargon"
       ]
@@ -12616,7 +12741,8 @@
       "calidad": "uncommon",
       "personajes": [
         "Edoras Duskranger",
-        "Ildaren Belisar"
+        "Ildaren Belisar",
+        "Kroketa Torreja"
       ]
     },
     {
@@ -12711,6 +12837,7 @@
       "personajes": [
         "Edoras Duskranger",
         "Ildaren Belisar",
+        "Kroketa Torreja",
         "Manelhon Gargon",
         "Palmira Natblida",
         "Runa Ruina",
@@ -12746,6 +12873,7 @@
       "profesion": "Peletería",
       "calidad": "rare",
       "personajes": [
+        "Edoras Duskranger",
         "Ildaren Belisar",
         "Kroketa Torreja",
         "Manelhon Gargon",
@@ -13506,6 +13634,8 @@
       "personajes": [
         "Dum Bo",
         "Llamas Xx",
+        "Mosu Warryn",
+        "Runa Ruina",
         "Sugar Papy"
       ]
     },

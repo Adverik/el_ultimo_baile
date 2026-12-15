@@ -89,7 +89,7 @@
       "raider": false,
       "nivel": 300,
       "max": 300,
-      "pct": 69
+      "pct": 72
     },
     {
       "personaje": "Palmira Natblida",
@@ -113,7 +113,7 @@
       "raider": false,
       "nivel": 290,
       "max": 300,
-      "pct": 59
+      "pct": 62
     },
     {
       "personaje": "Españoleitor Españoleitor",
@@ -2082,7 +2082,9 @@
           "quien": [
             2,
             9,
-            12
+            10,
+            12,
+            13
           ]
         }
       ]

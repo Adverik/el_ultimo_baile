@@ -140,6 +140,14 @@
       "pct": 33
     },
     {
+      "personaje": "Manelhon Gargon",
+      "clase": "shaman",
+      "raider": true,
+      "nivel": 142,
+      "max": 225,
+      "pct": 33
+    },
+    {
       "personaje": "Dio Hotmetal",
       "clase": "hunter",
       "raider": true,
@@ -193,14 +201,6 @@
       "raider": false,
       "nivel": 129,
       "max": 150,
-      "pct": 33
-    },
-    {
-      "personaje": "Manelhon Gargon",
-      "clase": "shaman",
-      "raider": true,
-      "nivel": 129,
-      "max": 225,
       "pct": 33
     },
     {

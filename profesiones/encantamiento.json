@@ -39,7 +39,7 @@
       "personaje": "Vichyssoise Velon",
       "clase": "priest",
       "raider": false,
-      "nivel": 203,
+      "nivel": 219,
       "max": 225,
       "pct": 24
     },
@@ -79,7 +79,7 @@
       "personaje": "Aeloria Shadowsoul",
       "clase": "priest",
       "raider": false,
-      "nivel": 91,
+      "nivel": 92,
       "max": 150,
       "pct": 7
     },
@@ -4956,7 +4956,8 @@
             ]
           },
           "quien": [
-            0
+            0,
+            2
           ]
         },
         {
