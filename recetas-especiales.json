@@ -1,5 +1,5 @@
 {
-  "actualizado": "2026-12-15",
+  "actualizado": "2026-12-16",
   "recetas": [
     {
       "id": 55073,
@@ -336,10 +336,6 @@
           "clase": "warrior"
         },
         {
-          "n": "Mosu Warryn",
-          "clase": "warrior"
-        },
-        {
           "n": "Coloso Tempestad",
           "clase": "warrior"
         },
@@ -348,11 +344,11 @@
           "clase": "paladin"
         },
         {
-          "n": "Llamas Xx",
+          "n": "Espartaco Gladiador",
           "clase": "warrior"
         },
         {
-          "n": "Espartaco Gladiador",
+          "n": "Llamas Xx",
           "clase": "warrior"
         },
         {
@@ -1025,19 +1021,15 @@
       "profesion": "Herrería",
       "personajes": [
         {
-          "n": "Mosu Warryn",
-          "clase": "warrior"
-        },
-        {
           "n": "Coloso Tempestad",
           "clase": "warrior"
         },
         {
-          "n": "Llamas Xx",
+          "n": "Espartaco Gladiador",
           "clase": "warrior"
         },
         {
-          "n": "Espartaco Gladiador",
+          "n": "Llamas Xx",
           "clase": "warrior"
         },
         {
@@ -1404,54 +1396,6 @@
         {
           "n": "Hugo Forjaluz",
           "clase": "paladin"
-        }
-      ]
-    },
-    {
-      "id": 54706,
-      "n": "Leotardos de anillas de guardia",
-      "q": "rare",
-      "ico": "134668",
-      "reac": [
-        [
-          "Lingote de bronce",
-          6
-        ],
-        [
-          "Piedra de pulir burda",
-          2
-        ],
-        [
-          "Gema de las Sombras",
-          4
-        ]
-      ],
-      "obj": {
-        "arm": "176 armadura",
-        "id": 250494,
-        "ilvl": 25,
-        "lig": "Se liga al recogerlo",
-        "n": "Leotardos de anillas de guardia",
-        "q": "rare",
-        "ranura": "Piernas",
-        "req": 20,
-        "stats": [
-          "+5 fuerza",
-          "+9 aguante",
-          "+7 Defensa"
-        ],
-        "sub": "Mallas",
-        "venta": [
-          "0",
-          "19",
-          "54"
-        ]
-      },
-      "profesion": "Herrería",
-      "personajes": [
-        {
-          "n": "Mosu Warryn",
-          "clase": "warrior"
         }
       ]
     },
@@ -3549,6 +3493,10 @@
         {
           "n": "Manelhon Gargon",
           "clase": "shaman"
+        },
+        {
+          "n": "Edoras Duskranger",
+          "clase": "hunter"
         }
       ]
     },
@@ -4062,6 +4010,10 @@
         {
           "n": "Manelhon Gargon",
           "clase": "shaman"
+        },
+        {
+          "n": "Edoras Duskranger",
+          "clase": "hunter"
         }
       ]
     },
@@ -5923,6 +5875,59 @@
         {
           "n": "Thundrik Volgrim",
           "clase": "priest"
+        }
+      ]
+    },
+    {
+      "id": 55436,
+      "n": "Gonela brillante de filigrana",
+      "q": "rare",
+      "ico": "132667",
+      "reac": [
+        [
+          "Madeja de paño de lana",
+          8
+        ],
+        [
+          "Hilo refinado",
+          4
+        ],
+        [
+          "Tinte cerúleo",
+          2
+        ],
+        [
+          "Pirita",
+          2
+        ]
+      ],
+      "obj": {
+        "arm": "37 armadura",
+        "id": 253911,
+        "ilvl": 20,
+        "lig": "Se liga al recogerlo",
+        "n": "Gonela brillante de filigrana",
+        "q": "rare",
+        "ranura": "Pecho",
+        "req": 15,
+        "stats": [
+          "+5 intelecto",
+          "+4 aguante",
+          "+3 espíritu",
+          "+9 Daño Sagrado"
+        ],
+        "sub": "Tela",
+        "venta": [
+          "0",
+          "6",
+          "50"
+        ]
+      },
+      "profesion": "Sastrería",
+      "personajes": [
+        {
+          "n": "Rhyomen Sukuna",
+          "clase": "warlock"
         }
       ]
     },

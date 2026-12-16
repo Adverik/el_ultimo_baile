@@ -63,7 +63,7 @@
       "personaje": "Genethika Brisaveloz",
       "clase": "hunter",
       "raider": false,
-      "nivel": 248,
+      "nivel": 250,
       "max": 300,
       "pct": 33
     },
@@ -95,7 +95,7 @@
       "personaje": "Grimmjow Jaegerjakez",
       "clase": "druid",
       "raider": false,
-      "nivel": 113,
+      "nivel": 127,
       "max": 150,
       "pct": 33
     },

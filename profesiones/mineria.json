@@ -76,6 +76,14 @@
       "pct": 65
     },
     {
+      "personaje": "Miakkes Shadowbow",
+      "clase": "hunter",
+      "raider": false,
+      "nivel": 277,
+      "max": 300,
+      "pct": 65
+    },
+    {
       "personaje": "Espartaco Gladiador",
       "clase": "warrior",
       "raider": false,
@@ -84,26 +92,26 @@
       "pct": 71
     },
     {
-      "personaje": "Miakkes Shadowbow",
-      "clase": "hunter",
-      "raider": false,
-      "nivel": 257,
-      "max": 300,
-      "pct": 65
-    },
-    {
       "personaje": "Tanki Llo",
       "clase": "warlock",
       "raider": true,
-      "nivel": 250,
+      "nivel": 254,
       "max": 300,
-      "pct": 47
+      "pct": 53
+    },
+    {
+      "personaje": "Samael Thallanor",
+      "clase": "hunter",
+      "raider": true,
+      "nivel": 211,
+      "max": 300,
+      "pct": 53
     },
     {
       "personaje": "Tommy Durum",
       "clase": "druid",
       "raider": false,
-      "nivel": 209,
+      "nivel": 210,
       "max": 225,
       "pct": 12
     },
@@ -111,15 +119,7 @@
       "personaje": "Españoleitor Españoleitor",
       "clase": "warrior",
       "raider": false,
-      "nivel": 206,
-      "max": 225,
-      "pct": 53
-    },
-    {
-      "personaje": "Samael Thallanor",
-      "clase": "hunter",
-      "raider": true,
-      "nivel": 203,
+      "nivel": 208,
       "max": 225,
       "pct": 53
     },
@@ -135,7 +135,7 @@
       "personaje": "Arthas Yevon",
       "clase": "paladin",
       "raider": false,
-      "nivel": 179,
+      "nivel": 181,
       "max": 225,
       "pct": 47
     },
@@ -167,7 +167,7 @@
       "personaje": "Grimmjow Jaegerjakez",
       "clase": "druid",
       "raider": false,
-      "nivel": 110,
+      "nivel": 115,
       "max": 150,
       "pct": 29
     },
@@ -237,7 +237,7 @@
             9,
             10,
             11,
-            13,
+            12,
             14,
             15,
             16,
@@ -291,7 +291,7 @@
             9,
             10,
             11,
-            13,
+            12,
             14,
             15,
             16,
@@ -337,7 +337,7 @@
             8,
             9,
             10,
-            13,
+            12,
             14,
             15,
             16
@@ -380,7 +380,7 @@
             9,
             10,
             11,
-            13,
+            12,
             14,
             15,
             16,
@@ -426,7 +426,7 @@
             9,
             10,
             11,
-            13,
+            12,
             14,
             15,
             16,
@@ -478,7 +478,7 @@
             9,
             10,
             11,
-            13,
+            12,
             14,
             15,
             16
@@ -609,7 +609,7 @@
             9,
             10,
             11,
-            13,
+            12,
             14,
             15
           ]
@@ -674,7 +674,8 @@
             7,
             8,
             9,
-            10
+            10,
+            11
           ]
         },
         {
@@ -861,7 +862,7 @@
             "sub": "Otros"
           },
           "quien": [
-            9
+            10
           ]
         },
         {

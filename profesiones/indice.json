@@ -24,7 +24,7 @@
     "slug": "encantamiento",
     "nombre": "Encantamiento",
     "ico": "136244",
-    "artesanos": 14,
+    "artesanos": 15,
     "total": 262
   },
   {
@@ -38,7 +38,7 @@
     "slug": "herreria",
     "nombre": "Herrería",
     "ico": "136241",
-    "artesanos": 13,
+    "artesanos": 12,
     "total": 507
   },
   {

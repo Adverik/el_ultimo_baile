@@ -1,5 +1,5 @@
 {
-  "actualizado": "2026-12-15",
+  "actualizado": "2026-12-16",
   "artesanos": [
     {
       "personaje": "Aeloria Shadowsoul",
@@ -121,12 +121,12 @@
       "profesiones": [
         {
           "nombre": "Minería",
-          "nivel": 179,
+          "nivel": 181,
           "max": 225
         },
         {
           "nombre": "Herrería",
-          "nivel": 163,
+          "nivel": 169,
           "max": 225
         },
         {
@@ -320,7 +320,7 @@
         },
         {
           "nombre": "Desuello",
-          "nivel": 244,
+          "nivel": 245,
           "max": 300
         },
         {
@@ -529,7 +529,7 @@
       "profesiones": [
         {
           "nombre": "Sastrería",
-          "nivel": 299,
+          "nivel": 300,
           "max": 300
         },
         {
@@ -576,7 +576,7 @@
         },
         {
           "nombre": "Pesca",
-          "nivel": 159,
+          "nivel": 161,
           "max": 225
         },
         {
@@ -598,7 +598,7 @@
         },
         {
           "nombre": "Herrería",
-          "nivel": 213,
+          "nivel": 225,
           "max": 300
         },
         {
@@ -625,7 +625,7 @@
       "profesiones": [
         {
           "nombre": "Minería",
-          "nivel": 206,
+          "nivel": 208,
           "max": 225
         },
         {
@@ -645,7 +645,7 @@
         },
         {
           "nombre": "Primeros auxilios",
-          "nivel": 265,
+          "nivel": 267,
           "max": 300
         }
       ]
@@ -856,7 +856,7 @@
         },
         {
           "nombre": "Herboristería",
-          "nivel": 248,
+          "nivel": 250,
           "max": 300
         },
         {
@@ -883,12 +883,12 @@
       "profesiones": [
         {
           "nombre": "Minería",
-          "nivel": 110,
+          "nivel": 115,
           "max": 150
         },
         {
           "nombre": "Herboristería",
-          "nivel": 113,
+          "nivel": 127,
           "max": 150
         },
         {
@@ -984,7 +984,7 @@
         },
         {
           "nombre": "Cocina",
-          "nivel": 237,
+          "nivel": 253,
           "max": 300
         },
         {
@@ -1060,7 +1060,7 @@
       "profesiones": [
         {
           "nombre": "Sastrería",
-          "nivel": 203,
+          "nivel": 214,
           "max": 225
         },
         {
@@ -1178,7 +1178,7 @@
       "profesiones": [
         {
           "nombre": "Alquimia",
-          "nivel": 299,
+          "nivel": 300,
           "max": 300
         },
         {
@@ -1188,7 +1188,7 @@
         },
         {
           "nombre": "Cocina",
-          "nivel": 293,
+          "nivel": 297,
           "max": 300
         },
         {
@@ -1306,12 +1306,12 @@
       "profesiones": [
         {
           "nombre": "Minería",
-          "nivel": 257,
+          "nivel": 277,
           "max": 300
         },
         {
           "nombre": "Herrería",
-          "nivel": 226,
+          "nivel": 233,
           "max": 300
         },
         {
@@ -1349,13 +1349,13 @@
       "raider": false,
       "profesiones": [
         {
-          "nombre": "Minería",
-          "nivel": 300,
-          "max": 300
+          "nombre": "Encantamiento",
+          "nivel": 205,
+          "max": 225
         },
         {
-          "nombre": "Herrería",
-          "nivel": 243,
+          "nombre": "Minería",
+          "nivel": 300,
           "max": 300
         },
         {
@@ -1618,12 +1618,12 @@
         },
         {
           "nombre": "Minería",
-          "nivel": 203,
-          "max": 225
+          "nivel": 211,
+          "max": 300
         },
         {
           "nombre": "Cocina",
-          "nivel": 163,
+          "nivel": 178,
           "max": 225
         },
         {
@@ -1645,7 +1645,7 @@
       "profesiones": [
         {
           "nombre": "Sastrería",
-          "nivel": 247,
+          "nivel": 248,
           "max": 300
         },
         {
@@ -1790,7 +1790,7 @@
       "profesiones": [
         {
           "nombre": "Minería",
-          "nivel": 250,
+          "nivel": 254,
           "max": 300
         },
         {
@@ -1913,7 +1913,7 @@
       "profesiones": [
         {
           "nombre": "Minería",
-          "nivel": 209,
+          "nivel": 210,
           "max": 225
         },
         {
@@ -3555,7 +3555,8 @@
       "personajes": [
         "Coloso Tempestad",
         "Ildaren Belisar",
-        "Kroketa Torreja"
+        "Kroketa Torreja",
+        "Samael Thallanor"
       ]
     },
     {
@@ -3685,6 +3686,7 @@
         "Coloso Tempestad",
         "Dio Hotmetal",
         "Flexita Shadowsoul",
+        "Grimmjow Jaegerjakez",
         "Hugo Forjaluz",
         "Ildaren Belisar",
         "Kroketa Torreja",
@@ -4182,11 +4184,19 @@
       "profesion": "Cocina",
       "calidad": "common",
       "personajes": [
+        "Bartolo Tololo",
         "Breezy Reaver",
         "Edoras Duskranger",
+        "Espartaco Gladiador",
         "Flexita Shadowsoul",
+        "Ildaren Belisar",
+        "Kroketa Torreja",
+        "Manelhon Gargon",
         "Miakkes Shadowbow",
-        "Runa Ruina"
+        "Nimassus Pater",
+        "Runa Ruina",
+        "Sugar Papy",
+        "Tanki Llo"
       ]
     },
     {
@@ -4228,6 +4238,14 @@
       ]
     },
     {
+      "nombre": "Flank au Poivre",
+      "profesion": "Cocina",
+      "calidad": "common",
+      "personajes": [
+        "Sugar Papy"
+      ]
+    },
+    {
       "nombre": "Giant Clam Scorcho",
       "profesion": "Cocina",
       "calidad": "common",
@@ -4257,11 +4275,20 @@
       "profesion": "Cocina",
       "calidad": "common",
       "personajes": [
+        "Bartolo Tololo",
         "Breezy Reaver",
         "Edoras Duskranger",
+        "Espartaco Gladiador",
         "Flexita Shadowsoul",
+        "Ildaren Belisar",
+        "Kroketa Torreja",
+        "Manelhon Gargon",
         "Miakkes Shadowbow",
-        "Runa Ruina"
+        "Nimassus Pater",
+        "Runa Ruina",
+        "Sugar Papy",
+        "Tanki Llo",
+        "Tio Richard"
       ]
     },
     {
@@ -4723,6 +4750,7 @@
         "Espartaco Gladiador",
         "Finn Felagund",
         "Flexita Shadowsoul",
+        "Grimmjow Jaegerjakez",
         "Hugo Forjaluz",
         "Ibu Profenus",
         "Ildaren Belisar",
@@ -5088,6 +5116,7 @@
       "personajes": [
         "Archi Amnesia",
         "Arthas Yevon",
+        "Bartolo Tololo",
         "Betadine Pervinox",
         "Coloso Tempestad",
         "Cuzcu Aker",
@@ -5103,6 +5132,7 @@
         "Manelhon Gargon",
         "Miakkes Shadowbow",
         "Palmira Natblida",
+        "Samael Thallanor",
         "Sugar Papy",
         "Vichyssoise Velon"
       ]
@@ -5722,6 +5752,7 @@
         "Dum Bo",
         "Finn Felagund",
         "Kadeharz Apsus",
+        "Mosu Warryn",
         "Nimassus Pater",
         "Rhyomen Sukuna",
         "Saint Peligroxa",
@@ -5752,6 +5783,7 @@
         "Dum Bo",
         "Finn Felagund",
         "Kadeharz Apsus",
+        "Mosu Warryn",
         "Nimassus Pater",
         "Rhyomen Sukuna",
         "Saint Peligroxa",
@@ -6052,6 +6084,7 @@
         "Dum Bo",
         "Finn Felagund",
         "Kadeharz Apsus",
+        "Mosu Warryn",
         "Nimassus Pater",
         "Rhyomen Sukuna",
         "Saint Peligroxa",
@@ -6123,6 +6156,7 @@
       "calidad": "common",
       "personajes": [
         "Bartolo Tololo",
+        "Mosu Warryn",
         "Nimassus Pater"
       ]
     },
@@ -6162,6 +6196,7 @@
         "Dum Bo",
         "Finn Felagund",
         "Kadeharz Apsus",
+        "Mosu Warryn",
         "Nimassus Pater",
         "Rhyomen Sukuna",
         "Saint Peligroxa",
@@ -6274,6 +6309,7 @@
         "Bartolo Tololo",
         "Dum Bo",
         "Finn Felagund",
+        "Mosu Warryn",
         "Nimassus Pater",
         "Vichyssoise Velon"
       ]
@@ -6398,6 +6434,7 @@
         "Dum Bo",
         "Finn Felagund",
         "Kadeharz Apsus",
+        "Mosu Warryn",
         "Nimassus Pater",
         "Rhyomen Sukuna",
         "Saint Peligroxa",
@@ -6851,6 +6888,14 @@
       ]
     },
     {
+      "nombre": "Enchant Weapon - Icy Chill",
+      "profesion": "Encantamiento",
+      "calidad": "common",
+      "personajes": [
+        "Dum Bo"
+      ]
+    },
+    {
       "nombre": "Enchant Weapon - Insight",
       "profesion": "Encantamiento",
       "calidad": "common",
@@ -6948,6 +6993,7 @@
         "Dum Bo",
         "Finn Felagund",
         "Kadeharz Apsus",
+        "Mosu Warryn",
         "Nimassus Pater",
         "Rhyomen Sukuna",
         "Saint Peligroxa",
@@ -6977,6 +7023,7 @@
         "Dum Bo",
         "Finn Felagund",
         "Kadeharz Apsus",
+        "Mosu Warryn",
         "Nimassus Pater",
         "Rhyomen Sukuna",
         "Saint Peligroxa",
@@ -7005,6 +7052,7 @@
         "Dum Bo",
         "Finn Felagund",
         "Kadeharz Apsus",
+        "Mosu Warryn",
         "Nimassus Pater",
         "Rhyomen Sukuna",
         "Saint Peligroxa",
@@ -7041,6 +7089,7 @@
       "personajes": [
         "Dum Bo",
         "Finn Felagund",
+        "Mosu Warryn",
         "Vichyssoise Velon"
       ]
     },
@@ -7052,6 +7101,7 @@
         "Bartolo Tololo",
         "Dum Bo",
         "Finn Felagund",
+        "Mosu Warryn",
         "Nimassus Pater",
         "Vichyssoise Velon"
       ]
@@ -7066,6 +7116,7 @@
         "Dum Bo",
         "Finn Felagund",
         "Kadeharz Apsus",
+        "Mosu Warryn",
         "Nimassus Pater",
         "Rhyomen Sukuna",
         "Thundrik Volgrim",
@@ -7093,6 +7144,7 @@
         "Dum Bo",
         "Finn Felagund",
         "Kadeharz Apsus",
+        "Mosu Warryn",
         "Nimassus Pater",
         "Rhyomen Sukuna",
         "Saint Peligroxa",
@@ -7123,6 +7175,7 @@
         "Dum Bo",
         "Finn Felagund",
         "Kadeharz Apsus",
+        "Mosu Warryn",
         "Nimassus Pater",
         "Rhyomen Sukuna",
         "Saint Peligroxa",
@@ -7141,6 +7194,7 @@
         "Dum Bo",
         "Finn Felagund",
         "Kadeharz Apsus",
+        "Mosu Warryn",
         "Nimassus Pater",
         "Vichyssoise Velon"
       ]
@@ -7155,6 +7209,7 @@
         "Dum Bo",
         "Finn Felagund",
         "Kadeharz Apsus",
+        "Mosu Warryn",
         "Nimassus Pater",
         "Rhyomen Sukuna",
         "Saint Peligroxa",
@@ -7358,7 +7413,6 @@
         "Hugo Forjaluz",
         "Khyoraku Shunsui",
         "Llamas Xx",
-        "Mosu Warryn",
         "Tharindel Magnaluz"
       ]
     },
@@ -7423,7 +7477,6 @@
         "Hugo Forjaluz",
         "Khyoraku Shunsui",
         "Llamas Xx",
-        "Mosu Warryn",
         "Tharindel Magnaluz"
       ]
     },
@@ -7474,7 +7527,6 @@
         "Khyoraku Shunsui",
         "Llamas Xx",
         "Miakkes Shadowbow",
-        "Mosu Warryn",
         "Tharindel Magnaluz"
       ]
     },
@@ -7492,7 +7544,6 @@
         "Khyoraku Shunsui",
         "Llamas Xx",
         "Miakkes Shadowbow",
-        "Mosu Warryn",
         "Tharindel Magnaluz"
       ]
     },
@@ -7510,7 +7561,6 @@
         "Hugo Forjaluz",
         "Khyoraku Shunsui",
         "Llamas Xx",
-        "Mosu Warryn",
         "Tharindel Magnaluz"
       ]
     },
@@ -7562,7 +7612,6 @@
         "Khyoraku Shunsui",
         "Llamas Xx",
         "Miakkes Shadowbow",
-        "Mosu Warryn",
         "Tharindel Magnaluz"
       ]
     },
@@ -7582,7 +7631,6 @@
         "Khyoraku Shunsui",
         "Llamas Xx",
         "Miakkes Shadowbow",
-        "Mosu Warryn",
         "Tharindel Magnaluz"
       ]
     },
@@ -7600,7 +7648,6 @@
         "Khyoraku Shunsui",
         "Llamas Xx",
         "Miakkes Shadowbow",
-        "Mosu Warryn",
         "Tharindel Magnaluz"
       ]
     },
@@ -7619,7 +7666,6 @@
         "Khyoraku Shunsui",
         "Llamas Xx",
         "Miakkes Shadowbow",
-        "Mosu Warryn",
         "Tharindel Magnaluz"
       ]
     },
@@ -7683,7 +7729,6 @@
         "Hugo Forjaluz",
         "Khyoraku Shunsui",
         "Llamas Xx",
-        "Mosu Warryn",
         "Tharindel Magnaluz"
       ]
     },
@@ -7703,7 +7748,6 @@
         "Khyoraku Shunsui",
         "Llamas Xx",
         "Miakkes Shadowbow",
-        "Mosu Warryn",
         "Tharindel Magnaluz"
       ]
     },
@@ -7720,7 +7764,6 @@
         "Hugo Forjaluz",
         "Khyoraku Shunsui",
         "Llamas Xx",
-        "Mosu Warryn",
         "Tharindel Magnaluz"
       ]
     },
@@ -7766,8 +7809,7 @@
         "Althez Sendagris",
         "Coloso Tempestad",
         "Khyoraku Shunsui",
-        "Miakkes Shadowbow",
-        "Mosu Warryn"
+        "Miakkes Shadowbow"
       ]
     },
     {
@@ -7778,8 +7820,7 @@
         "Althez Sendagris",
         "Coloso Tempestad",
         "Khyoraku Shunsui",
-        "Miakkes Shadowbow",
-        "Mosu Warryn"
+        "Miakkes Shadowbow"
       ]
     },
     {
@@ -7788,8 +7829,7 @@
       "calidad": "common",
       "personajes": [
         "Coloso Tempestad",
-        "Khyoraku Shunsui",
-        "Mosu Warryn"
+        "Khyoraku Shunsui"
       ]
     },
     {
@@ -7806,7 +7846,6 @@
         "Hugo Forjaluz",
         "Khyoraku Shunsui",
         "Llamas Xx",
-        "Mosu Warryn",
         "Tharindel Magnaluz"
       ]
     },
@@ -7865,7 +7904,6 @@
         "Khyoraku Shunsui",
         "Llamas Xx",
         "Miakkes Shadowbow",
-        "Mosu Warryn",
         "Tharindel Magnaluz"
       ]
     },
@@ -7879,8 +7917,7 @@
         "Espartaco Gladiador",
         "Khyoraku Shunsui",
         "Llamas Xx",
-        "Miakkes Shadowbow",
-        "Mosu Warryn"
+        "Miakkes Shadowbow"
       ]
     },
     {
@@ -7892,8 +7929,7 @@
         "Espartaco Gladiador",
         "Khyoraku Shunsui",
         "Llamas Xx",
-        "Miakkes Shadowbow",
-        "Mosu Warryn"
+        "Miakkes Shadowbow"
       ]
     },
     {
@@ -7926,7 +7962,6 @@
         "Khyoraku Shunsui",
         "Llamas Xx",
         "Miakkes Shadowbow",
-        "Mosu Warryn",
         "Tharindel Magnaluz"
       ]
     },
@@ -7943,8 +7978,7 @@
         "Hugo Forjaluz",
         "Khyoraku Shunsui",
         "Llamas Xx",
-        "Miakkes Shadowbow",
-        "Mosu Warryn"
+        "Miakkes Shadowbow"
       ]
     },
     {
@@ -8019,14 +8053,6 @@
       ]
     },
     {
-      "nombre": "Guard's Chain Leggings",
-      "profesion": "Herrería",
-      "calidad": "rare",
-      "personajes": [
-        "Mosu Warryn"
-      ]
-    },
-    {
       "nombre": "Guard's Chain Shirt",
       "profesion": "Herrería",
       "calidad": "rare",
@@ -8077,8 +8103,7 @@
         "Coloso Tempestad",
         "Españoleitor Españoleitor",
         "Khyoraku Shunsui",
-        "Miakkes Shadowbow",
-        "Mosu Warryn"
+        "Miakkes Shadowbow"
       ]
     },
     {
@@ -8140,7 +8165,6 @@
         "Khyoraku Shunsui",
         "Llamas Xx",
         "Miakkes Shadowbow",
-        "Mosu Warryn",
         "Tharindel Magnaluz"
       ]
     },
@@ -8186,8 +8210,7 @@
         "Espartaco Gladiador",
         "Khyoraku Shunsui",
         "Llamas Xx",
-        "Miakkes Shadowbow",
-        "Mosu Warryn"
+        "Miakkes Shadowbow"
       ]
     },
     {
@@ -8234,7 +8257,6 @@
         "Khyoraku Shunsui",
         "Llamas Xx",
         "Miakkes Shadowbow",
-        "Mosu Warryn",
         "Tharindel Magnaluz"
       ]
     },
@@ -8252,7 +8274,6 @@
         "Khyoraku Shunsui",
         "Llamas Xx",
         "Miakkes Shadowbow",
-        "Mosu Warryn",
         "Tharindel Magnaluz"
       ]
     },
@@ -8311,7 +8332,6 @@
         "Khyoraku Shunsui",
         "Llamas Xx",
         "Miakkes Shadowbow",
-        "Mosu Warryn",
         "Tharindel Magnaluz"
       ]
     },
@@ -8322,8 +8342,7 @@
       "personajes": [
         "Althez Sendagris",
         "Khyoraku Shunsui",
-        "Miakkes Shadowbow",
-        "Mosu Warryn"
+        "Miakkes Shadowbow"
       ]
     },
     {
@@ -8372,8 +8391,7 @@
       "personajes": [
         "Espartaco Gladiador",
         "Llamas Xx",
-        "Miakkes Shadowbow",
-        "Mosu Warryn"
+        "Miakkes Shadowbow"
       ]
     },
     {
@@ -8423,16 +8441,7 @@
         "Coloso Tempestad",
         "Espartaco Gladiador",
         "Khyoraku Shunsui",
-        "Llamas Xx",
-        "Mosu Warryn"
-      ]
-    },
-    {
-      "nombre": "Mithril Shield Spike",
-      "profesion": "Herrería",
-      "calidad": "uncommon",
-      "personajes": [
-        "Mosu Warryn"
+        "Llamas Xx"
       ]
     },
     {
@@ -8441,8 +8450,7 @@
       "calidad": "uncommon",
       "personajes": [
         "Coloso Tempestad",
-        "Khyoraku Shunsui",
-        "Mosu Warryn"
+        "Khyoraku Shunsui"
       ]
     },
     {
@@ -8467,6 +8475,14 @@
         "Españoleitor Españoleitor",
         "Khyoraku Shunsui",
         "Llamas Xx"
+      ]
+    },
+    {
+      "nombre": "Ornate Mithril Boots",
+      "profesion": "Herrería",
+      "calidad": "uncommon",
+      "personajes": [
+        "Espartaco Gladiador"
       ]
     },
     {
@@ -8527,7 +8543,6 @@
         "Khyoraku Shunsui",
         "Llamas Xx",
         "Miakkes Shadowbow",
-        "Mosu Warryn",
         "Tharindel Magnaluz"
       ]
     },
@@ -8617,7 +8632,6 @@
         "Hugo Forjaluz",
         "Khyoraku Shunsui",
         "Miakkes Shadowbow",
-        "Mosu Warryn",
         "Tharindel Magnaluz"
       ]
     },
@@ -8635,7 +8649,6 @@
         "Khyoraku Shunsui",
         "Llamas Xx",
         "Miakkes Shadowbow",
-        "Mosu Warryn",
         "Tharindel Magnaluz"
       ]
     },
@@ -8654,7 +8667,6 @@
         "Khyoraku Shunsui",
         "Llamas Xx",
         "Miakkes Shadowbow",
-        "Mosu Warryn",
         "Tharindel Magnaluz"
       ]
     },
@@ -8672,7 +8684,6 @@
         "Khyoraku Shunsui",
         "Llamas Xx",
         "Miakkes Shadowbow",
-        "Mosu Warryn",
         "Tharindel Magnaluz"
       ]
     },
@@ -8702,7 +8713,6 @@
         "Khyoraku Shunsui",
         "Llamas Xx",
         "Miakkes Shadowbow",
-        "Mosu Warryn",
         "Tharindel Magnaluz"
       ]
     },
@@ -8722,7 +8732,6 @@
         "Khyoraku Shunsui",
         "Llamas Xx",
         "Miakkes Shadowbow",
-        "Mosu Warryn",
         "Tharindel Magnaluz"
       ]
     },
@@ -8742,7 +8751,6 @@
         "Khyoraku Shunsui",
         "Llamas Xx",
         "Miakkes Shadowbow",
-        "Mosu Warryn",
         "Tharindel Magnaluz"
       ]
     },
@@ -8762,7 +8770,6 @@
         "Khyoraku Shunsui",
         "Llamas Xx",
         "Miakkes Shadowbow",
-        "Mosu Warryn",
         "Tharindel Magnaluz"
       ]
     },
@@ -8782,7 +8789,6 @@
         "Khyoraku Shunsui",
         "Llamas Xx",
         "Miakkes Shadowbow",
-        "Mosu Warryn",
         "Tharindel Magnaluz"
       ]
     },
@@ -8800,7 +8806,6 @@
         "Hugo Forjaluz",
         "Khyoraku Shunsui",
         "Llamas Xx",
-        "Mosu Warryn",
         "Tharindel Magnaluz"
       ]
     },
@@ -8830,7 +8835,6 @@
         "Khyoraku Shunsui",
         "Llamas Xx",
         "Miakkes Shadowbow",
-        "Mosu Warryn",
         "Tharindel Magnaluz"
       ]
     },
@@ -8848,7 +8852,6 @@
         "Hugo Forjaluz",
         "Khyoraku Shunsui",
         "Llamas Xx",
-        "Mosu Warryn",
         "Tharindel Magnaluz"
       ]
     },
@@ -8861,8 +8864,7 @@
         "Coloso Tempestad",
         "Espartaco Gladiador",
         "Españoleitor Españoleitor",
-        "Llamas Xx",
-        "Mosu Warryn"
+        "Llamas Xx"
       ]
     },
     {
@@ -8897,7 +8899,6 @@
         "Khyoraku Shunsui",
         "Llamas Xx",
         "Miakkes Shadowbow",
-        "Mosu Warryn",
         "Tharindel Magnaluz"
       ]
     },
@@ -8953,7 +8954,6 @@
         "Khyoraku Shunsui",
         "Llamas Xx",
         "Miakkes Shadowbow",
-        "Mosu Warryn",
         "Tharindel Magnaluz"
       ]
     },
@@ -8972,7 +8972,6 @@
         "Khyoraku Shunsui",
         "Llamas Xx",
         "Miakkes Shadowbow",
-        "Mosu Warryn",
         "Tharindel Magnaluz"
       ]
     },
@@ -8988,7 +8987,6 @@
         "Hugo Forjaluz",
         "Khyoraku Shunsui",
         "Llamas Xx",
-        "Mosu Warryn",
         "Tharindel Magnaluz"
       ]
     },
@@ -9013,7 +9011,6 @@
         "Hugo Forjaluz",
         "Khyoraku Shunsui",
         "Llamas Xx",
-        "Mosu Warryn",
         "Tharindel Magnaluz"
       ]
     },
@@ -9023,8 +9020,7 @@
       "calidad": "uncommon",
       "personajes": [
         "Españoleitor Españoleitor",
-        "Miakkes Shadowbow",
-        "Mosu Warryn"
+        "Miakkes Shadowbow"
       ]
     },
     {
@@ -9046,8 +9042,7 @@
         "Espartaco Gladiador",
         "Khyoraku Shunsui",
         "Llamas Xx",
-        "Miakkes Shadowbow",
-        "Mosu Warryn"
+        "Miakkes Shadowbow"
       ]
     },
     {
@@ -9056,8 +9051,7 @@
       "calidad": "uncommon",
       "personajes": [
         "Coloso Tempestad",
-        "Miakkes Shadowbow",
-        "Mosu Warryn"
+        "Miakkes Shadowbow"
       ]
     },
     {
@@ -9070,8 +9064,7 @@
         "Espartaco Gladiador",
         "Khyoraku Shunsui",
         "Llamas Xx",
-        "Miakkes Shadowbow",
-        "Mosu Warryn"
+        "Miakkes Shadowbow"
       ]
     },
     {
@@ -9082,8 +9075,7 @@
         "Coloso Tempestad",
         "Espartaco Gladiador",
         "Khyoraku Shunsui",
-        "Llamas Xx",
-        "Mosu Warryn"
+        "Llamas Xx"
       ]
     },
     {
@@ -9106,8 +9098,7 @@
         "Espartaco Gladiador",
         "Khyoraku Shunsui",
         "Llamas Xx",
-        "Miakkes Shadowbow",
-        "Mosu Warryn"
+        "Miakkes Shadowbow"
       ]
     },
     {
@@ -9182,14 +9173,6 @@
       ]
     },
     {
-      "nombre": "Thorium Armor",
-      "profesion": "Herrería",
-      "calidad": "uncommon",
-      "personajes": [
-        "Mosu Warryn"
-      ]
-    },
-    {
       "nombre": "Truesilver Rod",
       "profesion": "Herrería",
       "calidad": "common",
@@ -9197,8 +9180,7 @@
         "Coloso Tempestad",
         "Espartaco Gladiador",
         "Khyoraku Shunsui",
-        "Miakkes Shadowbow",
-        "Mosu Warryn"
+        "Miakkes Shadowbow"
       ]
     },
     {
@@ -9210,8 +9192,7 @@
         "Espartaco Gladiador",
         "Khyoraku Shunsui",
         "Llamas Xx",
-        "Miakkes Shadowbow",
-        "Mosu Warryn"
+        "Miakkes Shadowbow"
       ]
     },
     {
@@ -10540,6 +10521,7 @@
         "Llamas Xx",
         "Miakkes Shadowbow",
         "Mosu Warryn",
+        "Samael Thallanor",
         "Tanki Llo"
       ]
     },
@@ -10553,7 +10535,6 @@
         "Españoleitor Españoleitor",
         "Hugo Forjaluz",
         "Jonaver Legends",
-        "Samael Thallanor",
         "Tharindel Magnaluz",
         "Tommy Durum"
       ]
@@ -10789,7 +10770,8 @@
         "La Pety",
         "Llamas Xx",
         "Miakkes Shadowbow",
-        "Mosu Warryn"
+        "Mosu Warryn",
+        "Tanki Llo"
       ]
     },
     {
@@ -10968,6 +10950,7 @@
       "profesion": "Peletería",
       "calidad": "uncommon",
       "personajes": [
+        "Edoras Duskranger",
         "Manelhon Gargon"
       ]
     },
@@ -11269,6 +11252,7 @@
       "profesion": "Peletería",
       "calidad": "rare",
       "personajes": [
+        "Edoras Duskranger",
         "Manelhon Gargon"
       ]
     },
@@ -11277,6 +11261,7 @@
       "profesion": "Peletería",
       "calidad": "rare",
       "personajes": [
+        "Edoras Duskranger",
         "Manelhon Gargon"
       ]
     },
@@ -12405,6 +12390,14 @@
       ]
     },
     {
+      "nombre": "Runic Leather Armor",
+      "profesion": "Peletería",
+      "calidad": "uncommon",
+      "personajes": [
+        "Manelhon Gargon"
+      ]
+    },
+    {
       "nombre": "Runic Leather Gauntlets",
       "profesion": "Peletería",
       "calidad": "uncommon",
@@ -12994,8 +12987,17 @@
       "calidad": "uncommon",
       "personajes": [
         "Ildaren Belisar",
+        "Kroketa Torreja",
         "Manelhon Gargon",
         "Palmira Natblida"
+      ]
+    },
+    {
+      "nombre": "Winter Boots",
+      "profesion": "Peletería",
+      "calidad": "common",
+      "personajes": [
+        "Manelhon Gargon"
       ]
     },
     {
@@ -13633,6 +13635,9 @@
       "calidad": "common",
       "personajes": [
         "Dum Bo",
+        "Edoras Duskranger",
+        "Flexita Shadowsoul",
+        "Layrela Rondanit",
         "Llamas Xx",
         "Mosu Warryn",
         "Runa Ruina",
@@ -14381,6 +14386,14 @@
       ]
     },
     {
+      "nombre": "Bottomless Reagent Bag",
+      "profesion": "Sastrería",
+      "calidad": "common",
+      "personajes": [
+        "Dum Bo"
+      ]
+    },
+    {
       "nombre": "Bright Yellow Shirt",
       "profesion": "Sastrería",
       "calidad": "common",
@@ -14930,6 +14943,14 @@
       ]
     },
     {
+      "nombre": "Filigreed Shining Gown",
+      "profesion": "Sastrería",
+      "calidad": "rare",
+      "personajes": [
+        "Rhyomen Sukuna"
+      ]
+    },
+    {
       "nombre": "Filigreed Shining Leggings",
       "profesion": "Sastrería",
       "calidad": "rare",
@@ -15362,6 +15383,7 @@
       "profesion": "Sastrería",
       "calidad": "common",
       "personajes": [
+        "Bartolo Tololo",
         "Dum Bo",
         "Vichyssoise Velon"
       ]
@@ -15505,6 +15527,14 @@
         "Rhyomen Sukuna",
         "Señor Ollivander",
         "Vichyssoise Velon"
+      ]
+    },
+    {
+      "nombre": "Loom",
+      "profesion": "Sastrería",
+      "calidad": "common",
+      "personajes": [
+        "Dum Bo"
       ]
     },
     {
@@ -16334,6 +16364,7 @@
       "calidad": "common",
       "personajes": [
         "Archi Amnesia",
+        "Bartolo Tololo",
         "Vichyssoise Velon"
       ]
     },
@@ -16343,6 +16374,7 @@
       "calidad": "common",
       "personajes": [
         "Archi Amnesia",
+        "Bartolo Tololo",
         "Finn Felagund",
         "Vichyssoise Velon"
       ]
@@ -16352,6 +16384,7 @@
       "profesion": "Sastrería",
       "calidad": "common",
       "personajes": [
+        "Bartolo Tololo",
         "Vichyssoise Velon"
       ]
     },

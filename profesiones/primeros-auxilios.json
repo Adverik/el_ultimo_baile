@@ -33,7 +33,7 @@
       "raider": true,
       "nivel": 300,
       "max": 300,
-      "pct": 56
+      "pct": 59
     },
     {
       "personaje": "Flexita Shadowsoul",
@@ -41,7 +41,7 @@
       "raider": false,
       "nivel": 300,
       "max": 300,
-      "pct": 66
+      "pct": 69
     },
     {
       "personaje": "Ildaren Belisar",
@@ -73,7 +73,7 @@
       "raider": true,
       "nivel": 300,
       "max": 300,
-      "pct": 66
+      "pct": 69
     },
     {
       "personaje": "Llamas Xx",
@@ -119,7 +119,7 @@
       "personaje": "Españoleitor Españoleitor",
       "clase": "warrior",
       "raider": false,
-      "nivel": 265,
+      "nivel": 267,
       "max": 300,
       "pct": 47
     },
@@ -2081,6 +2081,9 @@
           },
           "quien": [
             2,
+            3,
+            4,
+            8,
             9,
             10,
             12,
