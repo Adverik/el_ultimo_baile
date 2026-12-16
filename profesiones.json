@@ -67,7 +67,7 @@
       "profesiones": [
         {
           "nombre": "Sastrería",
-          "nivel": 197,
+          "nivel": 203,
           "max": 225
         },
         {
@@ -416,7 +416,7 @@
         },
         {
           "nombre": "Herrería",
-          "nivel": 241,
+          "nivel": 257,
           "max": 300
         },
         {
@@ -561,7 +561,7 @@
       "profesiones": [
         {
           "nombre": "Peletería",
-          "nivel": 244,
+          "nivel": 265,
           "max": 300
         },
         {
@@ -625,7 +625,7 @@
       "profesiones": [
         {
           "nombre": "Minería",
-          "nivel": 208,
+          "nivel": 211,
           "max": 225
         },
         {
@@ -957,7 +957,7 @@
         },
         {
           "nombre": "Cocina",
-          "nivel": 225,
+          "nivel": 243,
           "max": 300
         },
         {
@@ -974,7 +974,7 @@
       "profesiones": [
         {
           "nombre": "Peletería",
-          "nivel": 254,
+          "nivel": 264,
           "max": 300
         },
         {
@@ -984,7 +984,7 @@
         },
         {
           "nombre": "Cocina",
-          "nivel": 253,
+          "nivel": 279,
           "max": 300
         },
         {
@@ -1060,8 +1060,8 @@
       "profesiones": [
         {
           "nombre": "Sastrería",
-          "nivel": 214,
-          "max": 225
+          "nivel": 219,
+          "max": 300
         },
         {
           "nombre": "Encantamiento",
@@ -1306,12 +1306,12 @@
       "profesiones": [
         {
           "nombre": "Minería",
-          "nivel": 277,
+          "nivel": 289,
           "max": 300
         },
         {
           "nombre": "Herrería",
-          "nivel": 233,
+          "nivel": 240,
           "max": 300
         },
         {
@@ -1350,8 +1350,8 @@
       "profesiones": [
         {
           "nombre": "Encantamiento",
-          "nivel": 205,
-          "max": 225
+          "nivel": 250,
+          "max": 300
         },
         {
           "nombre": "Minería",
@@ -1554,7 +1554,7 @@
       "profesiones": [
         {
           "nombre": "Peletería",
-          "nivel": 281,
+          "nivel": 300,
           "max": 300
         },
         {
@@ -1569,7 +1569,7 @@
         },
         {
           "nombre": "Primeros auxilios",
-          "nivel": 290,
+          "nivel": 293,
           "max": 300
         }
       ]
@@ -1790,7 +1790,7 @@
       "profesiones": [
         {
           "nombre": "Minería",
-          "nivel": 254,
+          "nivel": 256,
           "max": 300
         },
         {
@@ -2135,6 +2135,7 @@
       "personajes": [
         "Betadine Pervinox",
         "Dio Hotmetal",
+        "Ibu Profenus",
         "Sugar Papy"
       ]
     },
@@ -3442,6 +3443,7 @@
       "profesion": "Cocina",
       "calidad": "common",
       "personajes": [
+        "Dum Bo",
         "Runa Ruina"
       ]
     },
@@ -4186,10 +4188,13 @@
       "personajes": [
         "Bartolo Tololo",
         "Breezy Reaver",
+        "Coloso Tempestad",
+        "Dum Bo",
         "Edoras Duskranger",
         "Espartaco Gladiador",
         "Flexita Shadowsoul",
         "Ildaren Belisar",
+        "Kadeharz Apsus",
         "Kroketa Torreja",
         "Manelhon Gargon",
         "Miakkes Shadowbow",
@@ -4277,14 +4282,18 @@
       "personajes": [
         "Bartolo Tololo",
         "Breezy Reaver",
+        "Coloso Tempestad",
+        "Dum Bo",
         "Edoras Duskranger",
         "Espartaco Gladiador",
         "Flexita Shadowsoul",
         "Ildaren Belisar",
+        "Kadeharz Apsus",
         "Kroketa Torreja",
         "Manelhon Gargon",
         "Miakkes Shadowbow",
         "Nimassus Pater",
+        "Rosaleda Malaguista",
         "Runa Ruina",
         "Sugar Papy",
         "Tanki Llo",
@@ -4375,6 +4384,7 @@
         "Mosu Warryn",
         "Palmira Natblida",
         "Reaper Dead",
+        "Rosaleda Malaguista",
         "Sugar Papy",
         "Vichyssoise Velon"
       ]
@@ -4417,6 +4427,7 @@
       "calidad": "common",
       "personajes": [
         "Coloso Tempestad",
+        "Dum Bo",
         "Edoras Duskranger",
         "Finn Felagund",
         "Layrela Rondanit",
@@ -4607,6 +4618,7 @@
         "La Pety",
         "Miakkes Shadowbow",
         "Rosaleda Malaguista",
+        "Tharindel Magnaluz",
         "Vamagu Xysy",
         "Vichyssoise Velon"
       ]
@@ -4642,6 +4654,7 @@
       "profesion": "Cocina",
       "calidad": "common",
       "personajes": [
+        "Dum Bo",
         "Runa Ruina"
       ]
     },
@@ -4690,6 +4703,7 @@
       "profesion": "Cocina",
       "calidad": "common",
       "personajes": [
+        "Dum Bo",
         "Runa Ruina"
       ]
     },
@@ -4856,10 +4870,19 @@
       "personajes": [
         "Althez Sendagris",
         "Coloso Tempestad",
+        "Dum Bo",
         "Edoras Duskranger",
         "Finn Felagund",
         "Llamas Xx",
         "Mosu Warryn",
+        "Sugar Papy"
+      ]
+    },
+    {
+      "nombre": "Prehistoric Pulled Raptor",
+      "profesion": "Cocina",
+      "calidad": "common",
+      "personajes": [
         "Sugar Papy"
       ]
     },
@@ -5807,7 +5830,8 @@
       "calidad": "common",
       "personajes": [
         "Dum Bo",
-        "Finn Felagund"
+        "Finn Felagund",
+        "Mosu Warryn"
       ]
     },
     {
@@ -5818,6 +5842,7 @@
         "Bartolo Tololo",
         "Dum Bo",
         "Finn Felagund",
+        "Mosu Warryn",
         "Vichyssoise Velon"
       ]
     },
@@ -5830,6 +5855,7 @@
         "Dum Bo",
         "Finn Felagund",
         "Kadeharz Apsus",
+        "Mosu Warryn",
         "Vichyssoise Velon"
       ]
     },
@@ -5872,6 +5898,7 @@
         "Dum Bo",
         "Finn Felagund",
         "Kadeharz Apsus",
+        "Mosu Warryn",
         "Nimassus Pater",
         "Rhyomen Sukuna",
         "Saint Peligroxa",
@@ -5900,7 +5927,8 @@
       "calidad": "common",
       "personajes": [
         "Dum Bo",
-        "Finn Felagund"
+        "Finn Felagund",
+        "Mosu Warryn"
       ]
     },
     {
@@ -5929,6 +5957,7 @@
         "Bartolo Tololo",
         "Dum Bo",
         "Finn Felagund",
+        "Mosu Warryn",
         "Vichyssoise Velon"
       ]
     },
@@ -5950,6 +5979,7 @@
         "Bartolo Tololo",
         "Dum Bo",
         "Finn Felagund",
+        "Mosu Warryn",
         "Vichyssoise Velon"
       ]
     },
@@ -5972,6 +6002,7 @@
         "Bartolo Tololo",
         "Dum Bo",
         "Finn Felagund",
+        "Mosu Warryn",
         "Nimassus Pater"
       ]
     },
@@ -5984,6 +6015,7 @@
         "Dum Bo",
         "Finn Felagund",
         "Kadeharz Apsus",
+        "Mosu Warryn",
         "Nimassus Pater",
         "Rhyomen Sukuna",
         "Saint Peligroxa",
@@ -6016,6 +6048,7 @@
         "Bartolo Tololo",
         "Dum Bo",
         "Finn Felagund",
+        "Mosu Warryn",
         "Nimassus Pater"
       ]
     },
@@ -6051,6 +6084,7 @@
       "calidad": "common",
       "personajes": [
         "Dum Bo",
+        "Mosu Warryn",
         "Nimassus Pater"
       ]
     },
@@ -6061,6 +6095,7 @@
       "personajes": [
         "Dum Bo",
         "Finn Felagund",
+        "Mosu Warryn",
         "Nimassus Pater"
       ]
     },
@@ -6102,6 +6137,7 @@
         "Bartolo Tololo",
         "Dum Bo",
         "Finn Felagund",
+        "Mosu Warryn",
         "Nimassus Pater"
       ]
     },
@@ -6122,6 +6158,7 @@
         "Dum Bo",
         "Finn Felagund",
         "Kadeharz Apsus",
+        "Mosu Warryn",
         "Nimassus Pater",
         "Vichyssoise Velon"
       ]
@@ -6144,6 +6181,7 @@
         "Dum Bo",
         "Finn Felagund",
         "Kadeharz Apsus",
+        "Mosu Warryn",
         "Nimassus Pater",
         "Rhyomen Sukuna",
         "Saint Peligroxa",
@@ -6179,6 +6217,7 @@
         "Dum Bo",
         "Finn Felagund",
         "Kadeharz Apsus",
+        "Mosu Warryn",
         "Nimassus Pater",
         "Rhyomen Sukuna",
         "Vichyssoise Velon"
@@ -6225,6 +6264,7 @@
         "Dum Bo",
         "Finn Felagund",
         "Kadeharz Apsus",
+        "Mosu Warryn",
         "Nimassus Pater",
         "Rhyomen Sukuna",
         "Vaporeta Pizpireta",
@@ -6250,6 +6290,7 @@
         "Bartolo Tololo",
         "Dum Bo",
         "Finn Felagund",
+        "Mosu Warryn",
         "Vichyssoise Velon"
       ]
     },
@@ -6261,6 +6302,7 @@
         "Bartolo Tololo",
         "Dum Bo",
         "Finn Felagund",
+        "Mosu Warryn",
         "Vichyssoise Velon"
       ]
     },
@@ -6272,6 +6314,7 @@
         "Bartolo Tololo",
         "Dum Bo",
         "Finn Felagund",
+        "Mosu Warryn",
         "Vichyssoise Velon"
       ]
     },
@@ -6322,6 +6365,7 @@
         "Bartolo Tololo",
         "Dum Bo",
         "Finn Felagund",
+        "Mosu Warryn",
         "Vichyssoise Velon"
       ]
     },
@@ -6336,6 +6380,7 @@
         "Dum Bo",
         "Finn Felagund",
         "Kadeharz Apsus",
+        "Mosu Warryn",
         "Nimassus Pater",
         "Rhyomen Sukuna",
         "Saint Peligroxa",
@@ -6353,6 +6398,7 @@
         "Dum Bo",
         "Finn Felagund",
         "Kadeharz Apsus",
+        "Mosu Warryn",
         "Nimassus Pater",
         "Rhyomen Sukuna",
         "Vichyssoise Velon"
@@ -6367,6 +6413,7 @@
         "Dum Bo",
         "Finn Felagund",
         "Kadeharz Apsus",
+        "Mosu Warryn",
         "Vichyssoise Velon"
       ]
     },
@@ -6380,6 +6427,7 @@
         "Dum Bo",
         "Finn Felagund",
         "Kadeharz Apsus",
+        "Mosu Warryn",
         "Nimassus Pater",
         "Rhyomen Sukuna",
         "Saint Peligroxa",
@@ -6394,6 +6442,7 @@
         "Bartolo Tololo",
         "Dum Bo",
         "Finn Felagund",
+        "Mosu Warryn",
         "Vichyssoise Velon"
       ]
     },
@@ -6417,6 +6466,7 @@
         "Dum Bo",
         "Finn Felagund",
         "Kadeharz Apsus",
+        "Mosu Warryn",
         "Nimassus Pater",
         "Rhyomen Sukuna",
         "Saint Peligroxa",
@@ -6452,6 +6502,7 @@
         "Dum Bo",
         "Finn Felagund",
         "Kadeharz Apsus",
+        "Mosu Warryn",
         "Nimassus Pater",
         "Vichyssoise Velon"
       ]
@@ -6465,6 +6516,7 @@
         "Dum Bo",
         "Finn Felagund",
         "Kadeharz Apsus",
+        "Mosu Warryn",
         "Nimassus Pater",
         "Rhyomen Sukuna",
         "Saint Peligroxa",
@@ -6478,6 +6530,7 @@
       "personajes": [
         "Dum Bo",
         "Finn Felagund",
+        "Mosu Warryn",
         "Nimassus Pater"
       ]
     },
@@ -6488,6 +6541,7 @@
       "personajes": [
         "Dum Bo",
         "Finn Felagund",
+        "Mosu Warryn",
         "Nimassus Pater"
       ]
     },
@@ -6499,6 +6553,7 @@
         "Bartolo Tololo",
         "Dum Bo",
         "Finn Felagund",
+        "Mosu Warryn",
         "Nimassus Pater"
       ]
     },
@@ -6510,6 +6565,7 @@
         "Bartolo Tololo",
         "Dum Bo",
         "Finn Felagund",
+        "Mosu Warryn",
         "Vichyssoise Velon"
       ]
     },
@@ -6521,6 +6577,7 @@
         "Bartolo Tololo",
         "Dum Bo",
         "Finn Felagund",
+        "Mosu Warryn",
         "Vichyssoise Velon"
       ]
     },
@@ -6531,7 +6588,8 @@
       "personajes": [
         "Bartolo Tololo",
         "Dum Bo",
-        "Finn Felagund"
+        "Finn Felagund",
+        "Mosu Warryn"
       ]
     },
     {
@@ -6551,6 +6609,7 @@
         "Dum Bo",
         "Finn Felagund",
         "Kadeharz Apsus",
+        "Mosu Warryn",
         "Nimassus Pater",
         "Rhyomen Sukuna",
         "Vichyssoise Velon"
@@ -6565,6 +6624,7 @@
         "Dum Bo",
         "Finn Felagund",
         "Kadeharz Apsus",
+        "Mosu Warryn",
         "Nimassus Pater",
         "Rhyomen Sukuna",
         "Saint Peligroxa",
@@ -6600,6 +6660,7 @@
         "Dum Bo",
         "Finn Felagund",
         "Kadeharz Apsus",
+        "Mosu Warryn",
         "Nimassus Pater",
         "Rhyomen Sukuna",
         "Vichyssoise Velon"
@@ -6615,6 +6676,7 @@
         "Dum Bo",
         "Finn Felagund",
         "Kadeharz Apsus",
+        "Mosu Warryn",
         "Nimassus Pater",
         "Rhyomen Sukuna",
         "Saint Peligroxa",
@@ -6629,7 +6691,8 @@
       "personajes": [
         "Bartolo Tololo",
         "Dum Bo",
-        "Finn Felagund"
+        "Finn Felagund",
+        "Mosu Warryn"
       ]
     },
     {
@@ -6658,6 +6721,7 @@
         "Bartolo Tololo",
         "Dum Bo",
         "Finn Felagund",
+        "Mosu Warryn",
         "Nimassus Pater"
       ]
     },
@@ -6708,6 +6772,7 @@
       "personajes": [
         "Dum Bo",
         "Finn Felagund",
+        "Mosu Warryn",
         "Nimassus Pater"
       ]
     },
@@ -6728,6 +6793,7 @@
         "Bartolo Tololo",
         "Dum Bo",
         "Finn Felagund",
+        "Mosu Warryn",
         "Nimassus Pater"
       ]
     },
@@ -6769,7 +6835,8 @@
       "calidad": "common",
       "personajes": [
         "Dum Bo",
-        "Finn Felagund"
+        "Finn Felagund",
+        "Mosu Warryn"
       ]
     },
     {
@@ -6791,6 +6858,7 @@
         "Dum Bo",
         "Finn Felagund",
         "Kadeharz Apsus",
+        "Mosu Warryn",
         "Nimassus Pater",
         "Rhyomen Sukuna",
         "Vichyssoise Velon"
@@ -6804,6 +6872,7 @@
         "Bartolo Tololo",
         "Dum Bo",
         "Finn Felagund",
+        "Mosu Warryn",
         "Vichyssoise Velon"
       ]
     },
@@ -6816,6 +6885,7 @@
         "Dum Bo",
         "Finn Felagund",
         "Kadeharz Apsus",
+        "Mosu Warryn",
         "Nimassus Pater",
         "Rhyomen Sukuna",
         "Saint Peligroxa",
@@ -6830,6 +6900,7 @@
         "Bartolo Tololo",
         "Dum Bo",
         "Finn Felagund",
+        "Mosu Warryn",
         "Vichyssoise Velon"
       ]
     },
@@ -6884,6 +6955,7 @@
       "personajes": [
         "Dum Bo",
         "Finn Felagund",
+        "Mosu Warryn",
         "Nimassus Pater"
       ]
     },
@@ -6914,6 +6986,14 @@
       ]
     },
     {
+      "nombre": "Enchant Weapon - Lesser Elemental Slayer",
+      "profesion": "Encantamiento",
+      "calidad": "common",
+      "personajes": [
+        "Dum Bo"
+      ]
+    },
+    {
       "nombre": "Enchant Weapon - Lesser Striking",
       "profesion": "Encantamiento",
       "calidad": "common",
@@ -6922,6 +7002,7 @@
         "Dum Bo",
         "Finn Felagund",
         "Kadeharz Apsus",
+        "Mosu Warryn",
         "Vichyssoise Velon"
       ]
     },
@@ -6946,6 +7027,7 @@
         "Dum Bo",
         "Finn Felagund",
         "Kadeharz Apsus",
+        "Mosu Warryn",
         "Nimassus Pater",
         "Rhyomen Sukuna",
         "Saint Peligroxa",
@@ -6968,6 +7050,7 @@
         "Bartolo Tololo",
         "Dum Bo",
         "Finn Felagund",
+        "Mosu Warryn",
         "Nimassus Pater",
         "Vichyssoise Velon"
       ]
@@ -6979,6 +7062,7 @@
       "personajes": [
         "Dum Bo",
         "Finn Felagund",
+        "Mosu Warryn",
         "Nimassus Pater"
       ]
     },
@@ -7009,6 +7093,7 @@
       "personajes": [
         "Dum Bo",
         "Finn Felagund",
+        "Mosu Warryn",
         "Nimassus Pater"
       ]
     },
@@ -7038,6 +7123,7 @@
         "Bartolo Tololo",
         "Dum Bo",
         "Finn Felagund",
+        "Mosu Warryn",
         "Vichyssoise Velon"
       ]
     },
@@ -7068,6 +7154,7 @@
       "calidad": "common",
       "personajes": [
         "Dum Bo",
+        "Mosu Warryn",
         "Nimassus Pater"
       ]
     },
@@ -7079,6 +7166,7 @@
         "Bartolo Tololo",
         "Dum Bo",
         "Finn Felagund",
+        "Mosu Warryn",
         "Vichyssoise Velon"
       ]
     },
@@ -7224,6 +7312,7 @@
         "Bartolo Tololo",
         "Dum Bo",
         "Finn Felagund",
+        "Mosu Warryn",
         "Nimassus Pater",
         "Vichyssoise Velon"
       ]
@@ -7414,6 +7503,14 @@
         "Khyoraku Shunsui",
         "Llamas Xx",
         "Tharindel Magnaluz"
+      ]
+    },
+    {
+      "nombre": "Blessed Plate Boots",
+      "profesion": "Herrería",
+      "calidad": "uncommon",
+      "personajes": [
+        "Miakkes Shadowbow"
       ]
     },
     {
@@ -7829,7 +7926,8 @@
       "calidad": "common",
       "personajes": [
         "Coloso Tempestad",
-        "Khyoraku Shunsui"
+        "Khyoraku Shunsui",
+        "Miakkes Shadowbow"
       ]
     },
     {
@@ -8186,7 +8284,8 @@
       "personajes": [
         "Coloso Tempestad",
         "Espartaco Gladiador",
-        "Khyoraku Shunsui"
+        "Khyoraku Shunsui",
+        "Miakkes Shadowbow"
       ]
     },
     {
@@ -8291,6 +8390,7 @@
       "profesion": "Herrería",
       "calidad": "uncommon",
       "personajes": [
+        "Coloso Tempestad",
         "Khyoraku Shunsui"
       ]
     },
@@ -8482,6 +8582,7 @@
       "profesion": "Herrería",
       "calidad": "uncommon",
       "personajes": [
+        "Coloso Tempestad",
         "Espartaco Gladiador"
       ]
     },
@@ -8490,6 +8591,7 @@
       "profesion": "Herrería",
       "calidad": "uncommon",
       "personajes": [
+        "Coloso Tempestad",
         "Espartaco Gladiador"
       ]
     },
@@ -9173,6 +9275,22 @@
       ]
     },
     {
+      "nombre": "Truesilver Breastplate",
+      "profesion": "Herrería",
+      "calidad": "rare",
+      "personajes": [
+        "Coloso Tempestad"
+      ]
+    },
+    {
+      "nombre": "Truesilver Gauntlets",
+      "profesion": "Herrería",
+      "calidad": "rare",
+      "personajes": [
+        "Coloso Tempestad"
+      ]
+    },
+    {
       "nombre": "Truesilver Rod",
       "profesion": "Herrería",
       "calidad": "common",
@@ -9549,7 +9667,8 @@
       "profesion": "Ingeniería",
       "calidad": "uncommon",
       "personajes": [
-        "Cuzcu Aker"
+        "Cuzcu Aker",
+        "Flexita Shadowsoul"
       ]
     },
     {
@@ -10908,6 +11027,7 @@
       "profesion": "Peletería",
       "calidad": "rare",
       "personajes": [
+        "Edoras Duskranger",
         "Manelhon Gargon"
       ]
     },
@@ -12033,6 +12153,14 @@
       ]
     },
     {
+      "nombre": "Living Crown",
+      "profesion": "Peletería",
+      "calidad": "epic",
+      "personajes": [
+        "Runa Ruina"
+      ]
+    },
+    {
       "nombre": "Medium Armor Kit",
       "profesion": "Peletería",
       "calidad": "common",
@@ -12578,6 +12706,14 @@
       ]
     },
     {
+      "nombre": "Supple Scorpid Bracers",
+      "profesion": "Peletería",
+      "calidad": "uncommon",
+      "personajes": [
+        "Edoras Duskranger"
+      ]
+    },
+    {
       "nombre": "Supple Scorpid Vest",
       "profesion": "Peletería",
       "calidad": "uncommon",
@@ -12924,6 +13060,7 @@
       "profesion": "Peletería",
       "calidad": "uncommon",
       "personajes": [
+        "Edoras Duskranger",
         "Runa Ruina"
       ]
     },
@@ -12997,7 +13134,8 @@
       "profesion": "Peletería",
       "calidad": "common",
       "personajes": [
-        "Manelhon Gargon"
+        "Manelhon Gargon",
+        "Runa Ruina"
       ]
     },
     {
@@ -13965,10 +14103,19 @@
       ]
     },
     {
+      "nombre": "Admiral's Hat",
+      "profesion": "Sastrería",
+      "calidad": "uncommon",
+      "personajes": [
+        "Dum Bo"
+      ]
+    },
+    {
       "nombre": "Argent Boots",
       "profesion": "Sastrería",
       "calidad": "rare",
       "personajes": [
+        "Dum Bo",
         "Finn Felagund"
       ]
     },
@@ -14109,6 +14256,7 @@
       "personajes": [
         "Dum Bo",
         "Finn Felagund",
+        "Kadeharz Apsus",
         "Señor Ollivander",
         "Vichyssoise Velon"
       ]
@@ -14136,6 +14284,7 @@
       "personajes": [
         "Dum Bo",
         "Finn Felagund",
+        "Kadeharz Apsus",
         "Rhyomen Sukuna",
         "Señor Ollivander",
         "Vichyssoise Velon"
@@ -14179,6 +14328,7 @@
       "personajes": [
         "Dum Bo",
         "Finn Felagund",
+        "Kadeharz Apsus",
         "Señor Ollivander",
         "Vichyssoise Velon"
       ]
@@ -14332,6 +14482,7 @@
       "personajes": [
         "Dum Bo",
         "Finn Felagund",
+        "Kadeharz Apsus",
         "Rhyomen Sukuna",
         "Señor Ollivander",
         "Vichyssoise Velon"
@@ -14505,6 +14656,7 @@
       "personajes": [
         "Dum Bo",
         "Finn Felagund",
+        "Kadeharz Apsus",
         "Señor Ollivander",
         "Vichyssoise Velon"
       ]
@@ -14610,6 +14762,7 @@
         "Bartolo Tololo",
         "Dum Bo",
         "Finn Felagund",
+        "Kadeharz Apsus",
         "Vichyssoise Velon"
       ]
     },
@@ -14674,6 +14827,7 @@
       "personajes": [
         "Dum Bo",
         "Finn Felagund",
+        "Kadeharz Apsus",
         "Señor Ollivander",
         "Vichyssoise Velon"
       ]
@@ -14745,7 +14899,8 @@
       "calidad": "uncommon",
       "personajes": [
         "Dum Bo",
-        "Finn Felagund"
+        "Finn Felagund",
+        "Kadeharz Apsus"
       ]
     },
     {
@@ -15155,6 +15310,14 @@
       ]
     },
     {
+      "nombre": "Green Holiday Shirt",
+      "profesion": "Sastrería",
+      "calidad": "common",
+      "personajes": [
+        "Dum Bo"
+      ]
+    },
+    {
       "nombre": "Green Linen Bracers",
       "profesion": "Sastrería",
       "calidad": "uncommon",
@@ -15374,6 +15537,7 @@
       "calidad": "uncommon",
       "personajes": [
         "Bartolo Tololo",
+        "Dum Bo",
         "Kadeharz Apsus",
         "Nimassus Pater"
       ]
@@ -15794,6 +15958,7 @@
       "personajes": [
         "Dum Bo",
         "Finn Felagund",
+        "Kadeharz Apsus",
         "Rhyomen Sukuna",
         "Señor Ollivander",
         "Vichyssoise Velon"
@@ -15857,6 +16022,14 @@
         "Rhyomen Sukuna",
         "Señor Ollivander",
         "Vichyssoise Velon"
+      ]
+    },
+    {
+      "nombre": "Red Winter Clothes",
+      "profesion": "Sastrería",
+      "calidad": "common",
+      "personajes": [
+        "Dum Bo"
       ]
     },
     {
@@ -15962,6 +16135,7 @@
       "personajes": [
         "Dum Bo",
         "Finn Felagund",
+        "Kadeharz Apsus",
         "Rhyomen Sukuna",
         "Señor Ollivander",
         "Vichyssoise Velon"
@@ -16117,6 +16291,7 @@
       "personajes": [
         "Dum Bo",
         "Finn Felagund",
+        "Kadeharz Apsus",
         "Señor Ollivander",
         "Vichyssoise Velon"
       ]
@@ -16310,6 +16485,7 @@
       "profesion": "Sastrería",
       "calidad": "uncommon",
       "personajes": [
+        "Archi Amnesia",
         "Dum Bo"
       ]
     },
@@ -16365,6 +16541,7 @@
       "personajes": [
         "Archi Amnesia",
         "Bartolo Tololo",
+        "Dum Bo",
         "Vichyssoise Velon"
       ]
     },
@@ -16375,6 +16552,7 @@
       "personajes": [
         "Archi Amnesia",
         "Bartolo Tololo",
+        "Dum Bo",
         "Finn Felagund",
         "Vichyssoise Velon"
       ]

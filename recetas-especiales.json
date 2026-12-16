@@ -2,6 +2,71 @@
   "actualizado": "2026-12-16",
   "recetas": [
     {
+      "id": 55077,
+      "n": "Corona viva",
+      "q": "epic",
+      "ico": "133134",
+      "reac": [
+        [
+          "Cuero basto",
+          20
+        ],
+        [
+          "Esencia viva",
+          20
+        ],
+        [
+          "Esencia de agua",
+          20
+        ],
+        [
+          "Escama prístina",
+          10
+        ],
+        [
+          "Pellejo basto curado",
+          4
+        ],
+        [
+          "Hilo rúnico",
+          10
+        ],
+        [
+          "Cuero vil",
+          20
+        ]
+      ],
+      "obj": {
+        "arm": "152 armadura",
+        "id": 252561,
+        "ilvl": 61,
+        "lig": "Se liga al equiparlo",
+        "n": "Corona viva",
+        "q": "epic",
+        "ranura": "Cabeza",
+        "req": 56,
+        "stats": [
+          "+18 intelecto",
+          "+25 Daño con hechizos",
+          "+73 Sanación con hechizos",
+          "+14 espíritu"
+        ],
+        "sub": "Cuero",
+        "venta": [
+          "2",
+          "54",
+          "95"
+        ]
+      },
+      "profesion": "Peletería",
+      "personajes": [
+        {
+          "n": "Runa Ruina",
+          "clase": "shaman"
+        }
+      ]
+    },
+    {
       "id": 55073,
       "n": "Leotardos Plumahierro",
       "q": "epic",
@@ -332,11 +397,11 @@
       "profesion": "Herrería",
       "personajes": [
         {
-          "n": "Khyoraku Shunsui",
+          "n": "Coloso Tempestad",
           "clase": "warrior"
         },
         {
-          "n": "Coloso Tempestad",
+          "n": "Khyoraku Shunsui",
           "clase": "warrior"
         },
         {
@@ -415,11 +480,11 @@
       "profesion": "Herrería",
       "personajes": [
         {
-          "n": "Khyoraku Shunsui",
+          "n": "Coloso Tempestad",
           "clase": "warrior"
         },
         {
-          "n": "Coloso Tempestad",
+          "n": "Khyoraku Shunsui",
           "clase": "warrior"
         },
         {
@@ -491,11 +556,11 @@
       "profesion": "Herrería",
       "personajes": [
         {
-          "n": "Khyoraku Shunsui",
+          "n": "Coloso Tempestad",
           "clase": "warrior"
         },
         {
-          "n": "Coloso Tempestad",
+          "n": "Khyoraku Shunsui",
           "clase": "warrior"
         },
         {
@@ -913,11 +978,11 @@
       "profesion": "Herrería",
       "personajes": [
         {
-          "n": "Khyoraku Shunsui",
+          "n": "Coloso Tempestad",
           "clase": "warrior"
         },
         {
-          "n": "Coloso Tempestad",
+          "n": "Khyoraku Shunsui",
           "clase": "warrior"
         },
         {
@@ -1201,11 +1266,11 @@
       "profesion": "Herrería",
       "personajes": [
         {
-          "n": "Khyoraku Shunsui",
+          "n": "Coloso Tempestad",
           "clase": "warrior"
         },
         {
-          "n": "Coloso Tempestad",
+          "n": "Khyoraku Shunsui",
           "clase": "warrior"
         },
         {
@@ -1343,6 +1408,65 @@
       "personajes": [
         {
           "n": "Llamas Xx",
+          "clase": "warrior"
+        }
+      ]
+    },
+    {
+      "id": 5326,
+      "n": "Guanteletes de veraplata",
+      "q": "rare",
+      "ico": "132963",
+      "reac": [
+        [
+          "Lingote de mitril",
+          10
+        ],
+        [
+          "Lingote de veraplata",
+          8
+        ],
+        [
+          "Aguamarina",
+          3
+        ],
+        [
+          "Citrino",
+          3
+        ],
+        [
+          "Guantes de guardián",
+          1
+        ],
+        [
+          "Piedra de pulir sólida",
+          2
+        ]
+      ],
+      "obj": {
+        "arm": "300 armadura",
+        "id": 7938,
+        "ilvl": 45,
+        "lig": "Se liga al equiparlo",
+        "n": "Guanteletes de veraplata",
+        "q": "rare",
+        "ranura": "Manos",
+        "req": 40,
+        "stats": [
+          "+16 fuerza",
+          "+7 aguante"
+        ],
+        "sub": "Placas",
+        "venta": [
+          "0",
+          "40",
+          "28"
+        ]
+      },
+      "profesion": "Herrería",
+      "personajes": [
+        {
+          "n": "Coloso Tempestad",
           "clase": "warrior"
         }
       ]
@@ -1501,11 +1625,11 @@
       "profesion": "Herrería",
       "personajes": [
         {
-          "n": "Khyoraku Shunsui",
+          "n": "Coloso Tempestad",
           "clase": "warrior"
         },
         {
-          "n": "Coloso Tempestad",
+          "n": "Khyoraku Shunsui",
           "clase": "warrior"
         },
         {
@@ -1527,6 +1651,63 @@
         {
           "n": "Tharindel Magnaluz",
           "clase": "paladin"
+        }
+      ]
+    },
+    {
+      "id": 5335,
+      "n": "Peto de veraplata",
+      "q": "rare",
+      "ico": "132739",
+      "reac": [
+        [
+          "Lingote de mitril",
+          12
+        ],
+        [
+          "Lingote de veraplata",
+          24
+        ],
+        [
+          "Rubí estrella",
+          4
+        ],
+        [
+          "Perla negra",
+          4
+        ],
+        [
+          "Piedra de pulir sólida",
+          2
+        ]
+      ],
+      "obj": {
+        "arm": "519 armadura",
+        "efectos": [
+          "Equipar: Al recibir un golpe en combate hay un 3% de probabilidad de curarte en 60 a 100."
+        ],
+        "id": 7939,
+        "ilvl": 49,
+        "lig": "Se liga al equiparlo",
+        "n": "Peto de veraplata",
+        "q": "rare",
+        "ranura": "Pecho",
+        "req": 44,
+        "stats": [
+          "+12 aguante"
+        ],
+        "sub": "Placas",
+        "venta": [
+          "1",
+          "8",
+          "99"
+        ]
+      },
+      "profesion": "Herrería",
+      "personajes": [
+        {
+          "n": "Coloso Tempestad",
+          "clase": "warrior"
         }
       ]
     },
@@ -2208,16 +2389,16 @@
           "clase": "shaman"
         },
         {
+          "n": "Edoras Duskranger",
+          "clase": "hunter"
+        },
+        {
           "n": "Ildaren Belisar",
           "clase": "rogue"
         },
         {
           "n": "Aurelio Amador",
           "clase": "rogue"
-        },
-        {
-          "n": "Edoras Duskranger",
-          "clase": "hunter"
         },
         {
           "n": "Palmira Natblida",
@@ -2500,12 +2681,12 @@
           "clase": "shaman"
         },
         {
-          "n": "Ildaren Belisar",
-          "clase": "rogue"
-        },
-        {
           "n": "Edoras Duskranger",
           "clase": "hunter"
+        },
+        {
+          "n": "Ildaren Belisar",
+          "clase": "rogue"
         },
         {
           "n": "Palmira Natblida",
@@ -2583,12 +2764,12 @@
       "profesion": "Peletería",
       "personajes": [
         {
-          "n": "Aurelio Amador",
-          "clase": "rogue"
-        },
-        {
           "n": "Edoras Duskranger",
           "clase": "hunter"
+        },
+        {
+          "n": "Aurelio Amador",
+          "clase": "rogue"
         }
       ]
     },
@@ -2696,12 +2877,12 @@
           "clase": "shaman"
         },
         {
-          "n": "Ildaren Belisar",
-          "clase": "rogue"
-        },
-        {
           "n": "Edoras Duskranger",
           "clase": "hunter"
+        },
+        {
+          "n": "Ildaren Belisar",
+          "clase": "rogue"
         },
         {
           "n": "Palmira Natblida",
@@ -2825,12 +3006,12 @@
           "clase": "shaman"
         },
         {
-          "n": "Ildaren Belisar",
-          "clase": "rogue"
-        },
-        {
           "n": "Edoras Duskranger",
           "clase": "hunter"
+        },
+        {
+          "n": "Ildaren Belisar",
+          "clase": "rogue"
         },
         {
           "n": "Palmira Natblida",
@@ -3159,16 +3340,16 @@
           "clase": "shaman"
         },
         {
+          "n": "Edoras Duskranger",
+          "clase": "hunter"
+        },
+        {
           "n": "Ildaren Belisar",
           "clase": "rogue"
         },
         {
           "n": "Aurelio Amador",
           "clase": "rogue"
-        },
-        {
-          "n": "Edoras Duskranger",
-          "clase": "hunter"
         },
         {
           "n": "Palmira Natblida",
@@ -3770,12 +3951,12 @@
           "clase": "shaman"
         },
         {
-          "n": "Aurelio Amador",
-          "clase": "rogue"
-        },
-        {
           "n": "Edoras Duskranger",
           "clase": "hunter"
+        },
+        {
+          "n": "Aurelio Amador",
+          "clase": "rogue"
         },
         {
           "n": "Palmira Natblida",
@@ -4115,6 +4296,10 @@
         {
           "n": "Manelhon Gargon",
           "clase": "shaman"
+        },
+        {
+          "n": "Edoras Duskranger",
+          "clase": "hunter"
         }
       ]
     },
@@ -4471,12 +4656,12 @@
           "clase": "shaman"
         },
         {
-          "n": "Ildaren Belisar",
-          "clase": "rogue"
-        },
-        {
           "n": "Edoras Duskranger",
           "clase": "hunter"
+        },
+        {
+          "n": "Ildaren Belisar",
+          "clase": "rogue"
         },
         {
           "n": "Palmira Natblida",
@@ -4755,12 +4940,12 @@
           "clase": "shaman"
         },
         {
-          "n": "Ildaren Belisar",
-          "clase": "rogue"
-        },
-        {
           "n": "Edoras Duskranger",
           "clase": "hunter"
+        },
+        {
+          "n": "Ildaren Belisar",
+          "clase": "rogue"
         },
         {
           "n": "Palmira Natblida",
@@ -4857,6 +5042,10 @@
         {
           "n": "Vichyssoise Velon",
           "clase": "priest"
+        },
+        {
+          "n": "Kadeharz Apsus",
+          "clase": "mage"
         }
       ]
     },
@@ -5003,6 +5192,10 @@
       "profesion": "Sastrería",
       "personajes": [
         {
+          "n": "Dum Bo",
+          "clase": "mage"
+        },
+        {
           "n": "Finn Felagund",
           "clase": "priest"
         }
@@ -5079,15 +5272,15 @@
           "clase": "mage"
         },
         {
+          "n": "Archi Amnesia",
+          "clase": "priest"
+        },
+        {
           "n": "Nimassus Pater",
           "clase": "priest"
         },
         {
           "n": "Bartolo Tololo",
-          "clase": "priest"
-        },
-        {
-          "n": "Archi Amnesia",
           "clase": "priest"
         },
         {
@@ -5748,11 +5941,11 @@
           "clase": "mage"
         },
         {
-          "n": "Bartolo Tololo",
+          "n": "Archi Amnesia",
           "clase": "priest"
         },
         {
-          "n": "Archi Amnesia",
+          "n": "Bartolo Tololo",
           "clase": "priest"
         },
         {
@@ -5849,15 +6042,15 @@
           "clase": "mage"
         },
         {
+          "n": "Archi Amnesia",
+          "clase": "priest"
+        },
+        {
           "n": "Nimassus Pater",
           "clase": "priest"
         },
         {
           "n": "Bartolo Tololo",
-          "clase": "priest"
-        },
-        {
-          "n": "Archi Amnesia",
           "clase": "priest"
         },
         {
@@ -6235,11 +6428,11 @@
           "clase": "mage"
         },
         {
-          "n": "Bartolo Tololo",
+          "n": "Archi Amnesia",
           "clase": "priest"
         },
         {
-          "n": "Archi Amnesia",
+          "n": "Bartolo Tololo",
           "clase": "priest"
         }
       ]
@@ -6653,11 +6846,11 @@
           "clase": "mage"
         },
         {
-          "n": "Bartolo Tololo",
+          "n": "Archi Amnesia",
           "clase": "priest"
         },
         {
-          "n": "Archi Amnesia",
+          "n": "Bartolo Tololo",
           "clase": "priest"
         }
       ]
@@ -6962,15 +7155,15 @@
           "clase": "mage"
         },
         {
+          "n": "Archi Amnesia",
+          "clase": "priest"
+        },
+        {
           "n": "Nimassus Pater",
           "clase": "priest"
         },
         {
           "n": "Bartolo Tololo",
-          "clase": "priest"
-        },
-        {
-          "n": "Archi Amnesia",
           "clase": "priest"
         }
       ]
@@ -7043,11 +7236,11 @@
           "clase": "mage"
         },
         {
-          "n": "Bartolo Tololo",
+          "n": "Archi Amnesia",
           "clase": "priest"
         },
         {
-          "n": "Archi Amnesia",
+          "n": "Bartolo Tololo",
           "clase": "priest"
         },
         {
@@ -7132,15 +7325,15 @@
           "clase": "mage"
         },
         {
+          "n": "Archi Amnesia",
+          "clase": "priest"
+        },
+        {
           "n": "Nimassus Pater",
           "clase": "priest"
         },
         {
           "n": "Bartolo Tololo",
-          "clase": "priest"
-        },
-        {
-          "n": "Archi Amnesia",
           "clase": "priest"
         },
         {
@@ -7217,11 +7410,11 @@
           "clase": "mage"
         },
         {
-          "n": "Bartolo Tololo",
+          "n": "Archi Amnesia",
           "clase": "priest"
         },
         {
-          "n": "Archi Amnesia",
+          "n": "Bartolo Tololo",
           "clase": "priest"
         },
         {
@@ -7302,11 +7495,11 @@
           "clase": "mage"
         },
         {
-          "n": "Bartolo Tololo",
+          "n": "Archi Amnesia",
           "clase": "priest"
         },
         {
-          "n": "Archi Amnesia",
+          "n": "Bartolo Tololo",
           "clase": "priest"
         },
         {
@@ -7388,15 +7581,15 @@
           "clase": "mage"
         },
         {
+          "n": "Archi Amnesia",
+          "clase": "priest"
+        },
+        {
           "n": "Nimassus Pater",
           "clase": "priest"
         },
         {
           "n": "Bartolo Tololo",
-          "clase": "priest"
-        },
-        {
-          "n": "Archi Amnesia",
           "clase": "priest"
         },
         {
@@ -7473,11 +7666,11 @@
           "clase": "mage"
         },
         {
-          "n": "Bartolo Tololo",
+          "n": "Archi Amnesia",
           "clase": "priest"
         },
         {
-          "n": "Archi Amnesia",
+          "n": "Bartolo Tololo",
           "clase": "priest"
         },
         {
