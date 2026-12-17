@@ -100,19 +100,19 @@
       "pct": 53
     },
     {
-      "personaje": "Españoleitor Españoleitor",
-      "clase": "warrior",
-      "raider": false,
-      "nivel": 211,
-      "max": 225,
-      "pct": 53
-    },
-    {
       "personaje": "Samael Thallanor",
       "clase": "hunter",
       "raider": true,
-      "nivel": 211,
+      "nivel": 213,
       "max": 300,
+      "pct": 53
+    },
+    {
+      "personaje": "Españoleitor Españoleitor",
+      "clase": "warrior",
+      "raider": false,
+      "nivel": 212,
+      "max": 225,
       "pct": 53
     },
     {

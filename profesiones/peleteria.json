@@ -55,7 +55,7 @@
       "personaje": "Kroketa Torreja",
       "clase": "druid",
       "raider": false,
-      "nivel": 230,
+      "nivel": 233,
       "max": 300,
       "pct": 19
     },
@@ -480,7 +480,8 @@
           "quien": [
             0,
             2,
-            5
+            5,
+            6
           ]
         },
         {

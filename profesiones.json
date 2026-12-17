@@ -625,7 +625,7 @@
       "profesiones": [
         {
           "nombre": "Minería",
-          "nivel": 211,
+          "nivel": 212,
           "max": 225
         },
         {
@@ -1114,7 +1114,7 @@
       "profesiones": [
         {
           "nombre": "Peletería",
-          "nivel": 230,
+          "nivel": 233,
           "max": 300
         },
         {
@@ -1124,7 +1124,7 @@
         },
         {
           "nombre": "Cocina",
-          "nivel": 225,
+          "nivel": 236,
           "max": 300
         },
         {
@@ -1225,7 +1225,7 @@
         },
         {
           "nombre": "Pesca",
-          "nivel": 172,
+          "nivel": 175,
           "max": 225
         },
         {
@@ -1613,12 +1613,12 @@
       "profesiones": [
         {
           "nombre": "Desuello",
-          "nivel": 270,
+          "nivel": 272,
           "max": 300
         },
         {
           "nombre": "Minería",
-          "nivel": 211,
+          "nivel": 213,
           "max": 300
         },
         {
@@ -1628,7 +1628,7 @@
         },
         {
           "nombre": "Pesca",
-          "nivel": 155,
+          "nivel": 156,
           "max": 225
         },
         {
@@ -13162,6 +13162,7 @@
       "calidad": "uncommon",
       "personajes": [
         "Ildaren Belisar",
+        "Kroketa Torreja",
         "Manelhon Gargon",
         "Palmira Natblida"
       ]

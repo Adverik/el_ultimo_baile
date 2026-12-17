@@ -84,16 +84,16 @@
       "pct": 33
     },
     {
-      "personaje": "Layrela Rondanit",
-      "clase": "druid",
+      "personaje": "Llamas Xx",
+      "clase": "warrior",
       "raider": true,
-      "nivel": 172,
+      "nivel": 175,
       "max": 225,
       "pct": 33
     },
     {
-      "personaje": "Llamas Xx",
-      "clase": "warrior",
+      "personaje": "Layrela Rondanit",
+      "clase": "druid",
       "raider": true,
       "nivel": 172,
       "max": 225,
@@ -127,7 +127,7 @@
       "personaje": "Samael Thallanor",
       "clase": "hunter",
       "raider": true,
-      "nivel": 155,
+      "nivel": 156,
       "max": 225,
       "pct": 33
     },
