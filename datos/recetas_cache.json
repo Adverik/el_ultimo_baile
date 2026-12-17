@@ -3691,6 +3691,10 @@
     "calidad": "common",
     "objeto": true
   },
+  "54497": {
+    "calidad": "common",
+    "objeto": true
+  },
   "54498": {
     "calidad": "common",
     "objeto": true
@@ -4041,6 +4045,10 @@
   },
   "55077": {
     "calidad": "epic",
+    "objeto": true
+  },
+  "55078": {
+    "calidad": "uncommon",
     "objeto": true
   },
   "55080": {

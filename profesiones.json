@@ -121,7 +121,7 @@
       "profesiones": [
         {
           "nombre": "Minería",
-          "nivel": 186,
+          "nivel": 188,
           "max": 225
         },
         {
@@ -141,7 +141,7 @@
         },
         {
           "nombre": "Primeros auxilios",
-          "nivel": 193,
+          "nivel": 202,
           "max": 225
         }
       ]
@@ -485,8 +485,8 @@
         },
         {
           "nombre": "Cocina",
-          "nivel": 108,
-          "max": 150
+          "nivel": 187,
+          "max": 225
         },
         {
           "nombre": "Pesca",
@@ -561,7 +561,7 @@
       "profesiones": [
         {
           "nombre": "Peletería",
-          "nivel": 283,
+          "nivel": 300,
           "max": 300
         },
         {
@@ -576,7 +576,7 @@
         },
         {
           "nombre": "Pesca",
-          "nivel": 161,
+          "nivel": 162,
           "max": 225
         },
         {
@@ -974,7 +974,7 @@
       "profesiones": [
         {
           "nombre": "Peletería",
-          "nivel": 267,
+          "nivel": 280,
           "max": 300
         },
         {
@@ -984,7 +984,7 @@
         },
         {
           "nombre": "Cocina",
-          "nivel": 287,
+          "nivel": 291,
           "max": 300
         },
         {
@@ -1060,12 +1060,12 @@
       "profesiones": [
         {
           "nombre": "Sastrería",
-          "nivel": 222,
+          "nivel": 238,
           "max": 300
         },
         {
           "nombre": "Encantamiento",
-          "nivel": 230,
+          "nivel": 260,
           "max": 300
         },
         {
@@ -1542,7 +1542,7 @@
         },
         {
           "nombre": "Primeros auxilios",
-          "nivel": 71,
+          "nivel": 72,
           "max": 150
         }
       ]
@@ -1790,7 +1790,7 @@
       "profesiones": [
         {
           "nombre": "Minería",
-          "nivel": 258,
+          "nivel": 263,
           "max": 300
         },
         {
@@ -1913,7 +1913,7 @@
       "profesiones": [
         {
           "nombre": "Minería",
-          "nivel": 210,
+          "nivel": 212,
           "max": 225
         },
         {
@@ -3463,6 +3463,7 @@
       "calidad": "common",
       "personajes": [
         "Chaca Choochoo",
+        "Dio Hotmetal",
         "Dum Bo",
         "Edoras Duskranger",
         "Flexita Shadowsoul",
@@ -4128,6 +4129,7 @@
         "Breezy Reaver",
         "Chaca Choochoo",
         "Coloso Tempestad",
+        "Dio Hotmetal",
         "Dum Bo",
         "Edoras Duskranger",
         "Espartaco Gladiador",
@@ -4323,6 +4325,7 @@
         "Breezy Reaver",
         "Coloso Tempestad",
         "Cuzcu Aker",
+        "Dio Hotmetal",
         "Dum Bo",
         "Edoras Duskranger",
         "Espartaco Gladiador",
@@ -4380,6 +4383,7 @@
         "Chaca Choochoo",
         "Coloso Tempestad",
         "Cuzcu Aker",
+        "Dio Hotmetal",
         "Dum Bo",
         "Edoras Duskranger",
         "Espartaco Gladiador",
@@ -5112,6 +5116,7 @@
         "Breezy Reaver",
         "Coloso Tempestad",
         "Cuzcu Aker",
+        "Dio Hotmetal",
         "Edoras Duskranger",
         "Jonaver Legends",
         "Kroketa Torreja",
@@ -5153,6 +5158,7 @@
         "Betadine Pervinox",
         "Coloso Tempestad",
         "Cuzcu Aker",
+        "Dio Hotmetal",
         "Dum Bo",
         "Edoras Duskranger",
         "Finn Felagund",
@@ -5349,6 +5355,7 @@
         "Chaca Choochoo",
         "Coloso Tempestad",
         "Cuzcu Aker",
+        "Dio Hotmetal",
         "Dum Bo",
         "Edoras Duskranger",
         "Finn Felagund",
@@ -5517,6 +5524,14 @@
       ]
     },
     {
+      "nombre": "Swiftstrike Steak",
+      "profesion": "Cocina",
+      "calidad": "common",
+      "personajes": [
+        "Edoras Duskranger"
+      ]
+    },
+    {
       "nombre": "Tasty Lion Steak",
       "profesion": "Cocina",
       "calidad": "common",
@@ -5529,6 +5544,7 @@
         "Chaca Choochoo",
         "Coloso Tempestad",
         "Cuzcu Aker",
+        "Dio Hotmetal",
         "Dum Bo",
         "Edoras Duskranger",
         "Espartaco Gladiador",
@@ -5841,6 +5857,7 @@
       "personajes": [
         "Dum Bo",
         "Finn Felagund",
+        "Kadeharz Apsus",
         "Mosu Warryn"
       ]
     },
@@ -5939,6 +5956,7 @@
       "personajes": [
         "Dum Bo",
         "Finn Felagund",
+        "Kadeharz Apsus",
         "Mosu Warryn"
       ]
     },
@@ -6111,6 +6129,7 @@
       "personajes": [
         "Dum Bo",
         "Finn Felagund",
+        "Kadeharz Apsus",
         "Mosu Warryn",
         "Nimassus Pater"
       ]
@@ -6553,6 +6572,7 @@
       "personajes": [
         "Dum Bo",
         "Finn Felagund",
+        "Kadeharz Apsus",
         "Mosu Warryn",
         "Nimassus Pater"
       ]
@@ -6625,7 +6645,8 @@
       "profesion": "Encantamiento",
       "calidad": "common",
       "personajes": [
-        "Finn Felagund"
+        "Finn Felagund",
+        "Kadeharz Apsus"
       ]
     },
     {
@@ -6810,6 +6831,7 @@
       "personajes": [
         "Dum Bo",
         "Finn Felagund",
+        "Kadeharz Apsus",
         "Mosu Warryn",
         "Nimassus Pater"
       ]
@@ -6985,7 +7007,8 @@
       "profesion": "Encantamiento",
       "calidad": "common",
       "personajes": [
-        "Dum Bo"
+        "Dum Bo",
+        "Kadeharz Apsus"
       ]
     },
     {
@@ -7005,6 +7028,7 @@
       "personajes": [
         "Dum Bo",
         "Finn Felagund",
+        "Kadeharz Apsus",
         "Mosu Warryn",
         "Nimassus Pater"
       ]
@@ -7113,6 +7137,7 @@
       "personajes": [
         "Dum Bo",
         "Finn Felagund",
+        "Kadeharz Apsus",
         "Mosu Warryn",
         "Nimassus Pater"
       ]
@@ -7144,6 +7169,7 @@
       "personajes": [
         "Dum Bo",
         "Finn Felagund",
+        "Kadeharz Apsus",
         "Mosu Warryn",
         "Nimassus Pater"
       ]
@@ -11020,6 +11046,7 @@
       "profesion": "Peletería",
       "calidad": "uncommon",
       "personajes": [
+        "Edoras Duskranger",
         "Palmira Natblida"
       ]
     },
@@ -11148,6 +11175,14 @@
       "personajes": [
         "Edoras Duskranger",
         "Manelhon Gargon"
+      ]
+    },
+    {
+      "nombre": "Blue Suede Hat",
+      "profesion": "Peletería",
+      "calidad": "uncommon",
+      "personajes": [
+        "Ildaren Belisar"
       ]
     },
     {
@@ -12648,6 +12683,7 @@
       "profesion": "Peletería",
       "calidad": "uncommon",
       "personajes": [
+        "Ildaren Belisar",
         "Manelhon Gargon"
       ]
     },
@@ -13236,6 +13272,7 @@
       "profesion": "Peletería",
       "calidad": "common",
       "personajes": [
+        "Edoras Duskranger",
         "Manelhon Gargon",
         "Runa Ruina"
       ]
@@ -15842,6 +15879,7 @@
       "personajes": [
         "Dum Bo",
         "Finn Felagund",
+        "Kadeharz Apsus",
         "Señor Ollivander"
       ]
     },

@@ -39,9 +39,9 @@
       "personaje": "Kadeharz Apsus",
       "clase": "mage",
       "raider": false,
-      "nivel": 230,
+      "nivel": 260,
       "max": 300,
-      "pct": 25
+      "pct": 29
     },
     {
       "personaje": "Bartolo Tololo",
@@ -524,7 +524,8 @@
             0,
             1,
             2,
-            3
+            3,
+            4
           ]
         },
         {
@@ -1215,7 +1216,8 @@
             0,
             1,
             2,
-            3
+            3,
+            4
           ]
         },
         {
@@ -1800,7 +1802,8 @@
           ],
           "desc": "Encanta de forma permanente una capa para que proporcione 3 p. de agilidad.",
           "quien": [
-            1
+            1,
+            4
           ]
         },
         {
@@ -2182,7 +2185,8 @@
           ],
           "desc": "Encanta de forma permanente un arma cuerpo a cuerpo para ofrecer la probabilidad de aturdir y causar un gran daño a los demonios.",
           "quien": [
-            0
+            0,
+            4
           ]
         },
         {
@@ -2205,7 +2209,8 @@
             0,
             1,
             2,
-            3
+            3,
+            4
           ]
         },
         {
@@ -2743,7 +2748,8 @@
           "quien": [
             0,
             1,
-            2
+            2,
+            4
           ]
         },
         {
@@ -3176,7 +3182,8 @@
           "quien": [
             0,
             1,
-            2
+            2,
+            4
           ]
         },
         {
@@ -3772,7 +3779,8 @@
             0,
             1,
             2,
-            3
+            3,
+            4
           ]
         },
         {
@@ -4817,7 +4825,8 @@
             0,
             1,
             2,
-            3
+            3,
+            4
           ]
         },
         {
@@ -4851,7 +4860,8 @@
             0,
             1,
             2,
-            3
+            3,
+            4
           ]
         },
         {

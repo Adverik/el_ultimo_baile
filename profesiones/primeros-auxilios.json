@@ -215,7 +215,7 @@
       "personaje": "Arthas Yevon",
       "clase": "paladin",
       "raider": false,
-      "nivel": 193,
+      "nivel": 202,
       "max": 225,
       "pct": 41
     },
@@ -327,7 +327,7 @@
       "personaje": "Rosaleda Malaguista",
       "clase": "hunter",
       "raider": false,
-      "nivel": 71,
+      "nivel": 72,
       "max": 150,
       "pct": 16
     },
