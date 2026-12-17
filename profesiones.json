@@ -453,7 +453,7 @@
         },
         {
           "nombre": "Cocina",
-          "nivel": 297,
+          "nivel": 300,
           "max": 300
         },
         {
@@ -625,7 +625,7 @@
       "profesiones": [
         {
           "nombre": "Minería",
-          "nivel": 212,
+          "nivel": 213,
           "max": 225
         },
         {
@@ -802,7 +802,7 @@
         },
         {
           "nombre": "Cocina",
-          "nivel": 273,
+          "nivel": 284,
           "max": 300
         },
         {
@@ -1790,7 +1790,7 @@
       "profesiones": [
         {
           "nombre": "Minería",
-          "nivel": 263,
+          "nivel": 268,
           "max": 300
         },
         {
@@ -2230,6 +2230,7 @@
       "profesion": "Alquimia",
       "calidad": "common",
       "personajes": [
+        "Dio Hotmetal",
         "Sugar Papy"
       ]
     },
@@ -2480,6 +2481,14 @@
         "Betadine Pervinox",
         "Dio Hotmetal",
         "Sugar Papy"
+      ]
+    },
+    {
+      "nombre": "Elixir of Sages",
+      "profesion": "Alquimia",
+      "calidad": "common",
+      "personajes": [
+        "Dio Hotmetal"
       ]
     },
     {
@@ -3558,6 +3567,8 @@
       "profesion": "Cocina",
       "calidad": "common",
       "personajes": [
+        "Cuzcu Aker",
+        "Dum Bo",
         "Khyoraku Shunsui"
       ]
     },
@@ -4201,6 +4212,7 @@
         "Bartolo Tololo",
         "Breezy Reaver",
         "Coloso Tempestad",
+        "Cuzcu Aker",
         "Dum Bo",
         "Edoras Duskranger",
         "Espartaco Gladiador",
@@ -4213,6 +4225,7 @@
         "Nimassus Pater",
         "Runa Ruina",
         "Sugar Papy",
+        "Tankesito Khrih",
         "Tanki Llo"
       ]
     },
@@ -4295,6 +4308,7 @@
         "Bartolo Tololo",
         "Breezy Reaver",
         "Coloso Tempestad",
+        "Cuzcu Aker",
         "Dum Bo",
         "Edoras Duskranger",
         "Espartaco Gladiador",
@@ -4308,6 +4322,7 @@
         "Rosaleda Malaguista",
         "Runa Ruina",
         "Sugar Papy",
+        "Tankesito Khrih",
         "Tanki Llo",
         "Tio Richard"
       ]
@@ -11457,7 +11472,8 @@
       "personajes": [
         "Edoras Duskranger",
         "Kroketa Torreja",
-        "Palmira Natblida"
+        "Palmira Natblida",
+        "Tankesito Khrih"
       ]
     },
     {

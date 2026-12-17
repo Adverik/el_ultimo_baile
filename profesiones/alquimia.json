@@ -9,7 +9,7 @@
       "raider": true,
       "nivel": 300,
       "max": 300,
-      "pct": 32
+      "pct": 33
     },
     {
       "personaje": "Layrela Rondanit",
@@ -1658,6 +1658,7 @@
             ]
           },
           "quien": [
+            0,
             2
           ]
         },
@@ -2036,7 +2037,9 @@
               "25"
             ]
           },
-          "quien": []
+          "quien": [
+            0
+          ]
         },
         {
           "id": 54546,

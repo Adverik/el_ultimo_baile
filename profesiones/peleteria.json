@@ -65,7 +65,7 @@
       "raider": false,
       "nivel": 210,
       "max": 300,
-      "pct": 16
+      "pct": 17
     },
     {
       "personaje": "Rosaleda Malaguista",
@@ -11715,7 +11715,8 @@
           "quien": [
             0,
             5,
-            6
+            6,
+            7
           ]
         },
         {

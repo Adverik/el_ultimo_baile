@@ -95,8 +95,16 @@
       "personaje": "Tanki Llo",
       "clase": "warlock",
       "raider": true,
-      "nivel": 263,
+      "nivel": 268,
       "max": 300,
+      "pct": 53
+    },
+    {
+      "personaje": "Españoleitor Españoleitor",
+      "clase": "warrior",
+      "raider": false,
+      "nivel": 213,
+      "max": 225,
       "pct": 53
     },
     {
@@ -105,14 +113,6 @@
       "raider": true,
       "nivel": 213,
       "max": 300,
-      "pct": 53
-    },
-    {
-      "personaje": "Españoleitor Españoleitor",
-      "clase": "warrior",
-      "raider": false,
-      "nivel": 212,
-      "max": 225,
       "pct": 53
     },
     {
