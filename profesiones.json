@@ -121,7 +121,7 @@
       "profesiones": [
         {
           "nombre": "Minería",
-          "nivel": 184,
+          "nivel": 186,
           "max": 225
         },
         {
@@ -561,7 +561,7 @@
       "profesiones": [
         {
           "nombre": "Peletería",
-          "nivel": 265,
+          "nivel": 283,
           "max": 300
         },
         {
@@ -11099,6 +11099,14 @@
       ]
     },
     {
+      "nombre": "Black Dragonscale Shoulders",
+      "profesion": "Peletería",
+      "calidad": "rare",
+      "personajes": [
+        "Edoras Duskranger"
+      ]
+    },
+    {
       "nombre": "Black Whelp Slippers",
       "profesion": "Peletería",
       "calidad": "rare",
@@ -11129,6 +11137,7 @@
       "profesion": "Peletería",
       "calidad": "uncommon",
       "personajes": [
+        "Edoras Duskranger",
         "Manelhon Gargon"
       ]
     },

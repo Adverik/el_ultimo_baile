@@ -2393,12 +2393,12 @@
           "clase": "shaman"
         },
         {
-          "n": "Ildaren Belisar",
-          "clase": "rogue"
-        },
-        {
           "n": "Edoras Duskranger",
           "clase": "hunter"
+        },
+        {
+          "n": "Ildaren Belisar",
+          "clase": "rogue"
         },
         {
           "n": "Aurelio Amador",
@@ -2685,12 +2685,12 @@
           "clase": "shaman"
         },
         {
-          "n": "Ildaren Belisar",
-          "clase": "rogue"
-        },
-        {
           "n": "Edoras Duskranger",
           "clase": "hunter"
+        },
+        {
+          "n": "Ildaren Belisar",
+          "clase": "rogue"
         },
         {
           "n": "Palmira Natblida",
@@ -2881,12 +2881,12 @@
           "clase": "shaman"
         },
         {
-          "n": "Ildaren Belisar",
-          "clase": "rogue"
-        },
-        {
           "n": "Edoras Duskranger",
           "clase": "hunter"
+        },
+        {
+          "n": "Ildaren Belisar",
+          "clase": "rogue"
         },
         {
           "n": "Palmira Natblida",
@@ -3010,12 +3010,12 @@
           "clase": "shaman"
         },
         {
-          "n": "Ildaren Belisar",
-          "clase": "rogue"
-        },
-        {
           "n": "Edoras Duskranger",
           "clase": "hunter"
+        },
+        {
+          "n": "Ildaren Belisar",
+          "clase": "rogue"
         },
         {
           "n": "Palmira Natblida",
@@ -3344,12 +3344,12 @@
           "clase": "shaman"
         },
         {
-          "n": "Ildaren Belisar",
-          "clase": "rogue"
-        },
-        {
           "n": "Edoras Duskranger",
           "clase": "hunter"
+        },
+        {
+          "n": "Ildaren Belisar",
+          "clase": "rogue"
         },
         {
           "n": "Aurelio Amador",
@@ -4097,6 +4097,62 @@
       ]
     },
     {
+      "id": 10797,
+      "n": "Hombreras negras de escamas de dragón",
+      "q": "rare",
+      "ico": "135032",
+      "reac": [
+        [
+          "Cuero basto",
+          44
+        ],
+        [
+          "Escamas de dragón negro",
+          45
+        ],
+        [
+          "Cuero encantado",
+          2
+        ],
+        [
+          "Pellejo basto curado",
+          1
+        ],
+        [
+          "Hilo rúnico",
+          1
+        ]
+      ],
+      "obj": {
+        "arm": "266 armadura",
+        "id": 15051,
+        "ilvl": 60,
+        "lig": "Se liga al equiparlo",
+        "n": "Hombreras de escamas de dragón negro",
+        "q": "rare",
+        "ranura": "Hombro",
+        "req": 55,
+        "stats": [
+          "+9 aguante",
+          "+40 Poder de ataque",
+          "+6 resistencia a Fuego"
+        ],
+        "sub": "Mallas",
+        "venta": [
+          "2",
+          "17",
+          "36"
+        ]
+      },
+      "profesion": "Peletería",
+      "personajes": [
+        {
+          "n": "Edoras Duskranger",
+          "clase": "hunter"
+        }
+      ]
+    },
+    {
       "id": 55176,
       "n": "Pantalones de cuero de camorrista",
       "q": "rare",
@@ -4723,12 +4779,12 @@
           "clase": "shaman"
         },
         {
-          "n": "Ildaren Belisar",
-          "clase": "rogue"
-        },
-        {
           "n": "Edoras Duskranger",
           "clase": "hunter"
+        },
+        {
+          "n": "Ildaren Belisar",
+          "clase": "rogue"
         },
         {
           "n": "Palmira Natblida",
@@ -5007,12 +5063,12 @@
           "clase": "shaman"
         },
         {
-          "n": "Ildaren Belisar",
-          "clase": "rogue"
-        },
-        {
           "n": "Edoras Duskranger",
           "clase": "hunter"
+        },
+        {
+          "n": "Ildaren Belisar",
+          "clase": "rogue"
         },
         {
           "n": "Palmira Natblida",
