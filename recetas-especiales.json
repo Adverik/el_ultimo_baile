@@ -1,5 +1,5 @@
 {
-  "actualizado": "2026-12-16",
+  "actualizado": "2026-12-17",
   "recetas": [
     {
       "id": 55077,
@@ -2017,6 +2017,10 @@
           "clase": "warrior"
         },
         {
+          "n": "Khyoraku Shunsui",
+          "clase": "warrior"
+        },
+        {
           "n": "Españoleitor Españoleitor",
           "clase": "warrior"
         }
@@ -2389,12 +2393,12 @@
           "clase": "shaman"
         },
         {
-          "n": "Edoras Duskranger",
-          "clase": "hunter"
-        },
-        {
           "n": "Ildaren Belisar",
           "clase": "rogue"
+        },
+        {
+          "n": "Edoras Duskranger",
+          "clase": "hunter"
         },
         {
           "n": "Aurelio Amador",
@@ -2681,12 +2685,12 @@
           "clase": "shaman"
         },
         {
-          "n": "Edoras Duskranger",
-          "clase": "hunter"
-        },
-        {
           "n": "Ildaren Belisar",
           "clase": "rogue"
+        },
+        {
+          "n": "Edoras Duskranger",
+          "clase": "hunter"
         },
         {
           "n": "Palmira Natblida",
@@ -2877,12 +2881,12 @@
           "clase": "shaman"
         },
         {
-          "n": "Edoras Duskranger",
-          "clase": "hunter"
-        },
-        {
           "n": "Ildaren Belisar",
           "clase": "rogue"
+        },
+        {
+          "n": "Edoras Duskranger",
+          "clase": "hunter"
         },
         {
           "n": "Palmira Natblida",
@@ -3006,12 +3010,12 @@
           "clase": "shaman"
         },
         {
-          "n": "Edoras Duskranger",
-          "clase": "hunter"
-        },
-        {
           "n": "Ildaren Belisar",
           "clase": "rogue"
+        },
+        {
+          "n": "Edoras Duskranger",
+          "clase": "hunter"
         },
         {
           "n": "Palmira Natblida",
@@ -3340,12 +3344,12 @@
           "clase": "shaman"
         },
         {
-          "n": "Edoras Duskranger",
-          "clase": "hunter"
-        },
-        {
           "n": "Ildaren Belisar",
           "clase": "rogue"
+        },
+        {
+          "n": "Edoras Duskranger",
+          "clase": "hunter"
         },
         {
           "n": "Aurelio Amador",
@@ -3833,6 +3837,65 @@
         {
           "n": "Aurelio Amador",
           "clase": "rogue"
+        }
+      ]
+    },
+    {
+      "id": 5688,
+      "n": "Guanteletes del Mar",
+      "q": "rare",
+      "ico": "132964",
+      "reac": [
+        [
+          "Cuero grueso",
+          20
+        ],
+        [
+          "Globo de agua",
+          8
+        ],
+        [
+          "Núcleo de tierra",
+          2
+        ],
+        [
+          "Pellejo grueso curado",
+          1
+        ],
+        [
+          "Hilo de seda pesada",
+          4
+        ]
+      ],
+      "obj": {
+        "arm": "85 armadura",
+        "efectos": [
+          "Usar: Cura al que lanza el hechizo en 300 a 500 p. (30 min de tiempo de reutilización)."
+        ],
+        "id": 8346,
+        "ilvl": 46,
+        "lig": "Se liga al equiparlo",
+        "n": "Guanteletes del Mar",
+        "q": "rare",
+        "ranura": "Manos",
+        "req": 41,
+        "stats": [
+          "+7 agilidad",
+          "+18 Daño con hechizos",
+          "+6 Sanación con hechizos"
+        ],
+        "sub": "Cuero",
+        "venta": [
+          "0",
+          "53",
+          "63"
+        ]
+      },
+      "profesion": "Peletería",
+      "personajes": [
+        {
+          "n": "Kroketa Torreja",
+          "clase": "druid"
         }
       ]
     },
@@ -4359,6 +4422,10 @@
         {
           "n": "Aurelio Amador",
           "clase": "rogue"
+        },
+        {
+          "n": "Kroketa Torreja",
+          "clase": "druid"
         }
       ]
     },
@@ -4656,12 +4723,12 @@
           "clase": "shaman"
         },
         {
-          "n": "Edoras Duskranger",
-          "clase": "hunter"
-        },
-        {
           "n": "Ildaren Belisar",
           "clase": "rogue"
+        },
+        {
+          "n": "Edoras Duskranger",
+          "clase": "hunter"
         },
         {
           "n": "Palmira Natblida",
@@ -4940,12 +5007,12 @@
           "clase": "shaman"
         },
         {
-          "n": "Edoras Duskranger",
-          "clase": "hunter"
-        },
-        {
           "n": "Ildaren Belisar",
           "clase": "rogue"
+        },
+        {
+          "n": "Edoras Duskranger",
+          "clase": "hunter"
         },
         {
           "n": "Palmira Natblida",
@@ -5407,6 +5474,63 @@
       "personajes": [
         {
           "n": "Dum Bo",
+          "clase": "mage"
+        }
+      ]
+    },
+    {
+      "id": 55502,
+      "n": "Cordón negro",
+      "q": "rare",
+      "ico": "132498",
+      "reac": [
+        [
+          "Madeja de tejido mágico",
+          28
+        ],
+        [
+          "Hilo de seda pesada",
+          4
+        ],
+        [
+          "Tinte magenta",
+          6
+        ],
+        [
+          "Tinte cerúleo",
+          4
+        ],
+        [
+          "Perla negra",
+          12
+        ]
+      ],
+      "obj": {
+        "arm": "37 armadura",
+        "id": 254043,
+        "ilvl": 45,
+        "lig": "Se liga al recogerlo",
+        "n": "Cordón negro",
+        "q": "rare",
+        "ranura": "Cintura",
+        "req": 40,
+        "stats": [
+          "+8 intelecto",
+          "+8 aguante",
+          "+6 espíritu",
+          "+14 Daño de las Sombras"
+        ],
+        "sub": "Tela",
+        "venta": [
+          "0",
+          "40",
+          "75"
+        ]
+      },
+      "profesion": "Sastrería",
+      "personajes": [
+        {
+          "n": "Kadeharz Apsus",
           "clase": "mage"
         }
       ]
@@ -6543,6 +6667,10 @@
         {
           "n": "Señor Ollivander",
           "clase": "mage"
+        },
+        {
+          "n": "Vichyssoise Velon",
+          "clase": "priest"
         }
       ]
     },

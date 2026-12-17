@@ -148,20 +148,20 @@
       "pct": 50
     },
     {
+      "personaje": "Fitipaldi Sendaumbria",
+      "clase": "rogue",
+      "raider": true,
+      "nivel": 240,
+      "max": 300,
+      "pct": 31
+    },
+    {
       "personaje": "Genethika Brisaveloz",
       "clase": "hunter",
       "raider": false,
       "nivel": 240,
       "max": 300,
       "pct": 53
-    },
-    {
-      "personaje": "Fitipaldi Sendaumbria",
-      "clase": "rogue",
-      "raider": true,
-      "nivel": 236,
-      "max": 300,
-      "pct": 31
     },
     {
       "personaje": "Jonaver Legends",
@@ -1108,7 +1108,7 @@
             15,
             16,
             17,
-            18,
+            19,
             20,
             21,
             22,
@@ -1269,7 +1269,7 @@
             12,
             16,
             17,
-            18,
+            19,
             21,
             22
           ]
@@ -1323,7 +1323,7 @@
             15,
             16,
             17,
-            18,
+            19,
             20,
             21,
             22,
@@ -1517,7 +1517,7 @@
             15,
             16,
             17,
-            18,
+            19,
             20,
             21,
             22,
@@ -1934,7 +1934,7 @@
             15,
             16,
             17,
-            18,
+            19,
             20,
             21,
             22,
@@ -1990,7 +1990,7 @@
             10,
             16,
             17,
-            18,
+            19,
             21,
             24,
             25,
@@ -2040,7 +2040,7 @@
             8,
             10,
             15,
-            18,
+            19,
             22
           ]
         },

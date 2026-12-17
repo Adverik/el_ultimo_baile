@@ -68,18 +68,18 @@
       "pct": 65
     },
     {
+      "personaje": "Miakkes Shadowbow",
+      "clase": "hunter",
+      "raider": false,
+      "nivel": 300,
+      "max": 300,
+      "pct": 82
+    },
+    {
       "personaje": "Mosu Warryn",
       "clase": "warrior",
       "raider": false,
       "nivel": 300,
-      "max": 300,
-      "pct": 65
-    },
-    {
-      "personaje": "Miakkes Shadowbow",
-      "clase": "hunter",
-      "raider": false,
-      "nivel": 289,
       "max": 300,
       "pct": 65
     },
@@ -95,7 +95,7 @@
       "personaje": "Tanki Llo",
       "clase": "warlock",
       "raider": true,
-      "nivel": 256,
+      "nivel": 258,
       "max": 300,
       "pct": 53
     },
@@ -135,7 +135,7 @@
       "personaje": "Arthas Yevon",
       "clase": "paladin",
       "raider": false,
-      "nivel": 181,
+      "nivel": 184,
       "max": 225,
       "pct": 47
     },
@@ -737,7 +737,8 @@
           "quien": [
             3,
             4,
-            5
+            5,
+            8
           ]
         },
         {
@@ -772,7 +773,8 @@
             3,
             4,
             5,
-            6
+            6,
+            8
           ]
         }
       ]
@@ -895,7 +897,9 @@
             "q": "common",
             "sub": "Otros"
           },
-          "quien": []
+          "quien": [
+            8
+          ]
         }
       ]
     }

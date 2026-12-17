@@ -1,5 +1,5 @@
 {
-  "actualizado": "2026-12-16",
+  "actualizado": "2026-12-17",
   "artesanos": [
     {
       "personaje": "Aeloria Shadowsoul",
@@ -121,7 +121,7 @@
       "profesiones": [
         {
           "nombre": "Minería",
-          "nivel": 181,
+          "nivel": 184,
           "max": 225
         },
         {
@@ -738,7 +738,7 @@
       "profesiones": [
         {
           "nombre": "Sastrería",
-          "nivel": 293,
+          "nivel": 294,
           "max": 300
         },
         {
@@ -780,7 +780,7 @@
         },
         {
           "nombre": "Primeros auxilios",
-          "nivel": 236,
+          "nivel": 240,
           "max": 300
         }
       ]
@@ -974,7 +974,7 @@
       "profesiones": [
         {
           "nombre": "Peletería",
-          "nivel": 264,
+          "nivel": 267,
           "max": 300
         },
         {
@@ -984,7 +984,7 @@
         },
         {
           "nombre": "Cocina",
-          "nivel": 279,
+          "nivel": 287,
           "max": 300
         },
         {
@@ -1060,13 +1060,13 @@
       "profesiones": [
         {
           "nombre": "Sastrería",
-          "nivel": 219,
+          "nivel": 222,
           "max": 300
         },
         {
           "nombre": "Encantamiento",
-          "nivel": 202,
-          "max": 225
+          "nivel": 230,
+          "max": 300
         },
         {
           "nombre": "Cocina",
@@ -1306,7 +1306,7 @@
       "profesiones": [
         {
           "nombre": "Minería",
-          "nivel": 289,
+          "nivel": 300,
           "max": 300
         },
         {
@@ -1350,7 +1350,7 @@
       "profesiones": [
         {
           "nombre": "Encantamiento",
-          "nivel": 250,
+          "nivel": 300,
           "max": 300
         },
         {
@@ -1790,7 +1790,7 @@
       "profesiones": [
         {
           "nombre": "Minería",
-          "nivel": 256,
+          "nivel": 258,
           "max": 300
         },
         {
@@ -2194,6 +2194,7 @@
       "profesion": "Alquimia",
       "calidad": "common",
       "personajes": [
+        "Fran Furion",
         "Sugar Papy"
       ]
     },
@@ -2270,6 +2271,14 @@
       "personajes": [
         "Betadine Pervinox",
         "Sugar Papy"
+      ]
+    },
+    {
+      "nombre": "Elixir of Frost Power",
+      "profesion": "Alquimia",
+      "calidad": "common",
+      "personajes": [
+        "Fran Furion"
       ]
     },
     {
@@ -2742,6 +2751,7 @@
       "profesion": "Alquimia",
       "calidad": "common",
       "personajes": [
+        "Fran Furion",
         "Sugar Papy"
       ]
     },
@@ -5842,6 +5852,7 @@
         "Bartolo Tololo",
         "Dum Bo",
         "Finn Felagund",
+        "Kadeharz Apsus",
         "Mosu Warryn",
         "Vichyssoise Velon"
       ]
@@ -5937,7 +5948,8 @@
       "calidad": "common",
       "personajes": [
         "Dum Bo",
-        "Finn Felagund"
+        "Finn Felagund",
+        "Mosu Warryn"
       ]
     },
     {
@@ -5957,6 +5969,7 @@
         "Bartolo Tololo",
         "Dum Bo",
         "Finn Felagund",
+        "Kadeharz Apsus",
         "Mosu Warryn",
         "Vichyssoise Velon"
       ]
@@ -5979,6 +5992,7 @@
         "Bartolo Tololo",
         "Dum Bo",
         "Finn Felagund",
+        "Kadeharz Apsus",
         "Mosu Warryn",
         "Vichyssoise Velon"
       ]
@@ -6002,6 +6016,7 @@
         "Bartolo Tololo",
         "Dum Bo",
         "Finn Felagund",
+        "Kadeharz Apsus",
         "Mosu Warryn",
         "Nimassus Pater"
       ]
@@ -6048,6 +6063,7 @@
         "Bartolo Tololo",
         "Dum Bo",
         "Finn Felagund",
+        "Kadeharz Apsus",
         "Mosu Warryn",
         "Nimassus Pater"
       ]
@@ -6137,6 +6153,7 @@
         "Bartolo Tololo",
         "Dum Bo",
         "Finn Felagund",
+        "Kadeharz Apsus",
         "Mosu Warryn",
         "Nimassus Pater"
       ]
@@ -6290,6 +6307,7 @@
         "Bartolo Tololo",
         "Dum Bo",
         "Finn Felagund",
+        "Kadeharz Apsus",
         "Mosu Warryn",
         "Vichyssoise Velon"
       ]
@@ -6302,6 +6320,7 @@
         "Bartolo Tololo",
         "Dum Bo",
         "Finn Felagund",
+        "Kadeharz Apsus",
         "Mosu Warryn",
         "Vichyssoise Velon"
       ]
@@ -6314,6 +6333,7 @@
         "Bartolo Tololo",
         "Dum Bo",
         "Finn Felagund",
+        "Kadeharz Apsus",
         "Mosu Warryn",
         "Vichyssoise Velon"
       ]
@@ -6352,6 +6372,7 @@
         "Bartolo Tololo",
         "Dum Bo",
         "Finn Felagund",
+        "Kadeharz Apsus",
         "Mosu Warryn",
         "Nimassus Pater",
         "Vichyssoise Velon"
@@ -6365,6 +6386,7 @@
         "Bartolo Tololo",
         "Dum Bo",
         "Finn Felagund",
+        "Kadeharz Apsus",
         "Mosu Warryn",
         "Vichyssoise Velon"
       ]
@@ -6442,6 +6464,7 @@
         "Bartolo Tololo",
         "Dum Bo",
         "Finn Felagund",
+        "Kadeharz Apsus",
         "Mosu Warryn",
         "Vichyssoise Velon"
       ]
@@ -6541,6 +6564,7 @@
       "personajes": [
         "Dum Bo",
         "Finn Felagund",
+        "Kadeharz Apsus",
         "Mosu Warryn",
         "Nimassus Pater"
       ]
@@ -6553,6 +6577,7 @@
         "Bartolo Tololo",
         "Dum Bo",
         "Finn Felagund",
+        "Kadeharz Apsus",
         "Mosu Warryn",
         "Nimassus Pater"
       ]
@@ -6565,6 +6590,7 @@
         "Bartolo Tololo",
         "Dum Bo",
         "Finn Felagund",
+        "Kadeharz Apsus",
         "Mosu Warryn",
         "Vichyssoise Velon"
       ]
@@ -6577,6 +6603,7 @@
         "Bartolo Tololo",
         "Dum Bo",
         "Finn Felagund",
+        "Kadeharz Apsus",
         "Mosu Warryn",
         "Vichyssoise Velon"
       ]
@@ -6589,6 +6616,7 @@
         "Bartolo Tololo",
         "Dum Bo",
         "Finn Felagund",
+        "Kadeharz Apsus",
         "Mosu Warryn"
       ]
     },
@@ -6692,6 +6720,15 @@
         "Bartolo Tololo",
         "Dum Bo",
         "Finn Felagund",
+        "Kadeharz Apsus",
+        "Mosu Warryn"
+      ]
+    },
+    {
+      "nombre": "Enchant Cloak - Superior Defense",
+      "profesion": "Encantamiento",
+      "calidad": "common",
+      "personajes": [
         "Mosu Warryn"
       ]
     },
@@ -6721,6 +6758,7 @@
         "Bartolo Tololo",
         "Dum Bo",
         "Finn Felagund",
+        "Kadeharz Apsus",
         "Mosu Warryn",
         "Nimassus Pater"
       ]
@@ -6793,6 +6831,7 @@
         "Bartolo Tololo",
         "Dum Bo",
         "Finn Felagund",
+        "Kadeharz Apsus",
         "Mosu Warryn",
         "Nimassus Pater"
       ]
@@ -6836,7 +6875,16 @@
       "personajes": [
         "Dum Bo",
         "Finn Felagund",
+        "Kadeharz Apsus",
         "Mosu Warryn"
+      ]
+    },
+    {
+      "nombre": "Enchant Shield - Lesser Block",
+      "profesion": "Encantamiento",
+      "calidad": "common",
+      "personajes": [
+        "Kadeharz Apsus"
       ]
     },
     {
@@ -6872,6 +6920,7 @@
         "Bartolo Tololo",
         "Dum Bo",
         "Finn Felagund",
+        "Kadeharz Apsus",
         "Mosu Warryn",
         "Vichyssoise Velon"
       ]
@@ -6900,6 +6949,7 @@
         "Bartolo Tololo",
         "Dum Bo",
         "Finn Felagund",
+        "Kadeharz Apsus",
         "Mosu Warryn",
         "Vichyssoise Velon"
       ]
@@ -7050,6 +7100,7 @@
         "Bartolo Tololo",
         "Dum Bo",
         "Finn Felagund",
+        "Kadeharz Apsus",
         "Mosu Warryn",
         "Nimassus Pater",
         "Vichyssoise Velon"
@@ -7123,6 +7174,7 @@
         "Bartolo Tololo",
         "Dum Bo",
         "Finn Felagund",
+        "Kadeharz Apsus",
         "Mosu Warryn",
         "Vichyssoise Velon"
       ]
@@ -7166,6 +7218,7 @@
         "Bartolo Tololo",
         "Dum Bo",
         "Finn Felagund",
+        "Kadeharz Apsus",
         "Mosu Warryn",
         "Vichyssoise Velon"
       ]
@@ -7312,6 +7365,7 @@
         "Bartolo Tololo",
         "Dum Bo",
         "Finn Felagund",
+        "Kadeharz Apsus",
         "Mosu Warryn",
         "Nimassus Pater",
         "Vichyssoise Velon"
@@ -7332,6 +7386,7 @@
       "calidad": "common",
       "personajes": [
         "Dum Bo",
+        "Mosu Warryn",
         "Nimassus Pater"
       ]
     },
@@ -9319,7 +9374,8 @@
       "calidad": "rare",
       "personajes": [
         "Coloso Tempestad",
-        "Españoleitor Españoleitor"
+        "Españoleitor Españoleitor",
+        "Khyoraku Shunsui"
       ]
     },
     {
@@ -10401,7 +10457,8 @@
       "profesion": "Ingeniería",
       "calidad": "common",
       "personajes": [
-        "Cuzcu Aker"
+        "Cuzcu Aker",
+        "Flexita Shadowsoul"
       ]
     },
     {
@@ -10667,6 +10724,14 @@
       ]
     },
     {
+      "nombre": "Molten Foundry",
+      "profesion": "Minería",
+      "calidad": "common",
+      "personajes": [
+        "Miakkes Shadowbow"
+      ]
+    },
+    {
       "nombre": "Rock Garden",
       "profesion": "Minería",
       "calidad": "common",
@@ -10683,7 +10748,8 @@
         "Cuzcu Aker",
         "Flexita Shadowsoul",
         "Khyoraku Shunsui",
-        "La Pety"
+        "La Pety",
+        "Miakkes Shadowbow"
       ]
     },
     {
@@ -10774,7 +10840,8 @@
       "personajes": [
         "Cuzcu Aker",
         "Flexita Shadowsoul",
-        "Khyoraku Shunsui"
+        "Khyoraku Shunsui",
+        "Miakkes Shadowbow"
       ]
     },
     {
@@ -11654,6 +11721,22 @@
       ]
     },
     {
+      "nombre": "Gauntlets of the Sea",
+      "profesion": "Peletería",
+      "calidad": "rare",
+      "personajes": [
+        "Kroketa Torreja"
+      ]
+    },
+    {
+      "nombre": "Gloves of the Greatfather",
+      "profesion": "Peletería",
+      "calidad": "uncommon",
+      "personajes": [
+        "Kroketa Torreja"
+      ]
+    },
+    {
       "nombre": "Gray Leather Boots",
       "profesion": "Peletería",
       "calidad": "uncommon",
@@ -11954,6 +12037,14 @@
       ]
     },
     {
+      "nombre": "Heavy Scorpid Belt",
+      "profesion": "Peletería",
+      "calidad": "uncommon",
+      "personajes": [
+        "Manelhon Gargon"
+      ]
+    },
+    {
       "nombre": "Heavy Scorpid Bracers",
       "profesion": "Peletería",
       "calidad": "uncommon",
@@ -11974,7 +12065,8 @@
       "profesion": "Peletería",
       "calidad": "rare",
       "personajes": [
-        "Aurelio Amador"
+        "Aurelio Amador",
+        "Kroketa Torreja"
       ]
     },
     {
@@ -14242,11 +14334,20 @@
       ]
     },
     {
+      "nombre": "Black Cord",
+      "profesion": "Sastrería",
+      "calidad": "rare",
+      "personajes": [
+        "Kadeharz Apsus"
+      ]
+    },
+    {
       "nombre": "Black Gloves",
       "profesion": "Sastrería",
       "calidad": "rare",
       "personajes": [
-        "Señor Ollivander"
+        "Señor Ollivander",
+        "Vichyssoise Velon"
       ]
     },
     {
@@ -15857,6 +15958,7 @@
       "profesion": "Sastrería",
       "calidad": "common",
       "personajes": [
+        "Bartolo Tololo",
         "Vichyssoise Velon"
       ]
     },
@@ -16414,6 +16516,7 @@
       "calidad": "uncommon",
       "personajes": [
         "Dum Bo",
+        "Kadeharz Apsus",
         "Vichyssoise Velon"
       ]
     },

@@ -15,7 +15,7 @@
       "personaje": "Finn Felagund",
       "clase": "priest",
       "raider": true,
-      "nivel": 293,
+      "nivel": 294,
       "max": 300,
       "pct": 28
     },
@@ -47,7 +47,7 @@
       "personaje": "Kadeharz Apsus",
       "clase": "mage",
       "raider": false,
-      "nivel": 219,
+      "nivel": 222,
       "max": 300,
       "pct": 22
     },
@@ -73,7 +73,7 @@
       "raider": false,
       "nivel": 200,
       "max": 225,
-      "pct": 19
+      "pct": 20
     },
     {
       "personaje": "Aeloria Shadowsoul",
@@ -7502,7 +7502,8 @@
             ]
           },
           "quien": [
-            3
+            3,
+            8
           ]
         },
         {
@@ -9572,7 +9573,8 @@
             ]
           },
           "quien": [
-            2
+            2,
+            3
           ]
         },
         {
@@ -16876,7 +16878,9 @@
               "75"
             ]
           },
-          "quien": []
+          "quien": [
+            5
+          ]
         },
         {
           "id": 55503,
@@ -18623,7 +18627,8 @@
           },
           "quien": [
             0,
-            3
+            3,
+            5
           ]
         },
         {
