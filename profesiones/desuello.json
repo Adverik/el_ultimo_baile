@@ -68,18 +68,18 @@
       "pct": 33
     },
     {
-      "personaje": "Tankesito Khrih",
-      "clase": "druid",
-      "raider": false,
-      "nivel": 273,
+      "personaje": "Samael Thallanor",
+      "clase": "hunter",
+      "raider": true,
+      "nivel": 274,
       "max": 300,
       "pct": 33
     },
     {
-      "personaje": "Samael Thallanor",
-      "clase": "hunter",
-      "raider": true,
-      "nivel": 272,
+      "personaje": "Tankesito Khrih",
+      "clase": "druid",
+      "raider": false,
+      "nivel": 273,
       "max": 300,
       "pct": 33
     },

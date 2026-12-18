@@ -33,7 +33,7 @@
       "raider": true,
       "nivel": 280,
       "max": 300,
-      "pct": 14
+      "pct": 15
     },
     {
       "personaje": "Aurelio Amador",
@@ -4735,7 +4735,9 @@
             "req": 40,
             "sub": "Permanente"
           },
-          "quien": []
+          "quien": [
+            3
+          ]
         },
         {
           "id": 55135,
@@ -16516,7 +16518,8 @@
           },
           "quien": [
             1,
-            2
+            2,
+            3
           ]
         },
         {

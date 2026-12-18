@@ -1,5 +1,5 @@
 {
-  "actualizado": "2026-12-17",
+  "actualizado": "2026-12-18",
   "artesanos": [
     {
       "personaje": "Aeloria Shadowsoul",
@@ -984,7 +984,7 @@
         },
         {
           "nombre": "Cocina",
-          "nivel": 291,
+          "nivel": 294,
           "max": 300
         },
         {
@@ -1569,7 +1569,7 @@
         },
         {
           "nombre": "Primeros auxilios",
-          "nivel": 293,
+          "nivel": 300,
           "max": 300
         }
       ]
@@ -1613,12 +1613,12 @@
       "profesiones": [
         {
           "nombre": "Desuello",
-          "nivel": 272,
+          "nivel": 274,
           "max": 300
         },
         {
           "nombre": "Minería",
-          "nivel": 213,
+          "nivel": 217,
           "max": 300
         },
         {
@@ -1790,7 +1790,7 @@
       "profesiones": [
         {
           "nombre": "Minería",
-          "nivel": 268,
+          "nivel": 273,
           "max": 300
         },
         {
@@ -1913,7 +1913,7 @@
       "profesiones": [
         {
           "nombre": "Minería",
-          "nivel": 212,
+          "nivel": 215,
           "max": 225
         },
         {
@@ -5353,6 +5353,7 @@
         "Runa Ruina",
         "Samael Thallanor",
         "Sugar Papy",
+        "Tanki Llo",
         "Tharindel Magnaluz",
         "Vichyssoise Velon"
       ]
@@ -9470,7 +9471,8 @@
       "calidad": "common",
       "personajes": [
         "Cuzcu Aker",
-        "Flexita Shadowsoul"
+        "Flexita Shadowsoul",
+        "Tanki Llo"
       ]
     },
     {
@@ -10619,7 +10621,8 @@
       "profesion": "Ingeniería",
       "calidad": "common",
       "personajes": [
-        "Flexita Shadowsoul"
+        "Flexita Shadowsoul",
+        "Tanki Llo"
       ]
     },
     {
@@ -10627,7 +10630,8 @@
       "profesion": "Ingeniería",
       "calidad": "uncommon",
       "personajes": [
-        "Cuzcu Aker"
+        "Cuzcu Aker",
+        "Tanki Llo"
       ]
     },
     {
@@ -10687,6 +10691,7 @@
         "Miakkes Shadowbow",
         "Mosu Warryn",
         "Samael Thallanor",
+        "Tanki Llo",
         "Tharindel Magnaluz",
         "Tio Richard",
         "Tommy Durum"
@@ -10871,7 +10876,8 @@
         "Llamas Xx",
         "Miakkes Shadowbow",
         "Mosu Warryn",
-        "Samael Thallanor"
+        "Samael Thallanor",
+        "Tanki Llo"
       ]
     },
     {
@@ -11766,6 +11772,14 @@
         "Manelhon Gargon",
         "Palmira Natblida",
         "Runa Ruina"
+      ]
+    },
+    {
+      "nombre": "Forceful Thick Armor Kit",
+      "profesion": "Peletería",
+      "calidad": "uncommon",
+      "personajes": [
+        "Ildaren Belisar"
       ]
     },
     {
@@ -12690,6 +12704,7 @@
       "profesion": "Peletería",
       "calidad": "uncommon",
       "personajes": [
+        "Ildaren Belisar",
         "Manelhon Gargon",
         "Runa Ruina"
       ]
@@ -13996,7 +14011,8 @@
       "profesion": "Primeros auxilios",
       "calidad": "common",
       "personajes": [
-        "Dum Bo"
+        "Dum Bo",
+        "Runa Ruina"
       ]
     },
     {
@@ -14177,7 +14193,8 @@
       "profesion": "Primeros auxilios",
       "calidad": "common",
       "personajes": [
-        "Dum Bo"
+        "Dum Bo",
+        "Runa Ruina"
       ]
     },
     {
