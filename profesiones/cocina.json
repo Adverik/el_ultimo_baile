@@ -121,7 +121,7 @@
       "raider": true,
       "nivel": 290,
       "max": 300,
-      "pct": 27
+      "pct": 28
     },
     {
       "personaje": "Manelhon Gargon",
@@ -177,7 +177,7 @@
       "raider": false,
       "nivel": 236,
       "max": 300,
-      "pct": 45
+      "pct": 46
     },
     {
       "personaje": "Espartaco Gladiador",
@@ -2224,7 +2224,8 @@
           },
           "quien": [
             1,
-            2
+            2,
+            14
           ]
         },
         {
@@ -4161,7 +4162,8 @@
             15,
             16,
             17,
-            19
+            19,
+            21
           ]
         },
         {

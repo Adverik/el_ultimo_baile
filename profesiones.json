@@ -625,7 +625,7 @@
       "profesiones": [
         {
           "nombre": "Minería",
-          "nivel": 213,
+          "nivel": 214,
           "max": 225
         },
         {
@@ -645,7 +645,7 @@
         },
         {
           "nombre": "Primeros auxilios",
-          "nivel": 267,
+          "nivel": 273,
           "max": 300
         }
       ]
@@ -1060,7 +1060,7 @@
       "profesiones": [
         {
           "nombre": "Sastrería",
-          "nivel": 238,
+          "nivel": 239,
           "max": 300
         },
         {
@@ -1225,7 +1225,7 @@
         },
         {
           "nombre": "Pesca",
-          "nivel": 175,
+          "nivel": 176,
           "max": 225
         },
         {
@@ -1618,7 +1618,7 @@
         },
         {
           "nombre": "Minería",
-          "nivel": 217,
+          "nivel": 218,
           "max": 300
         },
         {
@@ -1714,8 +1714,8 @@
         },
         {
           "nombre": "Pesca",
-          "nivel": 131,
-          "max": 150
+          "nivel": 195,
+          "max": 225
         },
         {
           "nombre": "Primeros auxilios",
@@ -1790,7 +1790,7 @@
       "profesiones": [
         {
           "nombre": "Minería",
-          "nivel": 274,
+          "nivel": 284,
           "max": 300
         },
         {
@@ -4766,6 +4766,7 @@
         "Archi Amnesia",
         "Edoras Duskranger",
         "Flexita Shadowsoul",
+        "Kroketa Torreja",
         "Layrela Rondanit",
         "Manelhon Gargon",
         "Miakkes Shadowbow",
@@ -5318,7 +5319,8 @@
       "calidad": "common",
       "personajes": [
         "Coloso Tempestad",
-        "Cuzcu Aker"
+        "Cuzcu Aker",
+        "Khyoraku Shunsui"
       ]
     },
     {
@@ -10800,7 +10802,8 @@
         "Flexita Shadowsoul",
         "Khyoraku Shunsui",
         "La Pety",
-        "Miakkes Shadowbow"
+        "Miakkes Shadowbow",
+        "Tanki Llo"
       ]
     },
     {
@@ -13393,7 +13396,6 @@
         "Miakkes Shadowbow",
         "Nimassus Pater",
         "Rosaleda Malaguista",
-        "Sugar Papy",
         "Tharindel Magnaluz",
         "Vamagu Xysy",
         "Vichyssoise Velon"
@@ -13446,6 +13448,7 @@
         "Llamas Xx",
         "Manelhon Gargon",
         "Samael Thallanor",
+        "Sugar Papy",
         "Tankesito Khrih",
         "Tanki Llo"
       ]
@@ -13678,6 +13681,7 @@
         "Coloso Tempestad",
         "Dum Bo",
         "Edoras Duskranger",
+        "Españoleitor Españoleitor",
         "Flexita Shadowsoul",
         "Ildaren Belisar",
         "Khyoraku Shunsui",
@@ -14064,6 +14068,7 @@
         "Coloso Tempestad",
         "Dum Bo",
         "Edoras Duskranger",
+        "Españoleitor Españoleitor",
         "Flexita Shadowsoul",
         "Ildaren Belisar",
         "Khyoraku Shunsui",
@@ -16446,6 +16451,7 @@
       "profesion": "Sastrería",
       "calidad": "uncommon",
       "personajes": [
+        "Dum Bo",
         "Vichyssoise Velon"
       ]
     },

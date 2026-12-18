@@ -31,7 +31,7 @@
       "personaje": "Kadeharz Apsus",
       "clase": "mage",
       "raider": false,
-      "nivel": 238,
+      "nivel": 239,
       "max": 300,
       "pct": 22
     },
@@ -14544,6 +14544,7 @@
             ]
           },
           "quien": [
+            0,
             4
           ]
         },

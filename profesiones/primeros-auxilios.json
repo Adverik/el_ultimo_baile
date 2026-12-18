@@ -119,9 +119,9 @@
       "personaje": "Españoleitor Españoleitor",
       "clase": "warrior",
       "raider": false,
-      "nivel": 267,
+      "nivel": 273,
       "max": 300,
-      "pct": 47
+      "pct": 53
     },
     {
       "personaje": "Manelhon Gargon",
@@ -910,6 +910,7 @@
             11,
             12,
             13,
+            14,
             15
           ]
         },
@@ -953,7 +954,8 @@
             10,
             11,
             12,
-            13
+            13,
+            14
           ]
         },
         {

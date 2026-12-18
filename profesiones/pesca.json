@@ -76,6 +76,14 @@
       "pct": 0
     },
     {
+      "personaje": "Sugar Papy",
+      "clase": "druid",
+      "raider": false,
+      "nivel": 195,
+      "max": 225,
+      "pct": 33
+    },
+    {
       "personaje": "Jonaver Legends",
       "clase": "mage",
       "raider": false,
@@ -87,7 +95,7 @@
       "personaje": "Llamas Xx",
       "clase": "warrior",
       "raider": true,
-      "nivel": 175,
+      "nivel": 176,
       "max": 225,
       "pct": 33
     },
@@ -185,14 +193,6 @@
       "raider": true,
       "nivel": 131,
       "max": 225,
-      "pct": 33
-    },
-    {
-      "personaje": "Sugar Papy",
-      "clase": "druid",
-      "raider": false,
-      "nivel": 131,
-      "max": 150,
       "pct": 33
     },
     {
