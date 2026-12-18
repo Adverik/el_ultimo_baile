@@ -121,22 +121,22 @@
       "profesiones": [
         {
           "nombre": "Minería",
-          "nivel": 188,
+          "nivel": 191,
           "max": 225
         },
         {
           "nombre": "Herrería",
-          "nivel": 169,
+          "nivel": 175,
           "max": 225
         },
         {
           "nombre": "Cocina",
-          "nivel": 186,
+          "nivel": 195,
           "max": 225
         },
         {
           "nombre": "Pesca",
-          "nivel": 157,
+          "nivel": 163,
           "max": 225
         },
         {
@@ -320,7 +320,7 @@
         },
         {
           "nombre": "Desuello",
-          "nivel": 245,
+          "nivel": 246,
           "max": 300
         },
         {
@@ -1087,7 +1087,7 @@
         },
         {
           "nombre": "Herrería",
-          "nivel": 246,
+          "nivel": 247,
           "max": 300
         },
         {
@@ -1114,7 +1114,7 @@
       "profesiones": [
         {
           "nombre": "Peletería",
-          "nivel": 233,
+          "nivel": 235,
           "max": 300
         },
         {
@@ -1790,7 +1790,7 @@
       "profesiones": [
         {
           "nombre": "Minería",
-          "nivel": 273,
+          "nivel": 274,
           "max": 300
         },
         {
@@ -8108,6 +8108,7 @@
       "calidad": "uncommon",
       "personajes": [
         "Althez Sendagris",
+        "Arthas Yevon",
         "Coloso Tempestad",
         "Espartaco Gladiador",
         "Khyoraku Shunsui",
@@ -8522,6 +8523,7 @@
       "calidad": "common",
       "personajes": [
         "Althez Sendagris",
+        "Arthas Yevon",
         "Coloso Tempestad",
         "Espartaco Gladiador",
         "Españoleitor Españoleitor",
@@ -9237,6 +9239,7 @@
       "calidad": "common",
       "personajes": [
         "Althez Sendagris",
+        "Arthas Yevon",
         "Coloso Tempestad",
         "Espartaco Gladiador",
         "Khyoraku Shunsui",
@@ -9259,6 +9262,7 @@
       "calidad": "common",
       "personajes": [
         "Althez Sendagris",
+        "Arthas Yevon",
         "Coloso Tempestad",
         "Espartaco Gladiador",
         "Khyoraku Shunsui",
@@ -9282,6 +9286,7 @@
       "profesion": "Herrería",
       "calidad": "uncommon",
       "personajes": [
+        "Arthas Yevon",
         "Coloso Tempestad",
         "Khyoraku Shunsui",
         "Llamas Xx"
@@ -13784,6 +13789,7 @@
       "profesion": "Primeros auxilios",
       "calidad": "common",
       "personajes": [
+        "Arthas Yevon",
         "Dum Bo",
         "Flexita Shadowsoul",
         "Genethika Brisaveloz",

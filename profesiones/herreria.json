@@ -15,7 +15,7 @@
       "personaje": "Khyoraku Shunsui",
       "clase": "warrior",
       "raider": true,
-      "nivel": 246,
+      "nivel": 247,
       "max": 300,
       "pct": 20
     },
@@ -55,9 +55,9 @@
       "personaje": "Arthas Yevon",
       "clase": "paladin",
       "raider": false,
-      "nivel": 169,
+      "nivel": 175,
       "max": 225,
-      "pct": 4
+      "pct": 5
     },
     {
       "personaje": "Españoleitor Españoleitor",
@@ -381,7 +381,8 @@
             2,
             3,
             4,
-            5
+            5,
+            6
           ]
         },
         {
@@ -2545,7 +2546,8 @@
             2,
             3,
             4,
-            5
+            5,
+            6
           ]
         },
         {
@@ -3201,7 +3203,8 @@
           "quien": [
             0,
             1,
-            5
+            5,
+            6
           ]
         },
         {
@@ -8877,6 +8880,7 @@
             3,
             4,
             5,
+            6,
             7,
             8,
             9
@@ -8911,7 +8915,8 @@
             2,
             3,
             4,
-            5
+            5,
+            6
           ]
         },
         {

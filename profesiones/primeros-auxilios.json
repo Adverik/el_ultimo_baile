@@ -217,7 +217,7 @@
       "raider": false,
       "nivel": 202,
       "max": 225,
-      "pct": 41
+      "pct": 44
     },
     {
       "personaje": "Breezy Reaver",
@@ -1271,7 +1271,8 @@
             17,
             19,
             21,
-            22
+            22,
+            26
           ]
         },
         {

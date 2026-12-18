@@ -100,6 +100,14 @@
       "pct": 33
     },
     {
+      "personaje": "Arthas Yevon",
+      "clase": "paladin",
+      "raider": false,
+      "nivel": 163,
+      "max": 225,
+      "pct": 33
+    },
+    {
       "personaje": "Edoras Duskranger",
       "clase": "hunter",
       "raider": true,
@@ -112,14 +120,6 @@
       "clase": "paladin",
       "raider": false,
       "nivel": 158,
-      "max": 225,
-      "pct": 33
-    },
-    {
-      "personaje": "Arthas Yevon",
-      "clase": "paladin",
-      "raider": false,
-      "nivel": 157,
       "max": 225,
       "pct": 33
     },
