@@ -33,7 +33,7 @@
       "raider": true,
       "nivel": 283,
       "max": 300,
-      "pct": 26
+      "pct": 27
     },
     {
       "personaje": "Kadeharz Apsus",
@@ -2113,7 +2113,8 @@
           ],
           "desc": "Encanta de forma permanente un arma cuerpo a cuerpo para que cause 6 p. extra de daño contra los elementales.",
           "quien": [
-            0
+            0,
+            3
           ]
         },
         {

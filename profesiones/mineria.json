@@ -87,7 +87,7 @@
       "personaje": "Tanki Llo",
       "clase": "warlock",
       "raider": true,
-      "nivel": 284,
+      "nivel": 285,
       "max": 300,
       "pct": 71
     },
@@ -111,7 +111,7 @@
       "personaje": "Tommy Durum",
       "clase": "druid",
       "raider": false,
-      "nivel": 215,
+      "nivel": 216,
       "max": 225,
       "pct": 12
     },
@@ -127,7 +127,7 @@
       "personaje": "Arthas Yevon",
       "clase": "paladin",
       "raider": false,
-      "nivel": 191,
+      "nivel": 194,
       "max": 225,
       "pct": 47
     },

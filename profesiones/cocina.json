@@ -145,7 +145,7 @@
       "raider": false,
       "nivel": 284,
       "max": 300,
-      "pct": 29
+      "pct": 30
     },
     {
       "personaje": "Finn Felagund",
@@ -263,7 +263,7 @@
       "personaje": "Rosaleda Malaguista",
       "clase": "hunter",
       "raider": false,
-      "nivel": 153,
+      "nivel": 156,
       "max": 225,
       "pct": 17
     },
@@ -2336,7 +2336,8 @@
           },
           "quien": [
             2,
-            9
+            9,
+            17
           ]
         },
         {

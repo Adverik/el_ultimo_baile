@@ -121,7 +121,7 @@
       "profesiones": [
         {
           "nombre": "Minería",
-          "nivel": 191,
+          "nivel": 194,
           "max": 225
         },
         {
@@ -320,7 +320,7 @@
         },
         {
           "nombre": "Desuello",
-          "nivel": 246,
+          "nivel": 248,
           "max": 300
         },
         {
@@ -780,7 +780,7 @@
         },
         {
           "nombre": "Primeros auxilios",
-          "nivel": 240,
+          "nivel": 251,
           "max": 300
         }
       ]
@@ -856,7 +856,7 @@
         },
         {
           "nombre": "Herboristería",
-          "nivel": 250,
+          "nivel": 254,
           "max": 300
         },
         {
@@ -1522,17 +1522,17 @@
       "profesiones": [
         {
           "nombre": "Peletería",
-          "nivel": 119,
+          "nivel": 130,
           "max": 150
         },
         {
           "nombre": "Desuello",
-          "nivel": 189,
+          "nivel": 190,
           "max": 225
         },
         {
           "nombre": "Cocina",
-          "nivel": 153,
+          "nivel": 156,
           "max": 225
         },
         {
@@ -1613,7 +1613,7 @@
       "profesiones": [
         {
           "nombre": "Desuello",
-          "nivel": 274,
+          "nivel": 275,
           "max": 300
         },
         {
@@ -1790,7 +1790,7 @@
       "profesiones": [
         {
           "nombre": "Minería",
-          "nivel": 284,
+          "nivel": 285,
           "max": 300
         },
         {
@@ -1913,7 +1913,7 @@
       "profesiones": [
         {
           "nombre": "Minería",
-          "nivel": 215,
+          "nivel": 216,
           "max": 225
         },
         {
@@ -1940,13 +1940,13 @@
       "profesiones": [
         {
           "nombre": "Alquimia",
-          "nivel": 164,
+          "nivel": 169,
           "max": 225
         },
         {
           "nombre": "Herboristería",
           "nivel": 150,
-          "max": 150
+          "max": 225
         },
         {
           "nombre": "Cocina",
@@ -5498,6 +5498,7 @@
       "calidad": "common",
       "personajes": [
         "Cuzcu Aker",
+        "Flexita Shadowsoul",
         "Layrela Rondanit"
       ]
     },
@@ -7082,7 +7083,8 @@
       "profesion": "Encantamiento",
       "calidad": "common",
       "personajes": [
-        "Dum Bo"
+        "Dum Bo",
+        "Nimassus Pater"
       ]
     },
     {
@@ -7492,7 +7494,37 @@
       "calidad": "common",
       "personajes": [
         "Grimmjow Jaegerjakez",
-        "Takkaao Valengri",
+        "Takkaao Valengri"
+      ]
+    },
+    {
+      "nombre": "Herbalism",
+      "profesion": "Herboristería",
+      "calidad": "common",
+      "personajes": [
+        "Aynita Again",
+        "Black Phanter",
+        "Blind Minds",
+        "Fitipaldi Sendaumbria"
+      ]
+    },
+    {
+      "nombre": "Herbalism",
+      "profesion": "Herboristería",
+      "calidad": "common",
+      "personajes": [
+        "Aynita Again",
+        "Black Phanter",
+        "Blind Minds",
+        "Fitipaldi Sendaumbria"
+      ]
+    },
+    {
+      "nombre": "Herbalism",
+      "profesion": "Herboristería",
+      "calidad": "common",
+      "personajes": [
+        "Reaper Dead",
         "Vamagu Xysy"
       ]
     },
@@ -7501,37 +7533,8 @@
       "profesion": "Herboristería",
       "calidad": "common",
       "personajes": [
-        "Aynita Again",
-        "Black Phanter",
-        "Blind Minds",
-        "Fitipaldi Sendaumbria"
-      ]
-    },
-    {
-      "nombre": "Herbalism",
-      "profesion": "Herboristería",
-      "calidad": "common",
-      "personajes": [
-        "Aynita Again",
-        "Black Phanter",
-        "Blind Minds",
-        "Fitipaldi Sendaumbria"
-      ]
-    },
-    {
-      "nombre": "Herbalism",
-      "profesion": "Herboristería",
-      "calidad": "common",
-      "personajes": [
-        "Reaper Dead"
-      ]
-    },
-    {
-      "nombre": "Herbalism",
-      "profesion": "Herboristería",
-      "calidad": "common",
-      "personajes": [
-        "Reaper Dead"
+        "Reaper Dead",
+        "Vamagu Xysy"
       ]
     },
     {
@@ -11427,7 +11430,8 @@
       "profesion": "Peletería",
       "calidad": "uncommon",
       "personajes": [
-        "Edoras Duskranger"
+        "Edoras Duskranger",
+        "Rosaleda Malaguista"
       ]
     },
     {
@@ -12700,6 +12704,14 @@
       ]
     },
     {
+      "nombre": "Runic Leather Belt",
+      "profesion": "Peletería",
+      "calidad": "uncommon",
+      "personajes": [
+        "Manelhon Gargon"
+      ]
+    },
+    {
       "nombre": "Runic Leather Gauntlets",
       "profesion": "Peletería",
       "calidad": "uncommon",
@@ -13682,6 +13694,7 @@
         "Dum Bo",
         "Edoras Duskranger",
         "Españoleitor Españoleitor",
+        "Fitipaldi Sendaumbria",
         "Flexita Shadowsoul",
         "Ildaren Belisar",
         "Khyoraku Shunsui",
@@ -15336,7 +15349,8 @@
       "profesion": "Sastrería",
       "calidad": "uncommon",
       "personajes": [
-        "Dum Bo"
+        "Dum Bo",
+        "Kadeharz Apsus"
       ]
     },
     {
@@ -15410,6 +15424,7 @@
       "profesion": "Sastrería",
       "calidad": "rare",
       "personajes": [
+        "Kadeharz Apsus",
         "Vichyssoise Velon"
       ]
     },
@@ -15445,6 +15460,14 @@
         "Saint Peligroxa",
         "Señor Ollivander",
         "Vichyssoise Velon"
+      ]
+    },
+    {
+      "nombre": "Golden Gloves",
+      "profesion": "Sastrería",
+      "calidad": "rare",
+      "personajes": [
+        "Kadeharz Apsus"
       ]
     },
     {
@@ -16076,6 +16099,7 @@
       "profesion": "Sastrería",
       "calidad": "rare",
       "personajes": [
+        "Kadeharz Apsus",
         "Señor Ollivander"
       ]
     },
@@ -16411,7 +16435,8 @@
       "profesion": "Sastrería",
       "calidad": "uncommon",
       "personajes": [
-        "Dum Bo"
+        "Dum Bo",
+        "Kadeharz Apsus"
       ]
     },
     {

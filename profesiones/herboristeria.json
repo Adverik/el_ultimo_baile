@@ -63,7 +63,7 @@
       "personaje": "Genethika Brisaveloz",
       "clase": "hunter",
       "raider": false,
-      "nivel": 250,
+      "nivel": 254,
       "max": 300,
       "pct": 33
     },
@@ -88,7 +88,7 @@
       "clase": "druid",
       "raider": false,
       "nivel": 150,
-      "max": 150,
+      "max": 225,
       "pct": 33
     },
     {
