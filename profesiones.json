@@ -677,7 +677,7 @@
         },
         {
           "nombre": "Primeros auxilios",
-          "nivel": 273,
+          "nivel": 280,
           "max": 300
         }
       ]
@@ -1316,7 +1316,7 @@
         },
         {
           "nombre": "Pesca",
-          "nivel": 176,
+          "nivel": 180,
           "max": 225
         },
         {
@@ -1618,12 +1618,12 @@
         },
         {
           "nombre": "Desuello",
-          "nivel": 199,
+          "nivel": 200,
           "max": 225
         },
         {
           "nombre": "Cocina",
-          "nivel": 163,
+          "nivel": 164,
           "max": 225
         },
         {
@@ -2036,7 +2036,7 @@
         },
         {
           "nombre": "Herboristería",
-          "nivel": 156,
+          "nivel": 158,
           "max": 225
         },
         {
@@ -14546,7 +14546,8 @@
       "calidad": "common",
       "personajes": [
         "Dum Bo",
-        "Ildaren Belisar"
+        "Ildaren Belisar",
+        "Runa Ruina"
       ]
     },
     {
@@ -15270,7 +15271,8 @@
       "profesion": "Sastrería",
       "calidad": "uncommon",
       "personajes": [
-        "Dum Bo"
+        "Dum Bo",
+        "Finn Felagund"
       ]
     },
     {

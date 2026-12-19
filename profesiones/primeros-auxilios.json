@@ -113,7 +113,7 @@
       "raider": false,
       "nivel": 300,
       "max": 300,
-      "pct": 69
+      "pct": 72
     },
     {
       "personaje": "Sugar Papy",
@@ -127,7 +127,7 @@
       "personaje": "Españoleitor Españoleitor",
       "clase": "warrior",
       "raider": false,
-      "nivel": 273,
+      "nivel": 280,
       "max": 300,
       "pct": 53
     },
@@ -1227,7 +1227,8 @@
           },
           "quien": [
             3,
-            6
+            6,
+            13
           ]
         },
         {
