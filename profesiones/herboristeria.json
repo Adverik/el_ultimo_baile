@@ -87,7 +87,7 @@
       "personaje": "Vamagu Xysy",
       "clase": "druid",
       "raider": false,
-      "nivel": 155,
+      "nivel": 156,
       "max": 225,
       "pct": 33
     },
@@ -112,6 +112,14 @@
       "clase": "hunter",
       "raider": false,
       "nivel": 40,
+      "max": 75,
+      "pct": 33
+    },
+    {
+      "personaje": "Larä Craft",
+      "clase": "mage",
+      "raider": false,
+      "nivel": 32,
       "max": 75,
       "pct": 33
     },
@@ -184,7 +192,8 @@
             10,
             11,
             12,
-            13
+            13,
+            14
           ]
         },
         {

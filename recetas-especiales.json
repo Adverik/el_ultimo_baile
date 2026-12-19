@@ -792,6 +792,10 @@
         {
           "n": "Diina Luminis",
           "clase": "paladin"
+        },
+        {
+          "n": "Espartaco Gladiador",
+          "clase": "warrior"
         }
       ]
     },
@@ -885,6 +889,10 @@
       },
       "profesion": "Herrería",
       "personajes": [
+        {
+          "n": "Espartaco Gladiador",
+          "clase": "warrior"
+        },
         {
           "n": "Hugo Forjaluz",
           "clase": "paladin"
@@ -2669,6 +2677,61 @@
         {
           "n": "Cuzcu Aker",
           "clase": "paladin"
+        }
+      ]
+    },
+    {
+      "id": 12697,
+      "n": "Alpargatas del Alba",
+      "q": "rare",
+      "reac": [
+        [
+          "Cuero basto",
+          30
+        ],
+        [
+          "Piedra guardián",
+          2
+        ],
+        [
+          "Esencia de agua",
+          4
+        ],
+        [
+          "Pellejo basto curado",
+          2
+        ],
+        [
+          "Hilo rúnico",
+          2
+        ]
+      ],
+      "obj": {
+        "arm": "114 armadura",
+        "id": 19052,
+        "ilvl": 58,
+        "lig": "Se liga al equiparlo",
+        "n": "Botines del Alba",
+        "q": "rare",
+        "ranura": "Pies",
+        "req": 53,
+        "stats": [
+          "+14 agilidad",
+          "+9 fuerza",
+          "+18 aguante"
+        ],
+        "sub": "Cuero",
+        "venta": [
+          "1",
+          "76",
+          "21"
+        ]
+      },
+      "profesion": "Peletería",
+      "personajes": [
+        {
+          "n": "Ildaren Belisar",
+          "clase": "rogue"
         }
       ]
     },
@@ -4780,6 +4843,10 @@
         {
           "n": "Edoras Duskranger",
           "clase": "hunter"
+        },
+        {
+          "n": "Rosaleda Malaguista",
+          "clase": "hunter"
         }
       ]
     },
@@ -5058,6 +5125,10 @@
         {
           "n": "Ildaren Belisar",
           "clase": "rogue"
+        },
+        {
+          "n": "Rosaleda Malaguista",
+          "clase": "hunter"
         }
       ]
     },
@@ -5160,6 +5231,10 @@
         {
           "n": "Tankesito Khrih",
           "clase": "druid"
+        },
+        {
+          "n": "Rosaleda Malaguista",
+          "clase": "hunter"
         }
       ]
     },

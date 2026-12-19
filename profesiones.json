@@ -1178,7 +1178,7 @@
       "profesiones": [
         {
           "nombre": "Peletería",
-          "nivel": 235,
+          "nivel": 237,
           "max": 300
         },
         {
@@ -1188,7 +1188,7 @@
         },
         {
           "nombre": "Cocina",
-          "nivel": 236,
+          "nivel": 261,
           "max": 300
         },
         {
@@ -1232,6 +1232,33 @@
           "nombre": "Primeros auxilios",
           "nivel": 300,
           "max": 300
+        }
+      ]
+    },
+    {
+      "personaje": "Larä Craft",
+      "clase": "mage",
+      "raider": false,
+      "profesiones": [
+        {
+          "nombre": "Alquimia",
+          "nivel": 20,
+          "max": 75
+        },
+        {
+          "nombre": "Herboristería",
+          "nivel": 32,
+          "max": 75
+        },
+        {
+          "nombre": "Cocina",
+          "nivel": 5,
+          "max": 75
+        },
+        {
+          "nombre": "Primeros auxilios",
+          "nivel": 38,
+          "max": 75
         }
       ]
     },
@@ -1586,22 +1613,22 @@
       "profesiones": [
         {
           "nombre": "Peletería",
-          "nivel": 130,
+          "nivel": 141,
           "max": 150
         },
         {
           "nombre": "Desuello",
-          "nivel": 190,
+          "nivel": 199,
           "max": 225
         },
         {
           "nombre": "Cocina",
-          "nivel": 156,
+          "nivel": 163,
           "max": 225
         },
         {
           "nombre": "Pesca",
-          "nivel": 109,
+          "nivel": 113,
           "max": 150
         },
         {
@@ -1677,12 +1704,12 @@
       "profesiones": [
         {
           "nombre": "Desuello",
-          "nivel": 279,
+          "nivel": 281,
           "max": 300
         },
         {
           "nombre": "Minería",
-          "nivel": 219,
+          "nivel": 221,
           "max": 300
         },
         {
@@ -1977,7 +2004,7 @@
       "profesiones": [
         {
           "nombre": "Minería",
-          "nivel": 221,
+          "nivel": 224,
           "max": 225
         },
         {
@@ -2009,7 +2036,7 @@
         },
         {
           "nombre": "Herboristería",
-          "nivel": 155,
+          "nivel": 156,
           "max": 225
         },
         {
@@ -2471,6 +2498,7 @@
         "Fran Furion",
         "Genethika Brisaveloz",
         "Ibu Profenus",
+        "Larä Craft",
         "Layrela Rondanit",
         "Señor Ollivander",
         "Sugar Papy",
@@ -2489,6 +2517,7 @@
         "Fran Furion",
         "Genethika Brisaveloz",
         "Ibu Profenus",
+        "Larä Craft",
         "Layrela Rondanit",
         "Señor Ollivander",
         "Sugar Papy",
@@ -2533,6 +2562,7 @@
         "Fran Furion",
         "Genethika Brisaveloz",
         "Ibu Profenus",
+        "Larä Craft",
         "Layrela Rondanit",
         "Señor Ollivander",
         "Sugar Papy",
@@ -2547,7 +2577,8 @@
       "personajes": [
         "Betadine Pervinox",
         "Dio Hotmetal",
-        "Sugar Papy"
+        "Sugar Papy",
+        "Vamagu Xysy"
       ]
     },
     {
@@ -3052,6 +3083,7 @@
         "Fran Furion",
         "Genethika Brisaveloz",
         "Ibu Profenus",
+        "Larä Craft",
         "Layrela Rondanit",
         "Señor Ollivander",
         "Sugar Papy",
@@ -3080,6 +3112,7 @@
         "Fran Furion",
         "Genethika Brisaveloz",
         "Ibu Profenus",
+        "Larä Craft",
         "Layrela Rondanit",
         "Señor Ollivander",
         "Sugar Papy",
@@ -3205,6 +3238,7 @@
         "Fran Furion",
         "Genethika Brisaveloz",
         "Ibu Profenus",
+        "Larä Craft",
         "Layrela Rondanit",
         "Señor Ollivander",
         "Sugar Papy",
@@ -3610,6 +3644,7 @@
         "Krasher Enanodeastro",
         "Kroketa Torreja",
         "La Pety",
+        "Larä Craft",
         "Layrela Rondanit",
         "Llamas Xx",
         "Lyriana Shadowsoul",
@@ -3960,6 +3995,7 @@
         "Krasher Enanodeastro",
         "Kroketa Torreja",
         "La Pety",
+        "Larä Craft",
         "Layrela Rondanit",
         "Llamas Xx",
         "Lyriana Shadowsoul",
@@ -4631,6 +4667,7 @@
         "Krasher Enanodeastro",
         "Kroketa Torreja",
         "La Pety",
+        "Larä Craft",
         "Layrela Rondanit",
         "Llamas Xx",
         "Lyriana Shadowsoul",
@@ -5178,6 +5215,7 @@
         "Krasher Enanodeastro",
         "Kroketa Torreja",
         "La Pety",
+        "Larä Craft",
         "Layrela Rondanit",
         "Llamas Xx",
         "Lyriana Shadowsoul",
@@ -7640,7 +7678,8 @@
         "Aynita Again",
         "Black Phanter",
         "Blind Minds",
-        "Fitipaldi Sendaumbria"
+        "Fitipaldi Sendaumbria",
+        "Larä Craft"
       ]
     },
     {
@@ -7651,7 +7690,8 @@
         "Aynita Again",
         "Black Phanter",
         "Blind Minds",
-        "Fitipaldi Sendaumbria"
+        "Fitipaldi Sendaumbria",
+        "Larä Craft"
       ]
     },
     {
@@ -7685,6 +7725,7 @@
         "Genethika Brisaveloz",
         "Grimmjow Jaegerjakez",
         "Ibu Profenus",
+        "Larä Craft",
         "Layrela Rondanit",
         "Reaper Dead",
         "Sugar Papy",
@@ -8156,6 +8197,7 @@
       "calidad": "rare",
       "personajes": [
         "Diina Luminis",
+        "Espartaco Gladiador",
         "Khyoraku Shunsui"
       ]
     },
@@ -8746,6 +8788,7 @@
       "personajes": [
         "Coloso Tempestad",
         "Diina Luminis",
+        "Espartaco Gladiador",
         "Llamas Xx"
       ]
     },
@@ -9077,6 +9120,7 @@
       "profesion": "Herrería",
       "calidad": "rare",
       "personajes": [
+        "Espartaco Gladiador",
         "Hugo Forjaluz"
       ]
     },
@@ -11666,7 +11710,8 @@
       "profesion": "Peletería",
       "calidad": "rare",
       "personajes": [
-        "Ildaren Belisar"
+        "Ildaren Belisar",
+        "Rosaleda Malaguista"
       ]
     },
     {
@@ -11719,6 +11764,7 @@
         "Kroketa Torreja",
         "Manelhon Gargon",
         "Palmira Natblida",
+        "Rosaleda Malaguista",
         "Runa Ruina",
         "Tankesito Khrih"
       ]
@@ -11867,6 +11913,14 @@
         "Ildaren Belisar",
         "Kroketa Torreja",
         "Palmira Natblida"
+      ]
+    },
+    {
+      "nombre": "Dawn Treaders",
+      "profesion": "Peletería",
+      "calidad": "rare",
+      "personajes": [
+        "Ildaren Belisar"
       ]
     },
     {
@@ -12478,6 +12532,7 @@
         "Kroketa Torreja",
         "Manelhon Gargon",
         "Palmira Natblida",
+        "Rosaleda Malaguista",
         "Runa Ruina",
         "Tankesito Khrih"
       ]
@@ -12493,6 +12548,7 @@
         "Kroketa Torreja",
         "Manelhon Gargon",
         "Palmira Natblida",
+        "Rosaleda Malaguista",
         "Runa Ruina",
         "Tankesito Khrih"
       ]
@@ -12529,6 +12585,7 @@
         "Kroketa Torreja",
         "Manelhon Gargon",
         "Palmira Natblida",
+        "Rosaleda Malaguista",
         "Tankesito Khrih"
       ]
     },
@@ -13292,6 +13349,7 @@
       "personajes": [
         "Ildaren Belisar",
         "Palmira Natblida",
+        "Rosaleda Malaguista",
         "Tankesito Khrih"
       ]
     },
@@ -13419,7 +13477,8 @@
       "profesion": "Peletería",
       "calidad": "rare",
       "personajes": [
-        "Edoras Duskranger"
+        "Edoras Duskranger",
+        "Rosaleda Malaguista"
       ]
     },
     {
@@ -13679,6 +13738,7 @@
       "calidad": "uncommon",
       "personajes": [
         "Ildaren Belisar",
+        "Kroketa Torreja",
         "Manelhon Gargon",
         "Palmira Natblida"
       ]
@@ -13701,6 +13761,7 @@
       "calidad": "uncommon",
       "personajes": [
         "Ildaren Belisar",
+        "Kroketa Torreja",
         "Manelhon Gargon",
         "Palmira Natblida"
       ]
@@ -13974,6 +14035,7 @@
         "Khyoraku Shunsui",
         "Kroketa Torreja",
         "La Pety",
+        "Larä Craft",
         "Layrela Rondanit",
         "Llamas Xx",
         "Lyriana Shadowsoul",
@@ -14326,6 +14388,7 @@
         "Krasher Enanodeastro",
         "Kroketa Torreja",
         "La Pety",
+        "Larä Craft",
         "Layrela Rondanit",
         "Llamas Xx",
         "Lyriana Shadowsoul",
@@ -14433,6 +14496,7 @@
         "Khyoraku Shunsui",
         "Kroketa Torreja",
         "La Pety",
+        "Larä Craft",
         "Layrela Rondanit",
         "Llamas Xx",
         "Lyriana Shadowsoul",
@@ -14481,7 +14545,8 @@
       "profesion": "Primeros auxilios",
       "calidad": "common",
       "personajes": [
-        "Dum Bo"
+        "Dum Bo",
+        "Ildaren Belisar"
       ]
     },
     {

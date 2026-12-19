@@ -57,7 +57,7 @@
       "raider": true,
       "nivel": 300,
       "max": 300,
-      "pct": 62
+      "pct": 66
     },
     {
       "personaje": "Khyoraku Shunsui",
@@ -364,6 +364,14 @@
       "pct": 6
     },
     {
+      "personaje": "Larä Craft",
+      "clase": "mage",
+      "raider": false,
+      "nivel": 38,
+      "max": 75,
+      "pct": 9
+    },
+    {
       "personaje": "Grimmjow Jaegerjakez",
       "clase": "druid",
       "raider": false,
@@ -520,7 +528,8 @@
             50,
             51,
             52,
-            53
+            53,
+            54
           ]
         },
         {
@@ -1217,7 +1226,8 @@
             ]
           },
           "quien": [
-            3
+            3,
+            6
           ]
         },
         {
@@ -1682,7 +1692,8 @@
             43,
             44,
             45,
-            47
+            46,
+            48
           ]
         },
         {
@@ -1841,8 +1852,9 @@
             45,
             46,
             47,
-            49,
-            50
+            48,
+            50,
+            51
           ]
         },
         {
