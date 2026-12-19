@@ -33,7 +33,7 @@
       "raider": false,
       "nivel": 239,
       "max": 300,
-      "pct": 23
+      "pct": 24
     },
     {
       "personaje": "Vichyssoise Velon",
@@ -8398,7 +8398,8 @@
           },
           "quien": [
             0,
-            1
+            1,
+            3
           ]
         },
         {

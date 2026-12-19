@@ -1728,6 +1728,55 @@
       ]
     },
     {
+      "id": 54766,
+      "n": "Guantes de prefecto",
+      "q": "rare",
+      "ico": "132960",
+      "reac": [
+        [
+          "Lingote de torio",
+          8
+        ],
+        [
+          "Piedra de pulir sólida",
+          4
+        ],
+        [
+          "Perla de oro",
+          4
+        ]
+      ],
+      "obj": {
+        "arm": "361 armadura",
+        "id": 250554,
+        "ilvl": 55,
+        "lig": "Se liga al recogerlo",
+        "n": "Guantes de prefecto",
+        "q": "rare",
+        "ranura": "Manos",
+        "req": 50,
+        "stats": [
+          "+11 intelecto",
+          "+9 aguante",
+          "+12 Daño con hechizos",
+          "+35 Sanación con hechizos"
+        ],
+        "sub": "Placas",
+        "venta": [
+          "1",
+          "33",
+          "25"
+        ]
+      },
+      "profesion": "Herrería",
+      "personajes": [
+        {
+          "n": "Diina Luminis",
+          "clase": "paladin"
+        }
+      ]
+    },
+    {
       "id": 54736,
       "n": "Leotardos de anillas bañados en plata de guardia",
       "q": "rare",
