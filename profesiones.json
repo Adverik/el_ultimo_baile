@@ -13,7 +13,7 @@
         },
         {
           "nombre": "Encantamiento",
-          "nivel": 92,
+          "nivel": 93,
           "max": 150
         },
         {
@@ -207,7 +207,7 @@
       "profesiones": [
         {
           "nombre": "Sastrería",
-          "nivel": 200,
+          "nivel": 210,
           "max": 225
         },
         {
@@ -1016,7 +1016,7 @@
         },
         {
           "nombre": "Cocina",
-          "nivel": 294,
+          "nivel": 295,
           "max": 300
         },
         {
@@ -1119,7 +1119,7 @@
         },
         {
           "nombre": "Herrería",
-          "nivel": 247,
+          "nivel": 263,
           "max": 300
         },
         {
@@ -1854,7 +1854,7 @@
       "profesiones": [
         {
           "nombre": "Minería",
-          "nivel": 286,
+          "nivel": 290,
           "max": 300
         },
         {
@@ -2004,12 +2004,12 @@
       "profesiones": [
         {
           "nombre": "Alquimia",
-          "nivel": 169,
+          "nivel": 195,
           "max": 225
         },
         {
           "nombre": "Herboristería",
-          "nivel": 150,
+          "nivel": 155,
           "max": 225
         },
         {
@@ -2250,7 +2250,8 @@
         "Ibu Profenus",
         "Layrela Rondanit",
         "Señor Ollivander",
-        "Sugar Papy"
+        "Sugar Papy",
+        "Vamagu Xysy"
       ]
     },
     {
@@ -2326,7 +2327,8 @@
         "Ibu Profenus",
         "Layrela Rondanit",
         "Señor Ollivander",
-        "Sugar Papy"
+        "Sugar Papy",
+        "Vamagu Xysy"
       ]
     },
     {
@@ -2429,7 +2431,8 @@
         "Ibu Profenus",
         "Layrela Rondanit",
         "Señor Ollivander",
-        "Sugar Papy"
+        "Sugar Papy",
+        "Vamagu Xysy"
       ]
     },
     {
@@ -2646,7 +2649,8 @@
         "Ibu Profenus",
         "Layrela Rondanit",
         "Señor Ollivander",
-        "Sugar Papy"
+        "Sugar Papy",
+        "Vamagu Xysy"
       ]
     },
     {
@@ -2945,7 +2949,8 @@
         "Ibu Profenus",
         "Layrela Rondanit",
         "Señor Ollivander",
-        "Sugar Papy"
+        "Sugar Papy",
+        "Vamagu Xysy"
       ]
     },
     {
@@ -2970,7 +2975,8 @@
         "Ibu Profenus",
         "Layrela Rondanit",
         "Señor Ollivander",
-        "Sugar Papy"
+        "Sugar Papy",
+        "Vamagu Xysy"
       ]
     },
     {
@@ -3175,7 +3181,8 @@
         "Layrela Rondanit",
         "Señor Ollivander",
         "Sugar Papy",
-        "Takkaao Valengri"
+        "Takkaao Valengri",
+        "Vamagu Xysy"
       ]
     },
     {
@@ -3201,7 +3208,8 @@
         "Layrela Rondanit",
         "Señor Ollivander",
         "Sugar Papy",
-        "Takkaao Valengri"
+        "Takkaao Valengri",
+        "Vamagu Xysy"
       ]
     },
     {
@@ -3344,7 +3352,8 @@
         "Layrela Rondanit",
         "Señor Ollivander",
         "Sugar Papy",
-        "Takkaao Valengri"
+        "Takkaao Valengri",
+        "Vamagu Xysy"
       ]
     },
     {
@@ -6893,6 +6902,7 @@
       "profesion": "Encantamiento",
       "calidad": "common",
       "personajes": [
+        "Bartolo Tololo",
         "Dum Bo",
         "Finn Felagund"
       ]
@@ -7116,6 +7126,7 @@
       "profesion": "Encantamiento",
       "calidad": "common",
       "personajes": [
+        "Bartolo Tololo",
         "Dum Bo",
         "Finn Felagund",
         "Nimassus Pater"
@@ -8919,6 +8930,14 @@
       ]
     },
     {
+      "nombre": "Officer's Gloves",
+      "profesion": "Herrería",
+      "calidad": "rare",
+      "personajes": [
+        "Khyoraku Shunsui"
+      ]
+    },
+    {
       "nombre": "Ornate Mithril Boots",
       "profesion": "Herrería",
       "calidad": "uncommon",
@@ -9714,7 +9733,8 @@
       "profesion": "Herrería",
       "calidad": "uncommon",
       "personajes": [
-        "Diina Luminis"
+        "Diina Luminis",
+        "Khyoraku Shunsui"
       ]
     },
     {
@@ -9812,6 +9832,14 @@
       "calidad": "rare",
       "personajes": [
         "Althez Sendagris"
+      ]
+    },
+    {
+      "nombre": "Warder's Gloves",
+      "profesion": "Herrería",
+      "calidad": "rare",
+      "personajes": [
+        "Khyoraku Shunsui"
       ]
     },
     {
@@ -17097,6 +17125,7 @@
       "profesion": "Sastrería",
       "calidad": "uncommon",
       "personajes": [
+        "Bartolo Tololo",
         "Dum Bo"
       ]
     },

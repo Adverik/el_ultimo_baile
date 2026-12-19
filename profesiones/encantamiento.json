@@ -87,7 +87,7 @@
       "personaje": "Aeloria Shadowsoul",
       "clase": "priest",
       "raider": false,
-      "nivel": 92,
+      "nivel": 93,
       "max": 150,
       "pct": 7
     },
@@ -3441,7 +3441,8 @@
           "quien": [
             0,
             1,
-            3
+            3,
+            5
           ]
         },
         {
@@ -3716,7 +3717,8 @@
           "desc": "Encanta de forma permanente unos guantes para que concedan +5 de botánica.",
           "quien": [
             0,
-            1
+            1,
+            5
           ]
         },
         {

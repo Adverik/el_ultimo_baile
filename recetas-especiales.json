@@ -397,15 +397,15 @@
       "profesion": "Herrería",
       "personajes": [
         {
+          "n": "Khyoraku Shunsui",
+          "clase": "warrior"
+        },
+        {
           "n": "Diina Luminis",
           "clase": "paladin"
         },
         {
           "n": "Coloso Tempestad",
-          "clase": "warrior"
-        },
-        {
-          "n": "Khyoraku Shunsui",
           "clase": "warrior"
         },
         {
@@ -484,11 +484,11 @@
       "profesion": "Herrería",
       "personajes": [
         {
-          "n": "Coloso Tempestad",
+          "n": "Khyoraku Shunsui",
           "clase": "warrior"
         },
         {
-          "n": "Khyoraku Shunsui",
+          "n": "Coloso Tempestad",
           "clase": "warrior"
         },
         {
@@ -560,15 +560,15 @@
       "profesion": "Herrería",
       "personajes": [
         {
+          "n": "Khyoraku Shunsui",
+          "clase": "warrior"
+        },
+        {
           "n": "Diina Luminis",
           "clase": "paladin"
         },
         {
           "n": "Coloso Tempestad",
-          "clase": "warrior"
-        },
-        {
-          "n": "Khyoraku Shunsui",
           "clase": "warrior"
         },
         {
@@ -786,12 +786,12 @@
       "profesion": "Herrería",
       "personajes": [
         {
-          "n": "Diina Luminis",
-          "clase": "paladin"
-        },
-        {
           "n": "Khyoraku Shunsui",
           "clase": "warrior"
+        },
+        {
+          "n": "Diina Luminis",
+          "clase": "paladin"
         }
       ]
     },
@@ -994,15 +994,15 @@
       "profesion": "Herrería",
       "personajes": [
         {
+          "n": "Khyoraku Shunsui",
+          "clase": "warrior"
+        },
+        {
           "n": "Diina Luminis",
           "clase": "paladin"
         },
         {
           "n": "Coloso Tempestad",
-          "clase": "warrior"
-        },
-        {
-          "n": "Khyoraku Shunsui",
           "clase": "warrior"
         },
         {
@@ -1290,11 +1290,11 @@
       "profesion": "Herrería",
       "personajes": [
         {
-          "n": "Coloso Tempestad",
+          "n": "Khyoraku Shunsui",
           "clase": "warrior"
         },
         {
-          "n": "Khyoraku Shunsui",
+          "n": "Coloso Tempestad",
           "clase": "warrior"
         },
         {
@@ -1728,6 +1728,102 @@
       ]
     },
     {
+      "id": 54765,
+      "n": "Guantes de guardián",
+      "q": "rare",
+      "ico": "132973",
+      "reac": [
+        [
+          "Lingote de torio",
+          8
+        ],
+        [
+          "Piedra de pulir sólida",
+          4
+        ],
+        [
+          "Perla negra",
+          4
+        ]
+      ],
+      "obj": {
+        "arm": "361 armadura",
+        "id": 250553,
+        "ilvl": 55,
+        "lig": "Se liga al recogerlo",
+        "n": "Guantes de guardián",
+        "q": "rare",
+        "ranura": "Manos",
+        "req": 50,
+        "stats": [
+          "+16 aguante",
+          "+11 Defensa",
+          "+11 poder con hechizos"
+        ],
+        "sub": "Placas",
+        "venta": [
+          "1",
+          "32",
+          "75"
+        ]
+      },
+      "profesion": "Herrería",
+      "personajes": [
+        {
+          "n": "Khyoraku Shunsui",
+          "clase": "warrior"
+        }
+      ]
+    },
+    {
+      "id": 54763,
+      "n": "Guantes de oficial",
+      "q": "rare",
+      "ico": "132974",
+      "reac": [
+        [
+          "Lingote de torio",
+          8
+        ],
+        [
+          "Piedra de pulir sólida",
+          4
+        ],
+        [
+          "Jade",
+          4
+        ]
+      ],
+      "obj": {
+        "arm": "361 armadura",
+        "id": 250551,
+        "ilvl": 55,
+        "lig": "Se liga al recogerlo",
+        "n": "Guantes de oficial",
+        "q": "rare",
+        "ranura": "Manos",
+        "req": 50,
+        "stats": [
+          "+9 agilidad",
+          "+16 fuerza",
+          "+11 aguante"
+        ],
+        "sub": "Placas",
+        "venta": [
+          "1",
+          "31",
+          "78"
+        ]
+      },
+      "profesion": "Herrería",
+      "personajes": [
+        {
+          "n": "Khyoraku Shunsui",
+          "clase": "warrior"
+        }
+      ]
+    },
+    {
       "id": 54766,
       "n": "Guantes de prefecto",
       "q": "rare",
@@ -2042,15 +2138,15 @@
       "profesion": "Herrería",
       "personajes": [
         {
+          "n": "Khyoraku Shunsui",
+          "clase": "warrior"
+        },
+        {
           "n": "Diina Luminis",
           "clase": "paladin"
         },
         {
           "n": "Coloso Tempestad",
-          "clase": "warrior"
-        },
-        {
-          "n": "Khyoraku Shunsui",
           "clase": "warrior"
         },
         {
@@ -2442,11 +2538,11 @@
       "profesion": "Herrería",
       "personajes": [
         {
-          "n": "Coloso Tempestad",
+          "n": "Khyoraku Shunsui",
           "clase": "warrior"
         },
         {
-          "n": "Khyoraku Shunsui",
+          "n": "Coloso Tempestad",
           "clase": "warrior"
         },
         {
@@ -5828,15 +5924,15 @@
           "clase": "warlock"
         },
         {
+          "n": "Bartolo Tololo",
+          "clase": "priest"
+        },
+        {
           "n": "Archi Amnesia",
           "clase": "priest"
         },
         {
           "n": "Nimassus Pater",
-          "clase": "priest"
-        },
-        {
-          "n": "Bartolo Tololo",
           "clase": "priest"
         },
         {
@@ -6554,11 +6650,11 @@
           "clase": "warlock"
         },
         {
-          "n": "Archi Amnesia",
+          "n": "Bartolo Tololo",
           "clase": "priest"
         },
         {
-          "n": "Bartolo Tololo",
+          "n": "Archi Amnesia",
           "clase": "priest"
         },
         {
@@ -6655,15 +6751,15 @@
           "clase": "warlock"
         },
         {
+          "n": "Bartolo Tololo",
+          "clase": "priest"
+        },
+        {
           "n": "Archi Amnesia",
           "clase": "priest"
         },
         {
           "n": "Nimassus Pater",
-          "clase": "priest"
-        },
-        {
-          "n": "Bartolo Tololo",
           "clase": "priest"
         },
         {
@@ -7041,11 +7137,11 @@
           "clase": "priest"
         },
         {
-          "n": "Archi Amnesia",
+          "n": "Bartolo Tololo",
           "clase": "priest"
         },
         {
-          "n": "Bartolo Tololo",
+          "n": "Archi Amnesia",
           "clase": "priest"
         }
       ]
@@ -7528,11 +7624,11 @@
           "clase": "priest"
         },
         {
-          "n": "Archi Amnesia",
+          "n": "Bartolo Tololo",
           "clase": "priest"
         },
         {
-          "n": "Bartolo Tololo",
+          "n": "Archi Amnesia",
           "clase": "priest"
         }
       ]
@@ -7837,15 +7933,15 @@
           "clase": "priest"
         },
         {
+          "n": "Bartolo Tololo",
+          "clase": "priest"
+        },
+        {
           "n": "Archi Amnesia",
           "clase": "priest"
         },
         {
           "n": "Nimassus Pater",
-          "clase": "priest"
-        },
-        {
-          "n": "Bartolo Tololo",
           "clase": "priest"
         }
       ]
@@ -7918,11 +8014,11 @@
           "clase": "priest"
         },
         {
-          "n": "Archi Amnesia",
+          "n": "Bartolo Tololo",
           "clase": "priest"
         },
         {
-          "n": "Bartolo Tololo",
+          "n": "Archi Amnesia",
           "clase": "priest"
         },
         {
@@ -8007,15 +8103,15 @@
           "clase": "warlock"
         },
         {
+          "n": "Bartolo Tololo",
+          "clase": "priest"
+        },
+        {
           "n": "Archi Amnesia",
           "clase": "priest"
         },
         {
           "n": "Nimassus Pater",
-          "clase": "priest"
-        },
-        {
-          "n": "Bartolo Tololo",
           "clase": "priest"
         },
         {
@@ -8092,11 +8188,11 @@
           "clase": "priest"
         },
         {
-          "n": "Archi Amnesia",
+          "n": "Bartolo Tololo",
           "clase": "priest"
         },
         {
-          "n": "Bartolo Tololo",
+          "n": "Archi Amnesia",
           "clase": "priest"
         },
         {
@@ -8177,11 +8273,11 @@
           "clase": "priest"
         },
         {
-          "n": "Archi Amnesia",
+          "n": "Bartolo Tololo",
           "clase": "priest"
         },
         {
-          "n": "Bartolo Tololo",
+          "n": "Archi Amnesia",
           "clase": "priest"
         },
         {
@@ -8263,15 +8359,15 @@
           "clase": "priest"
         },
         {
+          "n": "Bartolo Tololo",
+          "clase": "priest"
+        },
+        {
           "n": "Archi Amnesia",
           "clase": "priest"
         },
         {
           "n": "Nimassus Pater",
-          "clase": "priest"
-        },
-        {
-          "n": "Bartolo Tololo",
           "clase": "priest"
         },
         {
@@ -8348,11 +8444,11 @@
           "clase": "priest"
         },
         {
-          "n": "Archi Amnesia",
+          "n": "Bartolo Tololo",
           "clase": "priest"
         },
         {
-          "n": "Bartolo Tololo",
+          "n": "Archi Amnesia",
           "clase": "priest"
         },
         {
