@@ -1,5 +1,5 @@
 {
-  "actualizado": "2026-12-18",
+  "actualizado": "2026-12-19",
   "artesanos": [
     {
       "personaje": "Aeloria Shadowsoul",
@@ -469,6 +469,38 @@
       ]
     },
     {
+      "personaje": "Diina Luminis",
+      "clase": "paladin",
+      "raider": false,
+      "profesiones": [
+        {
+          "nombre": "Minería",
+          "nivel": 300,
+          "max": 300
+        },
+        {
+          "nombre": "Herrería",
+          "nivel": 258,
+          "max": 300
+        },
+        {
+          "nombre": "Cocina",
+          "nivel": 279,
+          "max": 300
+        },
+        {
+          "nombre": "Pesca",
+          "nivel": 156,
+          "max": 225
+        },
+        {
+          "nombre": "Primeros auxilios",
+          "nivel": 300,
+          "max": 300
+        }
+      ]
+    },
+    {
       "personaje": "Dio Hotmetal",
       "clase": "hunter",
       "raider": true,
@@ -780,7 +812,7 @@
         },
         {
           "nombre": "Primeros auxilios",
-          "nivel": 251,
+          "nivel": 253,
           "max": 300
         }
       ]
@@ -1104,6 +1136,38 @@
           "nombre": "Primeros auxilios",
           "nivel": 300,
           "max": 300
+        }
+      ]
+    },
+    {
+      "personaje": "Krasher Enanodeastro",
+      "clase": "paladin",
+      "raider": false,
+      "profesiones": [
+        {
+          "nombre": "Minería",
+          "nivel": 49,
+          "max": 75
+        },
+        {
+          "nombre": "Herrería",
+          "nivel": 21,
+          "max": 75
+        },
+        {
+          "nombre": "Cocina",
+          "nivel": 11,
+          "max": 75
+        },
+        {
+          "nombre": "Pesca",
+          "nivel": 1,
+          "max": 75
+        },
+        {
+          "nombre": "Primeros auxilios",
+          "nivel": 15,
+          "max": 75
         }
       ]
     },
@@ -1613,12 +1677,12 @@
       "profesiones": [
         {
           "nombre": "Desuello",
-          "nivel": 275,
+          "nivel": 279,
           "max": 300
         },
         {
           "nombre": "Minería",
-          "nivel": 218,
+          "nivel": 219,
           "max": 300
         },
         {
@@ -1790,7 +1854,7 @@
       "profesiones": [
         {
           "nombre": "Minería",
-          "nivel": 285,
+          "nivel": 286,
           "max": 300
         },
         {
@@ -1913,7 +1977,7 @@
       "profesiones": [
         {
           "nombre": "Minería",
-          "nivel": 216,
+          "nivel": 219,
           "max": 225
         },
         {
@@ -3462,6 +3526,7 @@
       "profesion": "Cocina",
       "calidad": "common",
       "personajes": [
+        "Diina Luminis",
         "Dum Bo",
         "Runa Ruina"
       ]
@@ -3472,6 +3537,7 @@
       "calidad": "common",
       "personajes": [
         "Chaca Choochoo",
+        "Diina Luminis",
         "Dio Hotmetal",
         "Dum Bo",
         "Edoras Duskranger",
@@ -3508,6 +3574,7 @@
         "Chaca Choochoo",
         "Coloso Tempestad",
         "Cuzcu Aker",
+        "Diina Luminis",
         "Dio Hotmetal",
         "Don Josechu",
         "Dum Bo",
@@ -3530,6 +3597,7 @@
         "Jonaver Legends",
         "Kadeharz Apsus",
         "Khyoraku Shunsui",
+        "Krasher Enanodeastro",
         "Kroketa Torreja",
         "La Pety",
         "Layrela Rondanit",
@@ -3578,6 +3646,7 @@
       "calidad": "common",
       "personajes": [
         "Coloso Tempestad",
+        "Diina Luminis",
         "Ildaren Belisar",
         "Kroketa Torreja",
         "Samael Thallanor"
@@ -3633,6 +3702,7 @@
         "Breezy Reaver",
         "Brujito Doteador",
         "Coloso Tempestad",
+        "Diina Luminis",
         "Dum Bo",
         "Edoras Duskranger",
         "Espartaco Gladiador",
@@ -3730,6 +3800,7 @@
         "Breezy Reaver",
         "Coloso Tempestad",
         "Cuzcu Aker",
+        "Diina Luminis",
         "Dum Bo",
         "Edoras Duskranger",
         "Espartaco Gladiador",
@@ -3768,6 +3839,7 @@
         "Betadine Pervinox",
         "Chaca Choochoo",
         "Cuzcu Aker",
+        "Diina Luminis",
         "Dum Bo",
         "Edoras Duskranger",
         "Espartaco Gladiador",
@@ -3797,6 +3869,7 @@
         "Arthas Yevon",
         "Betadine Pervinox",
         "Coloso Tempestad",
+        "Diina Luminis",
         "Dum Bo",
         "Edoras Duskranger",
         "Finn Felagund",
@@ -3850,6 +3923,7 @@
         "Chaca Choochoo",
         "Coloso Tempestad",
         "Cuzcu Aker",
+        "Diina Luminis",
         "Dio Hotmetal",
         "Don Josechu",
         "Dum Bo",
@@ -3872,6 +3946,7 @@
         "Jonaver Legends",
         "Kadeharz Apsus",
         "Khyoraku Shunsui",
+        "Krasher Enanodeastro",
         "Kroketa Torreja",
         "La Pety",
         "Layrela Rondanit",
@@ -4140,6 +4215,7 @@
         "Breezy Reaver",
         "Chaca Choochoo",
         "Coloso Tempestad",
+        "Diina Luminis",
         "Dio Hotmetal",
         "Dum Bo",
         "Edoras Duskranger",
@@ -4213,6 +4289,7 @@
         "Breezy Reaver",
         "Coloso Tempestad",
         "Cuzcu Aker",
+        "Diina Luminis",
         "Dum Bo",
         "Edoras Duskranger",
         "Espartaco Gladiador",
@@ -4309,6 +4386,7 @@
         "Breezy Reaver",
         "Coloso Tempestad",
         "Cuzcu Aker",
+        "Diina Luminis",
         "Dum Bo",
         "Edoras Duskranger",
         "Espartaco Gladiador",
@@ -4374,6 +4452,7 @@
       "calidad": "common",
       "personajes": [
         "Cuzcu Aker",
+        "Diina Luminis",
         "Dum Bo",
         "Edoras Duskranger",
         "Flexita Shadowsoul",
@@ -4398,6 +4477,7 @@
         "Chaca Choochoo",
         "Coloso Tempestad",
         "Cuzcu Aker",
+        "Diina Luminis",
         "Dio Hotmetal",
         "Dum Bo",
         "Edoras Duskranger",
@@ -4429,6 +4509,7 @@
         "Bartolo Tololo",
         "Breezy Reaver",
         "Coloso Tempestad",
+        "Diina Luminis",
         "Dum Bo",
         "Edoras Duskranger",
         "Flexita Shadowsoul",
@@ -4509,6 +4590,7 @@
         "Chaca Choochoo",
         "Coloso Tempestad",
         "Cuzcu Aker",
+        "Diina Luminis",
         "Dio Hotmetal",
         "Don Josechu",
         "Dum Bo",
@@ -4531,6 +4613,7 @@
         "Jonaver Legends",
         "Kadeharz Apsus",
         "Khyoraku Shunsui",
+        "Krasher Enanodeastro",
         "Kroketa Torreja",
         "La Pety",
         "Layrela Rondanit",
@@ -4591,6 +4674,7 @@
       "personajes": [
         "Archi Amnesia",
         "Bartolo Tololo",
+        "Diina Luminis",
         "Edoras Duskranger",
         "Finn Felagund",
         "Ibu Profenus",
@@ -4683,6 +4767,7 @@
       "profesion": "Cocina",
       "calidad": "common",
       "personajes": [
+        "Diina Luminis",
         "Dum Bo",
         "Runa Ruina"
       ]
@@ -4693,6 +4778,7 @@
       "calidad": "common",
       "personajes": [
         "Breezy Reaver",
+        "Diina Luminis",
         "Dum Bo",
         "Edoras Duskranger",
         "Kroketa Torreja",
@@ -4708,6 +4794,7 @@
         "Breezy Reaver",
         "Coloso Tempestad",
         "Cuzcu Aker",
+        "Diina Luminis",
         "Dum Bo",
         "Edoras Duskranger",
         "Espartaco Gladiador",
@@ -4732,6 +4819,7 @@
       "profesion": "Cocina",
       "calidad": "common",
       "personajes": [
+        "Diina Luminis",
         "Dum Bo",
         "Runa Ruina"
       ]
@@ -4745,6 +4833,7 @@
         "Arthas Yevon",
         "Betadine Pervinox",
         "Coloso Tempestad",
+        "Diina Luminis",
         "Dum Bo",
         "Edoras Duskranger",
         "Espartaco Gladiador",
@@ -4788,6 +4877,7 @@
         "Chaca Choochoo",
         "Coloso Tempestad",
         "Cuzcu Aker",
+        "Diina Luminis",
         "Dio Hotmetal",
         "Dum Bo",
         "Edoras Duskranger",
@@ -4879,6 +4969,7 @@
       "personajes": [
         "Archi Amnesia",
         "Bartolo Tololo",
+        "Diina Luminis",
         "Dum Bo",
         "Jonaver Legends",
         "Layrela Rondanit",
@@ -4936,6 +5027,7 @@
         "Breezy Reaver",
         "Brujito Doteador",
         "Coloso Tempestad",
+        "Diina Luminis",
         "Dio Hotmetal",
         "Dum Bo",
         "Edoras Duskranger",
@@ -4982,6 +5074,7 @@
         "Breezy Reaver",
         "Chaca Choochoo",
         "Coloso Tempestad",
+        "Diina Luminis",
         "Dio Hotmetal",
         "Dum Bo",
         "Edoras Duskranger",
@@ -5006,6 +5099,7 @@
       "profesion": "Cocina",
       "calidad": "common",
       "personajes": [
+        "Diina Luminis",
         "Dum Bo",
         "Edoras Duskranger",
         "Espartaco Gladiador",
@@ -5043,6 +5137,7 @@
         "Chaca Choochoo",
         "Coloso Tempestad",
         "Cuzcu Aker",
+        "Diina Luminis",
         "Dio Hotmetal",
         "Don Josechu",
         "Dum Bo",
@@ -5065,6 +5160,7 @@
         "Jonaver Legends",
         "Kadeharz Apsus",
         "Khyoraku Shunsui",
+        "Krasher Enanodeastro",
         "Kroketa Torreja",
         "La Pety",
         "Layrela Rondanit",
@@ -5106,6 +5202,7 @@
         "Arthas Yevon",
         "Betadine Pervinox",
         "Coloso Tempestad",
+        "Diina Luminis",
         "Dum Bo",
         "Edoras Duskranger",
         "Espartaco Gladiador",
@@ -5132,6 +5229,7 @@
         "Breezy Reaver",
         "Coloso Tempestad",
         "Cuzcu Aker",
+        "Diina Luminis",
         "Dio Hotmetal",
         "Edoras Duskranger",
         "Jonaver Legends",
@@ -5197,6 +5295,7 @@
       "profesion": "Cocina",
       "calidad": "common",
       "personajes": [
+        "Diina Luminis",
         "Dum Bo",
         "Edoras Duskranger",
         "Finn Felagund",
@@ -5230,6 +5329,7 @@
         "Chaca Choochoo",
         "Coloso Tempestad",
         "Cuzcu Aker",
+        "Diina Luminis",
         "Dio Hotmetal",
         "Dum Bo",
         "Edoras Duskranger",
@@ -5373,6 +5473,7 @@
         "Chaca Choochoo",
         "Coloso Tempestad",
         "Cuzcu Aker",
+        "Diina Luminis",
         "Dio Hotmetal",
         "Dum Bo",
         "Edoras Duskranger",
@@ -5406,6 +5507,7 @@
         "Chaca Choochoo",
         "Coloso Tempestad",
         "Cuzcu Aker",
+        "Diina Luminis",
         "Dio Hotmetal",
         "Dum Bo",
         "Edoras Duskranger",
@@ -5422,6 +5524,7 @@
         "Jonaver Legends",
         "Kadeharz Apsus",
         "Khyoraku Shunsui",
+        "Krasher Enanodeastro",
         "Kroketa Torreja",
         "Layrela Rondanit",
         "Llamas Xx",
@@ -5454,6 +5557,7 @@
         "Bartolo Tololo",
         "Coloso Tempestad",
         "Cuzcu Aker",
+        "Diina Luminis",
         "Dum Bo",
         "Edoras Duskranger",
         "Espartaco Gladiador",
@@ -5563,6 +5667,7 @@
         "Chaca Choochoo",
         "Coloso Tempestad",
         "Cuzcu Aker",
+        "Diina Luminis",
         "Dio Hotmetal",
         "Dum Bo",
         "Edoras Duskranger",
@@ -5623,6 +5728,7 @@
         "Chaca Choochoo",
         "Coloso Tempestad",
         "Cuzcu Aker",
+        "Diina Luminis",
         "Edoras Duskranger",
         "Finn Felagund",
         "Flexita Shadowsoul",
@@ -5666,6 +5772,7 @@
         "Archi Amnesia",
         "Chaca Choochoo",
         "Coloso Tempestad",
+        "Diina Luminis",
         "Dum Bo",
         "Edoras Duskranger",
         "Espartaco Gladiador",
@@ -5690,6 +5797,7 @@
         "Breezy Reaver",
         "Coloso Tempestad",
         "Cuzcu Aker",
+        "Diina Luminis",
         "Dio Hotmetal",
         "Dum Bo",
         "Edoras Duskranger",
@@ -7571,6 +7679,7 @@
       "profesion": "Herrería",
       "calidad": "rare",
       "personajes": [
+        "Diina Luminis",
         "Espartaco Gladiador"
       ]
     },
@@ -7588,6 +7697,7 @@
       "calidad": "uncommon",
       "personajes": [
         "Coloso Tempestad",
+        "Diina Luminis",
         "Khyoraku Shunsui",
         "Llamas Xx"
       ]
@@ -7612,6 +7722,7 @@
       "profesion": "Herrería",
       "calidad": "uncommon",
       "personajes": [
+        "Diina Luminis",
         "Miakkes Shadowbow"
       ]
     },
@@ -7671,6 +7782,7 @@
       "calidad": "uncommon",
       "personajes": [
         "Coloso Tempestad",
+        "Diina Luminis",
         "Españoleitor Españoleitor",
         "Farhan Ironbeard",
         "Hugo Forjaluz",
@@ -7685,6 +7797,7 @@
       "calidad": "uncommon",
       "personajes": [
         "Coloso Tempestad",
+        "Diina Luminis",
         "Españoleitor Españoleitor",
         "Farhan Ironbeard",
         "Hugo Forjaluz",
@@ -7701,6 +7814,7 @@
         "Althez Sendagris",
         "Arthas Yevon",
         "Coloso Tempestad",
+        "Diina Luminis",
         "Españoleitor Españoleitor",
         "Farhan Ironbeard",
         "Hugo Forjaluz",
@@ -7719,6 +7833,7 @@
         "Armando Buya",
         "Arthas Yevon",
         "Coloso Tempestad",
+        "Diina Luminis",
         "Espartaco Gladiador",
         "Españoleitor Españoleitor",
         "Farhan Ironbeard",
@@ -7736,6 +7851,7 @@
       "personajes": [
         "Armando Buya",
         "Coloso Tempestad",
+        "Diina Luminis",
         "Espartaco Gladiador",
         "Españoleitor Españoleitor",
         "Farhan Ironbeard",
@@ -7754,6 +7870,7 @@
         "Althez Sendagris",
         "Armando Buya",
         "Coloso Tempestad",
+        "Diina Luminis",
         "Espartaco Gladiador",
         "Españoleitor Españoleitor",
         "Farhan Ironbeard",
@@ -7771,11 +7888,13 @@
         "Althez Sendagris",
         "Armando Buya",
         "Coloso Tempestad",
+        "Diina Luminis",
         "Espartaco Gladiador",
         "Españoleitor Españoleitor",
         "Farhan Ironbeard",
         "Hugo Forjaluz",
         "Khyoraku Shunsui",
+        "Krasher Enanodeastro",
         "Llamas Xx",
         "Tharindel Magnaluz"
       ]
@@ -7804,11 +7923,13 @@
         "Armando Buya",
         "Arthas Yevon",
         "Coloso Tempestad",
+        "Diina Luminis",
         "Espartaco Gladiador",
         "Españoleitor Españoleitor",
         "Farhan Ironbeard",
         "Hugo Forjaluz",
         "Khyoraku Shunsui",
+        "Krasher Enanodeastro",
         "Llamas Xx",
         "Miakkes Shadowbow",
         "Tharindel Magnaluz"
@@ -7823,6 +7944,7 @@
         "Armando Buya",
         "Arthas Yevon",
         "Coloso Tempestad",
+        "Diina Luminis",
         "Espartaco Gladiador",
         "Españoleitor Españoleitor",
         "Farhan Ironbeard",
@@ -7840,11 +7962,13 @@
       "personajes": [
         "Armando Buya",
         "Coloso Tempestad",
+        "Diina Luminis",
         "Espartaco Gladiador",
         "Españoleitor Españoleitor",
         "Farhan Ironbeard",
         "Hugo Forjaluz",
         "Khyoraku Shunsui",
+        "Krasher Enanodeastro",
         "Llamas Xx",
         "Miakkes Shadowbow",
         "Tharindel Magnaluz"
@@ -7858,11 +7982,13 @@
         "Althez Sendagris",
         "Armando Buya",
         "Coloso Tempestad",
+        "Diina Luminis",
         "Espartaco Gladiador",
         "Españoleitor Españoleitor",
         "Farhan Ironbeard",
         "Hugo Forjaluz",
         "Khyoraku Shunsui",
+        "Krasher Enanodeastro",
         "Llamas Xx",
         "Miakkes Shadowbow",
         "Tharindel Magnaluz"
@@ -7875,6 +8001,7 @@
       "personajes": [
         "Althez Sendagris",
         "Coloso Tempestad",
+        "Diina Luminis",
         "Espartaco Gladiador",
         "Españoleitor Españoleitor",
         "Hugo Forjaluz",
@@ -7889,6 +8016,7 @@
       "personajes": [
         "Armando Buya",
         "Coloso Tempestad",
+        "Diina Luminis",
         "Espartaco Gladiador",
         "Españoleitor Españoleitor",
         "Farhan Ironbeard",
@@ -7922,11 +8050,13 @@
         "Althez Sendagris",
         "Armando Buya",
         "Coloso Tempestad",
+        "Diina Luminis",
         "Espartaco Gladiador",
         "Españoleitor Españoleitor",
         "Farhan Ironbeard",
         "Hugo Forjaluz",
         "Khyoraku Shunsui",
+        "Krasher Enanodeastro",
         "Llamas Xx",
         "Tharindel Magnaluz"
       ]
@@ -7940,11 +8070,13 @@
         "Armando Buya",
         "Arthas Yevon",
         "Coloso Tempestad",
+        "Diina Luminis",
         "Espartaco Gladiador",
         "Españoleitor Españoleitor",
         "Farhan Ironbeard",
         "Hugo Forjaluz",
         "Khyoraku Shunsui",
+        "Krasher Enanodeastro",
         "Llamas Xx",
         "Miakkes Shadowbow",
         "Tharindel Magnaluz"
@@ -7957,6 +8089,7 @@
       "personajes": [
         "Armando Buya",
         "Coloso Tempestad",
+        "Diina Luminis",
         "Espartaco Gladiador",
         "Españoleitor Españoleitor",
         "Farhan Ironbeard",
@@ -7979,6 +8112,7 @@
       "profesion": "Herrería",
       "calidad": "rare",
       "personajes": [
+        "Diina Luminis",
         "Khyoraku Shunsui"
       ]
     },
@@ -7996,6 +8130,7 @@
       "profesion": "Herrería",
       "calidad": "uncommon",
       "personajes": [
+        "Diina Luminis",
         "Espartaco Gladiador",
         "Khyoraku Shunsui"
       ]
@@ -8007,6 +8142,7 @@
       "personajes": [
         "Althez Sendagris",
         "Coloso Tempestad",
+        "Diina Luminis",
         "Khyoraku Shunsui",
         "Miakkes Shadowbow"
       ]
@@ -8018,6 +8154,7 @@
       "personajes": [
         "Althez Sendagris",
         "Coloso Tempestad",
+        "Diina Luminis",
         "Khyoraku Shunsui",
         "Miakkes Shadowbow"
       ]
@@ -8028,8 +8165,17 @@
       "calidad": "common",
       "personajes": [
         "Coloso Tempestad",
+        "Diina Luminis",
         "Khyoraku Shunsui",
         "Miakkes Shadowbow"
+      ]
+    },
+    {
+      "nombre": "Edge of Winter",
+      "profesion": "Herrería",
+      "calidad": "uncommon",
+      "personajes": [
+        "Diina Luminis"
       ]
     },
     {
@@ -8040,6 +8186,7 @@
         "Althez Sendagris",
         "Armando Buya",
         "Coloso Tempestad",
+        "Diina Luminis",
         "Espartaco Gladiador",
         "Españoleitor Españoleitor",
         "Farhan Ironbeard",
@@ -8076,6 +8223,7 @@
       "personajes": [
         "Armando Buya",
         "Coloso Tempestad",
+        "Diina Luminis",
         "Españoleitor Españoleitor",
         "Farhan Ironbeard",
         "Hugo Forjaluz",
@@ -8098,6 +8246,7 @@
       "calidad": "common",
       "personajes": [
         "Coloso Tempestad",
+        "Diina Luminis",
         "Espartaco Gladiador",
         "Españoleitor Españoleitor",
         "Hugo Forjaluz",
@@ -8115,6 +8264,7 @@
         "Althez Sendagris",
         "Arthas Yevon",
         "Coloso Tempestad",
+        "Diina Luminis",
         "Espartaco Gladiador",
         "Khyoraku Shunsui",
         "Llamas Xx",
@@ -8127,6 +8277,7 @@
       "calidad": "uncommon",
       "personajes": [
         "Coloso Tempestad",
+        "Diina Luminis",
         "Espartaco Gladiador",
         "Khyoraku Shunsui",
         "Llamas Xx",
@@ -8139,6 +8290,7 @@
       "calidad": "uncommon",
       "personajes": [
         "Coloso Tempestad",
+        "Diina Luminis",
         "Espartaco Gladiador",
         "Khyoraku Shunsui"
       ]
@@ -8157,6 +8309,7 @@
       "calidad": "uncommon",
       "personajes": [
         "Coloso Tempestad",
+        "Diina Luminis",
         "Espartaco Gladiador",
         "Españoleitor Españoleitor",
         "Hugo Forjaluz",
@@ -8174,6 +8327,7 @@
         "Althez Sendagris",
         "Arthas Yevon",
         "Coloso Tempestad",
+        "Diina Luminis",
         "Espartaco Gladiador",
         "Españoleitor Españoleitor",
         "Hugo Forjaluz",
@@ -8197,6 +8351,7 @@
       "calidad": "rare",
       "personajes": [
         "Coloso Tempestad",
+        "Diina Luminis",
         "Espartaco Gladiador",
         "Khyoraku Shunsui"
       ]
@@ -8266,7 +8421,16 @@
       "profesion": "Herrería",
       "calidad": "rare",
       "personajes": [
+        "Diina Luminis",
         "Hugo Forjaluz"
+      ]
+    },
+    {
+      "nombre": "Guard's Silvered Chain Leggings",
+      "profesion": "Herrería",
+      "calidad": "rare",
+      "personajes": [
+        "Diina Luminis"
       ]
     },
     {
@@ -8275,6 +8439,14 @@
       "calidad": "uncommon",
       "personajes": [
         "Miakkes Shadowbow"
+      ]
+    },
+    {
+      "nombre": "Hard Gold Gauntlet",
+      "profesion": "Herrería",
+      "calidad": "uncommon",
+      "personajes": [
+        "Diina Luminis"
       ]
     },
     {
@@ -8302,6 +8474,7 @@
       "calidad": "uncommon",
       "personajes": [
         "Coloso Tempestad",
+        "Diina Luminis",
         "Españoleitor Españoleitor",
         "Khyoraku Shunsui",
         "Miakkes Shadowbow"
@@ -8342,6 +8515,7 @@
         "Althez Sendagris",
         "Armando Buya",
         "Coloso Tempestad",
+        "Diina Luminis",
         "Espartaco Gladiador",
         "Españoleitor Españoleitor",
         "Farhan Ironbeard",
@@ -8359,6 +8533,7 @@
         "Althez Sendagris",
         "Arthas Yevon",
         "Coloso Tempestad",
+        "Diina Luminis",
         "Espartaco Gladiador",
         "Españoleitor Españoleitor",
         "Farhan Ironbeard",
@@ -8376,6 +8551,7 @@
       "personajes": [
         "Althez Sendagris",
         "Coloso Tempestad",
+        "Diina Luminis",
         "Khyoraku Shunsui",
         "Llamas Xx"
       ]
@@ -8386,6 +8562,7 @@
       "calidad": "uncommon",
       "personajes": [
         "Coloso Tempestad",
+        "Diina Luminis",
         "Espartaco Gladiador",
         "Khyoraku Shunsui",
         "Miakkes Shadowbow"
@@ -8398,6 +8575,7 @@
       "personajes": [
         "Althez Sendagris",
         "Coloso Tempestad",
+        "Diina Luminis",
         "Espartaco Gladiador",
         "Khyoraku Shunsui",
         "Miakkes Shadowbow"
@@ -8409,6 +8587,7 @@
       "calidad": "uncommon",
       "personajes": [
         "Coloso Tempestad",
+        "Diina Luminis",
         "Espartaco Gladiador",
         "Khyoraku Shunsui",
         "Llamas Xx",
@@ -8429,6 +8608,7 @@
       "calidad": "uncommon",
       "personajes": [
         "Althez Sendagris",
+        "Diina Luminis",
         "Espartaco Gladiador",
         "Khyoraku Shunsui"
       ]
@@ -8439,6 +8619,7 @@
       "calidad": "uncommon",
       "personajes": [
         "Coloso Tempestad",
+        "Diina Luminis",
         "Espartaco Gladiador",
         "Khyoraku Shunsui",
         "Llamas Xx",
@@ -8452,6 +8633,7 @@
       "personajes": [
         "Althez Sendagris",
         "Coloso Tempestad",
+        "Diina Luminis",
         "Espartaco Gladiador",
         "Españoleitor Españoleitor",
         "Farhan Ironbeard",
@@ -8469,6 +8651,7 @@
       "personajes": [
         "Althez Sendagris",
         "Coloso Tempestad",
+        "Diina Luminis",
         "Espartaco Gladiador",
         "Españoleitor Españoleitor",
         "Farhan Ironbeard",
@@ -8519,6 +8702,7 @@
       "calidad": "uncommon",
       "personajes": [
         "Coloso Tempestad",
+        "Diina Luminis",
         "Llamas Xx"
       ]
     },
@@ -8530,6 +8714,7 @@
         "Althez Sendagris",
         "Arthas Yevon",
         "Coloso Tempestad",
+        "Diina Luminis",
         "Espartaco Gladiador",
         "Españoleitor Españoleitor",
         "Hugo Forjaluz",
@@ -8550,6 +8735,14 @@
       ]
     },
     {
+      "nombre": "Iron Morningstar",
+      "profesion": "Herrería",
+      "calidad": "uncommon",
+      "personajes": [
+        "Diina Luminis"
+      ]
+    },
+    {
       "nombre": "Iron Shield Spike",
       "profesion": "Herrería",
       "calidad": "common",
@@ -8564,6 +8757,7 @@
       "calidad": "uncommon",
       "personajes": [
         "Althez Sendagris",
+        "Diina Luminis",
         "Espartaco Gladiador",
         "Hugo Forjaluz",
         "Tharindel Magnaluz"
@@ -8621,6 +8815,7 @@
       "calidad": "uncommon",
       "personajes": [
         "Coloso Tempestad",
+        "Diina Luminis",
         "Espartaco Gladiador",
         "Khyoraku Shunsui",
         "Llamas Xx",
@@ -8643,6 +8838,7 @@
       "personajes": [
         "Althez Sendagris",
         "Coloso Tempestad",
+        "Diina Luminis",
         "Espartaco Gladiador",
         "Khyoraku Shunsui",
         "Llamas Xx"
@@ -8654,7 +8850,16 @@
       "calidad": "uncommon",
       "personajes": [
         "Coloso Tempestad",
+        "Diina Luminis",
         "Khyoraku Shunsui"
+      ]
+    },
+    {
+      "nombre": "Mithril Warhammer",
+      "profesion": "Herrería",
+      "calidad": "uncommon",
+      "personajes": [
+        "Diina Luminis"
       ]
     },
     {
@@ -8687,6 +8892,7 @@
       "calidad": "uncommon",
       "personajes": [
         "Coloso Tempestad",
+        "Diina Luminis",
         "Espartaco Gladiador"
       ]
     },
@@ -8696,6 +8902,7 @@
       "calidad": "uncommon",
       "personajes": [
         "Coloso Tempestad",
+        "Diina Luminis",
         "Espartaco Gladiador"
       ]
     },
@@ -8705,6 +8912,7 @@
       "calidad": "uncommon",
       "personajes": [
         "Coloso Tempestad",
+        "Diina Luminis",
         "Espartaco Gladiador"
       ]
     },
@@ -8714,6 +8922,7 @@
       "calidad": "uncommon",
       "personajes": [
         "Coloso Tempestad",
+        "Diina Luminis",
         "Espartaco Gladiador"
       ]
     },
@@ -8723,6 +8932,7 @@
       "calidad": "uncommon",
       "personajes": [
         "Coloso Tempestad",
+        "Diina Luminis",
         "Espartaco Gladiador"
       ]
     },
@@ -8732,6 +8942,7 @@
       "calidad": "uncommon",
       "personajes": [
         "Coloso Tempestad",
+        "Diina Luminis",
         "Espartaco Gladiador"
       ]
     },
@@ -8742,6 +8953,7 @@
       "personajes": [
         "Althez Sendagris",
         "Coloso Tempestad",
+        "Diina Luminis",
         "Espartaco Gladiador",
         "Españoleitor Españoleitor",
         "Farhan Ironbeard",
@@ -8814,6 +9026,7 @@
       "profesion": "Herrería",
       "calidad": "rare",
       "personajes": [
+        "Diina Luminis",
         "Espartaco Gladiador"
       ]
     },
@@ -8866,6 +9079,7 @@
         "Armando Buya",
         "Arthas Yevon",
         "Coloso Tempestad",
+        "Diina Luminis",
         "Espartaco Gladiador",
         "Españoleitor Españoleitor",
         "Farhan Ironbeard",
@@ -8883,6 +9097,7 @@
       "personajes": [
         "Althez Sendagris",
         "Coloso Tempestad",
+        "Diina Luminis",
         "Espartaco Gladiador",
         "Españoleitor Españoleitor",
         "Farhan Ironbeard",
@@ -8912,11 +9127,13 @@
         "Armando Buya",
         "Arthas Yevon",
         "Coloso Tempestad",
+        "Diina Luminis",
         "Espartaco Gladiador",
         "Españoleitor Españoleitor",
         "Farhan Ironbeard",
         "Hugo Forjaluz",
         "Khyoraku Shunsui",
+        "Krasher Enanodeastro",
         "Llamas Xx",
         "Miakkes Shadowbow",
         "Tharindel Magnaluz"
@@ -8931,6 +9148,7 @@
         "Armando Buya",
         "Arthas Yevon",
         "Coloso Tempestad",
+        "Diina Luminis",
         "Espartaco Gladiador",
         "Españoleitor Españoleitor",
         "Farhan Ironbeard",
@@ -8950,11 +9168,13 @@
         "Armando Buya",
         "Arthas Yevon",
         "Coloso Tempestad",
+        "Diina Luminis",
         "Espartaco Gladiador",
         "Españoleitor Españoleitor",
         "Farhan Ironbeard",
         "Hugo Forjaluz",
         "Khyoraku Shunsui",
+        "Krasher Enanodeastro",
         "Llamas Xx",
         "Miakkes Shadowbow",
         "Tharindel Magnaluz"
@@ -8969,11 +9189,13 @@
         "Armando Buya",
         "Arthas Yevon",
         "Coloso Tempestad",
+        "Diina Luminis",
         "Espartaco Gladiador",
         "Españoleitor Españoleitor",
         "Farhan Ironbeard",
         "Hugo Forjaluz",
         "Khyoraku Shunsui",
+        "Krasher Enanodeastro",
         "Llamas Xx",
         "Miakkes Shadowbow",
         "Tharindel Magnaluz"
@@ -8988,6 +9210,7 @@
         "Armando Buya",
         "Arthas Yevon",
         "Coloso Tempestad",
+        "Diina Luminis",
         "Espartaco Gladiador",
         "Españoleitor Españoleitor",
         "Farhan Ironbeard",
@@ -9006,6 +9229,7 @@
         "Althez Sendagris",
         "Armando Buya",
         "Coloso Tempestad",
+        "Diina Luminis",
         "Espartaco Gladiador",
         "Españoleitor Españoleitor",
         "Farhan Ironbeard",
@@ -9034,6 +9258,7 @@
         "Althez Sendagris",
         "Armando Buya",
         "Coloso Tempestad",
+        "Diina Luminis",
         "Espartaco Gladiador",
         "Españoleitor Españoleitor",
         "Farhan Ironbeard",
@@ -9052,6 +9277,7 @@
         "Althez Sendagris",
         "Armando Buya",
         "Coloso Tempestad",
+        "Diina Luminis",
         "Espartaco Gladiador",
         "Españoleitor Españoleitor",
         "Farhan Ironbeard",
@@ -9068,6 +9294,7 @@
       "personajes": [
         "Arthas Yevon",
         "Coloso Tempestad",
+        "Diina Luminis",
         "Espartaco Gladiador",
         "Españoleitor Españoleitor",
         "Llamas Xx"
@@ -9079,6 +9306,38 @@
       "calidad": "rare",
       "personajes": [
         "Khyoraku Shunsui"
+      ]
+    },
+    {
+      "nombre": "Sentinel's Gauntlet",
+      "profesion": "Herrería",
+      "calidad": "rare",
+      "personajes": [
+        "Diina Luminis"
+      ]
+    },
+    {
+      "nombre": "Sentinel's Pauldrons",
+      "profesion": "Herrería",
+      "calidad": "rare",
+      "personajes": [
+        "Diina Luminis"
+      ]
+    },
+    {
+      "nombre": "Sentinel's Sabatons",
+      "profesion": "Herrería",
+      "calidad": "rare",
+      "personajes": [
+        "Diina Luminis"
+      ]
+    },
+    {
+      "nombre": "Sentinel's Wristguards",
+      "profesion": "Herrería",
+      "calidad": "rare",
+      "personajes": [
+        "Diina Luminis"
       ]
     },
     {
@@ -9098,11 +9357,13 @@
         "Armando Buya",
         "Arthas Yevon",
         "Coloso Tempestad",
+        "Diina Luminis",
         "Espartaco Gladiador",
         "Españoleitor Españoleitor",
         "Farhan Ironbeard",
         "Hugo Forjaluz",
         "Khyoraku Shunsui",
+        "Krasher Enanodeastro",
         "Llamas Xx",
         "Miakkes Shadowbow",
         "Tharindel Magnaluz"
@@ -9139,6 +9400,7 @@
       "personajes": [
         "Althez Sendagris",
         "Coloso Tempestad",
+        "Diina Luminis",
         "Españoleitor Españoleitor",
         "Hugo Forjaluz",
         "Khyoraku Shunsui",
@@ -9153,6 +9415,7 @@
       "personajes": [
         "Armando Buya",
         "Coloso Tempestad",
+        "Diina Luminis",
         "Espartaco Gladiador",
         "Españoleitor Españoleitor",
         "Farhan Ironbeard",
@@ -9171,6 +9434,7 @@
         "Armando Buya",
         "Arthas Yevon",
         "Coloso Tempestad",
+        "Diina Luminis",
         "Espartaco Gladiador",
         "Españoleitor Españoleitor",
         "Farhan Ironbeard",
@@ -9212,6 +9476,7 @@
       "personajes": [
         "Althez Sendagris",
         "Coloso Tempestad",
+        "Diina Luminis",
         "Espartaco Gladiador",
         "Españoleitor Españoleitor",
         "Hugo Forjaluz",
@@ -9246,6 +9511,7 @@
         "Althez Sendagris",
         "Arthas Yevon",
         "Coloso Tempestad",
+        "Diina Luminis",
         "Espartaco Gladiador",
         "Khyoraku Shunsui",
         "Llamas Xx",
@@ -9258,6 +9524,7 @@
       "calidad": "uncommon",
       "personajes": [
         "Coloso Tempestad",
+        "Diina Luminis",
         "Miakkes Shadowbow"
       ]
     },
@@ -9269,6 +9536,7 @@
         "Althez Sendagris",
         "Arthas Yevon",
         "Coloso Tempestad",
+        "Diina Luminis",
         "Espartaco Gladiador",
         "Khyoraku Shunsui",
         "Llamas Xx",
@@ -9281,6 +9549,7 @@
       "calidad": "common",
       "personajes": [
         "Coloso Tempestad",
+        "Diina Luminis",
         "Espartaco Gladiador",
         "Khyoraku Shunsui",
         "Llamas Xx"
@@ -9293,6 +9562,7 @@
       "personajes": [
         "Arthas Yevon",
         "Coloso Tempestad",
+        "Diina Luminis",
         "Khyoraku Shunsui",
         "Llamas Xx"
       ]
@@ -9304,6 +9574,7 @@
       "personajes": [
         "Althez Sendagris",
         "Coloso Tempestad",
+        "Diina Luminis",
         "Espartaco Gladiador",
         "Khyoraku Shunsui",
         "Llamas Xx",
@@ -9372,6 +9643,7 @@
       "personajes": [
         "Armando Buya",
         "Coloso Tempestad",
+        "Diina Luminis",
         "Espartaco Gladiador",
         "Españoleitor Españoleitor",
         "Farhan Ironbeard",
@@ -9379,6 +9651,30 @@
         "Khyoraku Shunsui",
         "Llamas Xx",
         "Tharindel Magnaluz"
+      ]
+    },
+    {
+      "nombre": "Thorium Armor",
+      "profesion": "Herrería",
+      "calidad": "uncommon",
+      "personajes": [
+        "Diina Luminis"
+      ]
+    },
+    {
+      "nombre": "Thorium Boots",
+      "profesion": "Herrería",
+      "calidad": "uncommon",
+      "personajes": [
+        "Diina Luminis"
+      ]
+    },
+    {
+      "nombre": "Thorium Bracers",
+      "profesion": "Herrería",
+      "calidad": "uncommon",
+      "personajes": [
+        "Diina Luminis"
       ]
     },
     {
@@ -9403,6 +9699,7 @@
       "calidad": "common",
       "personajes": [
         "Coloso Tempestad",
+        "Diina Luminis",
         "Espartaco Gladiador",
         "Khyoraku Shunsui",
         "Miakkes Shadowbow"
@@ -9414,6 +9711,7 @@
       "calidad": "uncommon",
       "personajes": [
         "Coloso Tempestad",
+        "Diina Luminis",
         "Espartaco Gladiador",
         "Khyoraku Shunsui",
         "Llamas Xx",
@@ -9431,10 +9729,19 @@
       ]
     },
     {
+      "nombre": "Veteran's Chain Leggings",
+      "profesion": "Herrería",
+      "calidad": "rare",
+      "personajes": [
+        "Diina Luminis"
+      ]
+    },
+    {
       "nombre": "Veteran's Chain Shirt",
       "profesion": "Herrería",
       "calidad": "rare",
       "personajes": [
+        "Diina Luminis",
         "Farhan Ironbeard"
       ]
     },
@@ -10678,6 +10985,14 @@
       ]
     },
     {
+      "nombre": "World Enlarger",
+      "profesion": "Ingeniería",
+      "calidad": "uncommon",
+      "personajes": [
+        "Cuzcu Aker"
+      ]
+    },
+    {
       "nombre": "Lodestone",
       "profesion": "Minería",
       "calidad": "common",
@@ -10688,6 +11003,7 @@
         "Chaca Choochoo",
         "Coloso Tempestad",
         "Cuzcu Aker",
+        "Diina Luminis",
         "Espartaco Gladiador",
         "Españoleitor Españoleitor",
         "Farhan Ironbeard",
@@ -10696,6 +11012,7 @@
         "Hugo Forjaluz",
         "Jonaver Legends",
         "Khyoraku Shunsui",
+        "Krasher Enanodeastro",
         "La Pety",
         "Llamas Xx",
         "Miakkes Shadowbow",
@@ -10718,6 +11035,7 @@
         "Chaca Choochoo",
         "Coloso Tempestad",
         "Cuzcu Aker",
+        "Diina Luminis",
         "Espartaco Gladiador",
         "Españoleitor Españoleitor",
         "Farhan Ironbeard",
@@ -10746,6 +11064,7 @@
         "Chaca Choochoo",
         "Coloso Tempestad",
         "Cuzcu Aker",
+        "Diina Luminis",
         "Espartaco Gladiador",
         "Flexita Shadowsoul",
         "Khyoraku Shunsui",
@@ -10762,13 +11081,8 @@
       "profesion": "Minería",
       "calidad": "common",
       "personajes": [
-        "Armando Buya",
-        "Arthas Yevon",
-        "Españoleitor Españoleitor",
-        "Hugo Forjaluz",
-        "Jonaver Legends",
-        "Tharindel Magnaluz",
-        "Tommy Durum"
+        "Krasher Enanodeastro",
+        "Srta Demente"
       ]
     },
     {
@@ -10776,7 +11090,13 @@
       "profesion": "Minería",
       "calidad": "common",
       "personajes": [
-        "Srta Demente"
+        "Armando Buya",
+        "Arthas Yevon",
+        "Españoleitor Españoleitor",
+        "Hugo Forjaluz",
+        "Jonaver Legends",
+        "Tharindel Magnaluz",
+        "Tommy Durum"
       ]
     },
     {
@@ -10802,6 +11122,7 @@
       "personajes": [
         "Coloso Tempestad",
         "Cuzcu Aker",
+        "Diina Luminis",
         "Flexita Shadowsoul",
         "Khyoraku Shunsui",
         "La Pety",
@@ -10820,6 +11141,7 @@
         "Chaca Choochoo",
         "Coloso Tempestad",
         "Cuzcu Aker",
+        "Diina Luminis",
         "Espartaco Gladiador",
         "Españoleitor Españoleitor",
         "Farhan Ironbeard",
@@ -10849,6 +11171,7 @@
         "Chaca Choochoo",
         "Coloso Tempestad",
         "Cuzcu Aker",
+        "Diina Luminis",
         "Espartaco Gladiador",
         "Españoleitor Españoleitor",
         "Farhan Ironbeard",
@@ -10857,6 +11180,7 @@
         "Hugo Forjaluz",
         "Jonaver Legends",
         "Khyoraku Shunsui",
+        "Krasher Enanodeastro",
         "La Pety",
         "Llamas Xx",
         "Miakkes Shadowbow",
@@ -10878,6 +11202,7 @@
         "Arthas Yevon",
         "Coloso Tempestad",
         "Cuzcu Aker",
+        "Diina Luminis",
         "Espartaco Gladiador",
         "Españoleitor Españoleitor",
         "Flexita Shadowsoul",
@@ -10897,6 +11222,7 @@
       "calidad": "uncommon",
       "personajes": [
         "Cuzcu Aker",
+        "Diina Luminis",
         "Flexita Shadowsoul",
         "Khyoraku Shunsui",
         "Miakkes Shadowbow"
@@ -10913,6 +11239,7 @@
         "Chaca Choochoo",
         "Coloso Tempestad",
         "Cuzcu Aker",
+        "Diina Luminis",
         "Espartaco Gladiador",
         "Españoleitor Españoleitor",
         "Flexita Shadowsoul",
@@ -10936,6 +11263,7 @@
         "Althez Sendagris",
         "Coloso Tempestad",
         "Cuzcu Aker",
+        "Diina Luminis",
         "Espartaco Gladiador",
         "Españoleitor Españoleitor",
         "Flexita Shadowsoul",
@@ -10960,6 +11288,7 @@
         "Chaca Choochoo",
         "Coloso Tempestad",
         "Cuzcu Aker",
+        "Diina Luminis",
         "Espartaco Gladiador",
         "Españoleitor Españoleitor",
         "Farhan Ironbeard",
@@ -10987,6 +11316,7 @@
         "Arthas Yevon",
         "Coloso Tempestad",
         "Cuzcu Aker",
+        "Diina Luminis",
         "Espartaco Gladiador",
         "Españoleitor Españoleitor",
         "Flexita Shadowsoul",
@@ -11008,6 +11338,7 @@
         "Althez Sendagris",
         "Coloso Tempestad",
         "Cuzcu Aker",
+        "Diina Luminis",
         "Espartaco Gladiador",
         "Flexita Shadowsoul",
         "Khyoraku Shunsui",
@@ -11029,6 +11360,7 @@
         "Chaca Choochoo",
         "Coloso Tempestad",
         "Cuzcu Aker",
+        "Diina Luminis",
         "Espartaco Gladiador",
         "Españoleitor Españoleitor",
         "Farhan Ironbeard",
@@ -11055,6 +11387,7 @@
         "Althez Sendagris",
         "Coloso Tempestad",
         "Cuzcu Aker",
+        "Diina Luminis",
         "Espartaco Gladiador",
         "Flexita Shadowsoul",
         "Khyoraku Shunsui",
@@ -13349,6 +13682,7 @@
         "Brujito Doteador",
         "Coloso Tempestad",
         "Cuzcu Aker",
+        "Diina Luminis",
         "Dio Hotmetal",
         "Dum Bo",
         "Edoras Duskranger",
@@ -13431,6 +13765,7 @@
         "Grimmjow Jaegerjakez",
         "Ildaren Belisar",
         "Joaquin Bollos",
+        "Krasher Enanodeastro",
         "La Pety",
         "Lyriana Shadowsoul",
         "Nindalf Pizpireta",
@@ -13451,6 +13786,7 @@
         "Arthas Yevon",
         "Betadine Pervinox",
         "Cuzcu Aker",
+        "Diina Luminis",
         "Edoras Duskranger",
         "Espartaco Gladiador",
         "Flexita Shadowsoul",
@@ -13492,6 +13828,7 @@
         "Breezy Reaver",
         "Chaca Choochoo",
         "Coloso Tempestad",
+        "Diina Luminis",
         "Dum Bo",
         "Edoras Duskranger",
         "Españoleitor Españoleitor",
@@ -13541,6 +13878,7 @@
         "Brujito Doteador",
         "Chaca Choochoo",
         "Coloso Tempestad",
+        "Diina Luminis",
         "Dio Hotmetal",
         "Dum Bo",
         "Edoras Duskranger",
@@ -13611,6 +13949,7 @@
         "Bartolo Tololo",
         "Breezy Reaver",
         "Coloso Tempestad",
+        "Diina Luminis",
         "Dum Bo",
         "Edoras Duskranger",
         "Españoleitor Españoleitor",
@@ -13648,6 +13987,7 @@
         "Brujito Doteador",
         "Chaca Choochoo",
         "Coloso Tempestad",
+        "Diina Luminis",
         "Dio Hotmetal",
         "Dum Bo",
         "Edoras Duskranger",
@@ -13691,6 +14031,7 @@
       "personajes": [
         "Aurelio Amador",
         "Coloso Tempestad",
+        "Diina Luminis",
         "Dum Bo",
         "Edoras Duskranger",
         "Españoleitor Españoleitor",
@@ -13737,6 +14078,7 @@
         "Aurelio Amador",
         "Bartolo Tololo",
         "Coloso Tempestad",
+        "Diina Luminis",
         "Dum Bo",
         "Edoras Duskranger",
         "Espartaco Gladiador",
@@ -13773,6 +14115,7 @@
         "Breezy Reaver",
         "Chaca Choochoo",
         "Coloso Tempestad",
+        "Diina Luminis",
         "Dio Hotmetal",
         "Dum Bo",
         "Edoras Duskranger",
@@ -13833,6 +14176,7 @@
         "Breezy Reaver",
         "Chaca Choochoo",
         "Coloso Tempestad",
+        "Diina Luminis",
         "Dio Hotmetal",
         "Dum Bo",
         "Edoras Duskranger",
@@ -13884,6 +14228,7 @@
         "Chaca Choochoo",
         "Coloso Tempestad",
         "Cuzcu Aker",
+        "Diina Luminis",
         "Dio Hotmetal",
         "Dum Bo",
         "Edoras Duskranger",
@@ -13900,6 +14245,7 @@
         "Ildaren Belisar",
         "Jonaver Legends",
         "Khyoraku Shunsui",
+        "Krasher Enanodeastro",
         "Kroketa Torreja",
         "La Pety",
         "Layrela Rondanit",
@@ -13936,6 +14282,7 @@
         "Aurelio Amador",
         "Bartolo Tololo",
         "Coloso Tempestad",
+        "Diina Luminis",
         "Dum Bo",
         "Edoras Duskranger",
         "Espartaco Gladiador",
@@ -13990,6 +14337,7 @@
         "Chaca Choochoo",
         "Coloso Tempestad",
         "Cuzcu Aker",
+        "Diina Luminis",
         "Dio Hotmetal",
         "Dum Bo",
         "Edoras Duskranger",
@@ -14079,6 +14427,7 @@
       "personajes": [
         "Aurelio Amador",
         "Coloso Tempestad",
+        "Diina Luminis",
         "Dum Bo",
         "Edoras Duskranger",
         "Españoleitor Españoleitor",
@@ -14105,6 +14454,7 @@
         "Bartolo Tololo",
         "Breezy Reaver",
         "Coloso Tempestad",
+        "Diina Luminis",
         "Dum Bo",
         "Edoras Duskranger",
         "Espartaco Gladiador",
@@ -14140,6 +14490,7 @@
         "Bartolo Tololo",
         "Breezy Reaver",
         "Coloso Tempestad",
+        "Diina Luminis",
         "Dum Bo",
         "Edoras Duskranger",
         "Españoleitor Españoleitor",
@@ -14171,6 +14522,7 @@
       "profesion": "Primeros auxilios",
       "calidad": "common",
       "personajes": [
+        "Diina Luminis",
         "Dum Bo",
         "Españoleitor Españoleitor",
         "Runa Ruina"
@@ -14197,6 +14549,7 @@
       "profesion": "Primeros auxilios",
       "calidad": "common",
       "personajes": [
+        "Diina Luminis",
         "Dum Bo",
         "Flexita Shadowsoul",
         "Ildaren Belisar",
@@ -14209,6 +14562,7 @@
       "profesion": "Primeros auxilios",
       "calidad": "common",
       "personajes": [
+        "Diina Luminis",
         "Dum Bo"
       ]
     },
@@ -14233,6 +14587,7 @@
         "Breezy Reaver",
         "Chaca Choochoo",
         "Coloso Tempestad",
+        "Diina Luminis",
         "Dio Hotmetal",
         "Dum Bo",
         "Edoras Duskranger",
@@ -14275,6 +14630,7 @@
         "Breezy Reaver",
         "Chaca Choochoo",
         "Coloso Tempestad",
+        "Diina Luminis",
         "Dum Bo",
         "Edoras Duskranger",
         "Españoleitor Españoleitor",

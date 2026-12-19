@@ -1,5 +1,5 @@
 {
-  "actualizado": "2026-12-18",
+  "actualizado": "2026-12-19",
   "recetas": [
     {
       "id": 55077,
@@ -397,6 +397,10 @@
       "profesion": "Herrería",
       "personajes": [
         {
+          "n": "Diina Luminis",
+          "clase": "paladin"
+        },
+        {
           "n": "Coloso Tempestad",
           "clase": "warrior"
         },
@@ -555,6 +559,10 @@
       },
       "profesion": "Herrería",
       "personajes": [
+        {
+          "n": "Diina Luminis",
+          "clase": "paladin"
+        },
         {
           "n": "Coloso Tempestad",
           "clase": "warrior"
@@ -778,6 +786,10 @@
       "profesion": "Herrería",
       "personajes": [
         {
+          "n": "Diina Luminis",
+          "clase": "paladin"
+        },
+        {
           "n": "Khyoraku Shunsui",
           "clase": "warrior"
         }
@@ -922,6 +934,10 @@
       "profesion": "Herrería",
       "personajes": [
         {
+          "n": "Diina Luminis",
+          "clase": "paladin"
+        },
+        {
           "n": "Farhan Ironbeard",
           "clase": "warrior"
         }
@@ -977,6 +993,10 @@
       },
       "profesion": "Herrería",
       "personajes": [
+        {
+          "n": "Diina Luminis",
+          "clase": "paladin"
+        },
         {
           "n": "Coloso Tempestad",
           "clase": "warrior"
@@ -1085,6 +1105,10 @@
       },
       "profesion": "Herrería",
       "personajes": [
+        {
+          "n": "Diina Luminis",
+          "clase": "paladin"
+        },
         {
           "n": "Coloso Tempestad",
           "clase": "warrior"
@@ -1413,6 +1437,182 @@
       ]
     },
     {
+      "id": 54774,
+      "n": "Escarpes de centinela",
+      "q": "rare",
+      "ico": "457763",
+      "reac": [
+        [
+          "Lingote de torio",
+          20
+        ],
+        [
+          "Piedra de pulir sólida",
+          3
+        ],
+        [
+          "Papel de lija",
+          4
+        ],
+        [
+          "Ácido sulfúrico",
+          4
+        ],
+        [
+          "Loto morado",
+          6
+        ],
+        [
+          "Cuero prístino",
+          4
+        ]
+      ],
+      "obj": {
+        "arm": "376 armadura",
+        "id": 250562,
+        "ilvl": 52,
+        "lig": "Se liga al recogerlo",
+        "n": "Escarpes de centinela",
+        "q": "rare",
+        "ranura": "Pies",
+        "req": 47,
+        "stats": [
+          "+12 fuerza",
+          "+13 aguante",
+          "+9 Defensa"
+        ],
+        "sub": "Placas",
+        "venta": [
+          "1",
+          "59",
+          "18"
+        ]
+      },
+      "profesion": "Herrería",
+      "personajes": [
+        {
+          "n": "Diina Luminis",
+          "clase": "paladin"
+        }
+      ]
+    },
+    {
+      "id": 54789,
+      "n": "Espaldares de centinela",
+      "q": "rare",
+      "ico": "135043",
+      "reac": [
+        [
+          "Lingote de mitril",
+          20
+        ],
+        [
+          "Piedra de pulir sólida",
+          2
+        ],
+        [
+          "Papel de lija",
+          6
+        ],
+        [
+          "Ácido sulfúrico",
+          4
+        ],
+        [
+          "Loto morado",
+          8
+        ],
+        [
+          "Fragmento resplandeciente grande",
+          1
+        ]
+      ],
+      "obj": {
+        "arm": "375 armadura",
+        "id": 250577,
+        "ilvl": 47,
+        "lig": "Se liga al recogerlo",
+        "n": "Espaldares de centinela",
+        "q": "rare",
+        "ranura": "Hombro",
+        "req": 42,
+        "stats": [
+          "+8 fuerza",
+          "+13 aguante",
+          "+10 Defensa"
+        ],
+        "sub": "Placas",
+        "venta": [
+          "1",
+          "23",
+          "20"
+        ]
+      },
+      "profesion": "Herrería",
+      "personajes": [
+        {
+          "n": "Diina Luminis",
+          "clase": "paladin"
+        }
+      ]
+    },
+    {
+      "id": 54779,
+      "n": "Guanteletes de centinela",
+      "q": "rare",
+      "ico": "132956",
+      "reac": [
+        [
+          "Lingote de acero",
+          10
+        ],
+        [
+          "Piedra de pulir pesada",
+          4
+        ],
+        [
+          "Papel de lija",
+          4
+        ],
+        [
+          "Ácido sulfúrico",
+          2
+        ],
+        [
+          "Loto morado",
+          4
+        ]
+      ],
+      "obj": {
+        "arm": "159 armadura",
+        "id": 250567,
+        "ilvl": 40,
+        "lig": "Se liga al recogerlo",
+        "n": "Guanteletes de centinela",
+        "q": "rare",
+        "ranura": "Manos",
+        "req": 35,
+        "stats": [
+          "+9 fuerza",
+          "+10 aguante",
+          "+7 Defensa"
+        ],
+        "sub": "Mallas",
+        "venta": [
+          "0",
+          "38",
+          "64"
+        ]
+      },
+      "profesion": "Herrería",
+      "personajes": [
+        {
+          "n": "Diina Luminis",
+          "clase": "paladin"
+        }
+      ]
+    },
+    {
       "id": 5326,
       "n": "Guanteletes de veraplata",
       "q": "rare",
@@ -1518,7 +1718,67 @@
       "profesion": "Herrería",
       "personajes": [
         {
+          "n": "Diina Luminis",
+          "clase": "paladin"
+        },
+        {
           "n": "Hugo Forjaluz",
+          "clase": "paladin"
+        }
+      ]
+    },
+    {
+      "id": 54736,
+      "n": "Leotardos de anillas bañados en plata de guardia",
+      "q": "rare",
+      "ico": "134668",
+      "reac": [
+        [
+          "Lingote de bronce",
+          20
+        ],
+        [
+          "Piedra de pulir burda",
+          8
+        ],
+        [
+          "Lingote de plata",
+          6
+        ],
+        [
+          "Cuero prístino",
+          6
+        ],
+        [
+          "Gema de las Sombras",
+          8
+        ]
+      ],
+      "obj": {
+        "arm": "191 armadura",
+        "id": 250524,
+        "ilvl": 30,
+        "lig": "Se liga al recogerlo",
+        "n": "Leotardos de anillas bañados en plata de guardia",
+        "q": "rare",
+        "ranura": "Piernas",
+        "req": 25,
+        "stats": [
+          "+7 fuerza",
+          "+11 aguante",
+          "+8 Defensa"
+        ],
+        "sub": "Mallas",
+        "venta": [
+          "0",
+          "33",
+          "52"
+        ]
+      },
+      "profesion": "Herrería",
+      "personajes": [
+        {
+          "n": "Diina Luminis",
           "clase": "paladin"
         }
       ]
@@ -1576,6 +1836,114 @@
       ]
     },
     {
+      "id": 54705,
+      "n": "Leotardos de anillas de veterano",
+      "q": "rare",
+      "ico": "134657",
+      "reac": [
+        [
+          "Lingote de bronce",
+          6
+        ],
+        [
+          "Piedra de pulir burda",
+          2
+        ],
+        [
+          "Perla lustrosa pequeña",
+          4
+        ]
+      ],
+      "obj": {
+        "arm": "176 armadura",
+        "id": 250493,
+        "ilvl": 25,
+        "lig": "Se liga al recogerlo",
+        "n": "Leotardos de anillas de veterano",
+        "q": "rare",
+        "ranura": "Piernas",
+        "req": 20,
+        "stats": [
+          "+5 agilidad",
+          "+9 fuerza",
+          "+7 aguante"
+        ],
+        "sub": "Mallas",
+        "venta": [
+          "0",
+          "18",
+          "95"
+        ]
+      },
+      "profesion": "Herrería",
+      "personajes": [
+        {
+          "n": "Diina Luminis",
+          "clase": "paladin"
+        }
+      ]
+    },
+    {
+      "id": 54794,
+      "n": "Muñequeras de centinela",
+      "q": "rare",
+      "ico": "236962",
+      "reac": [
+        [
+          "Lingote de torio",
+          16
+        ],
+        [
+          "Piedra de pulir sólida",
+          2
+        ],
+        [
+          "Papel de lija",
+          6
+        ],
+        [
+          "Ácido sulfúrico",
+          4
+        ],
+        [
+          "Loto morado",
+          6
+        ],
+        [
+          "Fragmento resplandeciente grande",
+          1
+        ]
+      ],
+      "obj": {
+        "arm": "231 armadura",
+        "id": 250582,
+        "ilvl": 50,
+        "lig": "Se liga al recogerlo",
+        "n": "Muñequeras de centinela",
+        "q": "rare",
+        "ranura": "Muñeca",
+        "req": 45,
+        "stats": [
+          "+6 fuerza",
+          "+11 aguante",
+          "+8 Defensa"
+        ],
+        "sub": "Placas",
+        "venta": [
+          "0",
+          "94",
+          "26"
+        ]
+      },
+      "profesion": "Herrería",
+      "personajes": [
+        {
+          "n": "Diina Luminis",
+          "clase": "paladin"
+        }
+      ]
+    },
+    {
       "id": 1645,
       "n": "Peto de plata resplandeciente",
       "q": "rare",
@@ -1624,6 +1992,10 @@
       },
       "profesion": "Herrería",
       "personajes": [
+        {
+          "n": "Diina Luminis",
+          "clase": "paladin"
+        },
         {
           "n": "Coloso Tempestad",
           "clase": "warrior"
@@ -1761,6 +2133,10 @@
       "profesion": "Herrería",
       "personajes": [
         {
+          "n": "Diina Luminis",
+          "clase": "paladin"
+        },
+        {
           "n": "Espartaco Gladiador",
           "clase": "warrior"
         }
@@ -1871,6 +2247,10 @@
       },
       "profesion": "Herrería",
       "personajes": [
+        {
+          "n": "Diina Luminis",
+          "clase": "paladin"
+        },
         {
           "n": "Espartaco Gladiador",
           "clase": "warrior"

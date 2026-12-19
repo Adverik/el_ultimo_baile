@@ -132,6 +132,14 @@
       "pct": 33
     },
     {
+      "personaje": "Diina Luminis",
+      "clase": "paladin",
+      "raider": false,
+      "nivel": 156,
+      "max": 225,
+      "pct": 33
+    },
+    {
       "personaje": "Samael Thallanor",
       "clase": "hunter",
       "raider": true,
@@ -412,6 +420,14 @@
       "pct": 0
     },
     {
+      "personaje": "Krasher Enanodeastro",
+      "clase": "paladin",
+      "raider": false,
+      "nivel": 1,
+      "max": 75,
+      "pct": 0
+    },
+    {
       "personaje": "Señor Ollivander",
       "clase": "mage",
       "raider": true,
@@ -513,7 +529,8 @@
             36,
             37,
             38,
-            39
+            39,
+            40
           ]
         },
         {
