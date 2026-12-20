@@ -2730,6 +2730,10 @@
       "profesion": "Peletería",
       "personajes": [
         {
+          "n": "Manelhon Gargon",
+          "clase": "shaman"
+        },
+        {
           "n": "Runa Ruina",
           "clase": "shaman"
         },
@@ -3491,6 +3495,10 @@
         {
           "n": "Tankesito Khrih",
           "clase": "druid"
+        },
+        {
+          "n": "Rosaleda Malaguista",
+          "clase": "hunter"
         }
       ]
     },

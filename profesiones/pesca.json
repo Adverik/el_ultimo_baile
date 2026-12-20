@@ -212,6 +212,14 @@
       "pct": 33
     },
     {
+      "personaje": "Rosaleda Malaguista",
+      "clase": "hunter",
+      "raider": false,
+      "nivel": 124,
+      "max": 150,
+      "pct": 33
+    },
+    {
       "personaje": "Breezy Reaver",
       "clase": "shaman",
       "raider": false,
@@ -224,14 +232,6 @@
       "clase": "paladin",
       "raider": false,
       "nivel": 120,
-      "max": 150,
-      "pct": 33
-    },
-    {
-      "personaje": "Rosaleda Malaguista",
-      "clase": "hunter",
-      "raider": false,
-      "nivel": 113,
       "max": 150,
       "pct": 33
     },

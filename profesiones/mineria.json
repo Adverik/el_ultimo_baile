@@ -95,7 +95,7 @@
       "personaje": "Tanki Llo",
       "clase": "warlock",
       "raider": true,
-      "nivel": 291,
+      "nivel": 293,
       "max": 300,
       "pct": 71
     },
@@ -135,7 +135,7 @@
       "personaje": "Arthas Yevon",
       "clase": "paladin",
       "raider": false,
-      "nivel": 194,
+      "nivel": 197,
       "max": 225,
       "pct": 47
     },

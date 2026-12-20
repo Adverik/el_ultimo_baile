@@ -96,15 +96,15 @@
       "clase": "rogue",
       "raider": true,
       "nivel": 225,
-      "max": 225,
+      "max": 300,
       "pct": 33
     },
     {
       "personaje": "Rosaleda Malaguista",
       "clase": "hunter",
       "raider": false,
-      "nivel": 200,
-      "max": 225,
+      "nivel": 213,
+      "max": 300,
       "pct": 33
     },
     {
