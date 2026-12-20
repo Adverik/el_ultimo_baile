@@ -127,7 +127,7 @@
       "personaje": "Españoleitor Españoleitor",
       "clase": "warrior",
       "raider": false,
-      "nivel": 280,
+      "nivel": 282,
       "max": 300,
       "pct": 53
     },
@@ -135,7 +135,7 @@
       "personaje": "Manelhon Gargon",
       "clase": "shaman",
       "raider": true,
-      "nivel": 264,
+      "nivel": 271,
       "max": 300,
       "pct": 53
     },
@@ -388,20 +388,20 @@
       "pct": 6
     },
     {
+      "personaje": "Krasher Enanodeastro",
+      "clase": "paladin",
+      "raider": false,
+      "nivel": 20,
+      "max": 75,
+      "pct": 6
+    },
+    {
       "personaje": "Vamagu Xysy",
       "clase": "druid",
       "raider": false,
       "nivel": 20,
       "max": 75,
       "pct": 9
-    },
-    {
-      "personaje": "Krasher Enanodeastro",
-      "clase": "paladin",
-      "raider": false,
-      "nivel": 15,
-      "max": 75,
-      "pct": 3
     },
     {
       "personaje": "Thundrik Volgrim",
@@ -1694,7 +1694,8 @@
             44,
             45,
             46,
-            48
+            48,
+            49
           ]
         },
         {
@@ -1853,7 +1854,7 @@
             45,
             46,
             47,
-            48,
+            49,
             50,
             51
           ]

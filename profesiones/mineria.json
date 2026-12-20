@@ -95,7 +95,7 @@
       "personaje": "Tanki Llo",
       "clase": "warlock",
       "raider": true,
-      "nivel": 290,
+      "nivel": 291,
       "max": 300,
       "pct": 71
     },
@@ -199,7 +199,7 @@
       "personaje": "Krasher Enanodeastro",
       "clase": "paladin",
       "raider": false,
-      "nivel": 49,
+      "nivel": 63,
       "max": 75,
       "pct": 12
     },

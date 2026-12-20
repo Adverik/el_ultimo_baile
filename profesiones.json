@@ -1,5 +1,5 @@
 {
-  "actualizado": "2026-12-19",
+  "actualizado": "2026-12-20",
   "artesanos": [
     {
       "personaje": "Aeloria Shadowsoul",
@@ -677,7 +677,7 @@
         },
         {
           "nombre": "Primeros auxilios",
-          "nivel": 280,
+          "nivel": 282,
           "max": 300
         }
       ]
@@ -1146,17 +1146,17 @@
       "profesiones": [
         {
           "nombre": "Minería",
-          "nivel": 49,
+          "nivel": 63,
           "max": 75
         },
         {
           "nombre": "Herrería",
-          "nivel": 21,
+          "nivel": 30,
           "max": 75
         },
         {
           "nombre": "Cocina",
-          "nivel": 11,
+          "nivel": 14,
           "max": 75
         },
         {
@@ -1166,7 +1166,7 @@
         },
         {
           "nombre": "Primeros auxilios",
-          "nivel": 15,
+          "nivel": 20,
           "max": 75
         }
       ]
@@ -1284,7 +1284,7 @@
         },
         {
           "nombre": "Pesca",
-          "nivel": 172,
+          "nivel": 173,
           "max": 225
         },
         {
@@ -1385,7 +1385,7 @@
         },
         {
           "nombre": "Primeros auxilios",
-          "nivel": 264,
+          "nivel": 271,
           "max": 300
         }
       ]
@@ -1881,7 +1881,7 @@
       "profesiones": [
         {
           "nombre": "Minería",
-          "nivel": 290,
+          "nivel": 291,
           "max": 300
         },
         {
@@ -8106,6 +8106,7 @@
         "Farhan Ironbeard",
         "Hugo Forjaluz",
         "Khyoraku Shunsui",
+        "Krasher Enanodeastro",
         "Llamas Xx",
         "Tharindel Magnaluz"
       ]
@@ -8122,6 +8123,7 @@
         "Farhan Ironbeard",
         "Hugo Forjaluz",
         "Khyoraku Shunsui",
+        "Krasher Enanodeastro",
         "Llamas Xx",
         "Tharindel Magnaluz"
       ]
@@ -8179,6 +8181,7 @@
         "Farhan Ironbeard",
         "Hugo Forjaluz",
         "Khyoraku Shunsui",
+        "Krasher Enanodeastro",
         "Llamas Xx",
         "Tharindel Magnaluz"
       ]
@@ -9257,6 +9260,7 @@
         "Farhan Ironbeard",
         "Hugo Forjaluz",
         "Khyoraku Shunsui",
+        "Krasher Enanodeastro",
         "Llamas Xx",
         "Miakkes Shadowbow",
         "Tharindel Magnaluz"
@@ -14033,6 +14037,7 @@
         "Ildaren Belisar",
         "Jonaver Legends",
         "Khyoraku Shunsui",
+        "Krasher Enanodeastro",
         "Kroketa Torreja",
         "La Pety",
         "Larä Craft",
