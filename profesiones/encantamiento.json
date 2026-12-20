@@ -2616,7 +2616,8 @@
           "cant": 10.0,
           "desc": "Encanta de forma permanente un arma cuerpo a cuerpo para que, a veces, pueda activar Revelación cuando uno de tus hechizos no periódicos no aseste un golpe crítico. Revelación otorgará un 100% más de probabilidad de golpe crítico al siguien",
           "quien": [
-            0
+            0,
+            4
           ]
         }
       ]

@@ -111,7 +111,7 @@
       "personaje": "Krasher Enanodeastro",
       "clase": "paladin",
       "raider": false,
-      "nivel": 30,
+      "nivel": 35,
       "max": 75,
       "pct": 3
     }
@@ -595,7 +595,8 @@
             9,
             10,
             11,
-            12
+            12,
+            13
           ]
         },
         {
@@ -6735,7 +6736,8 @@
             9,
             10,
             11,
-            12
+            12,
+            13
           ]
         },
         {

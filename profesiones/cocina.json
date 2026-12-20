@@ -265,7 +265,7 @@
       "raider": false,
       "nivel": 164,
       "max": 225,
-      "pct": 19
+      "pct": 20
     },
     {
       "personaje": "Nimassus Pater",
@@ -360,7 +360,7 @@
       "clase": "druid",
       "raider": false,
       "nivel": 56,
-      "max": 75,
+      "max": 150,
       "pct": 5
     },
     {
@@ -449,7 +449,7 @@
       "raider": false,
       "nivel": 14,
       "max": 75,
-      "pct": 4
+      "pct": 5
     },
     {
       "personaje": "Vaporeta Pizpireta",
@@ -1329,6 +1329,7 @@
             27,
             28,
             30,
+            32,
             33,
             34,
             35
@@ -4860,6 +4861,7 @@
             38,
             41,
             54,
+            55,
             61,
             65
           ]

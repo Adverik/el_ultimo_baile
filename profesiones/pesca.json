@@ -95,7 +95,7 @@
       "personaje": "Llamas Xx",
       "clase": "warrior",
       "raider": true,
-      "nivel": 180,
+      "nivel": 182,
       "max": 225,
       "pct": 33
     },
@@ -364,6 +364,14 @@
       "pct": 0
     },
     {
+      "personaje": "Krasher Enanodeastro",
+      "clase": "paladin",
+      "raider": false,
+      "nivel": 5,
+      "max": 75,
+      "pct": 0
+    },
+    {
       "personaje": "Runa Ruina",
       "clase": "shaman",
       "raider": false,
@@ -423,14 +431,6 @@
       "personaje": "Joaquin Bollos",
       "clase": "warlock",
       "raider": true,
-      "nivel": 1,
-      "max": 75,
-      "pct": 0
-    },
-    {
-      "personaje": "Krasher Enanodeastro",
-      "clase": "paladin",
-      "raider": false,
       "nivel": 1,
       "max": 75,
       "pct": 0

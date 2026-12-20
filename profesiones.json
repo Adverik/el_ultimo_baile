@@ -320,7 +320,7 @@
         },
         {
           "nombre": "Desuello",
-          "nivel": 250,
+          "nivel": 252,
           "max": 300
         },
         {
@@ -1097,7 +1097,7 @@
       "profesiones": [
         {
           "nombre": "Sastrería",
-          "nivel": 239,
+          "nivel": 241,
           "max": 300
         },
         {
@@ -1151,12 +1151,12 @@
       "profesiones": [
         {
           "nombre": "Minería",
-          "nivel": 63,
+          "nivel": 73,
           "max": 75
         },
         {
           "nombre": "Herrería",
-          "nivel": 30,
+          "nivel": 35,
           "max": 75
         },
         {
@@ -1166,7 +1166,7 @@
         },
         {
           "nombre": "Pesca",
-          "nivel": 1,
+          "nivel": 5,
           "max": 75
         },
         {
@@ -1252,7 +1252,7 @@
         },
         {
           "nombre": "Herboristería",
-          "nivel": 37,
+          "nivel": 38,
           "max": 75
         },
         {
@@ -1262,7 +1262,7 @@
         },
         {
           "nombre": "Primeros auxilios",
-          "nivel": 38,
+          "nivel": 40,
           "max": 75
         }
       ]
@@ -1321,7 +1321,7 @@
         },
         {
           "nombre": "Pesca",
-          "nivel": 180,
+          "nivel": 182,
           "max": 225
         },
         {
@@ -1623,7 +1623,7 @@
         },
         {
           "nombre": "Desuello",
-          "nivel": 213,
+          "nivel": 214,
           "max": 300
         },
         {
@@ -2025,7 +2025,7 @@
         {
           "nombre": "Cocina",
           "nivel": 56,
-          "max": 75
+          "max": 150
         },
         {
           "nombre": "Pesca",
@@ -2046,7 +2046,7 @@
         },
         {
           "nombre": "Herboristería",
-          "nivel": 164,
+          "nivel": 172,
           "max": 225
         },
         {
@@ -4239,6 +4239,7 @@
         "Mosu Warryn",
         "Nimassus Pater",
         "Palmira Natblida",
+        "Rosaleda Malaguista",
         "Runa Ruina",
         "Samael Thallanor",
         "Sugar Papy",
@@ -5468,6 +5469,7 @@
         "Ibu Profenus",
         "Ildaren Belisar",
         "Jonaver Legends",
+        "Krasher Enanodeastro",
         "Kroketa Torreja",
         "Layrela Rondanit",
         "Manelhon Gargon",
@@ -7326,7 +7328,8 @@
       "profesion": "Encantamiento",
       "calidad": "common",
       "personajes": [
-        "Dum Bo"
+        "Dum Bo",
+        "Kadeharz Apsus"
       ]
     },
     {
@@ -8025,6 +8028,7 @@
         "Farhan Ironbeard",
         "Hugo Forjaluz",
         "Khyoraku Shunsui",
+        "Krasher Enanodeastro",
         "Llamas Xx",
         "Tharindel Magnaluz"
       ]
@@ -8065,6 +8069,7 @@
         "Farhan Ironbeard",
         "Hugo Forjaluz",
         "Khyoraku Shunsui",
+        "Krasher Enanodeastro",
         "Llamas Xx",
         "Miakkes Shadowbow",
         "Tharindel Magnaluz"
@@ -16957,7 +16962,8 @@
       "calidad": "common",
       "personajes": [
         "Dum Bo",
-        "Finn Felagund"
+        "Finn Felagund",
+        "Kadeharz Apsus"
       ]
     },
     {
