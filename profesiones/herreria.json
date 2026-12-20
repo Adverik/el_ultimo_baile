@@ -7,7 +7,7 @@
       "personaje": "Khyoraku Shunsui",
       "clase": "warrior",
       "raider": true,
-      "nivel": 263,
+      "nivel": 265,
       "max": 300,
       "pct": 20
     },
@@ -71,7 +71,7 @@
       "personaje": "Españoleitor Españoleitor",
       "clase": "warrior",
       "raider": false,
-      "nivel": 155,
+      "nivel": 161,
       "max": 225,
       "pct": 15
     },
@@ -1539,7 +1539,8 @@
             ]
           },
           "quien": [
-            2
+            2,
+            8
           ]
         },
         {

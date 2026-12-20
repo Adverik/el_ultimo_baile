@@ -197,6 +197,55 @@
       ]
     },
     {
+      "id": 54403,
+      "n": "Champiñón místico",
+      "q": "rare",
+      "reac": [
+        [
+          "Fragmento de luz trémula pequeño",
+          1
+        ],
+        [
+          "Esencia mágica superior",
+          2
+        ],
+        [
+          "Polvo extraño",
+          5
+        ],
+        [
+          "Champiñón con motas rojas",
+          1
+        ]
+      ],
+      "desc": "Crea un champiñón místico.",
+      "obj": {
+        "efectos": [
+          "Equipar: Aumenta un 5% el espíritu."
+        ],
+        "id": 249396,
+        "ilvl": 25,
+        "lig": "Se liga al recogerlo",
+        "n": "Champiñón místico",
+        "q": "rare",
+        "ranura": "Reliquia",
+        "req": 20,
+        "sub": "Ídolo",
+        "venta": [
+          "0",
+          "4",
+          "99"
+        ]
+      },
+      "profesion": "Encantamiento",
+      "personajes": [
+        {
+          "n": "Shiru Vangelist",
+          "clase": "priest"
+        }
+      ]
+    },
+    {
       "id": 54437,
       "n": "Corazón de la montaña durmiente",
       "q": "rare",
@@ -2789,6 +2838,10 @@
         {
           "n": "Manelhon Gargon",
           "clase": "shaman"
+        },
+        {
+          "n": "Aelah Ventocaso",
+          "clase": "druid"
         }
       ]
     },
@@ -2887,6 +2940,10 @@
         {
           "n": "Aurelio Amador",
           "clase": "rogue"
+        },
+        {
+          "n": "Aelah Ventocaso",
+          "clase": "druid"
         }
       ]
     },
@@ -2935,6 +2992,178 @@
       "personajes": [
         {
           "n": "Tankesito Khrih",
+          "clase": "druid"
+        }
+      ]
+    },
+    {
+      "id": 55182,
+      "n": "Botas de cuero de camorrista",
+      "q": "rare",
+      "ico": "132543",
+      "reac": [
+        [
+          "Cuero ligero",
+          14
+        ],
+        [
+          "Pellejo ligero curado",
+          4
+        ],
+        [
+          "Cuero prístino",
+          3
+        ],
+        [
+          "Hilo refinado",
+          1
+        ],
+        [
+          "Gema de las Sombras",
+          3
+        ]
+      ],
+      "obj": {
+        "arm": "61 armadura",
+        "id": 252439,
+        "ilvl": 22,
+        "lig": "Se liga al recogerlo",
+        "n": "Botas de cuero de camorrista",
+        "q": "rare",
+        "ranura": "Pies",
+        "req": 17,
+        "stats": [
+          "+5 agilidad",
+          "+5 fuerza",
+          "+4 aguante"
+        ],
+        "sub": "Cuero",
+        "venta": [
+          "0",
+          "8",
+          "83"
+        ]
+      },
+      "profesion": "Peletería",
+      "personajes": [
+        {
+          "n": "Aelah Ventocaso",
+          "clase": "druid"
+        }
+      ]
+    },
+    {
+      "id": 55106,
+      "n": "Botas de cuero de celador",
+      "q": "rare",
+      "ico": "132538",
+      "reac": [
+        [
+          "Cuero grueso",
+          16
+        ],
+        [
+          "Pellejo grueso curado",
+          2
+        ],
+        [
+          "Pellejo prístino",
+          8
+        ],
+        [
+          "Hilo de seda pesada",
+          2
+        ],
+        [
+          "Elemental de tierra",
+          6
+        ],
+        [
+          "Cuero prístino",
+          4
+        ]
+      ],
+      "obj": {
+        "arm": "104 armadura",
+        "id": 252470,
+        "ilvl": 52,
+        "lig": "Se liga al recogerlo",
+        "n": "Botas de cuero de celador",
+        "q": "rare",
+        "ranura": "Pies",
+        "req": 47,
+        "stats": [
+          "+11 fuerza",
+          "+13 aguante",
+          "+93 bonus de armadura"
+        ],
+        "sub": "Cuero",
+        "venta": [
+          "1",
+          "17",
+          "30"
+        ]
+      },
+      "profesion": "Peletería",
+      "personajes": [
+        {
+          "n": "Aelah Ventocaso",
+          "clase": "druid"
+        }
+      ]
+    },
+    {
+      "id": 55180,
+      "n": "Botas de cuero de defensor",
+      "q": "rare",
+      "ico": "132564",
+      "reac": [
+        [
+          "Cuero ligero",
+          14
+        ],
+        [
+          "Pellejo ligero curado",
+          4
+        ],
+        [
+          "Cuero prístino",
+          3
+        ],
+        [
+          "Hilo refinado",
+          1
+        ],
+        [
+          "Elixir de entereza menor",
+          3
+        ]
+      ],
+      "obj": {
+        "arm": "61 armadura",
+        "id": 252441,
+        "ilvl": 22,
+        "lig": "Se liga al recogerlo",
+        "n": "Botas de cuero de defensor",
+        "q": "rare",
+        "ranura": "Pies",
+        "req": 17,
+        "stats": [
+          "+5 fuerza",
+          "+5 aguante",
+          "+38 bonus de armadura"
+        ],
+        "sub": "Cuero",
+        "venta": [
+          "0",
+          "8",
+          "89"
+        ]
+      },
+      "profesion": "Peletería",
+      "personajes": [
+        {
+          "n": "Aelah Ventocaso",
           "clase": "druid"
         }
       ]
@@ -3003,6 +3232,10 @@
         {
           "n": "Palmira Natblida",
           "clase": "rogue"
+        },
+        {
+          "n": "Aelah Ventocaso",
+          "clase": "druid"
         },
         {
           "n": "Kroketa Torreja",
@@ -3293,6 +3526,10 @@
           "clase": "rogue"
         },
         {
+          "n": "Aelah Ventocaso",
+          "clase": "druid"
+        },
+        {
           "n": "Kroketa Torreja",
           "clase": "druid"
         },
@@ -3311,6 +3548,67 @@
         {
           "n": "Lyriana Shadowsoul",
           "clase": "rogue"
+        }
+      ]
+    },
+    {
+      "id": 55113,
+      "n": "Brazales de cuero de celador",
+      "q": "rare",
+      "ico": "236957",
+      "reac": [
+        [
+          "Cuero grueso",
+          12
+        ],
+        [
+          "Pellejo pesado curado",
+          4
+        ],
+        [
+          "Pellejo prístino",
+          6
+        ],
+        [
+          "Hilo de seda pesada",
+          2
+        ],
+        [
+          "Elemental de tierra",
+          4
+        ],
+        [
+          "Cuero prístino",
+          3
+        ]
+      ],
+      "obj": {
+        "arm": "64 armadura",
+        "id": 252541,
+        "ilvl": 50,
+        "lig": "Se liga al recogerlo",
+        "n": "Brazales de cuero de celador",
+        "q": "rare",
+        "ranura": "Muñeca",
+        "req": 45,
+        "stats": [
+          "+6 agilidad",
+          "+7 fuerza",
+          "+9 aguante",
+          "+52 bonus de armadura"
+        ],
+        "sub": "Cuero",
+        "venta": [
+          "0",
+          "68",
+          "81"
+        ]
+      },
+      "profesion": "Peletería",
+      "personajes": [
+        {
+          "n": "Aelah Ventocaso",
+          "clase": "druid"
         }
       ]
     },
@@ -3370,6 +3668,61 @@
         {
           "n": "Aurelio Amador",
           "clase": "rogue"
+        }
+      ]
+    },
+    {
+      "id": 55168,
+      "n": "Caperuza de cuero de defensor",
+      "q": "rare",
+      "ico": "133150",
+      "reac": [
+        [
+          "Cuero medio",
+          8
+        ],
+        [
+          "Pellejo medio curado",
+          2
+        ],
+        [
+          "Cuero prístino",
+          4
+        ],
+        [
+          "Hilo refinado",
+          2
+        ],
+        [
+          "Elixir de entereza menor",
+          4
+        ]
+      ],
+      "obj": {
+        "arm": "76 armadura",
+        "id": 252447,
+        "ilvl": 25,
+        "lig": "Se liga al recogerlo",
+        "n": "Caperuza de cuero de defensor",
+        "q": "rare",
+        "ranura": "Cabeza",
+        "req": 20,
+        "stats": [
+          "+8 fuerza",
+          "+10 aguante"
+        ],
+        "sub": "Cuero",
+        "venta": [
+          "0",
+          "11",
+          "88"
+        ]
+      },
+      "profesion": "Peletería",
+      "personajes": [
+        {
+          "n": "Aelah Ventocaso",
+          "clase": "druid"
         }
       ]
     },
@@ -3487,6 +3840,10 @@
         {
           "n": "Palmira Natblida",
           "clase": "rogue"
+        },
+        {
+          "n": "Aelah Ventocaso",
+          "clase": "druid"
         },
         {
           "n": "Kroketa Torreja",
@@ -3622,6 +3979,10 @@
           "clase": "rogue"
         },
         {
+          "n": "Aelah Ventocaso",
+          "clase": "druid"
+        },
+        {
           "n": "Kroketa Torreja",
           "clase": "druid"
         },
@@ -3685,6 +4046,10 @@
         {
           "n": "Palmira Natblida",
           "clase": "rogue"
+        },
+        {
+          "n": "Aelah Ventocaso",
+          "clase": "druid"
         },
         {
           "n": "Kroketa Torreja",
@@ -3757,6 +4122,10 @@
           "clase": "rogue"
         },
         {
+          "n": "Aelah Ventocaso",
+          "clase": "druid"
+        },
+        {
           "n": "Kroketa Torreja",
           "clase": "druid"
         },
@@ -3822,6 +4191,10 @@
           "clase": "rogue"
         },
         {
+          "n": "Aelah Ventocaso",
+          "clase": "druid"
+        },
+        {
           "n": "Kroketa Torreja",
           "clase": "druid"
         },
@@ -3885,6 +4258,10 @@
         {
           "n": "Palmira Natblida",
           "clase": "rogue"
+        },
+        {
+          "n": "Aelah Ventocaso",
+          "clase": "druid"
         },
         {
           "n": "Kroketa Torreja",
@@ -3960,6 +4337,10 @@
           "clase": "rogue"
         },
         {
+          "n": "Aelah Ventocaso",
+          "clase": "druid"
+        },
+        {
           "n": "Kroketa Torreja",
           "clase": "druid"
         },
@@ -4018,6 +4399,10 @@
         {
           "n": "Palmira Natblida",
           "clase": "rogue"
+        },
+        {
+          "n": "Aelah Ventocaso",
+          "clase": "druid"
         },
         {
           "n": "Kroketa Torreja",
@@ -4080,6 +4465,10 @@
       },
       "profesion": "Peletería",
       "personajes": [
+        {
+          "n": "Aelah Ventocaso",
+          "clase": "druid"
+        },
         {
           "n": "Tankesito Khrih",
           "clase": "druid"
@@ -4564,6 +4953,66 @@
       ]
     },
     {
+      "id": 55129,
+      "n": "Guantes de cuero de celador",
+      "q": "rare",
+      "ico": "132952",
+      "reac": [
+        [
+          "Cuero pesado",
+          16
+        ],
+        [
+          "Pellejo pesado curado",
+          2
+        ],
+        [
+          "Pellejo prístino",
+          2
+        ],
+        [
+          "Hilo de seda",
+          2
+        ],
+        [
+          "Elemental de tierra",
+          2
+        ],
+        [
+          "Cuero prístino",
+          1
+        ]
+      ],
+      "obj": {
+        "arm": "76 armadura",
+        "id": 252527,
+        "ilvl": 40,
+        "lig": "Se liga al recogerlo",
+        "n": "Guantes de cuero de celador",
+        "q": "rare",
+        "ranura": "Manos",
+        "req": 35,
+        "stats": [
+          "+9 fuerza",
+          "+10 aguante",
+          "+72 bonus de armadura"
+        ],
+        "sub": "Cuero",
+        "venta": [
+          "0",
+          "33",
+          "21"
+        ]
+      },
+      "profesion": "Peletería",
+      "personajes": [
+        {
+          "n": "Aelah Ventocaso",
+          "clase": "druid"
+        }
+      ]
+    },
+    {
       "id": 2179,
       "n": "Guantes de cuero fortalecido",
       "q": "rare",
@@ -4630,11 +5079,133 @@
           "clase": "rogue"
         },
         {
+          "n": "Aelah Ventocaso",
+          "clase": "druid"
+        },
+        {
           "n": "Kroketa Torreja",
           "clase": "druid"
         },
         {
           "n": "Tankesito Khrih",
+          "clase": "druid"
+        }
+      ]
+    },
+    {
+      "id": 55163,
+      "n": "Guerrera de cuero de camorrista",
+      "q": "rare",
+      "ico": "132717",
+      "reac": [
+        [
+          "Cuero medio",
+          10
+        ],
+        [
+          "Pellejo medio curado",
+          3
+        ],
+        [
+          "Cuero prístino",
+          6
+        ],
+        [
+          "Hilo refinado",
+          3
+        ],
+        [
+          "Gema de las Sombras",
+          6
+        ]
+      ],
+      "obj": {
+        "arm": "98 armadura",
+        "id": 252508,
+        "ilvl": 27,
+        "lig": "Se liga al recogerlo",
+        "n": "Guerrera de cuero de camorrista",
+        "q": "rare",
+        "ranura": "Pecho",
+        "req": 22,
+        "stats": [
+          "+8 agilidad",
+          "+6 fuerza",
+          "+6 aguante",
+          "+5 espíritu"
+        ],
+        "sub": "Cuero",
+        "venta": [
+          "0",
+          "20",
+          "24"
+        ]
+      },
+      "profesion": "Peletería",
+      "personajes": [
+        {
+          "n": "Aelah Ventocaso",
+          "clase": "druid"
+        }
+      ]
+    },
+    {
+      "id": 55118,
+      "n": "Hombreras de cuero de celador",
+      "q": "rare",
+      "ico": "135037",
+      "reac": [
+        [
+          "Cuero grueso",
+          10
+        ],
+        [
+          "Pellejo pesado curado",
+          3
+        ],
+        [
+          "Pellejo prístino",
+          4
+        ],
+        [
+          "Hilo de seda",
+          2
+        ],
+        [
+          "Elemental de tierra",
+          3
+        ],
+        [
+          "Cuero prístino",
+          2
+        ]
+      ],
+      "obj": {
+        "arm": "104 armadura",
+        "id": 252536,
+        "ilvl": 47,
+        "lig": "Se liga al recogerlo",
+        "n": "Hombreras de cuero de alcaide",
+        "q": "rare",
+        "ranura": "Hombro",
+        "req": 42,
+        "stats": [
+          "+7 agilidad",
+          "+9 fuerza",
+          "+11 aguante",
+          "+65 bonus de armadura"
+        ],
+        "sub": "Cuero",
+        "venta": [
+          "0",
+          "81",
+          "47"
+        ]
+      },
+      "profesion": "Peletería",
+      "personajes": [
+        {
+          "n": "Aelah Ventocaso",
           "clase": "druid"
         }
       ]
@@ -4757,6 +5328,63 @@
       ]
     },
     {
+      "id": 55148,
+      "n": "Musleras de cuero de camorrista",
+      "q": "rare",
+      "ico": "134644",
+      "reac": [
+        [
+          "Cuero medio",
+          12
+        ],
+        [
+          "Pellejo medio curado",
+          4
+        ],
+        [
+          "Cuero prístino",
+          8
+        ],
+        [
+          "Hilo refinado",
+          3
+        ],
+        [
+          "Gema de las Sombras",
+          8
+        ]
+      ],
+      "obj": {
+        "arm": "90 armadura",
+        "id": 252516,
+        "ilvl": 30,
+        "lig": "Se liga al recogerlo",
+        "n": "Musleras de cuero de camorrista",
+        "q": "rare",
+        "ranura": "Piernas",
+        "req": 25,
+        "stats": [
+          "+9 agilidad",
+          "+7 fuerza",
+          "+7 aguante",
+          "+6 espíritu"
+        ],
+        "sub": "Cuero",
+        "venta": [
+          "0",
+          "27",
+          "74"
+        ]
+      },
+      "profesion": "Peletería",
+      "personajes": [
+        {
+          "n": "Aelah Ventocaso",
+          "clase": "druid"
+        }
+      ]
+    },
+    {
       "id": 55176,
       "n": "Pantalones de cuero de camorrista",
       "q": "rare",
@@ -4806,6 +5434,157 @@
         {
           "n": "Palmira Natblida",
           "clase": "rogue"
+        },
+        {
+          "n": "Aelah Ventocaso",
+          "clase": "druid"
+        }
+      ]
+    },
+    {
+      "id": 55174,
+      "n": "Pantalones de cuero de defensor",
+      "q": "rare",
+      "ico": "136235",
+      "reac": [
+        [
+          "Cuero medio",
+          8
+        ],
+        [
+          "Pellejo ligero curado",
+          4
+        ],
+        [
+          "Elixir de entereza menor",
+          2
+        ]
+      ],
+      "obj": {
+        "arm": "82 armadura",
+        "id": 252445,
+        "ilvl": 25,
+        "lig": "Se liga al recogerlo",
+        "n": "Pantalones de cuero de defensor",
+        "q": "rare",
+        "ranura": "Piernas",
+        "req": 20,
+        "stats": [
+          "+4 agilidad",
+          "+9 fuerza",
+          "+6 aguante",
+          "+42 bonus de armadura"
+        ],
+        "sub": "Cuero",
+        "venta": [
+          "0",
+          "15",
+          "68"
+        ]
+      },
+      "profesion": "Peletería",
+      "personajes": [
+        {
+          "n": "Aelah Ventocaso",
+          "clase": "druid"
+        }
+      ]
+    },
+    {
+      "id": 55172,
+      "n": "Pantalones de cuero de jinete de la tormenta",
+      "q": "rare",
+      "ico": "134590",
+      "reac": [
+        [
+          "Cuero medio",
+          8
+        ],
+        [
+          "Pellejo ligero curado",
+          4
+        ],
+        [
+          "Tinte cerúleo",
+          2
+        ]
+      ],
+      "obj": {
+        "arm": "82 armadura",
+        "id": 252502,
+        "ilvl": 25,
+        "lig": "Se liga al recogerlo",
+        "n": "Pantalones de cuero de jinete de la tormenta",
+        "q": "rare",
+        "ranura": "Piernas",
+        "req": 20,
+        "stats": [
+          "+6 intelecto",
+          "+4 aguante",
+          "+10 poder con hechizos",
+          "+4 espíritu"
+        ],
+        "sub": "Cuero",
+        "venta": [
+          "0",
+          "15",
+          "49"
+        ]
+      },
+      "profesion": "Peletería",
+      "personajes": [
+        {
+          "n": "Aelah Ventocaso",
+          "clase": "druid"
+        }
+      ]
+    },
+    {
+      "id": 55175,
+      "n": "Pantalones de cuero de trampero",
+      "q": "rare",
+      "ico": "134594",
+      "reac": [
+        [
+          "Cuero medio",
+          8
+        ],
+        [
+          "Pellejo ligero curado",
+          4
+        ],
+        [
+          "Escama desviada",
+          2
+        ]
+      ],
+      "obj": {
+        "arm": "82 armadura",
+        "id": 252501,
+        "ilvl": 25,
+        "lig": "Se liga al recogerlo",
+        "n": "Pantalones de cuero de trampero",
+        "q": "rare",
+        "ranura": "Piernas",
+        "req": 20,
+        "stats": [
+          "+4 intelecto",
+          "+9 agilidad",
+          "+6 fuerza",
+          "+4 espíritu"
+        ],
+        "sub": "Cuero",
+        "venta": [
+          "0",
+          "17",
+          "6"
+        ]
+      },
+      "profesion": "Peletería",
+      "personajes": [
+        {
+          "n": "Aelah Ventocaso",
+          "clase": "druid"
         }
       ]
     },
@@ -4855,6 +5634,10 @@
         {
           "n": "Edoras Duskranger",
           "clase": "hunter"
+        },
+        {
+          "n": "Aelah Ventocaso",
+          "clase": "druid"
         },
         {
           "n": "Rosaleda Malaguista",
@@ -5241,12 +6024,64 @@
           "clase": "rogue"
         },
         {
+          "n": "Aelah Ventocaso",
+          "clase": "druid"
+        },
+        {
           "n": "Tankesito Khrih",
           "clase": "druid"
         },
         {
           "n": "Rosaleda Malaguista",
           "clase": "hunter"
+        }
+      ]
+    },
+    {
+      "id": 55149,
+      "n": "Yelmo de cuero de la sabiduría",
+      "q": "rare",
+      "ico": "133128",
+      "reac": [
+        [
+          "Cuero medio",
+          12
+        ],
+        [
+          "Pellejo medio curado",
+          2
+        ],
+        [
+          "Perla lustrosa pequeña",
+          3
+        ]
+      ],
+      "obj": {
+        "arm": "84 armadura",
+        "id": 252515,
+        "ilvl": 30,
+        "lig": "Se liga al recogerlo",
+        "n": "Yelmo de cuero de la sabiduría",
+        "q": "rare",
+        "ranura": "Cabeza",
+        "req": 25,
+        "stats": [
+          "+13 aguante",
+          "+7 Daño con hechizos",
+          "+21 Sanación con hechizos"
+        ],
+        "sub": "Cuero",
+        "venta": [
+          "0",
+          "20",
+          "78"
+        ]
+      },
+      "profesion": "Peletería",
+      "personajes": [
+        {
+          "n": "Aelah Ventocaso",
+          "clase": "druid"
         }
       ]
     },
@@ -5294,6 +6129,10 @@
         {
           "n": "Manelhon Gargon",
           "clase": "shaman"
+        },
+        {
+          "n": "Aelah Ventocaso",
+          "clase": "druid"
         }
       ]
     },
@@ -5407,6 +6246,10 @@
           "clase": "rogue"
         },
         {
+          "n": "Aelah Ventocaso",
+          "clase": "druid"
+        },
+        {
           "n": "Kroketa Torreja",
           "clase": "druid"
         },
@@ -5474,6 +6317,10 @@
         {
           "n": "Ildaren Belisar",
           "clase": "rogue"
+        },
+        {
+          "n": "Aelah Ventocaso",
+          "clase": "druid"
         }
       ]
     },
@@ -5527,6 +6374,10 @@
         {
           "n": "Aurelio Amador",
           "clase": "rogue"
+        },
+        {
+          "n": "Aelah Ventocaso",
+          "clase": "druid"
         }
       ]
     },
@@ -5691,6 +6542,10 @@
           "clase": "rogue"
         },
         {
+          "n": "Aelah Ventocaso",
+          "clase": "druid"
+        },
+        {
           "n": "Kroketa Torreja",
           "clase": "druid"
         },
@@ -5784,6 +6639,10 @@
         },
         {
           "n": "Vichyssoise Velon",
+          "clase": "priest"
+        },
+        {
+          "n": "Shiru Vangelist",
           "clase": "priest"
         }
       ]
@@ -6009,6 +6868,10 @@
         {
           "n": "Rhyomen Sukuna",
           "clase": "warlock"
+        },
+        {
+          "n": "Shiru Vangelist",
+          "clase": "priest"
         },
         {
           "n": "Bartolo Tololo",
@@ -6265,6 +7128,10 @@
         {
           "n": "Señor Ollivander",
           "clase": "mage"
+        },
+        {
+          "n": "Shiru Vangelist",
+          "clase": "priest"
         }
       ]
     },
@@ -6492,6 +7359,10 @@
         {
           "n": "Kadeharz Apsus",
           "clase": "mage"
+        },
+        {
+          "n": "Shiru Vangelist",
+          "clase": "priest"
         }
       ]
     },
@@ -6737,6 +7608,10 @@
           "clase": "warlock"
         },
         {
+          "n": "Shiru Vangelist",
+          "clase": "priest"
+        },
+        {
           "n": "Bartolo Tololo",
           "clase": "priest"
         },
@@ -6836,6 +7711,10 @@
         {
           "n": "Rhyomen Sukuna",
           "clase": "warlock"
+        },
+        {
+          "n": "Shiru Vangelist",
+          "clase": "priest"
         },
         {
           "n": "Bartolo Tololo",
@@ -7221,6 +8100,10 @@
         },
         {
           "n": "Vichyssoise Velon",
+          "clase": "priest"
+        },
+        {
+          "n": "Shiru Vangelist",
           "clase": "priest"
         },
         {
@@ -7711,6 +8594,10 @@
           "clase": "priest"
         },
         {
+          "n": "Shiru Vangelist",
+          "clase": "priest"
+        },
+        {
           "n": "Bartolo Tololo",
           "clase": "priest"
         },
@@ -8020,6 +8907,10 @@
           "clase": "priest"
         },
         {
+          "n": "Shiru Vangelist",
+          "clase": "priest"
+        },
+        {
           "n": "Bartolo Tololo",
           "clase": "priest"
         },
@@ -8098,6 +8989,10 @@
         },
         {
           "n": "Vichyssoise Velon",
+          "clase": "priest"
+        },
+        {
+          "n": "Shiru Vangelist",
           "clase": "priest"
         },
         {
@@ -8190,6 +9085,10 @@
           "clase": "warlock"
         },
         {
+          "n": "Shiru Vangelist",
+          "clase": "priest"
+        },
+        {
           "n": "Bartolo Tololo",
           "clase": "priest"
         },
@@ -8275,6 +9174,10 @@
           "clase": "priest"
         },
         {
+          "n": "Shiru Vangelist",
+          "clase": "priest"
+        },
+        {
           "n": "Bartolo Tololo",
           "clase": "priest"
         },
@@ -8357,6 +9260,10 @@
         },
         {
           "n": "Vichyssoise Velon",
+          "clase": "priest"
+        },
+        {
+          "n": "Shiru Vangelist",
           "clase": "priest"
         },
         {
@@ -8446,6 +9353,10 @@
           "clase": "priest"
         },
         {
+          "n": "Shiru Vangelist",
+          "clase": "priest"
+        },
+        {
           "n": "Bartolo Tololo",
           "clase": "priest"
         },
@@ -8528,6 +9439,10 @@
         },
         {
           "n": "Vichyssoise Velon",
+          "clase": "priest"
+        },
+        {
+          "n": "Shiru Vangelist",
           "clase": "priest"
         },
         {

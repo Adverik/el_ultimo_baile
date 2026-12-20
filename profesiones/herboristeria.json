@@ -63,7 +63,7 @@
       "personaje": "Genethika Brisaveloz",
       "clase": "hunter",
       "raider": false,
-      "nivel": 254,
+      "nivel": 257,
       "max": 300,
       "pct": 33
     },
@@ -88,6 +88,14 @@
       "clase": "druid",
       "raider": false,
       "nivel": 172,
+      "max": 225,
+      "pct": 33
+    },
+    {
+      "personaje": "Miestic Diley",
+      "clase": "druid",
+      "raider": false,
+      "nivel": 167,
       "max": 225,
       "pct": 33
     },
@@ -193,7 +201,8 @@
             11,
             12,
             13,
-            14
+            14,
+            15
           ]
         },
         {
