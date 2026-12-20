@@ -207,7 +207,7 @@
       "profesiones": [
         {
           "nombre": "Sastrería",
-          "nivel": 210,
+          "nivel": 211,
           "max": 225
         },
         {
@@ -320,7 +320,7 @@
         },
         {
           "nombre": "Desuello",
-          "nivel": 248,
+          "nivel": 250,
           "max": 300
         },
         {
@@ -485,7 +485,7 @@
         },
         {
           "nombre": "Cocina",
-          "nivel": 279,
+          "nivel": 295,
           "max": 300
         },
         {
@@ -812,7 +812,7 @@
         },
         {
           "nombre": "Primeros auxilios",
-          "nivel": 253,
+          "nivel": 263,
           "max": 300
         }
       ]
@@ -1039,6 +1039,11 @@
         {
           "nombre": "Sastrería",
           "nivel": 13,
+          "max": 75
+        },
+        {
+          "nombre": "Encantamiento",
+          "nivel": 30,
           "max": 75
         },
         {
@@ -1657,6 +1662,11 @@
           "nombre": "Cocina",
           "nivel": 300,
           "max": 300
+        },
+        {
+          "nombre": "Pesca",
+          "nivel": 2,
+          "max": 75
         },
         {
           "nombre": "Primeros auxilios",
@@ -4588,6 +4598,7 @@
       "calidad": "common",
       "personajes": [
         "Coloso Tempestad",
+        "Diina Luminis",
         "Dum Bo",
         "Edoras Duskranger",
         "Finn Felagund",
@@ -4861,6 +4872,7 @@
         "Mosu Warryn",
         "Reaper Dead",
         "Rosaleda Malaguista",
+        "Runa Ruina",
         "Tankesito Khrih",
         "Tharindel Magnaluz",
         "Vichyssoise Velon"
@@ -4895,6 +4907,7 @@
         "Layrela Rondanit",
         "Miakkes Shadowbow",
         "Mosu Warryn",
+        "Runa Ruina",
         "Sugar Papy",
         "Vichyssoise Velon"
       ]
@@ -4981,6 +4994,7 @@
       "calidad": "common",
       "personajes": [
         "Coloso Tempestad",
+        "Diina Luminis",
         "Edoras Duskranger",
         "Finn Felagund",
         "Mosu Warryn",
@@ -5043,6 +5057,7 @@
       "personajes": [
         "Althez Sendagris",
         "Coloso Tempestad",
+        "Diina Luminis",
         "Dum Bo",
         "Edoras Duskranger",
         "Finn Felagund",
@@ -5056,6 +5071,7 @@
       "profesion": "Cocina",
       "calidad": "common",
       "personajes": [
+        "Diina Luminis",
         "Sugar Papy"
       ]
     },
@@ -5361,6 +5377,14 @@
       ]
     },
     {
+      "nombre": "Savory Turtle Stew",
+      "profesion": "Cocina",
+      "calidad": "common",
+      "personajes": [
+        "Diina Luminis"
+      ]
+    },
+    {
       "nombre": "Savory Whimsyfin Delight",
       "profesion": "Cocina",
       "calidad": "common",
@@ -5448,6 +5472,7 @@
         "Palmira Natblida",
         "Reaper Dead",
         "Rosaleda Malaguista",
+        "Runa Ruina",
         "Samael Thallanor",
         "Tharindel Magnaluz",
         "Vamagu Xysy",
@@ -5640,6 +5665,7 @@
         "Althez Sendagris",
         "Archi Amnesia",
         "Coloso Tempestad",
+        "Diina Luminis",
         "Edoras Duskranger",
         "Espartaco Gladiador",
         "Finn Felagund",
@@ -5982,6 +6008,7 @@
         "Brujito Doteador",
         "Dum Bo",
         "Finn Felagund",
+        "Joaquin Bollos",
         "Kadeharz Apsus",
         "Mosu Warryn",
         "Nimassus Pater",
@@ -6013,6 +6040,7 @@
         "Brujito Doteador",
         "Dum Bo",
         "Finn Felagund",
+        "Joaquin Bollos",
         "Kadeharz Apsus",
         "Mosu Warryn",
         "Nimassus Pater",
@@ -6335,6 +6363,7 @@
         "Brujito Doteador",
         "Dum Bo",
         "Finn Felagund",
+        "Joaquin Bollos",
         "Kadeharz Apsus",
         "Mosu Warryn",
         "Nimassus Pater",
@@ -6452,6 +6481,7 @@
         "Brujito Doteador",
         "Dum Bo",
         "Finn Felagund",
+        "Joaquin Bollos",
         "Kadeharz Apsus",
         "Mosu Warryn",
         "Nimassus Pater",
@@ -6707,6 +6737,7 @@
         "Bartolo Tololo",
         "Dum Bo",
         "Finn Felagund",
+        "Joaquin Bollos",
         "Kadeharz Apsus",
         "Mosu Warryn",
         "Nimassus Pater",
@@ -7475,6 +7506,7 @@
         "Bartolo Tololo",
         "Dum Bo",
         "Finn Felagund",
+        "Joaquin Bollos",
         "Kadeharz Apsus",
         "Mosu Warryn",
         "Nimassus Pater",
@@ -7503,6 +7535,7 @@
         "Brujito Doteador",
         "Dum Bo",
         "Finn Felagund",
+        "Joaquin Bollos",
         "Kadeharz Apsus",
         "Mosu Warryn",
         "Nimassus Pater",
@@ -7534,6 +7567,7 @@
         "Brujito Doteador",
         "Dum Bo",
         "Finn Felagund",
+        "Joaquin Bollos",
         "Kadeharz Apsus",
         "Mosu Warryn",
         "Nimassus Pater",
@@ -11146,6 +11180,27 @@
       "calidad": "common",
       "personajes": [
         "Althez Sendagris",
+        "Chaca Choochoo",
+        "Coloso Tempestad",
+        "Cuzcu Aker",
+        "Diina Luminis",
+        "Espartaco Gladiador",
+        "Flexita Shadowsoul",
+        "Khyoraku Shunsui",
+        "La Pety",
+        "Llamas Xx",
+        "Miakkes Shadowbow",
+        "Mosu Warryn",
+        "Samael Thallanor",
+        "Tanki Llo"
+      ]
+    },
+    {
+      "nombre": "Mining",
+      "profesion": "Minería",
+      "calidad": "common",
+      "personajes": [
+        "Althez Sendagris",
         "Armando Buya",
         "Arthas Yevon",
         "Chaca Choochoo",
@@ -11169,27 +11224,6 @@
         "Tharindel Magnaluz",
         "Tio Richard",
         "Tommy Durum"
-      ]
-    },
-    {
-      "nombre": "Mining",
-      "profesion": "Minería",
-      "calidad": "common",
-      "personajes": [
-        "Althez Sendagris",
-        "Chaca Choochoo",
-        "Coloso Tempestad",
-        "Cuzcu Aker",
-        "Diina Luminis",
-        "Espartaco Gladiador",
-        "Flexita Shadowsoul",
-        "Khyoraku Shunsui",
-        "La Pety",
-        "Llamas Xx",
-        "Miakkes Shadowbow",
-        "Mosu Warryn",
-        "Samael Thallanor",
-        "Tanki Llo"
       ]
     },
     {
@@ -11229,6 +11263,7 @@
       "profesion": "Minería",
       "calidad": "common",
       "personajes": [
+        "Diina Luminis",
         "Espartaco Gladiador"
       ]
     },
@@ -11924,7 +11959,8 @@
       "profesion": "Peletería",
       "calidad": "rare",
       "personajes": [
-        "Ildaren Belisar"
+        "Ildaren Belisar",
+        "Runa Ruina"
       ]
     },
     {
@@ -13912,6 +13948,7 @@
         "Lyriana Shadowsoul",
         "Nindalf Pizpireta",
         "Reaper Dead",
+        "Runa Ruina",
         "Saint Peligroxa",
         "Señor Ollivander",
         "Thundrik Volgrim",
@@ -15100,6 +15137,7 @@
       "personajes": [
         "Dum Bo",
         "Finn Felagund",
+        "Kadeharz Apsus",
         "Vichyssoise Velon"
       ]
     },

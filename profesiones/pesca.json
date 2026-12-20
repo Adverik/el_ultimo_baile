@@ -364,6 +364,14 @@
       "pct": 0
     },
     {
+      "personaje": "Runa Ruina",
+      "clase": "shaman",
+      "raider": false,
+      "nivel": 2,
+      "max": 75,
+      "pct": 0
+    },
+    {
       "personaje": "Aeloria Shadowsoul",
       "clase": "priest",
       "raider": false,

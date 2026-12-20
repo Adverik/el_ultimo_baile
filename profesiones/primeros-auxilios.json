@@ -140,20 +140,20 @@
       "pct": 53
     },
     {
+      "personaje": "Fitipaldi Sendaumbria",
+      "clase": "rogue",
+      "raider": true,
+      "nivel": 263,
+      "max": 300,
+      "pct": 34
+    },
+    {
       "personaje": "Miakkes Shadowbow",
       "clase": "hunter",
       "raider": false,
       "nivel": 257,
       "max": 300,
       "pct": 50
-    },
-    {
-      "personaje": "Fitipaldi Sendaumbria",
-      "clase": "rogue",
-      "raider": true,
-      "nivel": 253,
-      "max": 300,
-      "pct": 34
     },
     {
       "personaje": "Tio Richard",
@@ -946,7 +946,7 @@
             14,
             15,
             16,
-            18
+            17
           ]
         },
         {
@@ -1145,7 +1145,7 @@
             14,
             15,
             16,
-            17,
+            18,
             19,
             20,
             21,
@@ -1310,7 +1310,7 @@
             11,
             12,
             14,
-            17,
+            18,
             19,
             20,
             22,
@@ -1367,7 +1367,7 @@
             14,
             15,
             16,
-            17,
+            18,
             19,
             20,
             21,
@@ -1563,7 +1563,7 @@
             14,
             15,
             16,
-            17,
+            18,
             19,
             20,
             21,
@@ -1989,7 +1989,7 @@
             14,
             15,
             16,
-            17,
+            18,
             19,
             20,
             21,
@@ -2045,7 +2045,7 @@
             6,
             7,
             11,
-            17,
+            18,
             19,
             20,
             22,

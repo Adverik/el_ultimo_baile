@@ -1,5 +1,5 @@
 {
-  "actualizado": "2026-12-19",
+  "actualizado": "2026-12-20",
   "recetas": [
     {
       "id": 55077,
@@ -2729,6 +2729,10 @@
       },
       "profesion": "Peletería",
       "personajes": [
+        {
+          "n": "Runa Ruina",
+          "clase": "shaman"
+        },
         {
           "n": "Ildaren Belisar",
           "clase": "rogue"
