@@ -31,7 +31,7 @@
       "personaje": "Ildaren Belisar",
       "clase": "rogue",
       "raider": true,
-      "nivel": 280,
+      "nivel": 286,
       "max": 300,
       "pct": 15
     },
@@ -2363,7 +2363,8 @@
           "quien": [
             0,
             1,
-            2
+            2,
+            3
           ]
         },
         {
@@ -7143,56 +7144,6 @@
               "2",
               "18",
               "35"
-            ]
-          },
-          "quien": []
-        },
-        {
-          "id": 12696,
-          "n": "Poder de los Fauces de Madera",
-          "q": "rare",
-          "ico": "132498",
-          "reac": [
-            [
-              "Cuero basto",
-              30
-            ],
-            [
-              "Mojo potente",
-              2
-            ],
-            [
-              "Esencia viva",
-              4
-            ],
-            [
-              "Pellejo basto curado",
-              2
-            ],
-            [
-              "Hilo rúnico",
-              2
-            ]
-          ],
-          "obj": {
-            "arm": "93 armadura",
-            "id": 19044,
-            "ilvl": 58,
-            "lig": "Se liga al equiparlo",
-            "n": "Poderío de los Fauces de Madera",
-            "q": "rare",
-            "ranura": "Cintura",
-            "req": 53,
-            "stats": [
-              "+14 agilidad",
-              "+21 fuerza",
-              "+9 aguante"
-            ],
-            "sub": "Cuero",
-            "venta": [
-              "1",
-              "11",
-              "16"
             ]
           },
           "quien": []
@@ -12034,6 +11985,56 @@
               "1",
               "41",
               "26"
+            ]
+          },
+          "quien": []
+        },
+        {
+          "id": 12696,
+          "n": "Poder de los Fauces de Madera",
+          "q": "rare",
+          "ico": "132498",
+          "reac": [
+            [
+              "Cuero basto",
+              30
+            ],
+            [
+              "Mojo potente",
+              2
+            ],
+            [
+              "Esencia viva",
+              4
+            ],
+            [
+              "Pellejo basto curado",
+              2
+            ],
+            [
+              "Hilo rúnico",
+              2
+            ]
+          ],
+          "obj": {
+            "arm": "93 armadura",
+            "id": 19044,
+            "ilvl": 58,
+            "lig": "Se liga al equiparlo",
+            "n": "Poderío de los Fauces de Madera",
+            "q": "rare",
+            "ranura": "Cintura",
+            "req": 53,
+            "stats": [
+              "+14 agilidad",
+              "+21 fuerza",
+              "+9 aguante"
+            ],
+            "sub": "Cuero",
+            "venta": [
+              "1",
+              "11",
+              "16"
             ]
           },
           "quien": []

@@ -150,7 +150,7 @@
     {
       "personaje": "Diina Luminis",
       "clase": "paladin",
-      "raider": false,
+      "raider": true,
       "nivel": 156,
       "max": 225,
       "pct": 33
@@ -212,18 +212,18 @@
       "pct": 33
     },
     {
-      "personaje": "Kroketa Torreja",
-      "clase": "druid",
+      "personaje": "Rosaleda Malaguista",
+      "clase": "hunter",
       "raider": false,
-      "nivel": 129,
+      "nivel": 131,
       "max": 150,
       "pct": 33
     },
     {
-      "personaje": "Rosaleda Malaguista",
-      "clase": "hunter",
+      "personaje": "Kroketa Torreja",
+      "clase": "druid",
       "raider": false,
-      "nivel": 124,
+      "nivel": 129,
       "max": 150,
       "pct": 33
     },
@@ -372,6 +372,14 @@
       "pct": 0
     },
     {
+      "personaje": "Krasher Enanodeastro",
+      "clase": "paladin",
+      "raider": false,
+      "nivel": 10,
+      "max": 75,
+      "pct": 0
+    },
+    {
       "personaje": "Grimmjow Jaegerjakez",
       "clase": "druid",
       "raider": false,
@@ -384,14 +392,6 @@
       "clase": "paladin",
       "raider": false,
       "nivel": 6,
-      "max": 75,
-      "pct": 0
-    },
-    {
-      "personaje": "Krasher Enanodeastro",
-      "clase": "paladin",
-      "raider": false,
-      "nivel": 5,
       "max": 75,
       "pct": 0
     },

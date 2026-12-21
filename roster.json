@@ -15,6 +15,11 @@
     "role": "Heal"
   },
   {
+    "name": "Diina",
+    "class": "Paladin",
+    "role": "Heal"
+  },
+  {
     "name": "Dio",
     "class": "Hunter",
     "role": "Ranged"

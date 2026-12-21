@@ -38,7 +38,7 @@
     {
       "personaje": "Diina Luminis",
       "clase": "paladin",
-      "raider": false,
+      "raider": true,
       "nivel": 300,
       "max": 300,
       "pct": 94
@@ -97,7 +97,7 @@
       "raider": true,
       "nivel": 300,
       "max": 300,
-      "pct": 71
+      "pct": 76
     },
     {
       "personaje": "Espartaco Gladiador",
@@ -127,7 +127,7 @@
       "personaje": "Españoleitor Españoleitor",
       "clase": "warrior",
       "raider": false,
-      "nivel": 216,
+      "nivel": 218,
       "max": 300,
       "pct": 53
     },
@@ -175,7 +175,7 @@
       "personaje": "Grimmjow Jaegerjakez",
       "clase": "druid",
       "raider": false,
-      "nivel": 115,
+      "nivel": 119,
       "max": 150,
       "pct": 29
     },
@@ -199,8 +199,8 @@
       "personaje": "Krasher Enanodeastro",
       "clase": "paladin",
       "raider": false,
-      "nivel": 73,
-      "max": 75,
+      "nivel": 78,
+      "max": 150,
       "pct": 12
     },
     {
@@ -770,7 +770,8 @@
             5,
             6,
             9,
-            10
+            10,
+            11
           ]
         },
         {

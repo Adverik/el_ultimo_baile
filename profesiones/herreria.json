@@ -14,7 +14,7 @@
     {
       "personaje": "Diina Luminis",
       "clase": "paladin",
-      "raider": false,
+      "raider": true,
       "nivel": 258,
       "max": 300,
       "pct": 20
@@ -111,9 +111,9 @@
       "personaje": "Krasher Enanodeastro",
       "clase": "paladin",
       "raider": false,
-      "nivel": 35,
+      "nivel": 45,
       "max": 75,
-      "pct": 3
+      "pct": 4
     }
   ],
   "categorias": [
@@ -202,7 +202,8 @@
             9,
             10,
             11,
-            12
+            12,
+            13
           ]
         },
         {
@@ -369,7 +370,8 @@
             9,
             10,
             11,
-            12
+            12,
+            13
           ]
         },
         {
@@ -1447,7 +1449,8 @@
             9,
             10,
             11,
-            12
+            12,
+            13
           ]
         },
         {
@@ -9129,7 +9132,8 @@
             9,
             10,
             11,
-            12
+            12,
+            13
           ]
         },
         {
@@ -14091,7 +14095,9 @@
               "27"
             ]
           },
-          "quien": []
+          "quien": [
+            0
+          ]
         },
         {
           "id": 54765,

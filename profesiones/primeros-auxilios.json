@@ -22,7 +22,7 @@
     {
       "personaje": "Diina Luminis",
       "clase": "paladin",
-      "raider": false,
+      "raider": true,
       "nivel": 300,
       "max": 300,
       "pct": 59
@@ -244,6 +244,14 @@
       "pct": 44
     },
     {
+      "personaje": "Rosaleda Malaguista",
+      "clase": "hunter",
+      "raider": false,
+      "nivel": 180,
+      "max": 225,
+      "pct": 38
+    },
+    {
       "personaje": "Breezy Reaver",
       "clase": "shaman",
       "raider": false,
@@ -356,14 +364,6 @@
       "pct": 16
     },
     {
-      "personaje": "Rosaleda Malaguista",
-      "clase": "hunter",
-      "raider": false,
-      "nivel": 72,
-      "max": 150,
-      "pct": 16
-    },
-    {
       "personaje": "Takkaao Valengri",
       "clase": "warlock",
       "raider": false,
@@ -396,6 +396,14 @@
       "pct": 9
     },
     {
+      "personaje": "Krasher Enanodeastro",
+      "clase": "paladin",
+      "raider": false,
+      "nivel": 25,
+      "max": 75,
+      "pct": 6
+    },
+    {
       "personaje": "Grimmjow Jaegerjakez",
       "clase": "druid",
       "raider": false,
@@ -407,14 +415,6 @@
       "personaje": "Cuzcu Aker",
       "clase": "paladin",
       "raider": true,
-      "nivel": 20,
-      "max": 75,
-      "pct": 6
-    },
-    {
-      "personaje": "Krasher Enanodeastro",
-      "clase": "paladin",
-      "raider": false,
       "nivel": 20,
       "max": 75,
       "pct": 6
@@ -699,7 +699,8 @@
             35,
             36,
             37,
-            39
+            38,
+            40
           ]
         },
         {
@@ -763,9 +764,10 @@
             31,
             32,
             33,
-            35,
+            34,
             36,
-            37
+            37,
+            38
           ]
         },
         {
@@ -825,7 +827,8 @@
             28,
             29,
             30,
-            33
+            31,
+            34
           ]
         },
         {
@@ -1205,8 +1208,9 @@
             33,
             34,
             35,
-            37,
-            39
+            36,
+            38,
+            40
           ]
         },
         {
@@ -1428,7 +1432,8 @@
             31,
             32,
             33,
-            35
+            34,
+            36
           ]
         },
         {
@@ -1624,12 +1629,13 @@
             28,
             29,
             30,
-            32,
+            31,
             33,
             34,
             35,
-            37,
-            39
+            36,
+            38,
+            40
           ]
         },
         {
@@ -1749,7 +1755,7 @@
             47,
             48,
             49,
-            51,
+            50,
             52
           ]
         },
@@ -1911,8 +1917,8 @@
             45,
             46,
             48,
-            49,
             50,
+            51,
             52,
             53,
             54
@@ -2063,10 +2069,11 @@
             28,
             29,
             30,
-            32,
+            31,
             33,
             34,
-            35
+            35,
+            36
           ]
         },
         {

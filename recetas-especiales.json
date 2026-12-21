@@ -1729,6 +1729,54 @@
       ]
     },
     {
+      "id": 54764,
+      "n": "Guantes de centinela",
+      "q": "rare",
+      "ico": "132956",
+      "reac": [
+        [
+          "Lingote de torio",
+          8
+        ],
+        [
+          "Piedra de pulir sólida",
+          4
+        ],
+        [
+          "Loto morado",
+          4
+        ]
+      ],
+      "obj": {
+        "arm": "361 armadura",
+        "id": 250552,
+        "ilvl": 55,
+        "lig": "Se liga al recogerlo",
+        "n": "Guantes de centinela",
+        "q": "rare",
+        "ranura": "Manos",
+        "req": 50,
+        "stats": [
+          "+9 fuerza",
+          "+16 aguante",
+          "+11 Defensa"
+        ],
+        "sub": "Placas",
+        "venta": [
+          "1",
+          "32",
+          "27"
+        ]
+      },
+      "profesion": "Herrería",
+      "personajes": [
+        {
+          "n": "Khyoraku Shunsui",
+          "clase": "warrior"
+        }
+      ]
+    },
+    {
       "id": 54721,
       "n": "Guantes de guardia",
       "q": "rare",

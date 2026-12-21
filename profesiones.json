@@ -163,7 +163,7 @@
         },
         {
           "nombre": "Cocina",
-          "nivel": 195,
+          "nivel": 210,
           "max": 225
         },
         {
@@ -503,7 +503,7 @@
     {
       "personaje": "Diina Luminis",
       "clase": "paladin",
-      "raider": false,
+      "raider": true,
       "profesiones": [
         {
           "nombre": "Minería",
@@ -689,7 +689,7 @@
       "profesiones": [
         {
           "nombre": "Minería",
-          "nivel": 216,
+          "nivel": 218,
           "max": 300
         },
         {
@@ -947,7 +947,7 @@
       "profesiones": [
         {
           "nombre": "Minería",
-          "nivel": 115,
+          "nivel": 119,
           "max": 150
         },
         {
@@ -1038,7 +1038,7 @@
       "profesiones": [
         {
           "nombre": "Peletería",
-          "nivel": 280,
+          "nivel": 286,
           "max": 300
         },
         {
@@ -1183,27 +1183,27 @@
       "profesiones": [
         {
           "nombre": "Minería",
-          "nivel": 73,
-          "max": 75
+          "nivel": 78,
+          "max": 150
         },
         {
           "nombre": "Herrería",
-          "nivel": 35,
+          "nivel": 45,
           "max": 75
         },
         {
           "nombre": "Cocina",
-          "nivel": 14,
+          "nivel": 20,
           "max": 75
         },
         {
           "nombre": "Pesca",
-          "nivel": 5,
+          "nivel": 10,
           "max": 75
         },
         {
           "nombre": "Primeros auxilios",
-          "nivel": 20,
+          "nivel": 25,
           "max": 75
         }
       ]
@@ -1466,7 +1466,7 @@
       "profesiones": [
         {
           "nombre": "Alquimia",
-          "nivel": 106,
+          "nivel": 108,
           "max": 150
         },
         {
@@ -1476,7 +1476,7 @@
         },
         {
           "nombre": "Cocina",
-          "nivel": 146,
+          "nivel": 147,
           "max": 150
         },
         {
@@ -1687,23 +1687,23 @@
         },
         {
           "nombre": "Desuello",
-          "nivel": 214,
+          "nivel": 216,
           "max": 300
         },
         {
           "nombre": "Cocina",
-          "nivel": 164,
+          "nivel": 165,
           "max": 225
         },
         {
           "nombre": "Pesca",
-          "nivel": 124,
+          "nivel": 131,
           "max": 150
         },
         {
           "nombre": "Primeros auxilios",
-          "nivel": 72,
-          "max": 150
+          "nivel": 180,
+          "max": 225
         }
       ]
     },
@@ -4192,7 +4192,8 @@
         "Mosu Warryn",
         "Rosaleda Malaguista",
         "Runa Ruina",
-        "Samael Thallanor"
+        "Samael Thallanor",
+        "Tharindel Magnaluz"
       ]
     },
     {
@@ -4626,6 +4627,7 @@
         "Flexita Shadowsoul",
         "Ildaren Belisar",
         "Kadeharz Apsus",
+        "Krasher Enanodeastro",
         "Kroketa Torreja",
         "Manelhon Gargon",
         "Miakkes Shadowbow",
@@ -5332,6 +5334,7 @@
         "Shiru Vangelist",
         "Sugar Papy",
         "Tanki Llo",
+        "Tharindel Magnaluz",
         "Vichyssoise Velon"
       ]
     },
@@ -5361,6 +5364,7 @@
         "Dum Bo",
         "Edoras Duskranger",
         "Flexita Shadowsoul",
+        "Grimmjow Jaegerjakez",
         "Hugo Forjaluz",
         "Jonaver Legends",
         "Khyoraku Shunsui",
@@ -5550,6 +5554,7 @@
       "profesion": "Cocina",
       "calidad": "common",
       "personajes": [
+        "Layrela Rondanit",
         "Runa Ruina"
       ]
     },
@@ -5944,6 +5949,7 @@
         "Miakkes Shadowbow",
         "Miestic Diley",
         "Rosaleda Malaguista",
+        "Tharindel Magnaluz",
         "Vichyssoise Velon"
       ]
     },
@@ -8344,6 +8350,7 @@
         "Farhan Ironbeard",
         "Hugo Forjaluz",
         "Khyoraku Shunsui",
+        "Krasher Enanodeastro",
         "Llamas Xx",
         "Miakkes Shadowbow",
         "Tharindel Magnaluz"
@@ -8363,6 +8370,7 @@
         "Farhan Ironbeard",
         "Hugo Forjaluz",
         "Khyoraku Shunsui",
+        "Krasher Enanodeastro",
         "Llamas Xx",
         "Tharindel Magnaluz"
       ]
@@ -9778,6 +9786,7 @@
         "Farhan Ironbeard",
         "Hugo Forjaluz",
         "Khyoraku Shunsui",
+        "Krasher Enanodeastro",
         "Llamas Xx",
         "Miakkes Shadowbow",
         "Tharindel Magnaluz"
@@ -9797,6 +9806,7 @@
         "Farhan Ironbeard",
         "Hugo Forjaluz",
         "Khyoraku Shunsui",
+        "Krasher Enanodeastro",
         "Llamas Xx",
         "Tharindel Magnaluz"
       ]
@@ -9828,6 +9838,14 @@
       "calidad": "rare",
       "personajes": [
         "Diina Luminis"
+      ]
+    },
+    {
+      "nombre": "Sentinel's Gloves",
+      "profesion": "Herrería",
+      "calidad": "rare",
+      "personajes": [
+        "Khyoraku Shunsui"
       ]
     },
     {
@@ -11589,6 +11607,7 @@
         "Hugo Forjaluz",
         "Jonaver Legends",
         "Khyoraku Shunsui",
+        "Krasher Enanodeastro",
         "La Pety",
         "Llamas Xx",
         "Miakkes Shadowbow",
@@ -11605,8 +11624,12 @@
       "profesion": "Minería",
       "calidad": "common",
       "personajes": [
-        "Krasher Enanodeastro",
-        "Srta Demente"
+        "Armando Buya",
+        "Arthas Yevon",
+        "Hugo Forjaluz",
+        "Jonaver Legends",
+        "Tharindel Magnaluz",
+        "Tommy Durum"
       ]
     },
     {
@@ -11614,12 +11637,7 @@
       "profesion": "Minería",
       "calidad": "common",
       "personajes": [
-        "Armando Buya",
-        "Arthas Yevon",
-        "Hugo Forjaluz",
-        "Jonaver Legends",
-        "Tharindel Magnaluz",
-        "Tommy Durum"
+        "Srta Demente"
       ]
     },
     {
@@ -11760,7 +11778,8 @@
         "Flexita Shadowsoul",
         "Khyoraku Shunsui",
         "Miakkes Shadowbow",
-        "Mosu Warryn"
+        "Mosu Warryn",
+        "Tanki Llo"
       ]
     },
     {
@@ -14471,6 +14490,7 @@
       "calidad": "common",
       "personajes": [
         "Edoras Duskranger",
+        "Ildaren Belisar",
         "Manelhon Gargon",
         "Runa Ruina"
       ]
@@ -14676,6 +14696,7 @@
         "Miestic Diley",
         "Mosu Warryn",
         "Palmira Natblida",
+        "Rosaleda Malaguista",
         "Runa Ruina",
         "Samael Thallanor",
         "Señor Ollivander",
@@ -14805,6 +14826,7 @@
         "Miestic Diley",
         "Mosu Warryn",
         "Palmira Natblida",
+        "Rosaleda Malaguista",
         "Runa Ruina",
         "Samael Thallanor",
         "Señor Ollivander",
@@ -14984,6 +15006,7 @@
         "Miestic Diley",
         "Mosu Warryn",
         "Palmira Natblida",
+        "Rosaleda Malaguista",
         "Runa Ruina",
         "Samael Thallanor",
         "Shiru Vangelist",
@@ -15339,6 +15362,7 @@
         "Miakkes Shadowbow",
         "Mosu Warryn",
         "Palmira Natblida",
+        "Rosaleda Malaguista",
         "Runa Ruina",
         "Samael Thallanor",
         "Shiru Vangelist",
@@ -15376,6 +15400,7 @@
         "Miestic Diley",
         "Mosu Warryn",
         "Palmira Natblida",
+        "Rosaleda Malaguista",
         "Runa Ruina",
         "Samael Thallanor",
         "Señor Ollivander",
@@ -15481,6 +15506,7 @@
         "Miestic Diley",
         "Mosu Warryn",
         "Palmira Natblida",
+        "Rosaleda Malaguista",
         "Runa Ruina",
         "Samael Thallanor",
         "Señor Ollivander",
@@ -15523,6 +15549,7 @@
         "Miestic Diley",
         "Mosu Warryn",
         "Palmira Natblida",
+        "Rosaleda Malaguista",
         "Runa Ruina",
         "Samael Thallanor",
         "Shiru Vangelist",
