@@ -89,13 +89,13 @@
       "raider": false,
       "nivel": 300,
       "max": 300,
-      "pct": 65
+      "pct": 76
     },
     {
       "personaje": "Tanki Llo",
       "clase": "warlock",
       "raider": true,
-      "nivel": 294,
+      "nivel": 300,
       "max": 300,
       "pct": 71
     },
@@ -119,7 +119,7 @@
       "personaje": "Samael Thallanor",
       "clase": "hunter",
       "raider": true,
-      "nivel": 221,
+      "nivel": 223,
       "max": 300,
       "pct": 53
     },
@@ -769,7 +769,8 @@
             4,
             5,
             6,
-            9
+            9,
+            10
           ]
         },
         {
@@ -807,6 +808,7 @@
             6,
             7,
             9,
+            10,
             11
           ]
         }

@@ -1,5 +1,5 @@
 {
-  "actualizado": "2026-12-20",
+  "actualizado": "2026-12-21",
   "recetas": [
     {
       "id": 55077,
@@ -1923,6 +1923,10 @@
       },
       "profesion": "Herrería",
       "personajes": [
+        {
+          "n": "Khyoraku Shunsui",
+          "clase": "warrior"
+        },
         {
           "n": "Diina Luminis",
           "clase": "paladin"
@@ -8524,6 +8528,10 @@
         {
           "n": "Finn Felagund",
           "clase": "priest"
+        },
+        {
+          "n": "Kadeharz Apsus",
+          "clase": "mage"
         }
       ]
     },

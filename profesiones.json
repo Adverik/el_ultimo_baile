@@ -1,5 +1,5 @@
 {
-  "actualizado": "2026-12-20",
+  "actualizado": "2026-12-21",
   "artesanos": [
     {
       "personaje": "Aelah Ventocaso",
@@ -709,7 +709,7 @@
         },
         {
           "nombre": "Primeros auxilios",
-          "nivel": 297,
+          "nivel": 300,
           "max": 300
         }
       ]
@@ -1466,17 +1466,17 @@
       "profesiones": [
         {
           "nombre": "Alquimia",
-          "nivel": 102,
+          "nivel": 106,
           "max": 150
         },
         {
           "nombre": "Herboristería",
-          "nivel": 167,
+          "nivel": 172,
           "max": 225
         },
         {
           "nombre": "Cocina",
-          "nivel": 137,
+          "nivel": 146,
           "max": 150
         },
         {
@@ -1783,7 +1783,7 @@
         },
         {
           "nombre": "Minería",
-          "nivel": 221,
+          "nivel": 223,
           "max": 300
         },
         {
@@ -1987,7 +1987,7 @@
       "profesiones": [
         {
           "nombre": "Minería",
-          "nivel": 294,
+          "nivel": 300,
           "max": 300
         },
         {
@@ -4526,6 +4526,7 @@
         "Miakkes Shadowbow",
         "Miestic Diley",
         "Nimassus Pater",
+        "Palmira Natblida",
         "Runa Ruina",
         "Shiru Vangelist",
         "Sugar Papy",
@@ -4630,6 +4631,7 @@
         "Miakkes Shadowbow",
         "Miestic Diley",
         "Nimassus Pater",
+        "Palmira Natblida",
         "Rosaleda Malaguista",
         "Runa Ruina",
         "Shiru Vangelist",
@@ -9491,7 +9493,8 @@
       "profesion": "Herrería",
       "calidad": "rare",
       "personajes": [
-        "Diina Luminis"
+        "Diina Luminis",
+        "Khyoraku Shunsui"
       ]
     },
     {
@@ -11630,6 +11633,7 @@
         "Khyoraku Shunsui",
         "La Pety",
         "Miakkes Shadowbow",
+        "Mosu Warryn",
         "Tanki Llo"
       ]
     },
@@ -11736,7 +11740,8 @@
         "Diina Luminis",
         "Flexita Shadowsoul",
         "Khyoraku Shunsui",
-        "Miakkes Shadowbow"
+        "Miakkes Shadowbow",
+        "Mosu Warryn"
       ]
     },
     {
@@ -14360,6 +14365,7 @@
         "Edoras Duskranger",
         "Ildaren Belisar",
         "Manelhon Gargon",
+        "Palmira Natblida",
         "Runa Ruina"
       ]
     },
@@ -16485,7 +16491,8 @@
       "calidad": "rare",
       "personajes": [
         "Dum Bo",
-        "Finn Felagund"
+        "Finn Felagund",
+        "Kadeharz Apsus"
       ]
     },
     {

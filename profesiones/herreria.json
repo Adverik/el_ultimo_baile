@@ -9,7 +9,7 @@
       "raider": true,
       "nivel": 265,
       "max": 300,
-      "pct": 20
+      "pct": 21
     },
     {
       "personaje": "Diina Luminis",
@@ -14179,6 +14179,7 @@
             ]
           },
           "quien": [
+            0,
             1
           ]
         },

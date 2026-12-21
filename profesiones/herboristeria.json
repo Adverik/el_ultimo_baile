@@ -84,7 +84,7 @@
       "pct": 33
     },
     {
-      "personaje": "Vamagu Xysy",
+      "personaje": "Miestic Diley",
       "clase": "druid",
       "raider": false,
       "nivel": 172,
@@ -92,10 +92,10 @@
       "pct": 33
     },
     {
-      "personaje": "Miestic Diley",
+      "personaje": "Vamagu Xysy",
       "clase": "druid",
       "raider": false,
-      "nivel": 167,
+      "nivel": 172,
       "max": 225,
       "pct": 33
     },

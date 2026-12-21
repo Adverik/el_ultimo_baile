@@ -49,7 +49,7 @@
       "raider": true,
       "nivel": 238,
       "max": 300,
-      "pct": 18
+      "pct": 19
     },
     {
       "personaje": "Aelah Ventocaso",
@@ -9102,6 +9102,7 @@
             2,
             3,
             4,
+            5,
             6
           ]
         },
