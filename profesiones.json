@@ -239,13 +239,13 @@
       "profesiones": [
         {
           "nombre": "Sastrería",
-          "nivel": 211,
-          "max": 225
+          "nivel": 215,
+          "max": 300
         },
         {
           "nombre": "Encantamiento",
-          "nivel": 225,
-          "max": 225
+          "nivel": 251,
+          "max": 300
         },
         {
           "nombre": "Cocina",
@@ -1471,7 +1471,7 @@
         },
         {
           "nombre": "Herboristería",
-          "nivel": 172,
+          "nivel": 173,
           "max": 225
         },
         {
@@ -1486,7 +1486,7 @@
         },
         {
           "nombre": "Primeros auxilios",
-          "nivel": 144,
+          "nivel": 147,
           "max": 150
         }
       ]
@@ -1778,12 +1778,12 @@
       "profesiones": [
         {
           "nombre": "Desuello",
-          "nivel": 281,
+          "nivel": 282,
           "max": 300
         },
         {
           "nombre": "Minería",
-          "nivel": 223,
+          "nivel": 226,
           "max": 300
         },
         {
@@ -1793,7 +1793,7 @@
         },
         {
           "nombre": "Pesca",
-          "nivel": 156,
+          "nivel": 160,
           "max": 225
         },
         {
@@ -6317,6 +6317,7 @@
       "profesion": "Encantamiento",
       "calidad": "common",
       "personajes": [
+        "Bartolo Tololo",
         "Dum Bo",
         "Finn Felagund",
         "Kadeharz Apsus",
@@ -6421,6 +6422,7 @@
       "profesion": "Encantamiento",
       "calidad": "common",
       "personajes": [
+        "Bartolo Tololo",
         "Dum Bo",
         "Finn Felagund",
         "Kadeharz Apsus",
@@ -6602,6 +6604,7 @@
       "profesion": "Encantamiento",
       "calidad": "common",
       "personajes": [
+        "Bartolo Tololo",
         "Dum Bo",
         "Finn Felagund",
         "Kadeharz Apsus",
@@ -7076,6 +7079,7 @@
       "profesion": "Encantamiento",
       "calidad": "common",
       "personajes": [
+        "Bartolo Tololo",
         "Dum Bo",
         "Finn Felagund",
         "Kadeharz Apsus",
@@ -7088,6 +7092,7 @@
       "profesion": "Encantamiento",
       "calidad": "common",
       "personajes": [
+        "Bartolo Tololo",
         "Dum Bo",
         "Finn Felagund",
         "Kadeharz Apsus",
@@ -7292,6 +7297,14 @@
       ]
     },
     {
+      "nombre": "Enchant Gloves - Advanced Skinning",
+      "profesion": "Encantamiento",
+      "calidad": "common",
+      "personajes": [
+        "Kadeharz Apsus"
+      ]
+    },
+    {
       "nombre": "Enchant Gloves - Agility",
       "profesion": "Encantamiento",
       "calidad": "common",
@@ -7352,6 +7365,7 @@
       "profesion": "Encantamiento",
       "calidad": "common",
       "personajes": [
+        "Bartolo Tololo",
         "Dum Bo",
         "Finn Felagund",
         "Kadeharz Apsus",
@@ -7420,6 +7434,7 @@
       "profesion": "Encantamiento",
       "calidad": "common",
       "personajes": [
+        "Bartolo Tololo",
         "Dum Bo",
         "Finn Felagund",
         "Kadeharz Apsus",
@@ -7539,6 +7554,7 @@
       "profesion": "Encantamiento",
       "calidad": "common",
       "personajes": [
+        "Bartolo Tololo",
         "Dum Bo",
         "Kadeharz Apsus"
       ]
@@ -7558,6 +7574,7 @@
       "profesion": "Encantamiento",
       "calidad": "common",
       "personajes": [
+        "Bartolo Tololo",
         "Dum Bo",
         "Finn Felagund",
         "Kadeharz Apsus",
@@ -7681,6 +7698,7 @@
       "profesion": "Encantamiento",
       "calidad": "common",
       "personajes": [
+        "Bartolo Tololo",
         "Dum Bo",
         "Finn Felagund",
         "Kadeharz Apsus",
@@ -7715,6 +7733,7 @@
       "profesion": "Encantamiento",
       "calidad": "common",
       "personajes": [
+        "Bartolo Tololo",
         "Dum Bo",
         "Finn Felagund",
         "Kadeharz Apsus",
@@ -15678,6 +15697,7 @@
       "profesion": "Sastrería",
       "calidad": "uncommon",
       "personajes": [
+        "Bartolo Tololo",
         "Dum Bo",
         "Finn Felagund",
         "Kadeharz Apsus",
@@ -15708,6 +15728,7 @@
       "profesion": "Sastrería",
       "calidad": "uncommon",
       "personajes": [
+        "Bartolo Tololo",
         "Dum Bo",
         "Finn Felagund",
         "Kadeharz Apsus",
@@ -15755,6 +15776,7 @@
       "profesion": "Sastrería",
       "calidad": "uncommon",
       "personajes": [
+        "Bartolo Tololo",
         "Dum Bo",
         "Finn Felagund",
         "Kadeharz Apsus",
@@ -15919,6 +15941,7 @@
       "profesion": "Sastrería",
       "calidad": "common",
       "personajes": [
+        "Bartolo Tololo",
         "Dum Bo",
         "Finn Felagund",
         "Kadeharz Apsus",
@@ -16102,6 +16125,7 @@
       "profesion": "Sastrería",
       "calidad": "uncommon",
       "personajes": [
+        "Bartolo Tololo",
         "Dum Bo",
         "Finn Felagund",
         "Kadeharz Apsus",
@@ -16283,6 +16307,7 @@
       "profesion": "Sastrería",
       "calidad": "rare",
       "personajes": [
+        "Bartolo Tololo",
         "Dum Bo",
         "Finn Felagund",
         "Kadeharz Apsus",
@@ -16360,6 +16385,7 @@
       "profesion": "Sastrería",
       "calidad": "uncommon",
       "personajes": [
+        "Bartolo Tololo",
         "Dum Bo",
         "Finn Felagund",
         "Kadeharz Apsus"
@@ -16380,6 +16406,14 @@
       "calidad": "uncommon",
       "personajes": [
         "Finn Felagund"
+      ]
+    },
+    {
+      "nombre": "Earthenweave Gloves",
+      "profesion": "Sastrería",
+      "calidad": "uncommon",
+      "personajes": [
+        "Bartolo Tololo"
       ]
     },
     {
@@ -16639,6 +16673,7 @@
       "profesion": "Sastrería",
       "calidad": "rare",
       "personajes": [
+        "Bartolo Tololo",
         "Finn Felagund",
         "Señor Ollivander",
         "Shiru Vangelist"
@@ -17471,6 +17506,7 @@
       "profesion": "Sastrería",
       "calidad": "common",
       "personajes": [
+        "Bartolo Tololo",
         "Dum Bo",
         "Finn Felagund",
         "Kadeharz Apsus",
@@ -17655,6 +17691,7 @@
       "profesion": "Sastrería",
       "calidad": "uncommon",
       "personajes": [
+        "Bartolo Tololo",
         "Dum Bo",
         "Finn Felagund",
         "Kadeharz Apsus",
@@ -17858,6 +17895,7 @@
       "profesion": "Sastrería",
       "calidad": "common",
       "personajes": [
+        "Bartolo Tololo",
         "Dum Bo",
         "Finn Felagund",
         "Kadeharz Apsus",

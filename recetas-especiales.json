@@ -6648,6 +6648,10 @@
         {
           "n": "Shiru Vangelist",
           "clase": "priest"
+        },
+        {
+          "n": "Bartolo Tololo",
+          "clase": "priest"
         }
       ]
     },
@@ -7135,6 +7139,10 @@
         },
         {
           "n": "Shiru Vangelist",
+          "clase": "priest"
+        },
+        {
+          "n": "Bartolo Tololo",
           "clase": "priest"
         }
       ]

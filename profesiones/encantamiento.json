@@ -41,15 +41,15 @@
       "raider": false,
       "nivel": 261,
       "max": 300,
-      "pct": 29
+      "pct": 30
     },
     {
       "personaje": "Bartolo Tololo",
       "clase": "priest",
       "raider": false,
-      "nivel": 225,
-      "max": 225,
-      "pct": 26
+      "nivel": 251,
+      "max": 300,
+      "pct": 31
     },
     {
       "personaje": "Shiru Vangelist",
@@ -558,7 +558,8 @@
             1,
             2,
             3,
-            4
+            4,
+            5
           ]
         },
         {
@@ -1238,7 +1239,8 @@
             1,
             2,
             3,
-            4
+            4,
+            5
           ]
         },
         {
@@ -1266,7 +1268,8 @@
             1,
             2,
             3,
-            4
+            4,
+            5
           ]
         },
         {
@@ -2255,7 +2258,8 @@
           "desc": "Encanta de forma permanente un arma cuerpo a cuerpo para ofrecer la probabilidad de aturdir y causar un gran daño a los demonios.",
           "quien": [
             0,
-            4
+            4,
+            5
           ]
         },
         {
@@ -2279,7 +2283,8 @@
             1,
             2,
             3,
-            4
+            4,
+            5
           ]
         },
         {
@@ -2827,7 +2832,8 @@
             0,
             1,
             2,
-            4
+            4,
+            5
           ]
         },
         {
@@ -3268,7 +3274,8 @@
             0,
             1,
             2,
-            4
+            4,
+            5
           ]
         },
         {
@@ -3553,7 +3560,8 @@
             0,
             1,
             2,
-            4
+            4,
+            5
           ]
         },
         {
@@ -3879,7 +3887,8 @@
             1,
             2,
             3,
-            4
+            4,
+            5
           ]
         },
         {
@@ -4118,7 +4127,9 @@
             ]
           ],
           "desc": "Encanta de forma permanente unos guantes para otorgar +10 p. a la habilidad en desollar.",
-          "quien": []
+          "quien": [
+            4
+          ]
         },
         {
           "id": 54446,
@@ -4933,7 +4944,8 @@
             1,
             2,
             3,
-            4
+            4,
+            5
           ]
         },
         {
@@ -4968,7 +4980,8 @@
             1,
             2,
             3,
-            4
+            4,
+            5
           ]
         },
         {
