@@ -153,7 +153,7 @@
       "profesiones": [
         {
           "nombre": "Minería",
-          "nivel": 197,
+          "nivel": 199,
           "max": 225
         },
         {
@@ -168,7 +168,7 @@
         },
         {
           "nombre": "Pesca",
-          "nivel": 163,
+          "nivel": 164,
           "max": 225
         },
         {
@@ -834,7 +834,7 @@
       "profesiones": [
         {
           "nombre": "Sastrería",
-          "nivel": 294,
+          "nivel": 297,
           "max": 300
         },
         {
@@ -18345,6 +18345,14 @@
         "Dum Bo",
         "Finn Felagund",
         "Kadeharz Apsus"
+      ]
+    },
+    {
+      "nombre": "Truefaith Vestments",
+      "profesion": "Sastrería",
+      "calidad": "epic",
+      "personajes": [
+        "Finn Felagund"
       ]
     },
     {

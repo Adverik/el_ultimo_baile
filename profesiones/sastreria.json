@@ -15,7 +15,7 @@
       "personaje": "Finn Felagund",
       "clase": "priest",
       "raider": true,
-      "nivel": 294,
+      "nivel": 297,
       "max": 300,
       "pct": 29
     },
@@ -3144,7 +3144,9 @@
               "28"
             ]
           },
-          "quien": []
+          "quien": [
+            1
+          ]
         },
         {
           "id": 10443,

@@ -197,6 +197,74 @@
       ]
     },
     {
+      "id": 10442,
+      "n": "Vestimentas de la fe verdadera",
+      "q": "epic",
+      "ico": "132672",
+      "reac": [
+        [
+          "Madeja de paño rúnico",
+          12
+        ],
+        [
+          "Tela lunar",
+          8
+        ],
+        [
+          "Orbe de rectitud",
+          2
+        ],
+        [
+          "Perla de oro",
+          2
+        ],
+        [
+          "Tinte de fantasma",
+          8
+        ],
+        [
+          "Hilo rúnico",
+          2
+        ],
+        [
+          "Tinte viridiano",
+          10
+        ]
+      ],
+      "obj": {
+        "arm": "96 armadura",
+        "efectos": [
+          "Equipar: Reduce el tiempo de regeneración de tu facultad Desvanecer en 2 s."
+        ],
+        "id": 14154,
+        "ilvl": 62,
+        "lig": "Se liga al recogerlo",
+        "n": "Vestimentas de fe verdadera",
+        "q": "epic",
+        "ranura": "Pecho",
+        "req": 57,
+        "stats": [
+          "+14 aguante",
+          "+25 Daño con hechizos",
+          "+73 Sanación con hechizos",
+          "+16 espíritu"
+        ],
+        "sub": "Tela",
+        "venta": [
+          "2",
+          "90",
+          "28"
+        ]
+      },
+      "profesion": "Sastrería",
+      "personajes": [
+        {
+          "n": "Finn Felagund",
+          "clase": "priest"
+        }
+      ]
+    },
+    {
       "id": 54403,
       "n": "Champiñón místico",
       "q": "rare",
