@@ -52,18 +52,18 @@
       "pct": 33
     },
     {
-      "personaje": "Ibu Profenus",
-      "clase": "shaman",
+      "personaje": "Genethika Brisaveloz",
+      "clase": "hunter",
       "raider": false,
-      "nivel": 258,
+      "nivel": 259,
       "max": 300,
       "pct": 33
     },
     {
-      "personaje": "Genethika Brisaveloz",
-      "clase": "hunter",
+      "personaje": "Ibu Profenus",
+      "clase": "shaman",
       "raider": false,
-      "nivel": 257,
+      "nivel": 258,
       "max": 300,
       "pct": 33
     },

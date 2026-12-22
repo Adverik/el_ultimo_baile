@@ -8827,6 +8827,54 @@
       ]
     },
     {
+      "id": 12691,
+      "n": "Hombreras Argenta",
+      "q": "rare",
+      "ico": "135044",
+      "reac": [
+        [
+          "Tela lunar",
+          5
+        ],
+        [
+          "Piedra guardián",
+          2
+        ],
+        [
+          "Seda de araña Tejehierro",
+          2
+        ]
+      ],
+      "obj": {
+        "arm": "65 armadura",
+        "id": 19059,
+        "ilvl": 61,
+        "lig": "Se liga al equiparlo",
+        "n": "Hombreras Argenta",
+        "q": "rare",
+        "ranura": "Hombro",
+        "req": 56,
+        "stats": [
+          "+25 poder con hechizos",
+          "+5 resistencia a Sombras",
+          "+7 espíritu"
+        ],
+        "sub": "Tela",
+        "venta": [
+          "1",
+          "75",
+          "41"
+        ]
+      },
+      "profesion": "Sastrería",
+      "personajes": [
+        {
+          "n": "Dum Bo",
+          "clase": "mage"
+        }
+      ]
+    },
+    {
       "id": 6601,
       "n": "Jubón Tejesueños",
       "q": "rare",

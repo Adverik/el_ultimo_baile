@@ -7,7 +7,7 @@
       "personaje": "Khyoraku Shunsui",
       "clase": "warrior",
       "raider": true,
-      "nivel": 265,
+      "nivel": 266,
       "max": 300,
       "pct": 21
     },
@@ -17000,7 +17000,9 @@
               "21"
             ]
           },
-          "quien": []
+          "quien": [
+            0
+          ]
         },
         {
           "id": 9176,

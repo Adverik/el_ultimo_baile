@@ -721,7 +721,7 @@
       "profesiones": [
         {
           "nombre": "Minería",
-          "nivel": 219,
+          "nivel": 226,
           "max": 300
         },
         {
@@ -952,7 +952,7 @@
         },
         {
           "nombre": "Herboristería",
-          "nivel": 257,
+          "nivel": 259,
           "max": 300
         },
         {
@@ -1188,7 +1188,7 @@
         },
         {
           "nombre": "Herrería",
-          "nivel": 265,
+          "nivel": 266,
           "max": 300
         },
         {
@@ -1810,12 +1810,12 @@
       "profesiones": [
         {
           "nombre": "Desuello",
-          "nivel": 286,
+          "nivel": 289,
           "max": 300
         },
         {
           "nombre": "Minería",
-          "nivel": 227,
+          "nivel": 230,
           "max": 300
         },
         {
@@ -3620,7 +3620,8 @@
       "profesion": "Alquimia",
       "calidad": "uncommon",
       "personajes": [
-        "Fran Furion"
+        "Fran Furion",
+        "Layrela Rondanit"
       ]
     },
     {
@@ -6695,6 +6696,7 @@
       "profesion": "Encantamiento",
       "calidad": "common",
       "personajes": [
+        "Dum Bo",
         "Finn Felagund"
       ]
     },
@@ -9623,6 +9625,14 @@
       "personajes": [
         "Diina Luminis",
         "Espartaco Gladiador"
+      ]
+    },
+    {
+      "nombre": "Radiant Boots",
+      "profesion": "Herrería",
+      "calidad": "uncommon",
+      "personajes": [
+        "Khyoraku Shunsui"
       ]
     },
     {
@@ -15453,6 +15463,7 @@
       "personajes": [
         "Dum Bo",
         "Ildaren Belisar",
+        "Layrela Rondanit",
         "Runa Ruina"
       ]
     },
@@ -15738,6 +15749,14 @@
       "personajes": [
         "Dum Bo",
         "Finn Felagund"
+      ]
+    },
+    {
+      "nombre": "Argent Shoulders",
+      "profesion": "Sastrería",
+      "calidad": "rare",
+      "personajes": [
+        "Dum Bo"
       ]
     },
     {

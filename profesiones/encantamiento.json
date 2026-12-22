@@ -9,7 +9,7 @@
       "raider": true,
       "nivel": 300,
       "max": 300,
-      "pct": 43
+      "pct": 44
     },
     {
       "personaje": "Finn Felagund",
@@ -700,6 +700,7 @@
           ],
           "desc": "Encanta de forma permanente unos brazales para aumentar hasta 24 p. los efectos de tus hechizos de sanación y hasta 8 p. los efectos de tus hechizos de daño.",
           "quien": [
+            0,
             1
           ]
         },

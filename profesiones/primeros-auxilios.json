@@ -89,7 +89,7 @@
       "raider": true,
       "nivel": 300,
       "max": 300,
-      "pct": 69
+      "pct": 72
     },
     {
       "personaje": "Llamas Xx",
@@ -1293,6 +1293,7 @@
           "quien": [
             3,
             7,
+            10,
             14
           ]
         },
