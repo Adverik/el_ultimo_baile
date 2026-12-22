@@ -1133,6 +1133,10 @@
         {
           "n": "Espartaco Gladiador",
           "clase": "warrior"
+        },
+        {
+          "n": "Españoleitor Españoleitor",
+          "clase": "warrior"
         }
       ]
     },
@@ -1247,12 +1251,12 @@
           "clase": "warrior"
         },
         {
-          "n": "Arthas Yevon",
-          "clase": "paladin"
-        },
-        {
           "n": "Españoleitor Españoleitor",
           "clase": "warrior"
+        },
+        {
+          "n": "Arthas Yevon",
+          "clase": "paladin"
         }
       ]
     },
@@ -1307,12 +1311,12 @@
           "clase": "warrior"
         },
         {
-          "n": "Arthas Yevon",
-          "clase": "paladin"
-        },
-        {
           "n": "Españoleitor Españoleitor",
           "clase": "warrior"
+        },
+        {
+          "n": "Arthas Yevon",
+          "clase": "paladin"
         }
       ]
     },
@@ -1363,12 +1367,12 @@
           "clase": "warrior"
         },
         {
-          "n": "Arthas Yevon",
-          "clase": "paladin"
-        },
-        {
           "n": "Españoleitor Españoleitor",
           "clase": "warrior"
+        },
+        {
+          "n": "Arthas Yevon",
+          "clase": "paladin"
         }
       ]
     },
@@ -1431,12 +1435,12 @@
           "clase": "warrior"
         },
         {
-          "n": "Arthas Yevon",
-          "clase": "paladin"
-        },
-        {
           "n": "Españoleitor Españoleitor",
           "clase": "warrior"
+        },
+        {
+          "n": "Arthas Yevon",
+          "clase": "paladin"
         }
       ]
     },
@@ -1488,12 +1492,12 @@
           "clase": "warrior"
         },
         {
-          "n": "Arthas Yevon",
-          "clase": "paladin"
-        },
-        {
           "n": "Españoleitor Españoleitor",
           "clase": "warrior"
+        },
+        {
+          "n": "Arthas Yevon",
+          "clase": "paladin"
         }
       ]
     },
@@ -3423,12 +3427,12 @@
           "clase": "druid"
         },
         {
-          "n": "Correncueros Pepelchorra",
-          "clase": "shaman"
-        },
-        {
           "n": "Rosaleda Malaguista",
           "clase": "hunter"
+        },
+        {
+          "n": "Correncueros Pepelchorra",
+          "clase": "shaman"
         },
         {
           "n": "Breezy Reaver",
@@ -3719,12 +3723,12 @@
           "clase": "druid"
         },
         {
-          "n": "Correncueros Pepelchorra",
-          "clase": "shaman"
-        },
-        {
           "n": "Rosaleda Malaguista",
           "clase": "hunter"
+        },
+        {
+          "n": "Correncueros Pepelchorra",
+          "clase": "shaman"
         },
         {
           "n": "Breezy Reaver",
@@ -4043,12 +4047,12 @@
           "clase": "druid"
         },
         {
-          "n": "Correncueros Pepelchorra",
-          "clase": "shaman"
-        },
-        {
           "n": "Rosaleda Malaguista",
           "clase": "hunter"
+        },
+        {
+          "n": "Correncueros Pepelchorra",
+          "clase": "shaman"
         }
       ]
     },
@@ -6537,12 +6541,12 @@
           "clase": "druid"
         },
         {
-          "n": "Correncueros Pepelchorra",
-          "clase": "shaman"
-        },
-        {
           "n": "Rosaleda Malaguista",
           "clase": "hunter"
+        },
+        {
+          "n": "Correncueros Pepelchorra",
+          "clase": "shaman"
         },
         {
           "n": "Breezy Reaver",
@@ -6837,12 +6841,12 @@
           "clase": "druid"
         },
         {
-          "n": "Correncueros Pepelchorra",
-          "clase": "shaman"
-        },
-        {
           "n": "Rosaleda Malaguista",
           "clase": "hunter"
+        },
+        {
+          "n": "Correncueros Pepelchorra",
+          "clase": "shaman"
         },
         {
           "n": "Breezy Reaver",
@@ -6934,6 +6938,10 @@
         },
         {
           "n": "Bartolo Tololo",
+          "clase": "priest"
+        },
+        {
+          "n": "Nimassus Pater",
           "clase": "priest"
         }
       ]
@@ -7169,11 +7177,11 @@
           "clase": "priest"
         },
         {
-          "n": "Archi Amnesia",
+          "n": "Nimassus Pater",
           "clase": "priest"
         },
         {
-          "n": "Nimassus Pater",
+          "n": "Archi Amnesia",
           "clase": "priest"
         },
         {
@@ -8016,11 +8024,11 @@
           "clase": "priest"
         },
         {
-          "n": "Archi Amnesia",
+          "n": "Nimassus Pater",
           "clase": "priest"
         },
         {
-          "n": "Nimassus Pater",
+          "n": "Archi Amnesia",
           "clase": "priest"
         },
         {
@@ -9262,11 +9270,11 @@
           "clase": "priest"
         },
         {
-          "n": "Archi Amnesia",
+          "n": "Nimassus Pater",
           "clase": "priest"
         },
         {
-          "n": "Nimassus Pater",
+          "n": "Archi Amnesia",
           "clase": "priest"
         }
       ]
@@ -9440,11 +9448,11 @@
           "clase": "priest"
         },
         {
-          "n": "Archi Amnesia",
+          "n": "Nimassus Pater",
           "clase": "priest"
         },
         {
-          "n": "Nimassus Pater",
+          "n": "Archi Amnesia",
           "clase": "priest"
         },
         {
@@ -9708,11 +9716,11 @@
           "clase": "priest"
         },
         {
-          "n": "Archi Amnesia",
+          "n": "Nimassus Pater",
           "clase": "priest"
         },
         {
-          "n": "Nimassus Pater",
+          "n": "Archi Amnesia",
           "clase": "priest"
         },
         {

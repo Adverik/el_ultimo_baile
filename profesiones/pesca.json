@@ -156,18 +156,18 @@
       "pct": 33
     },
     {
-      "personaje": "Tankesito Khrih",
-      "clase": "druid",
-      "raider": false,
+      "personaje": "Manelhon Gargon",
+      "clase": "shaman",
+      "raider": true,
       "nivel": 148,
       "max": 225,
       "pct": 33
     },
     {
-      "personaje": "Manelhon Gargon",
-      "clase": "shaman",
-      "raider": true,
-      "nivel": 146,
+      "personaje": "Tankesito Khrih",
+      "clase": "druid",
+      "raider": false,
+      "nivel": 148,
       "max": 225,
       "pct": 33
     },
@@ -327,7 +327,7 @@
       "personaje": "Archi Amnesia",
       "clase": "priest",
       "raider": false,
-      "nivel": 27,
+      "nivel": 28,
       "max": 75,
       "pct": 33
     },

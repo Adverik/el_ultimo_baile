@@ -99,7 +99,7 @@
       "profesiones": [
         {
           "nombre": "Sastrería",
-          "nivel": 203,
+          "nivel": 206,
           "max": 225
         },
         {
@@ -114,12 +114,12 @@
         },
         {
           "nombre": "Pesca",
-          "nivel": 27,
+          "nivel": 28,
           "max": 75
         },
         {
           "nombre": "Primeros auxilios",
-          "nivel": 213,
+          "nivel": 216,
           "max": 225
         }
       ]
@@ -153,12 +153,12 @@
       "profesiones": [
         {
           "nombre": "Minería",
-          "nivel": 199,
+          "nivel": 200,
           "max": 225
         },
         {
           "nombre": "Herrería",
-          "nivel": 178,
+          "nivel": 181,
           "max": 225
         },
         {
@@ -726,8 +726,8 @@
         },
         {
           "nombre": "Herrería",
-          "nivel": 161,
-          "max": 225
+          "nivel": 201,
+          "max": 300
         },
         {
           "nombre": "Cocina",
@@ -952,7 +952,7 @@
         },
         {
           "nombre": "Herboristería",
-          "nivel": 259,
+          "nivel": 262,
           "max": 300
         },
         {
@@ -1215,7 +1215,7 @@
       "profesiones": [
         {
           "nombre": "Minería",
-          "nivel": 78,
+          "nivel": 81,
           "max": 150
         },
         {
@@ -1449,7 +1449,7 @@
         },
         {
           "nombre": "Pesca",
-          "nivel": 146,
+          "nivel": 148,
           "max": 225
         },
         {
@@ -1503,7 +1503,7 @@
         },
         {
           "nombre": "Herboristería",
-          "nivel": 173,
+          "nivel": 174,
           "max": 225
         },
         {
@@ -1574,8 +1574,8 @@
       "profesiones": [
         {
           "nombre": "Sastrería",
-          "nivel": 201,
-          "max": 225
+          "nivel": 215,
+          "max": 300
         },
         {
           "nombre": "Encantamiento",
@@ -1714,17 +1714,17 @@
       "profesiones": [
         {
           "nombre": "Peletería",
-          "nivel": 150,
+          "nivel": 153,
           "max": 225
         },
         {
           "nombre": "Desuello",
-          "nivel": 216,
+          "nivel": 218,
           "max": 300
         },
         {
           "nombre": "Cocina",
-          "nivel": 165,
+          "nivel": 167,
           "max": 225
         },
         {
@@ -1734,7 +1734,7 @@
         },
         {
           "nombre": "Primeros auxilios",
-          "nivel": 180,
+          "nivel": 183,
           "max": 225
         }
       ]
@@ -1815,7 +1815,7 @@
         },
         {
           "nombre": "Minería",
-          "nivel": 230,
+          "nivel": 231,
           "max": 300
         },
         {
@@ -2174,7 +2174,7 @@
         },
         {
           "nombre": "Herboristería",
-          "nivel": 172,
+          "nivel": 177,
           "max": 225
         },
         {
@@ -7417,7 +7417,8 @@
       "profesion": "Encantamiento",
       "calidad": "common",
       "personajes": [
-        "Finn Felagund"
+        "Finn Felagund",
+        "Nimassus Pater"
       ]
     },
     {
@@ -8789,6 +8790,7 @@
       "calidad": "uncommon",
       "personajes": [
         "Coloso Tempestad",
+        "Españoleitor Españoleitor",
         "Khyoraku Shunsui",
         "Llamas Xx"
       ]
@@ -8843,6 +8845,7 @@
         "Coloso Tempestad",
         "Diina Luminis",
         "Espartaco Gladiador",
+        "Españoleitor Españoleitor",
         "Khyoraku Shunsui",
         "Llamas Xx",
         "Miakkes Shadowbow"
@@ -8931,6 +8934,7 @@
         "Coloso Tempestad",
         "Diina Luminis",
         "Espartaco Gladiador",
+        "Españoleitor Españoleitor",
         "Khyoraku Shunsui"
       ]
     },
@@ -8943,6 +8947,7 @@
         "Arthas Yevon",
         "Coloso Tempestad",
         "Espartaco Gladiador",
+        "Españoleitor Españoleitor",
         "Khyoraku Shunsui",
         "Llamas Xx"
       ]
@@ -9130,6 +9135,7 @@
         "Althez Sendagris",
         "Coloso Tempestad",
         "Diina Luminis",
+        "Españoleitor Españoleitor",
         "Khyoraku Shunsui",
         "Llamas Xx"
       ]
@@ -9167,6 +9173,7 @@
         "Coloso Tempestad",
         "Diina Luminis",
         "Espartaco Gladiador",
+        "Españoleitor Españoleitor",
         "Khyoraku Shunsui",
         "Llamas Xx",
         "Miakkes Shadowbow"
@@ -9199,6 +9206,7 @@
         "Coloso Tempestad",
         "Diina Luminis",
         "Espartaco Gladiador",
+        "Españoleitor Españoleitor",
         "Khyoraku Shunsui",
         "Llamas Xx",
         "Miakkes Shadowbow"
@@ -9419,6 +9427,7 @@
         "Coloso Tempestad",
         "Diina Luminis",
         "Espartaco Gladiador",
+        "Españoleitor Españoleitor",
         "Khyoraku Shunsui",
         "Llamas Xx"
       ]
@@ -10129,6 +10138,7 @@
         "Coloso Tempestad",
         "Diina Luminis",
         "Espartaco Gladiador",
+        "Españoleitor Españoleitor",
         "Khyoraku Shunsui",
         "Llamas Xx",
         "Miakkes Shadowbow"
@@ -10154,6 +10164,7 @@
         "Coloso Tempestad",
         "Diina Luminis",
         "Espartaco Gladiador",
+        "Españoleitor Españoleitor",
         "Khyoraku Shunsui",
         "Llamas Xx",
         "Miakkes Shadowbow"
@@ -10167,6 +10178,7 @@
         "Coloso Tempestad",
         "Diina Luminis",
         "Espartaco Gladiador",
+        "Españoleitor Españoleitor",
         "Khyoraku Shunsui",
         "Llamas Xx"
       ]
@@ -10179,6 +10191,7 @@
         "Arthas Yevon",
         "Coloso Tempestad",
         "Diina Luminis",
+        "Españoleitor Españoleitor",
         "Khyoraku Shunsui",
         "Llamas Xx"
       ]
@@ -10192,6 +10205,7 @@
         "Coloso Tempestad",
         "Diina Luminis",
         "Espartaco Gladiador",
+        "Españoleitor Españoleitor",
         "Khyoraku Shunsui",
         "Llamas Xx",
         "Miakkes Shadowbow"
@@ -10318,6 +10332,7 @@
         "Coloso Tempestad",
         "Diina Luminis",
         "Espartaco Gladiador",
+        "Españoleitor Españoleitor",
         "Khyoraku Shunsui",
         "Miakkes Shadowbow"
       ]
@@ -10330,6 +10345,7 @@
         "Coloso Tempestad",
         "Diina Luminis",
         "Espartaco Gladiador",
+        "Españoleitor Españoleitor",
         "Khyoraku Shunsui",
         "Llamas Xx",
         "Miakkes Shadowbow"
@@ -13871,7 +13887,8 @@
       "profesion": "Peletería",
       "calidad": "uncommon",
       "personajes": [
-        "Kroketa Torreja"
+        "Kroketa Torreja",
+        "Manelhon Gargon"
       ]
     },
     {
@@ -16156,6 +16173,7 @@
         "Dum Bo",
         "Finn Felagund",
         "Kadeharz Apsus",
+        "Nimassus Pater",
         "Rhyomen Sukuna",
         "Señor Ollivander",
         "Shiru Vangelist",
@@ -16522,6 +16540,7 @@
         "Dum Bo",
         "Finn Felagund",
         "Kadeharz Apsus",
+        "Nimassus Pater",
         "Señor Ollivander",
         "Shiru Vangelist",
         "Vichyssoise Velon"
@@ -17721,6 +17740,7 @@
         "Dum Bo",
         "Finn Felagund",
         "Kadeharz Apsus",
+        "Nimassus Pater",
         "Rhyomen Sukuna",
         "Señor Ollivander",
         "Shiru Vangelist",
@@ -17743,6 +17763,7 @@
       "personajes": [
         "Dum Bo",
         "Finn Felagund",
+        "Nimassus Pater",
         "Shiru Vangelist"
       ]
     },
@@ -18299,6 +18320,7 @@
       "profesion": "Sastrería",
       "calidad": "uncommon",
       "personajes": [
+        "Archi Amnesia",
         "Bartolo Tololo",
         "Dum Bo"
       ]

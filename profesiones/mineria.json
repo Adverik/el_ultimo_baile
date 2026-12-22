@@ -111,7 +111,7 @@
       "personaje": "Samael Thallanor",
       "clase": "hunter",
       "raider": true,
-      "nivel": 230,
+      "nivel": 231,
       "max": 300,
       "pct": 53
     },
@@ -135,7 +135,7 @@
       "personaje": "Arthas Yevon",
       "clase": "paladin",
       "raider": false,
-      "nivel": 199,
+      "nivel": 200,
       "max": 225,
       "pct": 47
     },
@@ -199,7 +199,7 @@
       "personaje": "Krasher Enanodeastro",
       "clase": "paladin",
       "raider": false,
-      "nivel": 78,
+      "nivel": 81,
       "max": 150,
       "pct": 12
     },
