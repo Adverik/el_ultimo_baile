@@ -87,9 +87,9 @@
       "personaje": "Miestic Diley",
       "clase": "druid",
       "raider": false,
-      "nivel": 108,
+      "nivel": 109,
       "max": 150,
-      "pct": 7
+      "pct": 8
     },
     {
       "personaje": "Takkaao Valengri",
@@ -3906,7 +3906,8 @@
             6,
             7,
             8,
-            9
+            9,
+            10
           ]
         },
         {
@@ -6504,7 +6505,9 @@
               "0"
             ]
           },
-          "quien": []
+          "quien": [
+            3
+          ]
         },
         {
           "id": 9944,

@@ -1,5 +1,5 @@
 {
-  "actualizado": "2026-12-21",
+  "actualizado": "2026-12-22",
   "recetas": [
     {
       "id": 55077,
@@ -3221,6 +3221,63 @@
       ]
     },
     {
+      "id": 55177,
+      "n": "Botas de cuero de la sabiduría",
+      "q": "rare",
+      "ico": "132546",
+      "reac": [
+        [
+          "Cuero ligero",
+          14
+        ],
+        [
+          "Pellejo ligero curado",
+          4
+        ],
+        [
+          "Cuero prístino",
+          3
+        ],
+        [
+          "Hilo refinado",
+          1
+        ],
+        [
+          "Perla lustrosa pequeña",
+          3
+        ]
+      ],
+      "obj": {
+        "arm": "61 armadura",
+        "id": 252444,
+        "ilvl": 22,
+        "lig": "Se liga al recogerlo",
+        "n": "Botas de cuero de la sabiduría",
+        "q": "rare",
+        "ranura": "Pies",
+        "req": 17,
+        "stats": [
+          "+5 intelecto",
+          "+4 aguante",
+          "+4 Daño con hechizos",
+          "+11 Sanación con hechizos"
+        ],
+        "sub": "Cuero",
+        "venta": [
+          "0",
+          "8",
+          "14"
+        ]
+      },
+      "profesion": "Peletería",
+      "personajes": [
+        {
+          "n": "Correncueros Pepelchorra",
+          "clase": "shaman"
+        }
+      ]
+    },
+    {
       "id": 55206,
       "n": "Botas de cuero oscuro",
       "q": "rare",
@@ -3296,6 +3353,10 @@
         {
           "n": "Tankesito Khrih",
           "clase": "druid"
+        },
+        {
+          "n": "Correncueros Pepelchorra",
+          "clase": "shaman"
         },
         {
           "n": "Rosaleda Malaguista",
@@ -3590,6 +3651,10 @@
           "clase": "druid"
         },
         {
+          "n": "Correncueros Pepelchorra",
+          "clase": "shaman"
+        },
+        {
           "n": "Rosaleda Malaguista",
           "clase": "hunter"
         },
@@ -3831,6 +3896,10 @@
         {
           "n": "Runa Ruina",
           "clase": "shaman"
+        },
+        {
+          "n": "Correncueros Pepelchorra",
+          "clase": "shaman"
         }
       ]
     },
@@ -3904,6 +3973,10 @@
         {
           "n": "Tankesito Khrih",
           "clase": "druid"
+        },
+        {
+          "n": "Correncueros Pepelchorra",
+          "clase": "shaman"
         },
         {
           "n": "Rosaleda Malaguista",
@@ -4041,6 +4114,10 @@
         {
           "n": "Tankesito Khrih",
           "clase": "druid"
+        },
+        {
+          "n": "Correncueros Pepelchorra",
+          "clase": "shaman"
         }
       ]
     },
@@ -4110,6 +4187,10 @@
         {
           "n": "Tankesito Khrih",
           "clase": "druid"
+        },
+        {
+          "n": "Correncueros Pepelchorra",
+          "clase": "shaman"
         }
       ]
     },
@@ -4184,6 +4265,10 @@
         {
           "n": "Tankesito Khrih",
           "clase": "druid"
+        },
+        {
+          "n": "Correncueros Pepelchorra",
+          "clase": "shaman"
         }
       ]
     },
@@ -4253,6 +4338,10 @@
         {
           "n": "Tankesito Khrih",
           "clase": "druid"
+        },
+        {
+          "n": "Correncueros Pepelchorra",
+          "clase": "shaman"
         }
       ]
     },
@@ -4322,6 +4411,10 @@
         {
           "n": "Tankesito Khrih",
           "clase": "druid"
+        },
+        {
+          "n": "Correncueros Pepelchorra",
+          "clase": "shaman"
         }
       ]
     },
@@ -4399,6 +4492,10 @@
         {
           "n": "Tankesito Khrih",
           "clase": "druid"
+        },
+        {
+          "n": "Correncueros Pepelchorra",
+          "clase": "shaman"
         }
       ]
     },
@@ -5141,6 +5238,10 @@
         {
           "n": "Tankesito Khrih",
           "clase": "druid"
+        },
+        {
+          "n": "Correncueros Pepelchorra",
+          "clase": "shaman"
         }
       ]
     },
@@ -5376,6 +5477,64 @@
         {
           "n": "Edoras Duskranger",
           "clase": "hunter"
+        }
+      ]
+    },
+    {
+      "id": 55143,
+      "n": "Leotardos de cuero de la sabiduría",
+      "q": "rare",
+      "ico": "134582",
+      "reac": [
+        [
+          "Cuero medio",
+          12
+        ],
+        [
+          "Pellejo medio curado",
+          4
+        ],
+        [
+          "Cuero prístino",
+          8
+        ],
+        [
+          "Hilo refinado",
+          3
+        ],
+        [
+          "Perla lustrosa pequeña",
+          8
+        ]
+      ],
+      "obj": {
+        "arm": "90 armadura",
+        "id": 252519,
+        "ilvl": 30,
+        "lig": "Se liga al recogerlo",
+        "n": "Leotardos de cuero de la sabiduría",
+        "q": "rare",
+        "ranura": "Piernas",
+        "req": 25,
+        "stats": [
+          "+7 intelecto",
+          "+6 aguante",
+          "+7 Daño con hechizos",
+          "+21 Sanación con hechizos",
+          "+7 espíritu"
+        ],
+        "sub": "Cuero",
+        "venta": [
+          "0",
+          "26",
+          "5"
+        ]
+      },
+      "profesion": "Peletería",
+      "personajes": [
+        {
+          "n": "Correncueros Pepelchorra",
+          "clase": "shaman"
         }
       ]
     },
@@ -6310,6 +6469,10 @@
           "clase": "druid"
         },
         {
+          "n": "Correncueros Pepelchorra",
+          "clase": "shaman"
+        },
+        {
           "n": "Rosaleda Malaguista",
           "clase": "hunter"
         },
@@ -6606,6 +6769,10 @@
           "clase": "druid"
         },
         {
+          "n": "Correncueros Pepelchorra",
+          "clase": "shaman"
+        },
+        {
           "n": "Rosaleda Malaguista",
           "clase": "hunter"
         },
@@ -6686,12 +6853,12 @@
           "clase": "mage"
         },
         {
-          "n": "Kadeharz Apsus",
-          "clase": "mage"
-        },
-        {
           "n": "Vichyssoise Velon",
           "clase": "priest"
+        },
+        {
+          "n": "Kadeharz Apsus",
+          "clase": "mage"
         },
         {
           "n": "Shiru Vangelist",
@@ -6914,12 +7081,12 @@
           "clase": "mage"
         },
         {
-          "n": "Kadeharz Apsus",
-          "clase": "mage"
-        },
-        {
           "n": "Vichyssoise Velon",
           "clase": "priest"
+        },
+        {
+          "n": "Kadeharz Apsus",
+          "clase": "mage"
         },
         {
           "n": "Rhyomen Sukuna",
@@ -7656,12 +7823,12 @@
           "clase": "mage"
         },
         {
-          "n": "Kadeharz Apsus",
-          "clase": "mage"
-        },
-        {
           "n": "Vichyssoise Velon",
           "clase": "priest"
+        },
+        {
+          "n": "Kadeharz Apsus",
+          "clase": "mage"
         },
         {
           "n": "Rhyomen Sukuna",
@@ -7761,12 +7928,12 @@
           "clase": "mage"
         },
         {
-          "n": "Kadeharz Apsus",
-          "clase": "mage"
-        },
-        {
           "n": "Vichyssoise Velon",
           "clase": "priest"
+        },
+        {
+          "n": "Kadeharz Apsus",
+          "clase": "mage"
         },
         {
           "n": "Rhyomen Sukuna",
@@ -8155,12 +8322,12 @@
           "clase": "mage"
         },
         {
-          "n": "Kadeharz Apsus",
-          "clase": "mage"
-        },
-        {
           "n": "Vichyssoise Velon",
           "clase": "priest"
+        },
+        {
+          "n": "Kadeharz Apsus",
+          "clase": "mage"
         },
         {
           "n": "Shiru Vangelist",
@@ -8517,12 +8684,12 @@
       "profesion": "Sastrería",
       "personajes": [
         {
-          "n": "Kadeharz Apsus",
-          "clase": "mage"
-        },
-        {
           "n": "Vichyssoise Velon",
           "clase": "priest"
+        },
+        {
+          "n": "Kadeharz Apsus",
+          "clase": "mage"
         }
       ]
     },
@@ -8650,12 +8817,12 @@
           "clase": "mage"
         },
         {
-          "n": "Kadeharz Apsus",
-          "clase": "mage"
-        },
-        {
           "n": "Vichyssoise Velon",
           "clase": "priest"
+        },
+        {
+          "n": "Kadeharz Apsus",
+          "clase": "mage"
         },
         {
           "n": "Shiru Vangelist",
@@ -8963,12 +9130,12 @@
           "clase": "mage"
         },
         {
-          "n": "Kadeharz Apsus",
-          "clase": "mage"
-        },
-        {
           "n": "Vichyssoise Velon",
           "clase": "priest"
+        },
+        {
+          "n": "Kadeharz Apsus",
+          "clase": "mage"
         },
         {
           "n": "Shiru Vangelist",
@@ -9048,12 +9215,12 @@
           "clase": "mage"
         },
         {
-          "n": "Kadeharz Apsus",
-          "clase": "mage"
-        },
-        {
           "n": "Vichyssoise Velon",
           "clase": "priest"
+        },
+        {
+          "n": "Kadeharz Apsus",
+          "clase": "mage"
         },
         {
           "n": "Shiru Vangelist",
@@ -9137,12 +9304,12 @@
           "clase": "mage"
         },
         {
-          "n": "Kadeharz Apsus",
-          "clase": "mage"
-        },
-        {
           "n": "Vichyssoise Velon",
           "clase": "priest"
+        },
+        {
+          "n": "Kadeharz Apsus",
+          "clase": "mage"
         },
         {
           "n": "Rhyomen Sukuna",
@@ -9230,12 +9397,12 @@
           "clase": "mage"
         },
         {
-          "n": "Kadeharz Apsus",
-          "clase": "mage"
-        },
-        {
           "n": "Vichyssoise Velon",
           "clase": "priest"
+        },
+        {
+          "n": "Kadeharz Apsus",
+          "clase": "mage"
         },
         {
           "n": "Shiru Vangelist",
@@ -9319,12 +9486,12 @@
           "clase": "mage"
         },
         {
-          "n": "Kadeharz Apsus",
-          "clase": "mage"
-        },
-        {
           "n": "Vichyssoise Velon",
           "clase": "priest"
+        },
+        {
+          "n": "Kadeharz Apsus",
+          "clase": "mage"
         },
         {
           "n": "Shiru Vangelist",
@@ -9409,12 +9576,12 @@
           "clase": "mage"
         },
         {
-          "n": "Kadeharz Apsus",
-          "clase": "mage"
-        },
-        {
           "n": "Vichyssoise Velon",
           "clase": "priest"
+        },
+        {
+          "n": "Kadeharz Apsus",
+          "clase": "mage"
         },
         {
           "n": "Shiru Vangelist",
@@ -9498,12 +9665,12 @@
           "clase": "mage"
         },
         {
-          "n": "Kadeharz Apsus",
-          "clase": "mage"
-        },
-        {
           "n": "Vichyssoise Velon",
           "clase": "priest"
+        },
+        {
+          "n": "Kadeharz Apsus",
+          "clase": "mage"
         },
         {
           "n": "Shiru Vangelist",

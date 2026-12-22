@@ -60,6 +60,14 @@
       "pct": 33
     },
     {
+      "personaje": "Samael Thallanor",
+      "clase": "hunter",
+      "raider": true,
+      "nivel": 286,
+      "max": 300,
+      "pct": 33
+    },
+    {
       "personaje": "Aelah Ventocaso",
       "clase": "druid",
       "raider": false,
@@ -76,14 +84,6 @@
       "pct": 33
     },
     {
-      "personaje": "Samael Thallanor",
-      "clase": "hunter",
-      "raider": true,
-      "nivel": 282,
-      "max": 300,
-      "pct": 33
-    },
-    {
       "personaje": "Tankesito Khrih",
       "clase": "druid",
       "raider": false,
@@ -95,7 +95,15 @@
       "personaje": "Breezy Reaver",
       "clase": "shaman",
       "raider": false,
-      "nivel": 252,
+      "nivel": 253,
+      "max": 300,
+      "pct": 33
+    },
+    {
+      "personaje": "Correncueros Pepelchorra",
+      "clase": "shaman",
+      "raider": false,
+      "nivel": 226,
       "max": 300,
       "pct": 33
     },
@@ -202,9 +210,10 @@
             12,
             13,
             14,
-            16,
+            15,
             17,
-            18
+            18,
+            19
           ]
         },
         {
@@ -240,7 +249,7 @@
           "quien": [
             1,
             4,
-            7
+            8
           ]
         },
         {

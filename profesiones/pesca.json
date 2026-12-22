@@ -103,7 +103,7 @@
       "personaje": "Llamas Xx",
       "clase": "warrior",
       "raider": true,
-      "nivel": 182,
+      "nivel": 185,
       "max": 225,
       "pct": 33
     },
@@ -135,7 +135,7 @@
       "personaje": "Samael Thallanor",
       "clase": "hunter",
       "raider": true,
-      "nivel": 160,
+      "nivel": 162,
       "max": 225,
       "pct": 33
     },
@@ -247,7 +247,7 @@
       "personaje": "Miestic Diley",
       "clase": "druid",
       "raider": false,
-      "nivel": 116,
+      "nivel": 118,
       "max": 150,
       "pct": 33
     },
@@ -422,6 +422,14 @@
     {
       "personaje": "Chaca Choochoo",
       "clase": "druid",
+      "raider": false,
+      "nivel": 1,
+      "max": 75,
+      "pct": 0
+    },
+    {
+      "personaje": "Correncueros Pepelchorra",
+      "clase": "shaman",
       "raider": false,
       "nivel": 1,
       "max": 75,
