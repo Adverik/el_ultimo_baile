@@ -726,7 +726,7 @@
         },
         {
           "nombre": "Herrería",
-          "nivel": 201,
+          "nivel": 250,
           "max": 300
         },
         {
@@ -952,7 +952,7 @@
         },
         {
           "nombre": "Herboristería",
-          "nivel": 262,
+          "nivel": 267,
           "max": 300
         },
         {
@@ -1161,7 +1161,7 @@
       "profesiones": [
         {
           "nombre": "Sastrería",
-          "nivel": 242,
+          "nivel": 246,
           "max": 300
         },
         {
@@ -1247,7 +1247,7 @@
       "profesiones": [
         {
           "nombre": "Peletería",
-          "nivel": 237,
+          "nivel": 265,
           "max": 300
         },
         {
@@ -8282,6 +8282,22 @@
       ]
     },
     {
+      "nombre": "Arcanite Rod",
+      "profesion": "Herrería",
+      "calidad": "common",
+      "personajes": [
+        "Españoleitor Españoleitor"
+      ]
+    },
+    {
+      "nombre": "Arcanite Skeleton Key",
+      "profesion": "Herrería",
+      "calidad": "uncommon",
+      "personajes": [
+        "Españoleitor Españoleitor"
+      ]
+    },
+    {
       "nombre": "Azure Skyforged Helm",
       "profesion": "Herrería",
       "calidad": "uncommon",
@@ -8304,6 +8320,7 @@
       "personajes": [
         "Coloso Tempestad",
         "Diina Luminis",
+        "Españoleitor Españoleitor",
         "Khyoraku Shunsui",
         "Llamas Xx"
       ]
@@ -8329,6 +8346,7 @@
       "calidad": "uncommon",
       "personajes": [
         "Diina Luminis",
+        "Españoleitor Españoleitor",
         "Miakkes Shadowbow"
       ]
     },
@@ -8757,6 +8775,7 @@
         "Althez Sendagris",
         "Coloso Tempestad",
         "Diina Luminis",
+        "Españoleitor Españoleitor",
         "Khyoraku Shunsui",
         "Miakkes Shadowbow"
       ]
@@ -8769,6 +8788,7 @@
         "Althez Sendagris",
         "Coloso Tempestad",
         "Diina Luminis",
+        "Españoleitor Españoleitor",
         "Khyoraku Shunsui",
         "Miakkes Shadowbow"
       ]
@@ -8780,6 +8800,7 @@
       "personajes": [
         "Coloso Tempestad",
         "Diina Luminis",
+        "Españoleitor Españoleitor",
         "Khyoraku Shunsui",
         "Miakkes Shadowbow"
       ]
@@ -9184,6 +9205,7 @@
         "Coloso Tempestad",
         "Diina Luminis",
         "Espartaco Gladiador",
+        "Españoleitor Españoleitor",
         "Khyoraku Shunsui",
         "Miakkes Shadowbow"
       ]
@@ -9197,6 +9219,7 @@
         "Coloso Tempestad",
         "Diina Luminis",
         "Espartaco Gladiador",
+        "Españoleitor Españoleitor",
         "Khyoraku Shunsui",
         "Miakkes Shadowbow"
       ]
@@ -9231,6 +9254,7 @@
         "Althez Sendagris",
         "Diina Luminis",
         "Espartaco Gladiador",
+        "Españoleitor Españoleitor",
         "Khyoraku Shunsui"
       ]
     },
@@ -9440,6 +9464,7 @@
         "Coloso Tempestad",
         "Diina Luminis",
         "Espartaco Gladiador",
+        "Españoleitor Españoleitor",
         "Khyoraku Shunsui",
         "Llamas Xx",
         "Miakkes Shadowbow"
@@ -9511,10 +9536,19 @@
       ]
     },
     {
+      "nombre": "Officer's Boots",
+      "profesion": "Herrería",
+      "calidad": "rare",
+      "personajes": [
+        "Españoleitor Españoleitor"
+      ]
+    },
+    {
       "nombre": "Officer's Gloves",
       "profesion": "Herrería",
       "calidad": "rare",
       "personajes": [
+        "Españoleitor Españoleitor",
         "Khyoraku Shunsui"
       ]
     },
@@ -9615,7 +9649,8 @@
       "profesion": "Herrería",
       "calidad": "uncommon",
       "personajes": [
-        "Espartaco Gladiador"
+        "Espartaco Gladiador",
+        "Españoleitor Españoleitor"
       ]
     },
     {
@@ -9633,7 +9668,8 @@
       "profesion": "Herrería",
       "calidad": "rare",
       "personajes": [
-        "Coloso Tempestad"
+        "Coloso Tempestad",
+        "Españoleitor Españoleitor"
       ]
     },
     {
@@ -9642,6 +9678,7 @@
       "calidad": "rare",
       "personajes": [
         "Diina Luminis",
+        "Españoleitor Españoleitor",
         "Khyoraku Shunsui"
       ]
     },
@@ -10349,7 +10386,8 @@
       "profesion": "Herrería",
       "calidad": "rare",
       "personajes": [
-        "Coloso Tempestad"
+        "Coloso Tempestad",
+        "Españoleitor Españoleitor"
       ]
     },
     {
@@ -10357,7 +10395,8 @@
       "profesion": "Herrería",
       "calidad": "rare",
       "personajes": [
-        "Coloso Tempestad"
+        "Coloso Tempestad",
+        "Españoleitor Españoleitor"
       ]
     },
     {
@@ -10779,6 +10818,7 @@
       "profesion": "Ingeniería",
       "calidad": "uncommon",
       "personajes": [
+        "Flexita Shadowsoul",
         "La Pety",
         "Tanki Llo"
       ]
@@ -12985,6 +13025,14 @@
       ]
     },
     {
+      "nombre": "Golden Mantle of the Dawn",
+      "profesion": "Peletería",
+      "calidad": "rare",
+      "personajes": [
+        "Manelhon Gargon"
+      ]
+    },
+    {
       "nombre": "Gray Leather Boots",
       "profesion": "Peletería",
       "calidad": "uncommon",
@@ -13997,6 +14045,7 @@
       "calidad": "uncommon",
       "personajes": [
         "Ildaren Belisar",
+        "Kroketa Torreja",
         "Manelhon Gargon",
         "Runa Ruina"
       ]
@@ -14053,7 +14102,8 @@
       "profesion": "Peletería",
       "calidad": "rare",
       "personajes": [
-        "Ildaren Belisar"
+        "Ildaren Belisar",
+        "Kroketa Torreja"
       ]
     },
     {
@@ -14188,6 +14238,14 @@
       ]
     },
     {
+      "nombre": "Stormshroud Pants",
+      "profesion": "Peletería",
+      "calidad": "rare",
+      "personajes": [
+        "Kroketa Torreja"
+      ]
+    },
+    {
       "nombre": "Supple Scorpid Boots",
       "profesion": "Peletería",
       "calidad": "uncommon",
@@ -14200,7 +14258,8 @@
       "profesion": "Peletería",
       "calidad": "uncommon",
       "personajes": [
-        "Edoras Duskranger"
+        "Edoras Duskranger",
+        "Kroketa Torreja"
       ]
     },
     {
@@ -14557,7 +14616,8 @@
       "profesion": "Peletería",
       "calidad": "rare",
       "personajes": [
-        "Aurelio Amador"
+        "Aurelio Amador",
+        "Kroketa Torreja"
       ]
     },
     {
@@ -14612,9 +14672,18 @@
         "Aurelio Amador",
         "Edoras Duskranger",
         "Ildaren Belisar",
+        "Kroketa Torreja",
         "Manelhon Gargon",
         "Palmira Natblida",
         "Runa Ruina"
+      ]
+    },
+    {
+      "nombre": "Wicked Leather Headband",
+      "profesion": "Peletería",
+      "calidad": "uncommon",
+      "personajes": [
+        "Kroketa Torreja"
       ]
     },
     {

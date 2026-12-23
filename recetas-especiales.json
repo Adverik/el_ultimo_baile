@@ -526,6 +526,10 @@
           "clase": "warrior"
         },
         {
+          "n": "Españoleitor Españoleitor",
+          "clase": "warrior"
+        },
+        {
           "n": "Althez Sendagris",
           "clase": "paladin"
         },
@@ -535,10 +539,6 @@
         },
         {
           "n": "Llamas Xx",
-          "clase": "warrior"
-        },
-        {
-          "n": "Españoleitor Españoleitor",
           "clase": "warrior"
         },
         {
@@ -609,11 +609,11 @@
           "clase": "warrior"
         },
         {
-          "n": "Llamas Xx",
+          "n": "Españoleitor Españoleitor",
           "clase": "warrior"
         },
         {
-          "n": "Españoleitor Españoleitor",
+          "n": "Llamas Xx",
           "clase": "warrior"
         },
         {
@@ -689,11 +689,11 @@
           "clase": "warrior"
         },
         {
-          "n": "Llamas Xx",
+          "n": "Españoleitor Españoleitor",
           "clase": "warrior"
         },
         {
-          "n": "Españoleitor Españoleitor",
+          "n": "Llamas Xx",
           "clase": "warrior"
         },
         {
@@ -763,6 +763,54 @@
       ]
     },
     {
+      "id": 54758,
+      "n": "Botas de oficial",
+      "q": "rare",
+      "ico": "457761",
+      "reac": [
+        [
+          "Lingote de acero",
+          4
+        ],
+        [
+          "Piedra de pulir pesada",
+          4
+        ],
+        [
+          "Jade",
+          4
+        ]
+      ],
+      "obj": {
+        "arm": "330 armadura",
+        "id": 250546,
+        "ilvl": 45,
+        "lig": "Se liga al recogerlo",
+        "n": "Botas de oficial",
+        "q": "rare",
+        "ranura": "Pies",
+        "req": 40,
+        "stats": [
+          "+7 agilidad",
+          "+13 fuerza",
+          "+9 aguante"
+        ],
+        "sub": "Placas",
+        "venta": [
+          "0",
+          "33",
+          "21"
+        ]
+      },
+      "profesion": "Herrería",
+      "personajes": [
+        {
+          "n": "Españoleitor Españoleitor",
+          "clase": "warrior"
+        }
+      ]
+    },
+    {
       "id": 54761,
       "n": "Botas de prefecto",
       "q": "rare",
@@ -807,6 +855,10 @@
       "personajes": [
         {
           "n": "Coloso Tempestad",
+          "clase": "warrior"
+        },
+        {
+          "n": "Españoleitor Españoleitor",
           "clase": "warrior"
         }
       ]
@@ -1131,11 +1183,11 @@
           "clase": "warrior"
         },
         {
-          "n": "Espartaco Gladiador",
+          "n": "Españoleitor Españoleitor",
           "clase": "warrior"
         },
         {
-          "n": "Españoleitor Españoleitor",
+          "n": "Espartaco Gladiador",
           "clase": "warrior"
         }
       ]
@@ -1243,15 +1295,15 @@
           "clase": "warrior"
         },
         {
+          "n": "Españoleitor Españoleitor",
+          "clase": "warrior"
+        },
+        {
           "n": "Espartaco Gladiador",
           "clase": "warrior"
         },
         {
           "n": "Llamas Xx",
-          "clase": "warrior"
-        },
-        {
-          "n": "Españoleitor Españoleitor",
           "clase": "warrior"
         },
         {
@@ -1307,11 +1359,11 @@
           "clase": "warrior"
         },
         {
-          "n": "Llamas Xx",
+          "n": "Españoleitor Españoleitor",
           "clase": "warrior"
         },
         {
-          "n": "Españoleitor Españoleitor",
+          "n": "Llamas Xx",
           "clase": "warrior"
         },
         {
@@ -1427,15 +1479,15 @@
           "clase": "warrior"
         },
         {
+          "n": "Españoleitor Españoleitor",
+          "clase": "warrior"
+        },
+        {
           "n": "Althez Sendagris",
           "clase": "paladin"
         },
         {
           "n": "Llamas Xx",
-          "clase": "warrior"
-        },
-        {
-          "n": "Españoleitor Españoleitor",
           "clase": "warrior"
         },
         {
@@ -1797,6 +1849,10 @@
         {
           "n": "Coloso Tempestad",
           "clase": "warrior"
+        },
+        {
+          "n": "Españoleitor Españoleitor",
+          "clase": "warrior"
         }
       ]
     },
@@ -1997,6 +2053,10 @@
         {
           "n": "Khyoraku Shunsui",
           "clase": "warrior"
+        },
+        {
+          "n": "Españoleitor Españoleitor",
+          "clase": "warrior"
         }
       ]
     },
@@ -2050,6 +2110,10 @@
         {
           "n": "Diina Luminis",
           "clase": "paladin"
+        },
+        {
+          "n": "Españoleitor Españoleitor",
+          "clase": "warrior"
         }
       ]
     },
@@ -2152,11 +2216,11 @@
       "profesion": "Herrería",
       "personajes": [
         {
-          "n": "Espartaco Gladiador",
+          "n": "Españoleitor Españoleitor",
           "clase": "warrior"
         },
         {
-          "n": "Españoleitor Españoleitor",
+          "n": "Espartaco Gladiador",
           "clase": "warrior"
         }
       ]
@@ -2331,15 +2395,15 @@
           "clase": "warrior"
         },
         {
+          "n": "Españoleitor Españoleitor",
+          "clase": "warrior"
+        },
+        {
           "n": "Althez Sendagris",
           "clase": "paladin"
         },
         {
           "n": "Llamas Xx",
-          "clase": "warrior"
-        },
-        {
-          "n": "Españoleitor Españoleitor",
           "clase": "warrior"
         },
         {
@@ -2405,6 +2469,10 @@
       "personajes": [
         {
           "n": "Coloso Tempestad",
+          "clase": "warrior"
+        },
+        {
+          "n": "Españoleitor Españoleitor",
           "clase": "warrior"
         }
       ]
@@ -3407,6 +3475,10 @@
           "clase": "rogue"
         },
         {
+          "n": "Kroketa Torreja",
+          "clase": "druid"
+        },
+        {
           "n": "Aurelio Amador",
           "clase": "rogue"
         },
@@ -3416,10 +3488,6 @@
         },
         {
           "n": "Aelah Ventocaso",
-          "clase": "druid"
-        },
-        {
-          "n": "Kroketa Torreja",
           "clase": "druid"
         },
         {
@@ -3707,15 +3775,15 @@
           "clase": "rogue"
         },
         {
+          "n": "Kroketa Torreja",
+          "clase": "druid"
+        },
+        {
           "n": "Palmira Natblida",
           "clase": "rogue"
         },
         {
           "n": "Aelah Ventocaso",
-          "clase": "druid"
-        },
-        {
-          "n": "Kroketa Torreja",
           "clase": "druid"
         },
         {
@@ -4031,15 +4099,15 @@
           "clase": "rogue"
         },
         {
+          "n": "Kroketa Torreja",
+          "clase": "druid"
+        },
+        {
           "n": "Palmira Natblida",
           "clase": "rogue"
         },
         {
           "n": "Aelah Ventocaso",
-          "clase": "druid"
-        },
-        {
-          "n": "Kroketa Torreja",
           "clase": "druid"
         },
         {
@@ -4172,15 +4240,15 @@
           "clase": "rogue"
         },
         {
+          "n": "Kroketa Torreja",
+          "clase": "druid"
+        },
+        {
           "n": "Palmira Natblida",
           "clase": "rogue"
         },
         {
           "n": "Aelah Ventocaso",
-          "clase": "druid"
-        },
-        {
-          "n": "Kroketa Torreja",
           "clase": "druid"
         },
         {
@@ -4245,15 +4313,15 @@
           "clase": "shaman"
         },
         {
+          "n": "Kroketa Torreja",
+          "clase": "druid"
+        },
+        {
           "n": "Palmira Natblida",
           "clase": "rogue"
         },
         {
           "n": "Aelah Ventocaso",
-          "clase": "druid"
-        },
-        {
-          "n": "Kroketa Torreja",
           "clase": "druid"
         },
         {
@@ -4323,15 +4391,15 @@
           "clase": "shaman"
         },
         {
+          "n": "Kroketa Torreja",
+          "clase": "druid"
+        },
+        {
           "n": "Palmira Natblida",
           "clase": "rogue"
         },
         {
           "n": "Aelah Ventocaso",
-          "clase": "druid"
-        },
-        {
-          "n": "Kroketa Torreja",
           "clase": "druid"
         },
         {
@@ -4396,15 +4464,15 @@
           "clase": "shaman"
         },
         {
+          "n": "Kroketa Torreja",
+          "clase": "druid"
+        },
+        {
           "n": "Palmira Natblida",
           "clase": "rogue"
         },
         {
           "n": "Aelah Ventocaso",
-          "clase": "druid"
-        },
-        {
-          "n": "Kroketa Torreja",
           "clase": "druid"
         },
         {
@@ -4469,15 +4537,15 @@
           "clase": "shaman"
         },
         {
+          "n": "Kroketa Torreja",
+          "clase": "druid"
+        },
+        {
           "n": "Palmira Natblida",
           "clase": "rogue"
         },
         {
           "n": "Aelah Ventocaso",
-          "clase": "druid"
-        },
-        {
-          "n": "Kroketa Torreja",
           "clase": "druid"
         },
         {
@@ -4546,6 +4614,10 @@
           "clase": "rogue"
         },
         {
+          "n": "Kroketa Torreja",
+          "clase": "druid"
+        },
+        {
           "n": "Aurelio Amador",
           "clase": "rogue"
         },
@@ -4555,10 +4627,6 @@
         },
         {
           "n": "Aelah Ventocaso",
-          "clase": "druid"
-        },
-        {
-          "n": "Kroketa Torreja",
           "clase": "druid"
         },
         {
@@ -4618,15 +4686,15 @@
           "clase": "hunter"
         },
         {
+          "n": "Kroketa Torreja",
+          "clase": "druid"
+        },
+        {
           "n": "Palmira Natblida",
           "clase": "rogue"
         },
         {
           "n": "Aelah Ventocaso",
-          "clase": "druid"
-        },
-        {
-          "n": "Kroketa Torreja",
           "clase": "druid"
         },
         {
@@ -4740,6 +4808,10 @@
       "profesion": "Peletería",
       "personajes": [
         {
+          "n": "Kroketa Torreja",
+          "clase": "druid"
+        },
+        {
           "n": "Aurelio Amador",
           "clase": "rogue"
         }
@@ -4840,6 +4912,10 @@
         {
           "n": "Ildaren Belisar",
           "clase": "rogue"
+        },
+        {
+          "n": "Kroketa Torreja",
+          "clase": "druid"
         }
       ]
     },
@@ -5352,6 +5428,10 @@
           "clase": "shaman"
         },
         {
+          "n": "Kroketa Torreja",
+          "clase": "druid"
+        },
+        {
           "n": "Aurelio Amador",
           "clase": "rogue"
         },
@@ -5361,10 +5441,6 @@
         },
         {
           "n": "Aelah Ventocaso",
-          "clase": "druid"
-        },
-        {
-          "n": "Kroketa Torreja",
           "clase": "druid"
         },
         {
@@ -5666,6 +5742,62 @@
       "personajes": [
         {
           "n": "Correncueros Pepelchorra",
+          "clase": "shaman"
+        }
+      ]
+    },
+    {
+      "id": 12699,
+      "n": "Manto dorado del Alba",
+      "q": "rare",
+      "ico": "135057",
+      "reac": [
+        [
+          "Cuero encantado",
+          8
+        ],
+        [
+          "Esencia viva",
+          4
+        ],
+        [
+          "Piedra guardián",
+          4
+        ],
+        [
+          "Pellejo basto curado",
+          2
+        ],
+        [
+          "Hilo rúnico",
+          2
+        ]
+      ],
+      "obj": {
+        "arm": "129 armadura",
+        "id": 19058,
+        "ilvl": 61,
+        "lig": "Se liga al equiparlo",
+        "n": "Manto dorado del Alba",
+        "q": "rare",
+        "ranura": "Hombro",
+        "req": 56,
+        "stats": [
+          "+11 agilidad",
+          "+13 fuerza",
+          "+20 aguante"
+        ],
+        "sub": "Cuero",
+        "venta": [
+          "2",
+          "18",
+          "45"
+        ]
+      },
+      "profesion": "Peletería",
+      "personajes": [
+        {
+          "n": "Manelhon Gargon",
           "clase": "shaman"
         }
       ]
@@ -5989,6 +6121,57 @@
       ]
     },
     {
+      "id": 10774,
+      "n": "Pantalones velotormenta",
+      "q": "rare",
+      "ico": "134589",
+      "reac": [
+        [
+          "Cuero basto",
+          16
+        ],
+        [
+          "Esencia de agua",
+          2
+        ],
+        [
+          "Esencia de aire",
+          2
+        ],
+        [
+          "Hilo rúnico",
+          1
+        ]
+      ],
+      "obj": {
+        "arm": "138 armadura",
+        "id": 15057,
+        "ilvl": 55,
+        "lig": "Se liga al equiparlo",
+        "n": "Pantalones Velotormenta",
+        "q": "rare",
+        "ranura": "Piernas",
+        "req": 50,
+        "stats": [
+          "+12 esquivar",
+          "+28 golpe crítico"
+        ],
+        "sub": "Cuero",
+        "venta": [
+          "1",
+          "87",
+          "28"
+        ]
+      },
+      "profesion": "Peletería",
+      "personajes": [
+        {
+          "n": "Kroketa Torreja",
+          "clase": "druid"
+        }
+      ]
+    },
+    {
       "id": 5702,
       "n": "Peto de escamas de dragón",
       "q": "rare",
@@ -6210,12 +6393,12 @@
       "profesion": "Peletería",
       "personajes": [
         {
-          "n": "Aurelio Amador",
-          "clase": "rogue"
-        },
-        {
           "n": "Kroketa Torreja",
           "clase": "druid"
+        },
+        {
+          "n": "Aurelio Amador",
+          "clase": "rogue"
         }
       ]
     },
@@ -6585,15 +6768,15 @@
           "clase": "rogue"
         },
         {
+          "n": "Kroketa Torreja",
+          "clase": "druid"
+        },
+        {
           "n": "Palmira Natblida",
           "clase": "rogue"
         },
         {
           "n": "Aelah Ventocaso",
-          "clase": "druid"
-        },
-        {
-          "n": "Kroketa Torreja",
           "clase": "druid"
         },
         {
@@ -6885,15 +7068,15 @@
           "clase": "rogue"
         },
         {
+          "n": "Kroketa Torreja",
+          "clase": "druid"
+        },
+        {
           "n": "Palmira Natblida",
           "clase": "rogue"
         },
         {
           "n": "Aelah Ventocaso",
-          "clase": "druid"
-        },
-        {
-          "n": "Kroketa Torreja",
           "clase": "druid"
         },
         {
