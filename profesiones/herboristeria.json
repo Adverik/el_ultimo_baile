@@ -55,7 +55,7 @@
       "personaje": "Genethika Brisaveloz",
       "clase": "hunter",
       "raider": false,
-      "nivel": 267,
+      "nivel": 284,
       "max": 300,
       "pct": 33
     },
@@ -76,6 +76,14 @@
       "pct": 33
     },
     {
+      "personaje": "Vamagu Xysy",
+      "clase": "druid",
+      "raider": false,
+      "nivel": 181,
+      "max": 225,
+      "pct": 33
+    },
+    {
       "personaje": "Reaper Dead",
       "clase": "paladin",
       "raider": false,
@@ -84,18 +92,10 @@
       "pct": 33
     },
     {
-      "personaje": "Vamagu Xysy",
-      "clase": "druid",
-      "raider": false,
-      "nivel": 177,
-      "max": 225,
-      "pct": 33
-    },
-    {
       "personaje": "Miestic Diley",
       "clase": "druid",
       "raider": false,
-      "nivel": 174,
+      "nivel": 177,
       "max": 225,
       "pct": 33
     },
@@ -124,18 +124,18 @@
       "pct": 33
     },
     {
-      "personaje": "Aynita Again",
-      "clase": "hunter",
+      "personaje": "Larä Craft",
+      "clase": "mage",
       "raider": false,
-      "nivel": 40,
+      "nivel": 42,
       "max": 75,
       "pct": 33
     },
     {
-      "personaje": "Larä Craft",
-      "clase": "mage",
+      "personaje": "Aynita Again",
+      "clase": "hunter",
       "raider": false,
-      "nivel": 38,
+      "nivel": 40,
       "max": 75,
       "pct": 33
     },

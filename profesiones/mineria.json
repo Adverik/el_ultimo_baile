@@ -111,7 +111,7 @@
       "personaje": "Samael Thallanor",
       "clase": "hunter",
       "raider": true,
-      "nivel": 232,
+      "nivel": 233,
       "max": 300,
       "pct": 53
     },
@@ -127,7 +127,7 @@
       "personaje": "Tommy Durum",
       "clase": "druid",
       "raider": false,
-      "nivel": 224,
+      "nivel": 225,
       "max": 225,
       "pct": 12
     },

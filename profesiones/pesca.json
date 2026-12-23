@@ -228,6 +228,14 @@
       "pct": 33
     },
     {
+      "personaje": "Miestic Diley",
+      "clase": "druid",
+      "raider": false,
+      "nivel": 129,
+      "max": 150,
+      "pct": 33
+    },
+    {
       "personaje": "Breezy Reaver",
       "clase": "shaman",
       "raider": false,
@@ -240,14 +248,6 @@
       "clase": "paladin",
       "raider": false,
       "nivel": 120,
-      "max": 150,
-      "pct": 33
-    },
-    {
-      "personaje": "Miestic Diley",
-      "clase": "druid",
-      "raider": false,
-      "nivel": 118,
       "max": 150,
       "pct": 33
     },
@@ -356,6 +356,14 @@
       "pct": 33
     },
     {
+      "personaje": "Krasher Enanodeastro",
+      "clase": "paladin",
+      "raider": false,
+      "nivel": 15,
+      "max": 75,
+      "pct": 0
+    },
+    {
       "personaje": "Blind Minds",
       "clase": "priest",
       "raider": true,
@@ -368,14 +376,6 @@
       "clase": "paladin",
       "raider": false,
       "nivel": 13,
-      "max": 75,
-      "pct": 0
-    },
-    {
-      "personaje": "Krasher Enanodeastro",
-      "clase": "paladin",
-      "raider": false,
-      "nivel": 10,
       "max": 75,
       "pct": 0
     },

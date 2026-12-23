@@ -99,8 +99,8 @@
       "profesiones": [
         {
           "nombre": "Sastrería",
-          "nivel": 206,
-          "max": 225
+          "nivel": 215,
+          "max": 300
         },
         {
           "nombre": "Encantamiento",
@@ -109,7 +109,7 @@
         },
         {
           "nombre": "Cocina",
-          "nivel": 265,
+          "nivel": 280,
           "max": 300
         },
         {
@@ -952,7 +952,7 @@
         },
         {
           "nombre": "Herboristería",
-          "nivel": 267,
+          "nivel": 284,
           "max": 300
         },
         {
@@ -1220,22 +1220,22 @@
         },
         {
           "nombre": "Herrería",
-          "nivel": 45,
+          "nivel": 52,
           "max": 75
         },
         {
           "nombre": "Cocina",
-          "nivel": 20,
+          "nivel": 21,
           "max": 75
         },
         {
           "nombre": "Pesca",
-          "nivel": 10,
+          "nivel": 15,
           "max": 75
         },
         {
           "nombre": "Primeros auxilios",
-          "nivel": 25,
+          "nivel": 30,
           "max": 75
         }
       ]
@@ -1316,7 +1316,7 @@
         },
         {
           "nombre": "Herboristería",
-          "nivel": 38,
+          "nivel": 42,
           "max": 75
         },
         {
@@ -1375,7 +1375,7 @@
         },
         {
           "nombre": "Herrería",
-          "nivel": 214,
+          "nivel": 235,
           "max": 300
         },
         {
@@ -1498,22 +1498,22 @@
       "profesiones": [
         {
           "nombre": "Alquimia",
-          "nivel": 109,
+          "nivel": 110,
           "max": 150
         },
         {
           "nombre": "Herboristería",
-          "nivel": 174,
+          "nivel": 177,
           "max": 225
         },
         {
           "nombre": "Cocina",
-          "nivel": 176,
+          "nivel": 179,
           "max": 225
         },
         {
           "nombre": "Pesca",
-          "nivel": 118,
+          "nivel": 129,
           "max": 150
         },
         {
@@ -1714,17 +1714,17 @@
       "profesiones": [
         {
           "nombre": "Peletería",
-          "nivel": 153,
+          "nivel": 155,
           "max": 225
         },
         {
           "nombre": "Desuello",
-          "nivel": 218,
+          "nivel": 222,
           "max": 300
         },
         {
           "nombre": "Cocina",
-          "nivel": 167,
+          "nivel": 183,
           "max": 225
         },
         {
@@ -1815,7 +1815,7 @@
         },
         {
           "nombre": "Minería",
-          "nivel": 232,
+          "nivel": 233,
           "max": 300
         },
         {
@@ -2142,7 +2142,7 @@
       "profesiones": [
         {
           "nombre": "Minería",
-          "nivel": 224,
+          "nivel": 225,
           "max": 225
         },
         {
@@ -2174,7 +2174,7 @@
         },
         {
           "nombre": "Herboristería",
-          "nivel": 177,
+          "nivel": 181,
           "max": 225
         },
         {
@@ -2576,6 +2576,7 @@
       "calidad": "common",
       "personajes": [
         "Fran Furion",
+        "Layrela Rondanit",
         "Sugar Papy"
       ]
     },
@@ -2836,6 +2837,7 @@
       "profesion": "Alquimia",
       "calidad": "common",
       "personajes": [
+        "Layrela Rondanit",
         "Sugar Papy"
       ]
     },
@@ -2888,6 +2890,7 @@
       "profesion": "Alquimia",
       "calidad": "common",
       "personajes": [
+        "Layrela Rondanit",
         "Sugar Papy"
       ]
     },
@@ -2965,6 +2968,7 @@
       "calidad": "common",
       "personajes": [
         "Betadine Pervinox",
+        "Layrela Rondanit",
         "Sugar Papy"
       ]
     },
@@ -3035,6 +3039,14 @@
       "personajes": [
         "Layrela Rondanit",
         "Sugar Papy"
+      ]
+    },
+    {
+      "nombre": "Greater Nature Protection Potion",
+      "profesion": "Alquimia",
+      "calidad": "common",
+      "personajes": [
+        "Layrela Rondanit"
       ]
     },
     {
@@ -3173,6 +3185,7 @@
       "calidad": "common",
       "personajes": [
         "Betadine Pervinox",
+        "Layrela Rondanit",
         "Sugar Papy"
       ]
     },
@@ -3354,6 +3367,7 @@
         "Betadine Pervinox",
         "Dio Hotmetal",
         "Fran Furion",
+        "Layrela Rondanit",
         "Sugar Papy",
         "Vamagu Xysy"
       ]
@@ -3901,6 +3915,7 @@
         "Ildaren Belisar",
         "Kroketa Torreja",
         "Miestic Diley",
+        "Rosaleda Malaguista",
         "Samael Thallanor"
       ]
     },
@@ -5682,6 +5697,7 @@
         "Miakkes Shadowbow",
         "Miestic Diley",
         "Palmira Natblida",
+        "Rosaleda Malaguista",
         "Samael Thallanor",
         "Shiru Vangelist",
         "Sugar Papy",
@@ -8777,6 +8793,7 @@
         "Diina Luminis",
         "Españoleitor Españoleitor",
         "Khyoraku Shunsui",
+        "Llamas Xx",
         "Miakkes Shadowbow"
       ]
     },
@@ -8790,6 +8807,7 @@
         "Diina Luminis",
         "Españoleitor Españoleitor",
         "Khyoraku Shunsui",
+        "Llamas Xx",
         "Miakkes Shadowbow"
       ]
     },
@@ -8802,6 +8820,7 @@
         "Diina Luminis",
         "Españoleitor Españoleitor",
         "Khyoraku Shunsui",
+        "Llamas Xx",
         "Miakkes Shadowbow"
       ]
     },
@@ -8827,6 +8846,7 @@
         "Farhan Ironbeard",
         "Hugo Forjaluz",
         "Khyoraku Shunsui",
+        "Krasher Enanodeastro",
         "Llamas Xx",
         "Tharindel Magnaluz"
       ]
@@ -8864,6 +8884,7 @@
         "Farhan Ironbeard",
         "Hugo Forjaluz",
         "Khyoraku Shunsui",
+        "Krasher Enanodeastro",
         "Llamas Xx",
         "Tharindel Magnaluz"
       ]
@@ -9161,6 +9182,7 @@
         "Farhan Ironbeard",
         "Hugo Forjaluz",
         "Khyoraku Shunsui",
+        "Krasher Enanodeastro",
         "Llamas Xx",
         "Tharindel Magnaluz"
       ]
@@ -9802,6 +9824,7 @@
       "personajes": [
         "Coloso Tempestad",
         "Espartaco Gladiador",
+        "Krasher Enanodeastro",
         "Tharindel Magnaluz"
       ]
     },
@@ -9904,6 +9927,7 @@
         "Farhan Ironbeard",
         "Hugo Forjaluz",
         "Khyoraku Shunsui",
+        "Krasher Enanodeastro",
         "Llamas Xx",
         "Miakkes Shadowbow",
         "Tharindel Magnaluz"
@@ -10327,6 +10351,7 @@
         "Farhan Ironbeard",
         "Hugo Forjaluz",
         "Khyoraku Shunsui",
+        "Krasher Enanodeastro",
         "Llamas Xx",
         "Tharindel Magnaluz"
       ]
@@ -16043,6 +16068,7 @@
       "profesion": "Sastrería",
       "calidad": "uncommon",
       "personajes": [
+        "Archi Amnesia",
         "Bartolo Tololo",
         "Dum Bo",
         "Finn Felagund",
@@ -16074,6 +16100,7 @@
       "profesion": "Sastrería",
       "calidad": "uncommon",
       "personajes": [
+        "Archi Amnesia",
         "Bartolo Tololo",
         "Dum Bo",
         "Finn Felagund",
@@ -16122,6 +16149,7 @@
       "profesion": "Sastrería",
       "calidad": "uncommon",
       "personajes": [
+        "Archi Amnesia",
         "Bartolo Tololo",
         "Dum Bo",
         "Finn Felagund",
@@ -16287,6 +16315,7 @@
       "profesion": "Sastrería",
       "calidad": "common",
       "personajes": [
+        "Archi Amnesia",
         "Bartolo Tololo",
         "Dum Bo",
         "Finn Felagund",
@@ -16472,6 +16501,7 @@
       "profesion": "Sastrería",
       "calidad": "uncommon",
       "personajes": [
+        "Archi Amnesia",
         "Bartolo Tololo",
         "Dum Bo",
         "Finn Felagund",
@@ -16654,6 +16684,7 @@
       "profesion": "Sastrería",
       "calidad": "rare",
       "personajes": [
+        "Archi Amnesia",
         "Bartolo Tololo",
         "Dum Bo",
         "Finn Felagund",
@@ -17863,6 +17894,7 @@
       "profesion": "Sastrería",
       "calidad": "common",
       "personajes": [
+        "Archi Amnesia",
         "Bartolo Tololo",
         "Dum Bo",
         "Finn Felagund",
@@ -18067,7 +18099,8 @@
       "calidad": "uncommon",
       "personajes": [
         "Dum Bo",
-        "Finn Felagund"
+        "Finn Felagund",
+        "Vichyssoise Velon"
       ]
     },
     {
@@ -18076,7 +18109,8 @@
       "calidad": "uncommon",
       "personajes": [
         "Dum Bo",
-        "Finn Felagund"
+        "Finn Felagund",
+        "Vichyssoise Velon"
       ]
     },
     {
@@ -18124,7 +18158,8 @@
       "calidad": "uncommon",
       "personajes": [
         "Dum Bo",
-        "Finn Felagund"
+        "Finn Felagund",
+        "Vichyssoise Velon"
       ]
     },
     {
@@ -18256,6 +18291,7 @@
       "profesion": "Sastrería",
       "calidad": "common",
       "personajes": [
+        "Archi Amnesia",
         "Bartolo Tololo",
         "Dum Bo",
         "Finn Felagund",
