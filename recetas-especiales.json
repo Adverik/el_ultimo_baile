@@ -1,5 +1,5 @@
 {
-  "actualizado": "2026-12-22",
+  "actualizado": "2026-12-23",
   "recetas": [
     {
       "id": 55077,
@@ -5230,6 +5230,66 @@
         {
           "n": "Aelah Ventocaso",
           "clase": "druid"
+        }
+      ]
+    },
+    {
+      "id": 55131,
+      "n": "Guantes de cuero de vagador",
+      "q": "rare",
+      "ico": "132956",
+      "reac": [
+        [
+          "Cuero pesado",
+          16
+        ],
+        [
+          "Pellejo pesado curado",
+          2
+        ],
+        [
+          "Pellejo prístino",
+          2
+        ],
+        [
+          "Hilo de seda",
+          2
+        ],
+        [
+          "Seda de araña",
+          2
+        ],
+        [
+          "Cuero prístino",
+          1
+        ]
+      ],
+      "obj": {
+        "arm": "76 armadura",
+        "id": 252525,
+        "ilvl": 40,
+        "lig": "Se liga al recogerlo",
+        "n": "Guantes de cuero de vagador",
+        "q": "rare",
+        "ranura": "Manos",
+        "req": 35,
+        "stats": [
+          "+10 agilidad",
+          "+9 fuerza",
+          "+7 aguante"
+        ],
+        "sub": "Cuero",
+        "venta": [
+          "0",
+          "32",
+          "97"
+        ]
+      },
+      "profesion": "Peletería",
+      "personajes": [
+        {
+          "n": "Ildaren Belisar",
+          "clase": "rogue"
         }
       ]
     },

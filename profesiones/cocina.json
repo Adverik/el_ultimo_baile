@@ -105,7 +105,7 @@
       "raider": true,
       "nivel": 295,
       "max": 300,
-      "pct": 30
+      "pct": 31
     },
     {
       "personaje": "Chaca Choochoo",
@@ -1791,7 +1791,8 @@
             ]
           },
           "quien": [
-            4
+            4,
+            12
           ]
         }
       ]
