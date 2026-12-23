@@ -63,7 +63,7 @@
       "personaje": "Vichyssoise Velon",
       "clase": "priest",
       "raider": false,
-      "nivel": 220,
+      "nivel": 225,
       "max": 225,
       "pct": 24
     },
@@ -1872,7 +1872,8 @@
           "desc": "Encanta de forma permanente una capa para que proporcione 3 p. de agilidad.",
           "quien": [
             1,
-            4
+            4,
+            7
           ]
         },
         {

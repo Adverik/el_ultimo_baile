@@ -10,7 +10,7 @@
     "slug": "cocina",
     "nombre": "Cocina",
     "ico": "133971",
-    "artesanos": 75,
+    "artesanos": 76,
     "total": 132
   },
   {
@@ -31,7 +31,7 @@
     "slug": "herboristeria",
     "nombre": "Herboristería",
     "ico": "136246",
-    "artesanos": 19,
+    "artesanos": 20,
     "total": 3
   },
   {
@@ -52,7 +52,7 @@
     "slug": "mineria",
     "nombre": "Minería",
     "ico": "136248",
-    "artesanos": 26,
+    "artesanos": 27,
     "total": 17
   },
   {
@@ -73,7 +73,7 @@
     "slug": "primeros-auxilios",
     "nombre": "Primeros auxilios",
     "ico": "135966",
-    "artesanos": 59,
+    "artesanos": 60,
     "total": 32
   },
   {

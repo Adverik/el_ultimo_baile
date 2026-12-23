@@ -1,5 +1,5 @@
 {
-  "actualizado": "2026-12-22",
+  "actualizado": "2026-12-23",
   "artesanos": [
     {
       "personaje": "Aelah Ventocaso",
@@ -352,7 +352,7 @@
         },
         {
           "nombre": "Desuello",
-          "nivel": 253,
+          "nivel": 257,
           "max": 300
         },
         {
@@ -721,7 +721,7 @@
       "profesiones": [
         {
           "nombre": "Minería",
-          "nivel": 226,
+          "nivel": 227,
           "max": 300
         },
         {
@@ -1161,7 +1161,7 @@
       "profesiones": [
         {
           "nombre": "Sastrería",
-          "nivel": 241,
+          "nivel": 242,
           "max": 300
         },
         {
@@ -1267,7 +1267,7 @@
         },
         {
           "nombre": "Primeros auxilios",
-          "nivel": 225,
+          "nivel": 240,
           "max": 300
         }
       ]
@@ -1449,7 +1449,7 @@
         },
         {
           "nombre": "Pesca",
-          "nivel": 148,
+          "nivel": 166,
           "max": 225
         },
         {
@@ -1810,12 +1810,12 @@
       "profesiones": [
         {
           "nombre": "Desuello",
-          "nivel": 289,
+          "nivel": 290,
           "max": 300
         },
         {
           "nombre": "Minería",
-          "nivel": 231,
+          "nivel": 232,
           "max": 300
         },
         {
@@ -1825,7 +1825,7 @@
         },
         {
           "nombre": "Pesca",
-          "nivel": 162,
+          "nivel": 163,
           "max": 225
         },
         {
@@ -2233,12 +2233,12 @@
       "profesiones": [
         {
           "nombre": "Sastrería",
-          "nivel": 242,
+          "nivel": 247,
           "max": 300
         },
         {
           "nombre": "Encantamiento",
-          "nivel": 220,
+          "nivel": 225,
           "max": 225
         },
         {
@@ -2248,13 +2248,40 @@
         },
         {
           "nombre": "Pesca",
-          "nivel": 106,
+          "nivel": 109,
           "max": 150
         },
         {
           "nombre": "Primeros auxilios",
           "nivel": 92,
           "max": 150
+        }
+      ]
+    },
+    {
+      "personaje": "Yalaar Mastes",
+      "clase": "druid",
+      "raider": false,
+      "profesiones": [
+        {
+          "nombre": "Minería",
+          "nivel": 11,
+          "max": 75
+        },
+        {
+          "nombre": "Herboristería",
+          "nivel": 75,
+          "max": 75
+        },
+        {
+          "nombre": "Cocina",
+          "nivel": 1,
+          "max": 75
+        },
+        {
+          "nombre": "Primeros auxilios",
+          "nivel": 1,
+          "max": 75
         }
       ]
     }
@@ -3850,7 +3877,8 @@
         "Tommy Durum",
         "Vamagu Xysy",
         "Vaporeta Pizpireta",
-        "Vichyssoise Velon"
+        "Vichyssoise Velon",
+        "Yalaar Mastes"
       ]
     },
     {
@@ -4227,7 +4255,8 @@
         "Tommy Durum",
         "Vamagu Xysy",
         "Vaporeta Pizpireta",
-        "Vichyssoise Velon"
+        "Vichyssoise Velon",
+        "Yalaar Mastes"
       ]
     },
     {
@@ -4954,7 +4983,8 @@
         "Tommy Durum",
         "Vamagu Xysy",
         "Vaporeta Pizpireta",
-        "Vichyssoise Velon"
+        "Vichyssoise Velon",
+        "Yalaar Mastes"
       ]
     },
     {
@@ -5547,7 +5577,8 @@
         "Tommy Durum",
         "Vamagu Xysy",
         "Vaporeta Pizpireta",
-        "Vichyssoise Velon"
+        "Vichyssoise Velon",
+        "Yalaar Mastes"
       ]
     },
     {
@@ -7241,7 +7272,8 @@
       "calidad": "common",
       "personajes": [
         "Finn Felagund",
-        "Kadeharz Apsus"
+        "Kadeharz Apsus",
+        "Vichyssoise Velon"
       ]
     },
     {
@@ -8162,7 +8194,8 @@
         "Black Phanter",
         "Blind Minds",
         "Fitipaldi Sendaumbria",
-        "Larä Craft"
+        "Larä Craft",
+        "Yalaar Mastes"
       ]
     },
     {
@@ -8174,7 +8207,8 @@
         "Black Phanter",
         "Blind Minds",
         "Fitipaldi Sendaumbria",
-        "Larä Craft"
+        "Larä Craft",
+        "Yalaar Mastes"
       ]
     },
     {
@@ -8217,7 +8251,8 @@
         "Sugar Papy",
         "Takkaao Valengri",
         "Tommy Durum",
-        "Vamagu Xysy"
+        "Vamagu Xysy",
+        "Yalaar Mastes"
       ]
     },
     {
@@ -10939,7 +10974,8 @@
       "profesion": "Ingeniería",
       "calidad": "common",
       "personajes": [
-        "Jonaver Legends"
+        "Jonaver Legends",
+        "Tanki Llo"
       ]
     },
     {
@@ -11737,7 +11773,8 @@
       "profesion": "Minería",
       "calidad": "common",
       "personajes": [
-        "Srta Demente"
+        "Srta Demente",
+        "Yalaar Mastes"
       ]
     },
     {
@@ -11834,7 +11871,8 @@
         "Tanki Llo",
         "Tharindel Magnaluz",
         "Tio Richard",
-        "Tommy Durum"
+        "Tommy Durum",
+        "Yalaar Mastes"
       ]
     },
     {
@@ -15338,7 +15376,8 @@
         "Tio Richard",
         "Vamagu Xysy",
         "Vaporeta Pizpireta",
-        "Vichyssoise Velon"
+        "Vichyssoise Velon",
+        "Yalaar Mastes"
       ]
     },
     {
@@ -15449,7 +15488,8 @@
         "Thundrik Volgrim",
         "Tio Richard",
         "Vamagu Xysy",
-        "Vichyssoise Velon"
+        "Vichyssoise Velon",
+        "Yalaar Mastes"
       ]
     },
     {
@@ -16647,6 +16687,14 @@
       ]
     },
     {
+      "nombre": "Earthenweave Leggings",
+      "profesion": "Sastrería",
+      "calidad": "uncommon",
+      "personajes": [
+        "Vichyssoise Velon"
+      ]
+    },
+    {
       "nombre": "Earthenweave Mantle",
       "profesion": "Sastrería",
       "calidad": "uncommon",
@@ -17490,7 +17538,8 @@
       "profesion": "Sastrería",
       "calidad": "common",
       "personajes": [
-        "Dum Bo"
+        "Dum Bo",
+        "Vichyssoise Velon"
       ]
     },
     {
@@ -17772,7 +17821,8 @@
       "profesion": "Sastrería",
       "calidad": "uncommon",
       "personajes": [
-        "Dum Bo"
+        "Dum Bo",
+        "Kadeharz Apsus"
       ]
     },
     {
@@ -18507,7 +18557,8 @@
         "Dum Bo",
         "Finn Felagund",
         "Kadeharz Apsus",
-        "Shiru Vangelist"
+        "Shiru Vangelist",
+        "Vichyssoise Velon"
       ]
     },
     {

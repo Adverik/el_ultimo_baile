@@ -116,6 +116,14 @@
       "pct": 33
     },
     {
+      "personaje": "Manelhon Gargon",
+      "clase": "shaman",
+      "raider": true,
+      "nivel": 166,
+      "max": 225,
+      "pct": 33
+    },
+    {
       "personaje": "Arthas Yevon",
       "clase": "paladin",
       "raider": false,
@@ -124,15 +132,15 @@
       "pct": 33
     },
     {
-      "personaje": "Edoras Duskranger",
+      "personaje": "Samael Thallanor",
       "clase": "hunter",
       "raider": true,
-      "nivel": 162,
+      "nivel": 163,
       "max": 225,
       "pct": 33
     },
     {
-      "personaje": "Samael Thallanor",
+      "personaje": "Edoras Duskranger",
       "clase": "hunter",
       "raider": true,
       "nivel": 162,
@@ -152,14 +160,6 @@
       "clase": "paladin",
       "raider": true,
       "nivel": 156,
-      "max": 225,
-      "pct": 33
-    },
-    {
-      "personaje": "Manelhon Gargon",
-      "clase": "shaman",
-      "raider": true,
-      "nivel": 148,
       "max": 225,
       "pct": 33
     },
@@ -263,7 +263,7 @@
       "personaje": "Vichyssoise Velon",
       "clase": "priest",
       "raider": false,
-      "nivel": 106,
+      "nivel": 109,
       "max": 150,
       "pct": 33
     },

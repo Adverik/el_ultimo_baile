@@ -63,7 +63,7 @@
       "personaje": "Samael Thallanor",
       "clase": "hunter",
       "raider": true,
-      "nivel": 289,
+      "nivel": 290,
       "max": 300,
       "pct": 33
     },
@@ -95,7 +95,7 @@
       "personaje": "Breezy Reaver",
       "clase": "shaman",
       "raider": false,
-      "nivel": 253,
+      "nivel": 257,
       "max": 300,
       "pct": 33
     },

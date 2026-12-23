@@ -31,15 +31,15 @@
       "personaje": "Vichyssoise Velon",
       "clase": "priest",
       "raider": false,
-      "nivel": 242,
+      "nivel": 247,
       "max": 300,
-      "pct": 26
+      "pct": 27
     },
     {
       "personaje": "Kadeharz Apsus",
       "clase": "mage",
       "raider": false,
-      "nivel": 241,
+      "nivel": 242,
       "max": 300,
       "pct": 24
     },
@@ -11357,7 +11357,8 @@
             ]
           },
           "quien": [
-            0
+            0,
+            4
           ]
         },
         {
@@ -12590,7 +12591,9 @@
               "56"
             ]
           },
-          "quien": []
+          "quien": [
+            3
+          ]
         },
         {
           "id": 58384,
@@ -18579,6 +18582,7 @@
           "quien": [
             0,
             1,
+            3,
             4,
             6,
             9
@@ -19256,7 +19260,8 @@
             ]
           },
           "quien": [
-            0
+            0,
+            3
           ]
         },
         {

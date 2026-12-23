@@ -116,6 +116,14 @@
       "pct": 33
     },
     {
+      "personaje": "Yalaar Mastes",
+      "clase": "druid",
+      "raider": false,
+      "nivel": 75,
+      "max": 75,
+      "pct": 33
+    },
+    {
       "personaje": "Aynita Again",
       "clase": "hunter",
       "raider": false,
@@ -202,7 +210,8 @@
             12,
             13,
             14,
-            15
+            15,
+            16
           ]
         },
         {
