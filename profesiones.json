@@ -99,7 +99,7 @@
       "profesiones": [
         {
           "nombre": "Sastrería",
-          "nivel": 215,
+          "nivel": 217,
           "max": 300
         },
         {
@@ -153,7 +153,7 @@
       "profesiones": [
         {
           "nombre": "Minería",
-          "nivel": 201,
+          "nivel": 207,
           "max": 225
         },
         {
@@ -163,12 +163,12 @@
         },
         {
           "nombre": "Cocina",
-          "nivel": 210,
+          "nivel": 216,
           "max": 225
         },
         {
           "nombre": "Pesca",
-          "nivel": 168,
+          "nivel": 173,
           "max": 225
         },
         {
@@ -1247,7 +1247,7 @@
       "profesiones": [
         {
           "nombre": "Peletería",
-          "nivel": 265,
+          "nivel": 267,
           "max": 300
         },
         {
@@ -4126,6 +4126,7 @@
         "Aelah Ventocaso",
         "Althez Sendagris",
         "Archi Amnesia",
+        "Arthas Yevon",
         "Bartolo Tololo",
         "Betadine Pervinox",
         "Chaca Choochoo",
@@ -5296,6 +5297,7 @@
       "profesion": "Cocina",
       "calidad": "common",
       "personajes": [
+        "Archi Amnesia",
         "Bartolo Tololo",
         "Dum Bo",
         "Edoras Duskranger",
@@ -5503,6 +5505,7 @@
       "profesion": "Cocina",
       "calidad": "common",
       "personajes": [
+        "Archi Amnesia",
         "Diina Luminis",
         "Dum Bo",
         "Edoras Duskranger",
@@ -11790,28 +11793,6 @@
       "calidad": "common",
       "personajes": [
         "Althez Sendagris",
-        "Chaca Choochoo",
-        "Coloso Tempestad",
-        "Cuzcu Aker",
-        "Diina Luminis",
-        "Espartaco Gladiador",
-        "Españoleitor Españoleitor",
-        "Flexita Shadowsoul",
-        "Khyoraku Shunsui",
-        "La Pety",
-        "Llamas Xx",
-        "Miakkes Shadowbow",
-        "Mosu Warryn",
-        "Samael Thallanor",
-        "Tanki Llo"
-      ]
-    },
-    {
-      "nombre": "Mining",
-      "profesion": "Minería",
-      "calidad": "common",
-      "personajes": [
-        "Althez Sendagris",
         "Armando Buya",
         "Arthas Yevon",
         "Chaca Choochoo",
@@ -11836,6 +11817,28 @@
         "Tharindel Magnaluz",
         "Tio Richard",
         "Tommy Durum"
+      ]
+    },
+    {
+      "nombre": "Mining",
+      "profesion": "Minería",
+      "calidad": "common",
+      "personajes": [
+        "Althez Sendagris",
+        "Chaca Choochoo",
+        "Coloso Tempestad",
+        "Cuzcu Aker",
+        "Diina Luminis",
+        "Espartaco Gladiador",
+        "Españoleitor Españoleitor",
+        "Flexita Shadowsoul",
+        "Khyoraku Shunsui",
+        "La Pety",
+        "Llamas Xx",
+        "Miakkes Shadowbow",
+        "Mosu Warryn",
+        "Samael Thallanor",
+        "Tanki Llo"
       ]
     },
     {
@@ -18132,6 +18135,7 @@
       "profesion": "Sastrería",
       "calidad": "common",
       "personajes": [
+        "Archi Amnesia",
         "Dum Bo",
         "Finn Felagund",
         "Rhyomen Sukuna",
@@ -18143,6 +18147,7 @@
       "profesion": "Sastrería",
       "calidad": "uncommon",
       "personajes": [
+        "Archi Amnesia",
         "Bartolo Tololo",
         "Dum Bo",
         "Finn Felagund",
