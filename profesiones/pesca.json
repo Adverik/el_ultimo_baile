@@ -127,7 +127,7 @@
       "personaje": "Manelhon Gargon",
       "clase": "shaman",
       "raider": true,
-      "nivel": 166,
+      "nivel": 167,
       "max": 225,
       "pct": 33
     },
@@ -135,7 +135,7 @@
       "personaje": "Samael Thallanor",
       "clase": "hunter",
       "raider": true,
-      "nivel": 163,
+      "nivel": 164,
       "max": 225,
       "pct": 33
     },
@@ -493,6 +493,14 @@
     },
     {
       "personaje": "Tommy Durum",
+      "clase": "druid",
+      "raider": false,
+      "nivel": 1,
+      "max": 75,
+      "pct": 0
+    },
+    {
+      "personaje": "Yalaar Mastes",
       "clase": "druid",
       "raider": false,
       "nivel": 1,

@@ -1,5 +1,5 @@
 {
-  "actualizado": "2026-12-23",
+  "actualizado": "2026-12-24",
   "recetas": [
     {
       "id": 55077,
@@ -127,6 +127,54 @@
         {
           "n": "Manelhon Gargon",
           "clase": "shaman"
+        }
+      ]
+    },
+    {
+      "id": 58898,
+      "n": "Cordón imbuido de maná",
+      "q": "epic",
+      "ico": "132495",
+      "reac": [
+        [
+          "Esencia maleable de la Naturaleza",
+          2
+        ],
+        [
+          "Tela lunar",
+          2
+        ],
+        [
+          "Madeja de paño rúnico",
+          7
+        ]
+      ],
+      "obj": {
+        "arm": "56 armadura",
+        "id": 279267,
+        "ilvl": 65,
+        "lig": "Se liga al equiparlo",
+        "n": "Cordón imbuido de maná",
+        "q": "epic",
+        "ranura": "Cintura",
+        "req": 60,
+        "stats": [
+          "+21 aguante",
+          "+18 espíritu",
+          "+20 Daño Arcano"
+        ],
+        "sub": "Tela",
+        "venta": [
+          "1",
+          "65",
+          "51"
+        ]
+      },
+      "profesion": "Sastrería",
+      "personajes": [
+        {
+          "n": "Dum Bo",
+          "clase": "mage"
         }
       ]
     },
@@ -3507,12 +3555,12 @@
           "clase": "druid"
         },
         {
-          "n": "Rosaleda Malaguista",
-          "clase": "hunter"
-        },
-        {
           "n": "Correncueros Pepelchorra",
           "clase": "shaman"
+        },
+        {
+          "n": "Rosaleda Malaguista",
+          "clase": "hunter"
         },
         {
           "n": "Breezy Reaver",
@@ -3803,12 +3851,12 @@
           "clase": "druid"
         },
         {
-          "n": "Rosaleda Malaguista",
-          "clase": "hunter"
-        },
-        {
           "n": "Correncueros Pepelchorra",
           "clase": "shaman"
+        },
+        {
+          "n": "Rosaleda Malaguista",
+          "clase": "hunter"
         },
         {
           "n": "Breezy Reaver",
@@ -4127,12 +4175,12 @@
           "clase": "druid"
         },
         {
-          "n": "Rosaleda Malaguista",
-          "clase": "hunter"
-        },
-        {
           "n": "Correncueros Pepelchorra",
           "clase": "shaman"
+        },
+        {
+          "n": "Rosaleda Malaguista",
+          "clase": "hunter"
         }
       ]
     },
@@ -5925,6 +5973,10 @@
         {
           "n": "Aelah Ventocaso",
           "clase": "druid"
+        },
+        {
+          "n": "Correncueros Pepelchorra",
+          "clase": "shaman"
         }
       ]
     },
@@ -6718,6 +6770,10 @@
         {
           "n": "Tankesito Khrih",
           "clase": "druid"
+        },
+        {
+          "n": "Correncueros Pepelchorra",
+          "clase": "shaman"
         }
       ]
     },
@@ -6796,12 +6852,12 @@
           "clase": "druid"
         },
         {
-          "n": "Rosaleda Malaguista",
-          "clase": "hunter"
-        },
-        {
           "n": "Correncueros Pepelchorra",
           "clase": "shaman"
+        },
+        {
+          "n": "Rosaleda Malaguista",
+          "clase": "hunter"
         },
         {
           "n": "Breezy Reaver",
@@ -7096,12 +7152,12 @@
           "clase": "druid"
         },
         {
-          "n": "Rosaleda Malaguista",
-          "clase": "hunter"
-        },
-        {
           "n": "Correncueros Pepelchorra",
           "clase": "shaman"
+        },
+        {
+          "n": "Rosaleda Malaguista",
+          "clase": "hunter"
         },
         {
           "n": "Breezy Reaver",
@@ -7176,12 +7232,12 @@
           "clase": "priest"
         },
         {
-          "n": "Señor Ollivander",
-          "clase": "mage"
-        },
-        {
           "n": "Vichyssoise Velon",
           "clase": "priest"
+        },
+        {
+          "n": "Señor Ollivander",
+          "clase": "mage"
         },
         {
           "n": "Kadeharz Apsus",
@@ -7412,12 +7468,12 @@
           "clase": "priest"
         },
         {
-          "n": "Señor Ollivander",
-          "clase": "mage"
-        },
-        {
           "n": "Vichyssoise Velon",
           "clase": "priest"
+        },
+        {
+          "n": "Señor Ollivander",
+          "clase": "mage"
         },
         {
           "n": "Kadeharz Apsus",
@@ -8154,12 +8210,12 @@
           "clase": "priest"
         },
         {
-          "n": "Señor Ollivander",
-          "clase": "mage"
-        },
-        {
           "n": "Vichyssoise Velon",
           "clase": "priest"
+        },
+        {
+          "n": "Señor Ollivander",
+          "clase": "mage"
         },
         {
           "n": "Kadeharz Apsus",
@@ -8259,12 +8315,12 @@
           "clase": "priest"
         },
         {
-          "n": "Señor Ollivander",
-          "clase": "mage"
-        },
-        {
           "n": "Vichyssoise Velon",
           "clase": "priest"
+        },
+        {
+          "n": "Señor Ollivander",
+          "clase": "mage"
         },
         {
           "n": "Kadeharz Apsus",
@@ -8653,12 +8709,12 @@
           "clase": "priest"
         },
         {
-          "n": "Señor Ollivander",
-          "clase": "mage"
-        },
-        {
           "n": "Vichyssoise Velon",
           "clase": "priest"
+        },
+        {
+          "n": "Señor Ollivander",
+          "clase": "mage"
         },
         {
           "n": "Kadeharz Apsus",
@@ -8839,12 +8895,12 @@
       "profesion": "Sastrería",
       "personajes": [
         {
-          "n": "Señor Ollivander",
-          "clase": "mage"
-        },
-        {
           "n": "Vichyssoise Velon",
           "clase": "priest"
+        },
+        {
+          "n": "Señor Ollivander",
+          "clase": "mage"
         }
       ]
     },
@@ -9196,12 +9252,12 @@
           "clase": "priest"
         },
         {
-          "n": "Señor Ollivander",
-          "clase": "mage"
-        },
-        {
           "n": "Vichyssoise Velon",
           "clase": "priest"
+        },
+        {
+          "n": "Señor Ollivander",
+          "clase": "mage"
         },
         {
           "n": "Kadeharz Apsus",
@@ -9509,12 +9565,12 @@
           "clase": "priest"
         },
         {
-          "n": "Señor Ollivander",
-          "clase": "mage"
-        },
-        {
           "n": "Vichyssoise Velon",
           "clase": "priest"
+        },
+        {
+          "n": "Señor Ollivander",
+          "clase": "mage"
         },
         {
           "n": "Kadeharz Apsus",
@@ -9594,12 +9650,12 @@
           "clase": "mage"
         },
         {
-          "n": "Señor Ollivander",
-          "clase": "mage"
-        },
-        {
           "n": "Vichyssoise Velon",
           "clase": "priest"
+        },
+        {
+          "n": "Señor Ollivander",
+          "clase": "mage"
         },
         {
           "n": "Kadeharz Apsus",
@@ -9683,12 +9739,12 @@
           "clase": "priest"
         },
         {
-          "n": "Señor Ollivander",
-          "clase": "mage"
-        },
-        {
           "n": "Vichyssoise Velon",
           "clase": "priest"
+        },
+        {
+          "n": "Señor Ollivander",
+          "clase": "mage"
         },
         {
           "n": "Kadeharz Apsus",
@@ -9776,12 +9832,12 @@
           "clase": "mage"
         },
         {
-          "n": "Señor Ollivander",
-          "clase": "mage"
-        },
-        {
           "n": "Vichyssoise Velon",
           "clase": "priest"
+        },
+        {
+          "n": "Señor Ollivander",
+          "clase": "mage"
         },
         {
           "n": "Kadeharz Apsus",
@@ -9865,12 +9921,12 @@
           "clase": "priest"
         },
         {
-          "n": "Señor Ollivander",
-          "clase": "mage"
-        },
-        {
           "n": "Vichyssoise Velon",
           "clase": "priest"
+        },
+        {
+          "n": "Señor Ollivander",
+          "clase": "mage"
         },
         {
           "n": "Kadeharz Apsus",
@@ -9955,12 +10011,12 @@
           "clase": "priest"
         },
         {
-          "n": "Señor Ollivander",
-          "clase": "mage"
-        },
-        {
           "n": "Vichyssoise Velon",
           "clase": "priest"
+        },
+        {
+          "n": "Señor Ollivander",
+          "clase": "mage"
         },
         {
           "n": "Kadeharz Apsus",
@@ -10044,12 +10100,12 @@
           "clase": "mage"
         },
         {
-          "n": "Señor Ollivander",
-          "clase": "mage"
-        },
-        {
           "n": "Vichyssoise Velon",
           "clase": "priest"
+        },
+        {
+          "n": "Señor Ollivander",
+          "clase": "mage"
         },
         {
           "n": "Kadeharz Apsus",

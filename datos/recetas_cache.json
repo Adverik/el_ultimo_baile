@@ -2767,6 +2767,10 @@
     "calidad": "uncommon",
     "objeto": true
   },
+  "9160": {
+    "calidad": "uncommon",
+    "objeto": true
+  },
   "9161": {
     "calidad": "uncommon",
     "objeto": true
@@ -4897,6 +4901,10 @@
   },
   "58875": {
     "calidad": "uncommon",
+    "objeto": true
+  },
+  "58898": {
+    "calidad": "epic",
     "objeto": true
   },
   "59104": {

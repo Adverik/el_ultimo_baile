@@ -1,5 +1,5 @@
 {
-  "actualizado": "2026-12-23",
+  "actualizado": "2026-12-24",
   "artesanos": [
     {
       "personaje": "Aelah Ventocaso",
@@ -475,12 +475,12 @@
       "profesiones": [
         {
           "nombre": "Peletería",
-          "nivel": 151,
+          "nivel": 200,
           "max": 225
         },
         {
           "nombre": "Desuello",
-          "nivel": 240,
+          "nivel": 256,
           "max": 300
         },
         {
@@ -1188,7 +1188,7 @@
         },
         {
           "nombre": "Herrería",
-          "nivel": 266,
+          "nivel": 271,
           "max": 300
         },
         {
@@ -1449,7 +1449,7 @@
         },
         {
           "nombre": "Pesca",
-          "nivel": 166,
+          "nivel": 167,
           "max": 225
         },
         {
@@ -1810,12 +1810,12 @@
       "profesiones": [
         {
           "nombre": "Desuello",
-          "nivel": 290,
+          "nivel": 293,
           "max": 300
         },
         {
           "nombre": "Minería",
-          "nivel": 233,
+          "nivel": 235,
           "max": 300
         },
         {
@@ -1825,7 +1825,7 @@
         },
         {
           "nombre": "Pesca",
-          "nivel": 163,
+          "nivel": 164,
           "max": 225
         },
         {
@@ -2233,7 +2233,7 @@
       "profesiones": [
         {
           "nombre": "Sastrería",
-          "nivel": 247,
+          "nivel": 251,
           "max": 300
         },
         {
@@ -2265,7 +2265,7 @@
       "profesiones": [
         {
           "nombre": "Minería",
-          "nivel": 11,
+          "nivel": 12,
           "max": 75
         },
         {
@@ -2275,6 +2275,11 @@
         },
         {
           "nombre": "Cocina",
+          "nivel": 1,
+          "max": 75
+        },
+        {
+          "nombre": "Pesca",
           "nivel": 1,
           "max": 75
         },
@@ -2292,7 +2297,8 @@
       "profesion": "Alquimia",
       "calidad": "common",
       "personajes": [
-        "Dio Hotmetal"
+        "Dio Hotmetal",
+        "Layrela Rondanit"
       ]
     },
     {
@@ -5223,6 +5229,7 @@
         "Archi Amnesia",
         "Edoras Duskranger",
         "Flexita Shadowsoul",
+        "Ildaren Belisar",
         "Kroketa Torreja",
         "Layrela Rondanit",
         "Manelhon Gargon",
@@ -5415,6 +5422,7 @@
         "Breezy Reaver",
         "Brujito Doteador",
         "Coloso Tempestad",
+        "Correncueros Pepelchorra",
         "Diina Luminis",
         "Dio Hotmetal",
         "Dum Bo",
@@ -9265,6 +9273,7 @@
       "profesion": "Herrería",
       "calidad": "uncommon",
       "personajes": [
+        "Españoleitor Españoleitor",
         "Khyoraku Shunsui"
       ]
     },
@@ -10387,6 +10396,14 @@
       "calidad": "uncommon",
       "personajes": [
         "Diina Luminis"
+      ]
+    },
+    {
+      "nombre": "Thorium Belt",
+      "profesion": "Herrería",
+      "calidad": "uncommon",
+      "personajes": [
+        "Llamas Xx"
       ]
     },
     {
@@ -12179,6 +12196,7 @@
       "calidad": "uncommon",
       "personajes": [
         "Aelah Ventocaso",
+        "Correncueros Pepelchorra",
         "Edoras Duskranger",
         "Kroketa Torreja",
         "Manelhon Gargon",
@@ -12399,6 +12417,7 @@
       "calidad": "rare",
       "personajes": [
         "Aelah Ventocaso",
+        "Correncueros Pepelchorra",
         "Edoras Duskranger",
         "Palmira Natblida"
       ]
@@ -12514,6 +12533,7 @@
       "personajes": [
         "Aelah Ventocaso",
         "Aurelio Amador",
+        "Correncueros Pepelchorra",
         "Edoras Duskranger",
         "Ildaren Belisar",
         "Kroketa Torreja",
@@ -12729,6 +12749,7 @@
       "calidad": "uncommon",
       "personajes": [
         "Aelah Ventocaso",
+        "Correncueros Pepelchorra",
         "Edoras Duskranger",
         "Kroketa Torreja",
         "Manelhon Gargon",
@@ -12742,6 +12763,7 @@
       "calidad": "uncommon",
       "personajes": [
         "Aelah Ventocaso",
+        "Correncueros Pepelchorra",
         "Edoras Duskranger",
         "Kroketa Torreja",
         "Manelhon Gargon",
@@ -12973,6 +12995,7 @@
       "calidad": "uncommon",
       "personajes": [
         "Aelah Ventocaso",
+        "Correncueros Pepelchorra",
         "Edoras Duskranger",
         "Ildaren Belisar",
         "Kroketa Torreja",
@@ -13026,6 +13049,7 @@
       "calidad": "uncommon",
       "personajes": [
         "Aelah Ventocaso",
+        "Correncueros Pepelchorra",
         "Edoras Duskranger",
         "Kroketa Torreja",
         "Manelhon Gargon",
@@ -13118,6 +13142,7 @@
       "calidad": "uncommon",
       "personajes": [
         "Aelah Ventocaso",
+        "Correncueros Pepelchorra",
         "Edoras Duskranger",
         "Kroketa Torreja",
         "Manelhon Gargon",
@@ -13130,7 +13155,8 @@
       "profesion": "Peletería",
       "calidad": "uncommon",
       "personajes": [
-        "Aelah Ventocaso"
+        "Aelah Ventocaso",
+        "Correncueros Pepelchorra"
       ]
     },
     {
@@ -13139,6 +13165,7 @@
       "calidad": "uncommon",
       "personajes": [
         "Aelah Ventocaso",
+        "Correncueros Pepelchorra",
         "Edoras Duskranger",
         "Ildaren Belisar",
         "Kroketa Torreja",
@@ -13172,6 +13199,7 @@
       "personajes": [
         "Aelah Ventocaso",
         "Aurelio Amador",
+        "Correncueros Pepelchorra",
         "Edoras Duskranger",
         "Ildaren Belisar",
         "Kroketa Torreja",
@@ -13395,6 +13423,7 @@
       "calidad": "common",
       "personajes": [
         "Aelah Ventocaso",
+        "Correncueros Pepelchorra",
         "Ildaren Belisar",
         "Kroketa Torreja",
         "Manelhon Gargon",
@@ -13775,6 +13804,7 @@
       "profesion": "Peletería",
       "calidad": "uncommon",
       "personajes": [
+        "Correncueros Pepelchorra",
         "Ildaren Belisar",
         "Kroketa Torreja",
         "Manelhon Gargon",
@@ -13819,6 +13849,7 @@
       "calidad": "uncommon",
       "personajes": [
         "Aelah Ventocaso",
+        "Correncueros Pepelchorra",
         "Edoras Duskranger",
         "Ildaren Belisar",
         "Kroketa Torreja",
@@ -13883,6 +13914,7 @@
       "personajes": [
         "Aelah Ventocaso",
         "Aurelio Amador",
+        "Correncueros Pepelchorra",
         "Edoras Duskranger",
         "Ildaren Belisar",
         "Kroketa Torreja",
@@ -13928,6 +13960,7 @@
       "personajes": [
         "Aelah Ventocaso",
         "Aurelio Amador",
+        "Correncueros Pepelchorra",
         "Edoras Duskranger",
         "Ildaren Belisar",
         "Kroketa Torreja",
@@ -13987,6 +14020,7 @@
       "calidad": "uncommon",
       "personajes": [
         "Aelah Ventocaso",
+        "Correncueros Pepelchorra",
         "Edoras Duskranger",
         "Kroketa Torreja",
         "Manelhon Gargon",
@@ -14319,6 +14353,7 @@
       "personajes": [
         "Aelah Ventocaso",
         "Aurelio Amador",
+        "Correncueros Pepelchorra",
         "Edoras Duskranger",
         "Ildaren Belisar",
         "Kroketa Torreja",
@@ -14335,6 +14370,7 @@
       "personajes": [
         "Aelah Ventocaso",
         "Aurelio Amador",
+        "Correncueros Pepelchorra",
         "Edoras Duskranger",
         "Ildaren Belisar",
         "Kroketa Torreja",
@@ -14350,6 +14386,7 @@
       "calidad": "uncommon",
       "personajes": [
         "Aelah Ventocaso",
+        "Correncueros Pepelchorra",
         "Edoras Duskranger",
         "Kroketa Torreja",
         "Manelhon Gargon",
@@ -14363,6 +14400,7 @@
       "calidad": "uncommon",
       "personajes": [
         "Aelah Ventocaso",
+        "Correncueros Pepelchorra",
         "Ildaren Belisar",
         "Kroketa Torreja",
         "Manelhon Gargon",
@@ -14400,6 +14438,7 @@
       "profesion": "Peletería",
       "calidad": "rare",
       "personajes": [
+        "Correncueros Pepelchorra",
         "Tankesito Khrih"
       ]
     },
@@ -14544,6 +14583,7 @@
       "calidad": "uncommon",
       "personajes": [
         "Aelah Ventocaso",
+        "Correncueros Pepelchorra",
         "Edoras Duskranger",
         "Kroketa Torreja",
         "Manelhon Gargon",
@@ -14557,6 +14597,7 @@
       "calidad": "uncommon",
       "personajes": [
         "Aelah Ventocaso",
+        "Correncueros Pepelchorra",
         "Edoras Duskranger",
         "Ildaren Belisar",
         "Kroketa Torreja",
@@ -14946,7 +14987,8 @@
         "Thundrik Volgrim",
         "Tio Richard",
         "Tommy Durum",
-        "Vaporeta Pizpireta"
+        "Vaporeta Pizpireta",
+        "Yalaar Mastes"
       ]
     },
     {
@@ -16826,6 +16868,7 @@
       "personajes": [
         "Dum Bo",
         "Finn Felagund",
+        "Kadeharz Apsus",
         "Nimassus Pater",
         "Rhyomen Sukuna",
         "Shiru Vangelist",
@@ -16879,6 +16922,14 @@
       "calidad": "rare",
       "personajes": [
         "Dum Bo"
+      ]
+    },
+    {
+      "nombre": "Felcloth Hood",
+      "profesion": "Sastrería",
+      "calidad": "uncommon",
+      "personajes": [
+        "Kadeharz Apsus"
       ]
     },
     {
@@ -17043,7 +17094,8 @@
       "profesion": "Sastrería",
       "calidad": "uncommon",
       "personajes": [
-        "Dum Bo"
+        "Dum Bo",
+        "Kadeharz Apsus"
       ]
     },
     {
@@ -17649,6 +17701,14 @@
       "personajes": [
         "Dum Bo",
         "Vichyssoise Velon"
+      ]
+    },
+    {
+      "nombre": "Mana-infused Cord",
+      "profesion": "Sastrería",
+      "calidad": "epic",
+      "personajes": [
+        "Dum Bo"
       ]
     },
     {

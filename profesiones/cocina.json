@@ -105,7 +105,7 @@
       "raider": true,
       "nivel": 295,
       "max": 300,
-      "pct": 31
+      "pct": 32
     },
     {
       "personaje": "Chaca Choochoo",
@@ -321,7 +321,7 @@
       "raider": false,
       "nivel": 149,
       "max": 150,
-      "pct": 15
+      "pct": 16
     },
     {
       "personaje": "Tankesito Khrih",
@@ -4371,6 +4371,7 @@
             8,
             9,
             10,
+            12,
             16,
             17,
             18,
@@ -5317,6 +5318,7 @@
             34,
             37,
             38,
+            39,
             41,
             43,
             44,

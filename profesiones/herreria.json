@@ -7,7 +7,7 @@
       "personaje": "Khyoraku Shunsui",
       "clase": "warrior",
       "raider": true,
-      "nivel": 266,
+      "nivel": 271,
       "max": 300,
       "pct": 21
     },
@@ -57,7 +57,7 @@
       "raider": true,
       "nivel": 235,
       "max": 300,
-      "pct": 16
+      "pct": 17
     },
     {
       "personaje": "Espartaco Gladiador",
@@ -15468,7 +15468,8 @@
             ]
           },
           "quien": [
-            0
+            0,
+            3
           ]
         },
         {
@@ -18415,7 +18416,9 @@
               "36"
             ]
           },
-          "quien": []
+          "quien": [
+            6
+          ]
         },
         {
           "id": 9164,

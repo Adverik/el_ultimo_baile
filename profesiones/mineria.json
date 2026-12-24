@@ -111,7 +111,7 @@
       "personaje": "Samael Thallanor",
       "clase": "hunter",
       "raider": true,
-      "nivel": 233,
+      "nivel": 235,
       "max": 300,
       "pct": 53
     },
@@ -204,16 +204,16 @@
       "pct": 12
     },
     {
-      "personaje": "Srta Demente",
-      "clase": "rogue",
+      "personaje": "Yalaar Mastes",
+      "clase": "druid",
       "raider": false,
-      "nivel": 11,
+      "nivel": 12,
       "max": 75,
       "pct": 6
     },
     {
-      "personaje": "Yalaar Mastes",
-      "clase": "druid",
+      "personaje": "Srta Demente",
+      "clase": "rogue",
       "raider": false,
       "nivel": 11,
       "max": 75,

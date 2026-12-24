@@ -63,7 +63,7 @@
       "personaje": "Samael Thallanor",
       "clase": "hunter",
       "raider": true,
-      "nivel": 290,
+      "nivel": 293,
       "max": 300,
       "pct": 33
     },
@@ -103,7 +103,7 @@
       "personaje": "Correncueros Pepelchorra",
       "clase": "shaman",
       "raider": false,
-      "nivel": 240,
+      "nivel": 256,
       "max": 300,
       "pct": 33
     },
