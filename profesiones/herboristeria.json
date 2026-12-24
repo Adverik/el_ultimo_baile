@@ -84,18 +84,18 @@
       "pct": 33
     },
     {
-      "personaje": "Reaper Dead",
-      "clase": "paladin",
+      "personaje": "Miestic Diley",
+      "clase": "druid",
       "raider": false,
       "nivel": 178,
       "max": 225,
       "pct": 33
     },
     {
-      "personaje": "Miestic Diley",
-      "clase": "druid",
+      "personaje": "Reaper Dead",
+      "clase": "paladin",
       "raider": false,
-      "nivel": 177,
+      "nivel": 178,
       "max": 225,
       "pct": 33
     },
@@ -119,15 +119,15 @@
       "personaje": "Yalaar Mastes",
       "clase": "druid",
       "raider": false,
-      "nivel": 75,
-      "max": 75,
+      "nivel": 80,
+      "max": 150,
       "pct": 33
     },
     {
       "personaje": "Larä Craft",
       "clase": "mage",
       "raider": false,
-      "nivel": 42,
+      "nivel": 43,
       "max": 75,
       "pct": 33
     },

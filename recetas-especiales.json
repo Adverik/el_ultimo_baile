@@ -578,12 +578,12 @@
           "clase": "warrior"
         },
         {
-          "n": "Althez Sendagris",
-          "clase": "paladin"
-        },
-        {
           "n": "Llamas Xx",
           "clase": "warrior"
+        },
+        {
+          "n": "Althez Sendagris",
+          "clase": "paladin"
         },
         {
           "n": "Espartaco Gladiador",
@@ -1543,12 +1543,12 @@
           "clase": "warrior"
         },
         {
-          "n": "Althez Sendagris",
-          "clase": "paladin"
-        },
-        {
           "n": "Llamas Xx",
           "clase": "warrior"
+        },
+        {
+          "n": "Althez Sendagris",
+          "clase": "paladin"
         },
         {
           "n": "Arthas Yevon",
@@ -2459,12 +2459,12 @@
           "clase": "warrior"
         },
         {
-          "n": "Althez Sendagris",
-          "clase": "paladin"
-        },
-        {
           "n": "Llamas Xx",
           "clase": "warrior"
+        },
+        {
+          "n": "Althez Sendagris",
+          "clase": "paladin"
         },
         {
           "n": "Hugo Forjaluz",
@@ -7232,15 +7232,15 @@
           "clase": "priest"
         },
         {
+          "n": "Kadeharz Apsus",
+          "clase": "mage"
+        },
+        {
           "n": "Vichyssoise Velon",
           "clase": "priest"
         },
         {
           "n": "Señor Ollivander",
-          "clase": "mage"
-        },
-        {
-          "n": "Kadeharz Apsus",
           "clase": "mage"
         },
         {
@@ -7468,15 +7468,15 @@
           "clase": "priest"
         },
         {
+          "n": "Kadeharz Apsus",
+          "clase": "mage"
+        },
+        {
           "n": "Vichyssoise Velon",
           "clase": "priest"
         },
         {
           "n": "Señor Ollivander",
-          "clase": "mage"
-        },
-        {
-          "n": "Kadeharz Apsus",
           "clase": "mage"
         },
         {
@@ -8210,15 +8210,15 @@
           "clase": "priest"
         },
         {
+          "n": "Kadeharz Apsus",
+          "clase": "mage"
+        },
+        {
           "n": "Vichyssoise Velon",
           "clase": "priest"
         },
         {
           "n": "Señor Ollivander",
-          "clase": "mage"
-        },
-        {
-          "n": "Kadeharz Apsus",
           "clase": "mage"
         },
         {
@@ -8315,15 +8315,15 @@
           "clase": "priest"
         },
         {
+          "n": "Kadeharz Apsus",
+          "clase": "mage"
+        },
+        {
           "n": "Vichyssoise Velon",
           "clase": "priest"
         },
         {
           "n": "Señor Ollivander",
-          "clase": "mage"
-        },
-        {
-          "n": "Kadeharz Apsus",
           "clase": "mage"
         },
         {
@@ -8709,15 +8709,15 @@
           "clase": "priest"
         },
         {
+          "n": "Kadeharz Apsus",
+          "clase": "mage"
+        },
+        {
           "n": "Vichyssoise Velon",
           "clase": "priest"
         },
         {
           "n": "Señor Ollivander",
-          "clase": "mage"
-        },
-        {
-          "n": "Kadeharz Apsus",
           "clase": "mage"
         },
         {
@@ -9013,11 +9013,11 @@
       "profesion": "Sastrería",
       "personajes": [
         {
-          "n": "Señor Ollivander",
+          "n": "Kadeharz Apsus",
           "clase": "mage"
         },
         {
-          "n": "Kadeharz Apsus",
+          "n": "Señor Ollivander",
           "clase": "mage"
         }
       ]
@@ -9075,12 +9075,12 @@
       "profesion": "Sastrería",
       "personajes": [
         {
-          "n": "Vichyssoise Velon",
-          "clase": "priest"
-        },
-        {
           "n": "Kadeharz Apsus",
           "clase": "mage"
+        },
+        {
+          "n": "Vichyssoise Velon",
+          "clase": "priest"
         }
       ]
     },
@@ -9252,15 +9252,15 @@
           "clase": "priest"
         },
         {
+          "n": "Kadeharz Apsus",
+          "clase": "mage"
+        },
+        {
           "n": "Vichyssoise Velon",
           "clase": "priest"
         },
         {
           "n": "Señor Ollivander",
-          "clase": "mage"
-        },
-        {
-          "n": "Kadeharz Apsus",
           "clase": "mage"
         },
         {
@@ -9565,15 +9565,15 @@
           "clase": "priest"
         },
         {
+          "n": "Kadeharz Apsus",
+          "clase": "mage"
+        },
+        {
           "n": "Vichyssoise Velon",
           "clase": "priest"
         },
         {
           "n": "Señor Ollivander",
-          "clase": "mage"
-        },
-        {
-          "n": "Kadeharz Apsus",
           "clase": "mage"
         },
         {
@@ -9650,15 +9650,15 @@
           "clase": "mage"
         },
         {
+          "n": "Kadeharz Apsus",
+          "clase": "mage"
+        },
+        {
           "n": "Vichyssoise Velon",
           "clase": "priest"
         },
         {
           "n": "Señor Ollivander",
-          "clase": "mage"
-        },
-        {
-          "n": "Kadeharz Apsus",
           "clase": "mage"
         },
         {
@@ -9739,15 +9739,15 @@
           "clase": "priest"
         },
         {
+          "n": "Kadeharz Apsus",
+          "clase": "mage"
+        },
+        {
           "n": "Vichyssoise Velon",
           "clase": "priest"
         },
         {
           "n": "Señor Ollivander",
-          "clase": "mage"
-        },
-        {
-          "n": "Kadeharz Apsus",
           "clase": "mage"
         },
         {
@@ -9832,15 +9832,15 @@
           "clase": "mage"
         },
         {
+          "n": "Kadeharz Apsus",
+          "clase": "mage"
+        },
+        {
           "n": "Vichyssoise Velon",
           "clase": "priest"
         },
         {
           "n": "Señor Ollivander",
-          "clase": "mage"
-        },
-        {
-          "n": "Kadeharz Apsus",
           "clase": "mage"
         },
         {
@@ -9921,15 +9921,15 @@
           "clase": "priest"
         },
         {
+          "n": "Kadeharz Apsus",
+          "clase": "mage"
+        },
+        {
           "n": "Vichyssoise Velon",
           "clase": "priest"
         },
         {
           "n": "Señor Ollivander",
-          "clase": "mage"
-        },
-        {
-          "n": "Kadeharz Apsus",
           "clase": "mage"
         },
         {
@@ -10011,15 +10011,15 @@
           "clase": "priest"
         },
         {
+          "n": "Kadeharz Apsus",
+          "clase": "mage"
+        },
+        {
           "n": "Vichyssoise Velon",
           "clase": "priest"
         },
         {
           "n": "Señor Ollivander",
-          "clase": "mage"
-        },
-        {
-          "n": "Kadeharz Apsus",
           "clase": "mage"
         },
         {
@@ -10100,15 +10100,15 @@
           "clase": "mage"
         },
         {
+          "n": "Kadeharz Apsus",
+          "clase": "mage"
+        },
+        {
           "n": "Vichyssoise Velon",
           "clase": "priest"
         },
         {
           "n": "Señor Ollivander",
-          "clase": "mage"
-        },
-        {
-          "n": "Kadeharz Apsus",
           "clase": "mage"
         },
         {

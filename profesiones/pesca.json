@@ -103,7 +103,7 @@
       "personaje": "Llamas Xx",
       "clase": "warrior",
       "raider": true,
-      "nivel": 185,
+      "nivel": 186,
       "max": 225,
       "pct": 33
     },
@@ -196,6 +196,14 @@
       "pct": 33
     },
     {
+      "personaje": "Miestic Diley",
+      "clase": "druid",
+      "raider": false,
+      "nivel": 136,
+      "max": 150,
+      "pct": 33
+    },
+    {
       "personaje": "Flexita Shadowsoul",
       "clase": "hunter",
       "raider": false,
@@ -221,14 +229,6 @@
     },
     {
       "personaje": "Kroketa Torreja",
-      "clase": "druid",
-      "raider": false,
-      "nivel": 129,
-      "max": 150,
-      "pct": 33
-    },
-    {
-      "personaje": "Miestic Diley",
       "clase": "druid",
       "raider": false,
       "nivel": 129,
@@ -380,6 +380,14 @@
       "pct": 0
     },
     {
+      "personaje": "Yalaar Mastes",
+      "clase": "druid",
+      "raider": false,
+      "nivel": 13,
+      "max": 75,
+      "pct": 0
+    },
+    {
       "personaje": "Grimmjow Jaegerjakez",
       "clase": "druid",
       "raider": false,
@@ -493,14 +501,6 @@
     },
     {
       "personaje": "Tommy Durum",
-      "clase": "druid",
-      "raider": false,
-      "nivel": 1,
-      "max": 75,
-      "pct": 0
-    },
-    {
-      "personaje": "Yalaar Mastes",
       "clase": "druid",
       "raider": false,
       "nivel": 1,

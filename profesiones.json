@@ -920,7 +920,7 @@
       "profesiones": [
         {
           "nombre": "Alquimia",
-          "nivel": 290,
+          "nivel": 300,
           "max": 300
         },
         {
@@ -1053,7 +1053,7 @@
         },
         {
           "nombre": "Cocina",
-          "nivel": 263,
+          "nivel": 275,
           "max": 300
         },
         {
@@ -1161,7 +1161,7 @@
       "profesiones": [
         {
           "nombre": "Sastrería",
-          "nivel": 246,
+          "nivel": 251,
           "max": 300
         },
         {
@@ -1311,22 +1311,22 @@
       "profesiones": [
         {
           "nombre": "Alquimia",
-          "nivel": 20,
-          "max": 75
+          "nivel": 60,
+          "max": 150
         },
         {
           "nombre": "Herboristería",
-          "nivel": 42,
+          "nivel": 43,
           "max": 75
         },
         {
           "nombre": "Cocina",
-          "nivel": 5,
+          "nivel": 26,
           "max": 75
         },
         {
           "nombre": "Primeros auxilios",
-          "nivel": 61,
+          "nivel": 66,
           "max": 150
         }
       ]
@@ -1375,7 +1375,7 @@
         },
         {
           "nombre": "Herrería",
-          "nivel": 235,
+          "nivel": 250,
           "max": 300
         },
         {
@@ -1385,7 +1385,7 @@
         },
         {
           "nombre": "Pesca",
-          "nivel": 185,
+          "nivel": 186,
           "max": 225
         },
         {
@@ -1498,12 +1498,12 @@
       "profesiones": [
         {
           "nombre": "Alquimia",
-          "nivel": 110,
+          "nivel": 116,
           "max": 150
         },
         {
           "nombre": "Herboristería",
-          "nivel": 177,
+          "nivel": 178,
           "max": 225
         },
         {
@@ -1513,7 +1513,7 @@
         },
         {
           "nombre": "Pesca",
-          "nivel": 129,
+          "nivel": 136,
           "max": 150
         },
         {
@@ -2265,13 +2265,13 @@
       "profesiones": [
         {
           "nombre": "Minería",
-          "nivel": 12,
+          "nivel": 14,
           "max": 75
         },
         {
           "nombre": "Herboristería",
-          "nivel": 75,
-          "max": 75
+          "nivel": 80,
+          "max": 150
         },
         {
           "nombre": "Cocina",
@@ -2280,7 +2280,7 @@
         },
         {
           "nombre": "Pesca",
-          "nivel": 1,
+          "nivel": 13,
           "max": 75
         },
         {
@@ -2364,6 +2364,7 @@
         "Fran Furion",
         "Genethika Brisaveloz",
         "Ibu Profenus",
+        "Larä Craft",
         "Layrela Rondanit",
         "Miestic Diley",
         "Señor Ollivander",
@@ -2721,6 +2722,7 @@
         "Fran Furion",
         "Genethika Brisaveloz",
         "Ibu Profenus",
+        "Larä Craft",
         "Layrela Rondanit",
         "Miestic Diley",
         "Señor Ollivander",
@@ -2888,6 +2890,7 @@
       "profesion": "Alquimia",
       "calidad": "common",
       "personajes": [
+        "Fran Furion",
         "Sugar Papy"
       ]
     },
@@ -3389,6 +3392,7 @@
         "Fran Furion",
         "Genethika Brisaveloz",
         "Ibu Profenus",
+        "Larä Craft",
         "Layrela Rondanit",
         "Miestic Diley",
         "Señor Ollivander",
@@ -3417,6 +3421,7 @@
         "Fran Furion",
         "Genethika Brisaveloz",
         "Ibu Profenus",
+        "Larä Craft",
         "Layrela Rondanit",
         "Miestic Diley",
         "Señor Ollivander",
@@ -3591,6 +3596,7 @@
         "Fran Furion",
         "Genethika Brisaveloz",
         "Ibu Profenus",
+        "Larä Craft",
         "Layrela Rondanit",
         "Miestic Diley",
         "Señor Ollivander",
@@ -5062,7 +5068,8 @@
       "profesion": "Cocina",
       "calidad": "common",
       "personajes": [
-        "Dum Bo"
+        "Dum Bo",
+        "Runa Ruina"
       ]
     },
     {
@@ -5979,6 +5986,7 @@
         "Khyoraku Shunsui",
         "Krasher Enanodeastro",
         "Kroketa Torreja",
+        "Larä Craft",
         "Layrela Rondanit",
         "Llamas Xx",
         "Lyriana Shadowsoul",
@@ -6061,6 +6069,7 @@
       "personajes": [
         "Cuzcu Aker",
         "Flexita Shadowsoul",
+        "Khyoraku Shunsui",
         "Layrela Rondanit"
       ]
     },
@@ -8185,7 +8194,8 @@
         "Sugar Papy",
         "Takkaao Valengri",
         "Tommy Durum",
-        "Vamagu Xysy"
+        "Vamagu Xysy",
+        "Yalaar Mastes"
       ]
     },
     {
@@ -8210,19 +8220,7 @@
       "calidad": "common",
       "personajes": [
         "Grimmjow Jaegerjakez",
-        "Takkaao Valengri"
-      ]
-    },
-    {
-      "nombre": "Herbalism",
-      "profesion": "Herboristería",
-      "calidad": "common",
-      "personajes": [
-        "Aynita Again",
-        "Black Phanter",
-        "Blind Minds",
-        "Fitipaldi Sendaumbria",
-        "Larä Craft",
+        "Takkaao Valengri",
         "Yalaar Mastes"
       ]
     },
@@ -8235,8 +8233,19 @@
         "Black Phanter",
         "Blind Minds",
         "Fitipaldi Sendaumbria",
-        "Larä Craft",
-        "Yalaar Mastes"
+        "Larä Craft"
+      ]
+    },
+    {
+      "nombre": "Herbalism",
+      "profesion": "Herboristería",
+      "calidad": "common",
+      "personajes": [
+        "Aynita Again",
+        "Black Phanter",
+        "Blind Minds",
+        "Fitipaldi Sendaumbria",
+        "Larä Craft"
       ]
     },
     {
@@ -10423,7 +10432,8 @@
       "calidad": "uncommon",
       "personajes": [
         "Diina Luminis",
-        "Khyoraku Shunsui"
+        "Khyoraku Shunsui",
+        "Llamas Xx"
       ]
     },
     {
