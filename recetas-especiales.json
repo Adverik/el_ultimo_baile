@@ -1,5 +1,5 @@
 {
-  "actualizado": "2026-12-24",
+  "actualizado": "2026-12-25",
   "recetas": [
     {
       "id": 55077,
@@ -7232,23 +7232,23 @@
           "clase": "priest"
         },
         {
-          "n": "Kadeharz Apsus",
-          "clase": "mage"
-        },
-        {
           "n": "Vichyssoise Velon",
           "clase": "priest"
+        },
+        {
+          "n": "Kadeharz Apsus",
+          "clase": "mage"
         },
         {
           "n": "Señor Ollivander",
           "clase": "mage"
         },
         {
-          "n": "Shiru Vangelist",
+          "n": "Archi Amnesia",
           "clase": "priest"
         },
         {
-          "n": "Archi Amnesia",
+          "n": "Shiru Vangelist",
           "clase": "priest"
         },
         {
@@ -7468,16 +7468,20 @@
           "clase": "priest"
         },
         {
-          "n": "Kadeharz Apsus",
-          "clase": "mage"
-        },
-        {
           "n": "Vichyssoise Velon",
           "clase": "priest"
         },
         {
+          "n": "Kadeharz Apsus",
+          "clase": "mage"
+        },
+        {
           "n": "Señor Ollivander",
           "clase": "mage"
+        },
+        {
+          "n": "Archi Amnesia",
+          "clase": "priest"
         },
         {
           "n": "Rhyomen Sukuna",
@@ -7485,10 +7489,6 @@
         },
         {
           "n": "Shiru Vangelist",
-          "clase": "priest"
-        },
-        {
-          "n": "Archi Amnesia",
           "clase": "priest"
         },
         {
@@ -8210,16 +8210,20 @@
           "clase": "priest"
         },
         {
-          "n": "Kadeharz Apsus",
-          "clase": "mage"
-        },
-        {
           "n": "Vichyssoise Velon",
           "clase": "priest"
         },
         {
+          "n": "Kadeharz Apsus",
+          "clase": "mage"
+        },
+        {
           "n": "Señor Ollivander",
           "clase": "mage"
+        },
+        {
+          "n": "Archi Amnesia",
+          "clase": "priest"
         },
         {
           "n": "Rhyomen Sukuna",
@@ -8227,10 +8231,6 @@
         },
         {
           "n": "Shiru Vangelist",
-          "clase": "priest"
-        },
-        {
-          "n": "Archi Amnesia",
           "clase": "priest"
         },
         {
@@ -8315,16 +8315,20 @@
           "clase": "priest"
         },
         {
-          "n": "Kadeharz Apsus",
-          "clase": "mage"
-        },
-        {
           "n": "Vichyssoise Velon",
           "clase": "priest"
         },
         {
+          "n": "Kadeharz Apsus",
+          "clase": "mage"
+        },
+        {
           "n": "Señor Ollivander",
           "clase": "mage"
+        },
+        {
+          "n": "Archi Amnesia",
+          "clase": "priest"
         },
         {
           "n": "Rhyomen Sukuna",
@@ -8332,10 +8336,6 @@
         },
         {
           "n": "Shiru Vangelist",
-          "clase": "priest"
-        },
-        {
-          "n": "Archi Amnesia",
           "clase": "priest"
         },
         {
@@ -8709,23 +8709,23 @@
           "clase": "priest"
         },
         {
-          "n": "Kadeharz Apsus",
-          "clase": "mage"
-        },
-        {
           "n": "Vichyssoise Velon",
           "clase": "priest"
+        },
+        {
+          "n": "Kadeharz Apsus",
+          "clase": "mage"
         },
         {
           "n": "Señor Ollivander",
           "clase": "mage"
         },
         {
-          "n": "Shiru Vangelist",
+          "n": "Archi Amnesia",
           "clase": "priest"
         },
         {
-          "n": "Archi Amnesia",
+          "n": "Shiru Vangelist",
           "clase": "priest"
         },
         {
@@ -9075,12 +9075,12 @@
       "profesion": "Sastrería",
       "personajes": [
         {
-          "n": "Kadeharz Apsus",
-          "clase": "mage"
-        },
-        {
           "n": "Vichyssoise Velon",
           "clase": "priest"
+        },
+        {
+          "n": "Kadeharz Apsus",
+          "clase": "mage"
         }
       ]
     },
@@ -9198,6 +9198,68 @@
       ]
     },
     {
+      "id": 55505,
+      "n": "Hombreras de diezmo abisal",
+      "q": "rare",
+      "ico": "135053",
+      "reac": [
+        [
+          "Madeja de tejido mágico",
+          16
+        ],
+        [
+          "Hilo de seda pesada",
+          3
+        ],
+        [
+          "Tinte magenta",
+          4
+        ],
+        [
+          "Tinte cerúleo",
+          3
+        ],
+        [
+          "Lingote de oro",
+          8
+        ],
+        [
+          "Esencia abisal superior",
+          2
+        ]
+      ],
+      "obj": {
+        "arm": "51 armadura",
+        "id": 254049,
+        "ilvl": 47,
+        "lig": "Se liga al recogerlo",
+        "n": "Hombreras de diezmo abisal",
+        "q": "rare",
+        "ranura": "Hombro",
+        "req": 42,
+        "stats": [
+          "+8 intelecto",
+          "+8 aguante",
+          "+9 Daño con hechizos",
+          "+26 Sanación con hechizos",
+          "+6 espíritu"
+        ],
+        "sub": "Tela",
+        "venta": [
+          "0",
+          "67",
+          "79"
+        ]
+      },
+      "profesion": "Sastrería",
+      "personajes": [
+        {
+          "n": "Archi Amnesia",
+          "clase": "priest"
+        }
+      ]
+    },
+    {
       "id": 6601,
       "n": "Jubón Tejesueños",
       "q": "rare",
@@ -9252,23 +9314,23 @@
           "clase": "priest"
         },
         {
-          "n": "Kadeharz Apsus",
-          "clase": "mage"
-        },
-        {
           "n": "Vichyssoise Velon",
           "clase": "priest"
+        },
+        {
+          "n": "Kadeharz Apsus",
+          "clase": "mage"
         },
         {
           "n": "Señor Ollivander",
           "clase": "mage"
         },
         {
-          "n": "Shiru Vangelist",
+          "n": "Archi Amnesia",
           "clase": "priest"
         },
         {
-          "n": "Archi Amnesia",
+          "n": "Shiru Vangelist",
           "clase": "priest"
         },
         {
@@ -9565,23 +9627,23 @@
           "clase": "priest"
         },
         {
-          "n": "Kadeharz Apsus",
-          "clase": "mage"
-        },
-        {
           "n": "Vichyssoise Velon",
           "clase": "priest"
+        },
+        {
+          "n": "Kadeharz Apsus",
+          "clase": "mage"
         },
         {
           "n": "Señor Ollivander",
           "clase": "mage"
         },
         {
-          "n": "Shiru Vangelist",
+          "n": "Archi Amnesia",
           "clase": "priest"
         },
         {
-          "n": "Archi Amnesia",
+          "n": "Shiru Vangelist",
           "clase": "priest"
         },
         {
@@ -9650,23 +9712,23 @@
           "clase": "mage"
         },
         {
-          "n": "Kadeharz Apsus",
-          "clase": "mage"
-        },
-        {
           "n": "Vichyssoise Velon",
           "clase": "priest"
+        },
+        {
+          "n": "Kadeharz Apsus",
+          "clase": "mage"
         },
         {
           "n": "Señor Ollivander",
           "clase": "mage"
         },
         {
-          "n": "Shiru Vangelist",
+          "n": "Archi Amnesia",
           "clase": "priest"
         },
         {
-          "n": "Archi Amnesia",
+          "n": "Shiru Vangelist",
           "clase": "priest"
         },
         {
@@ -9739,16 +9801,20 @@
           "clase": "priest"
         },
         {
-          "n": "Kadeharz Apsus",
-          "clase": "mage"
-        },
-        {
           "n": "Vichyssoise Velon",
           "clase": "priest"
         },
         {
+          "n": "Kadeharz Apsus",
+          "clase": "mage"
+        },
+        {
           "n": "Señor Ollivander",
           "clase": "mage"
+        },
+        {
+          "n": "Archi Amnesia",
+          "clase": "priest"
         },
         {
           "n": "Rhyomen Sukuna",
@@ -9756,10 +9822,6 @@
         },
         {
           "n": "Shiru Vangelist",
-          "clase": "priest"
-        },
-        {
-          "n": "Archi Amnesia",
           "clase": "priest"
         },
         {
@@ -9832,23 +9894,23 @@
           "clase": "mage"
         },
         {
-          "n": "Kadeharz Apsus",
-          "clase": "mage"
-        },
-        {
           "n": "Vichyssoise Velon",
           "clase": "priest"
+        },
+        {
+          "n": "Kadeharz Apsus",
+          "clase": "mage"
         },
         {
           "n": "Señor Ollivander",
           "clase": "mage"
         },
         {
-          "n": "Shiru Vangelist",
+          "n": "Archi Amnesia",
           "clase": "priest"
         },
         {
-          "n": "Archi Amnesia",
+          "n": "Shiru Vangelist",
           "clase": "priest"
         },
         {
@@ -9921,23 +9983,23 @@
           "clase": "priest"
         },
         {
-          "n": "Kadeharz Apsus",
-          "clase": "mage"
-        },
-        {
           "n": "Vichyssoise Velon",
           "clase": "priest"
+        },
+        {
+          "n": "Kadeharz Apsus",
+          "clase": "mage"
         },
         {
           "n": "Señor Ollivander",
           "clase": "mage"
         },
         {
-          "n": "Shiru Vangelist",
+          "n": "Archi Amnesia",
           "clase": "priest"
         },
         {
-          "n": "Archi Amnesia",
+          "n": "Shiru Vangelist",
           "clase": "priest"
         },
         {
@@ -10011,23 +10073,23 @@
           "clase": "priest"
         },
         {
-          "n": "Kadeharz Apsus",
-          "clase": "mage"
-        },
-        {
           "n": "Vichyssoise Velon",
           "clase": "priest"
+        },
+        {
+          "n": "Kadeharz Apsus",
+          "clase": "mage"
         },
         {
           "n": "Señor Ollivander",
           "clase": "mage"
         },
         {
-          "n": "Shiru Vangelist",
+          "n": "Archi Amnesia",
           "clase": "priest"
         },
         {
-          "n": "Archi Amnesia",
+          "n": "Shiru Vangelist",
           "clase": "priest"
         },
         {
@@ -10100,23 +10162,23 @@
           "clase": "mage"
         },
         {
-          "n": "Kadeharz Apsus",
-          "clase": "mage"
-        },
-        {
           "n": "Vichyssoise Velon",
           "clase": "priest"
+        },
+        {
+          "n": "Kadeharz Apsus",
+          "clase": "mage"
         },
         {
           "n": "Señor Ollivander",
           "clase": "mage"
         },
         {
-          "n": "Shiru Vangelist",
+          "n": "Archi Amnesia",
           "clase": "priest"
         },
         {
-          "n": "Archi Amnesia",
+          "n": "Shiru Vangelist",
           "clase": "priest"
         },
         {
