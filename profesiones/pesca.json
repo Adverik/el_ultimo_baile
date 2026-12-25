@@ -57,7 +57,7 @@
       "raider": false,
       "nivel": 225,
       "max": 225,
-      "pct": 33
+      "pct": 67
     },
     {
       "personaje": "Mosu Warryn",
@@ -615,7 +615,8 @@
             "sub": "Otros"
           },
           "quien": [
-            0
+            0,
+            6
           ]
         },
         {

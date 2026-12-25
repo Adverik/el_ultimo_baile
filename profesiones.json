@@ -480,7 +480,7 @@
         },
         {
           "nombre": "Desuello",
-          "nivel": 262,
+          "nivel": 264,
           "max": 300
         },
         {
@@ -721,7 +721,7 @@
       "profesiones": [
         {
           "nombre": "Minería",
-          "nivel": 227,
+          "nivel": 237,
           "max": 300
         },
         {
@@ -1043,12 +1043,12 @@
       "profesiones": [
         {
           "nombre": "Alquimia",
-          "nivel": 245,
+          "nivel": 260,
           "max": 300
         },
         {
           "nombre": "Herboristería",
-          "nivel": 258,
+          "nivel": 259,
           "max": 300
         },
         {
@@ -1503,7 +1503,7 @@
         },
         {
           "nombre": "Herboristería",
-          "nivel": 183,
+          "nivel": 185,
           "max": 225
         },
         {
@@ -2265,12 +2265,12 @@
       "profesiones": [
         {
           "nombre": "Minería",
-          "nivel": 14,
+          "nivel": 18,
           "max": 75
         },
         {
           "nombre": "Herboristería",
-          "nivel": 80,
+          "nivel": 82,
           "max": 150
         },
         {
@@ -2308,6 +2308,7 @@
       "personajes": [
         "Betadine Pervinox",
         "Fran Furion",
+        "Ibu Profenus",
         "Layrela Rondanit",
         "Sugar Papy"
       ]
@@ -2397,6 +2398,7 @@
       "personajes": [
         "Betadine Pervinox",
         "Fran Furion",
+        "Ibu Profenus",
         "Layrela Rondanit",
         "Sugar Papy"
       ]
@@ -2573,6 +2575,7 @@
       "personajes": [
         "Betadine Pervinox",
         "Fran Furion",
+        "Ibu Profenus",
         "Layrela Rondanit",
         "Sugar Papy"
       ]
@@ -2594,6 +2597,7 @@
       "personajes": [
         "Betadine Pervinox",
         "Fran Furion",
+        "Ibu Profenus",
         "Layrela Rondanit",
         "Sugar Papy"
       ]
@@ -2958,6 +2962,7 @@
         "Betadine Pervinox",
         "Dio Hotmetal",
         "Fran Furion",
+        "Ibu Profenus",
         "Layrela Rondanit",
         "Sugar Papy"
       ]
@@ -3581,6 +3586,7 @@
       "personajes": [
         "Betadine Pervinox",
         "Fran Furion",
+        "Ibu Profenus",
         "Layrela Rondanit",
         "Sugar Papy"
       ]
@@ -12179,6 +12185,7 @@
         "Cuzcu Aker",
         "Diina Luminis",
         "Espartaco Gladiador",
+        "Españoleitor Españoleitor",
         "Flexita Shadowsoul",
         "Khyoraku Shunsui",
         "La Pety",
@@ -15042,7 +15049,8 @@
       "profesion": "Pesca",
       "calidad": "common",
       "personajes": [
-        "Dum Bo"
+        "Dum Bo",
+        "Ibu Profenus"
       ]
     },
     {
@@ -16849,7 +16857,8 @@
       "profesion": "Sastrería",
       "calidad": "uncommon",
       "personajes": [
-        "Bartolo Tololo"
+        "Bartolo Tololo",
+        "Finn Felagund"
       ]
     },
     {

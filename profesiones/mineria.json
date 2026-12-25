@@ -108,18 +108,18 @@
       "pct": 71
     },
     {
+      "personaje": "Españoleitor Españoleitor",
+      "clase": "warrior",
+      "raider": false,
+      "nivel": 237,
+      "max": 300,
+      "pct": 59
+    },
+    {
       "personaje": "Samael Thallanor",
       "clase": "hunter",
       "raider": true,
       "nivel": 235,
-      "max": 300,
-      "pct": 53
-    },
-    {
-      "personaje": "Españoleitor Españoleitor",
-      "clase": "warrior",
-      "raider": false,
-      "nivel": 227,
       "max": 300,
       "pct": 53
     },
@@ -207,7 +207,7 @@
       "personaje": "Yalaar Mastes",
       "clase": "druid",
       "raider": false,
-      "nivel": 14,
+      "nivel": 18,
       "max": 75,
       "pct": 6
     },
@@ -605,7 +605,8 @@
             9,
             10,
             11,
-            12
+            12,
+            13
           ]
         },
         {

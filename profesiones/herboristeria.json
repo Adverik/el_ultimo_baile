@@ -63,7 +63,7 @@
       "personaje": "Ibu Profenus",
       "clase": "shaman",
       "raider": false,
-      "nivel": 258,
+      "nivel": 259,
       "max": 300,
       "pct": 33
     },
@@ -79,7 +79,7 @@
       "personaje": "Miestic Diley",
       "clase": "druid",
       "raider": false,
-      "nivel": 183,
+      "nivel": 185,
       "max": 225,
       "pct": 33
     },
@@ -119,7 +119,7 @@
       "personaje": "Yalaar Mastes",
       "clase": "druid",
       "raider": false,
-      "nivel": 80,
+      "nivel": 82,
       "max": 150,
       "pct": 33
     },
