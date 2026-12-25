@@ -284,6 +284,14 @@
       "pct": 34
     },
     {
+      "personaje": "Miestic Diley",
+      "clase": "druid",
+      "raider": false,
+      "nivel": 150,
+      "max": 150,
+      "pct": 38
+    },
+    {
       "personaje": "Samael Thallanor",
       "clase": "hunter",
       "raider": true,
@@ -298,14 +306,6 @@
       "nivel": 150,
       "max": 150,
       "pct": 28
-    },
-    {
-      "personaje": "Miestic Diley",
-      "clase": "druid",
-      "raider": false,
-      "nivel": 147,
-      "max": 150,
-      "pct": 34
     },
     {
       "personaje": "Dio Hotmetal",
@@ -787,7 +787,7 @@
             33,
             34,
             35,
-            37,
+            36,
             38,
             39
           ]
@@ -851,7 +851,8 @@
             30,
             31,
             33,
-            35
+            35,
+            36
           ]
         },
         {
@@ -1459,7 +1460,7 @@
             33,
             34,
             35,
-            37
+            36
           ]
         },
         {

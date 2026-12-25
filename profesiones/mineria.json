@@ -128,8 +128,8 @@
       "clase": "druid",
       "raider": false,
       "nivel": 225,
-      "max": 225,
-      "pct": 12
+      "max": 300,
+      "pct": 18
     },
     {
       "personaje": "Arthas Yevon",
@@ -215,7 +215,7 @@
       "personaje": "Srta Demente",
       "clase": "rogue",
       "raider": false,
-      "nivel": 11,
+      "nivel": 15,
       "max": 75,
       "pct": 6
     }
@@ -648,6 +648,7 @@
             12,
             13,
             14,
+            15,
             17
           ]
         },
