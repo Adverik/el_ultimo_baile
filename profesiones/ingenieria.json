@@ -10490,7 +10490,9 @@
             "q": "common",
             "sub": "Otros"
           },
-          "quien": []
+          "quien": [
+            0
+          ]
         }
       ]
     },

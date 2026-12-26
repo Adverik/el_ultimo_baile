@@ -73,7 +73,7 @@
       "raider": false,
       "nivel": 215,
       "max": 300,
-      "pct": 22
+      "pct": 23
     },
     {
       "personaje": "Nimassus Pater",
@@ -18019,6 +18019,7 @@
             3,
             5,
             7,
+            8,
             9,
             11
           ]

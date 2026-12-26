@@ -244,7 +244,7 @@
         },
         {
           "nombre": "Encantamiento",
-          "nivel": 251,
+          "nivel": 254,
           "max": 300
         },
         {
@@ -506,9 +506,9 @@
       "raider": true,
       "profesiones": [
         {
-          "nombre": "Minería",
-          "nivel": 300,
-          "max": 300
+          "nombre": "Encantamiento",
+          "nivel": 36,
+          "max": 75
         },
         {
           "nombre": "Ingeniería",
@@ -527,8 +527,8 @@
         },
         {
           "nombre": "Primeros auxilios",
-          "nivel": 20,
-          "max": 75
+          "nivel": 193,
+          "max": 225
         }
       ]
     },
@@ -721,7 +721,7 @@
       "profesiones": [
         {
           "nombre": "Minería",
-          "nivel": 250,
+          "nivel": 256,
           "max": 300
         },
         {
@@ -1043,7 +1043,7 @@
       "profesiones": [
         {
           "nombre": "Alquimia",
-          "nivel": 260,
+          "nivel": 267,
           "max": 300
         },
         {
@@ -1171,7 +1171,7 @@
         },
         {
           "nombre": "Cocina",
-          "nivel": 91,
+          "nivel": 92,
           "max": 150
         }
       ]
@@ -1247,7 +1247,7 @@
       "profesiones": [
         {
           "nombre": "Peletería",
-          "nivel": 270,
+          "nivel": 275,
           "max": 300
         },
         {
@@ -1257,7 +1257,7 @@
         },
         {
           "nombre": "Cocina",
-          "nivel": 261,
+          "nivel": 285,
           "max": 300
         },
         {
@@ -1449,7 +1449,7 @@
         },
         {
           "nombre": "Pesca",
-          "nivel": 170,
+          "nivel": 189,
           "max": 225
         },
         {
@@ -1810,12 +1810,12 @@
       "profesiones": [
         {
           "nombre": "Desuello",
-          "nivel": 293,
+          "nivel": 296,
           "max": 300
         },
         {
           "nombre": "Minería",
-          "nivel": 235,
+          "nivel": 241,
           "max": 300
         },
         {
@@ -4816,6 +4816,7 @@
       "calidad": "common",
       "personajes": [
         "Aelah Ventocaso",
+        "Bartolo Tololo",
         "Cuzcu Aker",
         "Diina Luminis",
         "Dum Bo",
@@ -5523,6 +5524,7 @@
       "calidad": "common",
       "personajes": [
         "Archi Amnesia",
+        "Bartolo Tololo",
         "Diina Luminis",
         "Dum Bo",
         "Edoras Duskranger",
@@ -5694,6 +5696,7 @@
       "profesion": "Cocina",
       "calidad": "common",
       "personajes": [
+        "Kroketa Torreja",
         "Layrela Rondanit",
         "Runa Ruina"
       ]
@@ -5880,7 +5883,8 @@
       "personajes": [
         "Coloso Tempestad",
         "Cuzcu Aker",
-        "Khyoraku Shunsui"
+        "Khyoraku Shunsui",
+        "Manelhon Gargon"
       ]
     },
     {
@@ -6414,6 +6418,7 @@
         "Archi Amnesia",
         "Bartolo Tololo",
         "Brujito Doteador",
+        "Cuzcu Aker",
         "Dum Bo",
         "Finn Felagund",
         "Joaquin Bollos",
@@ -6447,6 +6452,7 @@
         "Archi Amnesia",
         "Bartolo Tololo",
         "Brujito Doteador",
+        "Cuzcu Aker",
         "Dum Bo",
         "Finn Felagund",
         "Joaquin Bollos",
@@ -6633,6 +6639,7 @@
       "profesion": "Encantamiento",
       "calidad": "common",
       "personajes": [
+        "Bartolo Tololo",
         "Kadeharz Apsus",
         "Nimassus Pater",
         "Shiru Vangelist",
@@ -6796,6 +6803,7 @@
         "Archi Amnesia",
         "Bartolo Tololo",
         "Brujito Doteador",
+        "Cuzcu Aker",
         "Dum Bo",
         "Finn Felagund",
         "Joaquin Bollos",
@@ -6922,6 +6930,7 @@
         "Archi Amnesia",
         "Bartolo Tololo",
         "Brujito Doteador",
+        "Cuzcu Aker",
         "Dum Bo",
         "Finn Felagund",
         "Joaquin Bollos",
@@ -8065,6 +8074,7 @@
         "Archi Amnesia",
         "Bartolo Tololo",
         "Brujito Doteador",
+        "Cuzcu Aker",
         "Dum Bo",
         "Finn Felagund",
         "Joaquin Bollos",
@@ -8098,6 +8108,7 @@
         "Archi Amnesia",
         "Bartolo Tololo",
         "Brujito Doteador",
+        "Cuzcu Aker",
         "Dum Bo",
         "Finn Felagund",
         "Joaquin Bollos",
@@ -10606,6 +10617,14 @@
       ]
     },
     {
+      "nombre": "Anarchist's Workbench",
+      "profesion": "Ingeniería",
+      "calidad": "common",
+      "personajes": [
+        "Cuzcu Aker"
+      ]
+    },
+    {
       "nombre": "Aquadynamic Fish Attractor",
       "profesion": "Ingeniería",
       "calidad": "common",
@@ -11797,7 +11816,6 @@
         "Arthas Yevon",
         "Chaca Choochoo",
         "Coloso Tempestad",
-        "Cuzcu Aker",
         "Diina Luminis",
         "Espartaco Gladiador",
         "Españoleitor Españoleitor",
@@ -11829,7 +11847,6 @@
         "Arthas Yevon",
         "Chaca Choochoo",
         "Coloso Tempestad",
-        "Cuzcu Aker",
         "Diina Luminis",
         "Espartaco Gladiador",
         "Españoleitor Españoleitor",
@@ -11859,7 +11876,6 @@
         "Althez Sendagris",
         "Chaca Choochoo",
         "Coloso Tempestad",
-        "Cuzcu Aker",
         "Diina Luminis",
         "Espartaco Gladiador",
         "Españoleitor Españoleitor",
@@ -11919,7 +11935,6 @@
       "calidad": "uncommon",
       "personajes": [
         "Coloso Tempestad",
-        "Cuzcu Aker",
         "Diina Luminis",
         "Flexita Shadowsoul",
         "Khyoraku Shunsui",
@@ -11939,7 +11954,6 @@
         "Arthas Yevon",
         "Chaca Choochoo",
         "Coloso Tempestad",
-        "Cuzcu Aker",
         "Diina Luminis",
         "Espartaco Gladiador",
         "Españoleitor Españoleitor",
@@ -11969,7 +11983,6 @@
         "Arthas Yevon",
         "Chaca Choochoo",
         "Coloso Tempestad",
-        "Cuzcu Aker",
         "Diina Luminis",
         "Espartaco Gladiador",
         "Españoleitor Españoleitor",
@@ -12009,7 +12022,6 @@
         "Althez Sendagris",
         "Arthas Yevon",
         "Coloso Tempestad",
-        "Cuzcu Aker",
         "Diina Luminis",
         "Espartaco Gladiador",
         "Españoleitor Españoleitor",
@@ -12029,7 +12041,6 @@
       "profesion": "Minería",
       "calidad": "uncommon",
       "personajes": [
-        "Cuzcu Aker",
         "Diina Luminis",
         "Flexita Shadowsoul",
         "Khyoraku Shunsui",
@@ -12048,7 +12059,6 @@
         "Arthas Yevon",
         "Chaca Choochoo",
         "Coloso Tempestad",
-        "Cuzcu Aker",
         "Diina Luminis",
         "Espartaco Gladiador",
         "Españoleitor Españoleitor",
@@ -12072,7 +12082,6 @@
       "personajes": [
         "Althez Sendagris",
         "Coloso Tempestad",
-        "Cuzcu Aker",
         "Diina Luminis",
         "Espartaco Gladiador",
         "Españoleitor Españoleitor",
@@ -12098,7 +12107,6 @@
         "Arthas Yevon",
         "Chaca Choochoo",
         "Coloso Tempestad",
-        "Cuzcu Aker",
         "Diina Luminis",
         "Espartaco Gladiador",
         "Españoleitor Españoleitor",
@@ -12126,7 +12134,6 @@
         "Althez Sendagris",
         "Arthas Yevon",
         "Coloso Tempestad",
-        "Cuzcu Aker",
         "Diina Luminis",
         "Espartaco Gladiador",
         "Españoleitor Españoleitor",
@@ -12148,7 +12155,6 @@
       "personajes": [
         "Althez Sendagris",
         "Coloso Tempestad",
-        "Cuzcu Aker",
         "Diina Luminis",
         "Espartaco Gladiador",
         "Españoleitor Españoleitor",
@@ -12171,7 +12177,6 @@
         "Arthas Yevon",
         "Chaca Choochoo",
         "Coloso Tempestad",
-        "Cuzcu Aker",
         "Diina Luminis",
         "Espartaco Gladiador",
         "Españoleitor Españoleitor",
@@ -12198,7 +12203,6 @@
       "personajes": [
         "Althez Sendagris",
         "Coloso Tempestad",
-        "Cuzcu Aker",
         "Diina Luminis",
         "Espartaco Gladiador",
         "Españoleitor Españoleitor",
@@ -14045,6 +14049,14 @@
       ]
     },
     {
+      "nombre": "Prowler's Leather Gauntlets",
+      "profesion": "Peletería",
+      "calidad": "rare",
+      "personajes": [
+        "Manelhon Gargon"
+      ]
+    },
+    {
       "nombre": "Prowler's Leather Shoes",
       "profesion": "Peletería",
       "calidad": "rare",
@@ -14721,7 +14733,8 @@
       "calidad": "rare",
       "personajes": [
         "Aurelio Amador",
-        "Kroketa Torreja"
+        "Kroketa Torreja",
+        "Manelhon Gargon"
       ]
     },
     {
@@ -15081,6 +15094,7 @@
         "Breezy Reaver",
         "Chaca Choochoo",
         "Coloso Tempestad",
+        "Cuzcu Aker",
         "Diina Luminis",
         "Dum Bo",
         "Edoras Duskranger",
@@ -15136,6 +15150,7 @@
         "Chaca Choochoo",
         "Coloso Tempestad",
         "Correncueros Pepelchorra",
+        "Cuzcu Aker",
         "Diina Luminis",
         "Dio Hotmetal",
         "Dum Bo",
@@ -15190,6 +15205,7 @@
         "Arthas Yevon",
         "Bartolo Tololo",
         "Coloso Tempestad",
+        "Cuzcu Aker",
         "Dum Bo",
         "Genethika Brisaveloz",
         "Ildaren Belisar",
@@ -15212,6 +15228,7 @@
         "Bartolo Tololo",
         "Breezy Reaver",
         "Coloso Tempestad",
+        "Cuzcu Aker",
         "Diina Luminis",
         "Dum Bo",
         "Edoras Duskranger",
@@ -15255,6 +15272,7 @@
         "Chaca Choochoo",
         "Coloso Tempestad",
         "Correncueros Pepelchorra",
+        "Cuzcu Aker",
         "Diina Luminis",
         "Dio Hotmetal",
         "Dum Bo",
@@ -15352,6 +15370,7 @@
         "Aurelio Amador",
         "Bartolo Tololo",
         "Coloso Tempestad",
+        "Cuzcu Aker",
         "Diina Luminis",
         "Dum Bo",
         "Edoras Duskranger",
@@ -15392,6 +15411,7 @@
         "Chaca Choochoo",
         "Coloso Tempestad",
         "Correncueros Pepelchorra",
+        "Cuzcu Aker",
         "Diina Luminis",
         "Dio Hotmetal",
         "Dum Bo",
@@ -15458,6 +15478,7 @@
         "Breezy Reaver",
         "Chaca Choochoo",
         "Coloso Tempestad",
+        "Cuzcu Aker",
         "Diina Luminis",
         "Dio Hotmetal",
         "Dum Bo",
@@ -15759,6 +15780,7 @@
         "Breezy Reaver",
         "Coloso Tempestad",
         "Correncueros Pepelchorra",
+        "Cuzcu Aker",
         "Diina Luminis",
         "Dum Bo",
         "Edoras Duskranger",
@@ -15799,6 +15821,7 @@
         "Bartolo Tololo",
         "Breezy Reaver",
         "Coloso Tempestad",
+        "Cuzcu Aker",
         "Diina Luminis",
         "Dum Bo",
         "Edoras Duskranger",
@@ -15902,6 +15925,7 @@
         "Chaca Choochoo",
         "Coloso Tempestad",
         "Correncueros Pepelchorra",
+        "Cuzcu Aker",
         "Diina Luminis",
         "Dio Hotmetal",
         "Dum Bo",
@@ -15950,6 +15974,7 @@
         "Chaca Choochoo",
         "Coloso Tempestad",
         "Correncueros Pepelchorra",
+        "Cuzcu Aker",
         "Diina Luminis",
         "Dum Bo",
         "Edoras Duskranger",
@@ -18095,6 +18120,7 @@
       "calidad": "common",
       "personajes": [
         "Archi Amnesia",
+        "Bartolo Tololo",
         "Brujito Doteador",
         "Dum Bo",
         "Finn Felagund",
