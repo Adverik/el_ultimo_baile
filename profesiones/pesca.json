@@ -60,6 +60,14 @@
       "pct": 67
     },
     {
+      "personaje": "Manelhon Gargon",
+      "clase": "shaman",
+      "raider": true,
+      "nivel": 225,
+      "max": 225,
+      "pct": 33
+    },
+    {
       "personaje": "Mosu Warryn",
       "clase": "warrior",
       "raider": false,
@@ -96,14 +104,6 @@
       "clase": "mage",
       "raider": false,
       "nivel": 191,
-      "max": 225,
-      "pct": 33
-    },
-    {
-      "personaje": "Manelhon Gargon",
-      "clase": "shaman",
-      "raider": true,
-      "nivel": 189,
       "max": 225,
       "pct": 33
     },
@@ -548,7 +548,7 @@
             6,
             7,
             8,
-            10,
+            9,
             11,
             12,
             13,

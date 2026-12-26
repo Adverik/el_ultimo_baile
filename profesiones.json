@@ -239,7 +239,7 @@
       "profesiones": [
         {
           "nombre": "Sastrería",
-          "nivel": 215,
+          "nivel": 223,
           "max": 300
         },
         {
@@ -1188,7 +1188,7 @@
         },
         {
           "nombre": "Herrería",
-          "nivel": 271,
+          "nivel": 274,
           "max": 300
         },
         {
@@ -1449,7 +1449,7 @@
         },
         {
           "nombre": "Pesca",
-          "nivel": 189,
+          "nivel": 225,
           "max": 225
         },
         {
@@ -4682,6 +4682,7 @@
       "calidad": "common",
       "personajes": [
         "Aelah Ventocaso",
+        "Bartolo Tololo",
         "Betadine Pervinox",
         "Dio Hotmetal",
         "Dum Bo",
@@ -5802,6 +5803,7 @@
         "Mosu Warryn",
         "Palmira Natblida",
         "Reaper Dead",
+        "Rhyomen Sukuna",
         "Rosaleda Malaguista",
         "Samael Thallanor",
         "Shiru Vangelist",
@@ -8427,6 +8429,14 @@
       ]
     },
     {
+      "nombre": "Bold Dirk",
+      "profesion": "Herrería",
+      "calidad": "uncommon",
+      "personajes": [
+        "Khyoraku Shunsui"
+      ]
+    },
+    {
       "nombre": "Bronze Axe",
       "profesion": "Herrería",
       "calidad": "uncommon",
@@ -9388,6 +9398,14 @@
       "calidad": "uncommon",
       "personajes": [
         "Coloso Tempestad",
+        "Khyoraku Shunsui"
+      ]
+    },
+    {
+      "nombre": "Imperial Plate Boots",
+      "profesion": "Herrería",
+      "calidad": "uncommon",
+      "personajes": [
         "Khyoraku Shunsui"
       ]
     },
@@ -13771,6 +13789,14 @@
         "Palmira Natblida",
         "Runa Ruina",
         "Tankesito Khrih"
+      ]
+    },
+    {
+      "nombre": "Mender's Leather Gauntlets",
+      "profesion": "Peletería",
+      "calidad": "rare",
+      "personajes": [
+        "Manelhon Gargon"
       ]
     },
     {
