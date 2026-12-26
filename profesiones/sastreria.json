@@ -6,7 +6,7 @@
     {
       "personaje": "Dum Bo",
       "clase": "mage",
-      "raider": true,
+      "raider": false,
       "nivel": 300,
       "max": 300,
       "pct": 39
@@ -14,7 +14,7 @@
     {
       "personaje": "Finn Felagund",
       "clase": "priest",
-      "raider": true,
+      "raider": false,
       "nivel": 297,
       "max": 300,
       "pct": 29
@@ -38,7 +38,7 @@
     {
       "personaje": "Señor Ollivander",
       "clase": "mage",
-      "raider": true,
+      "raider": false,
       "nivel": 248,
       "max": 300,
       "pct": 20
@@ -78,7 +78,7 @@
     {
       "personaje": "Nimassus Pater",
       "clase": "priest",
-      "raider": true,
+      "raider": false,
       "nivel": 215,
       "max": 300,
       "pct": 12
@@ -126,7 +126,7 @@
     {
       "personaje": "Blind Minds",
       "clase": "priest",
-      "raider": true,
+      "raider": false,
       "nivel": 44,
       "max": 75,
       "pct": 4
@@ -134,7 +134,7 @@
     {
       "personaje": "Joaquin Bollos",
       "clase": "warlock",
-      "raider": true,
+      "raider": false,
       "nivel": 13,
       "max": 75,
       "pct": 1

@@ -14,7 +14,7 @@
     {
       "personaje": "Dio Hotmetal",
       "clase": "hunter",
-      "raider": true,
+      "raider": false,
       "nivel": 300,
       "max": 300,
       "pct": 33
@@ -22,7 +22,7 @@
     {
       "personaje": "Fran Furion",
       "clase": "druid",
-      "raider": true,
+      "raider": false,
       "nivel": 300,
       "max": 300,
       "pct": 33
@@ -38,7 +38,7 @@
     {
       "personaje": "Layrela Rondanit",
       "clase": "druid",
-      "raider": true,
+      "raider": false,
       "nivel": 300,
       "max": 300,
       "pct": 33
@@ -63,7 +63,7 @@
       "personaje": "Ibu Profenus",
       "clase": "shaman",
       "raider": false,
-      "nivel": 259,
+      "nivel": 278,
       "max": 300,
       "pct": 33
     },
@@ -142,7 +142,7 @@
     {
       "personaje": "Blind Minds",
       "clase": "priest",
-      "raider": true,
+      "raider": false,
       "nivel": 26,
       "max": 75,
       "pct": 0
@@ -150,7 +150,7 @@
     {
       "personaje": "Fitipaldi Sendaumbria",
       "clase": "rogue",
-      "raider": true,
+      "raider": false,
       "nivel": 16,
       "max": 75,
       "pct": 0

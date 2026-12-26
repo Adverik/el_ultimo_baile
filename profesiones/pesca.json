@@ -6,7 +6,7 @@
     {
       "personaje": "Dum Bo",
       "clase": "mage",
-      "raider": true,
+      "raider": false,
       "nivel": 300,
       "max": 300,
       "pct": 100
@@ -14,7 +14,7 @@
     {
       "personaje": "Khyoraku Shunsui",
       "clase": "warrior",
-      "raider": true,
+      "raider": false,
       "nivel": 300,
       "max": 300,
       "pct": 33
@@ -30,7 +30,7 @@
     {
       "personaje": "Finn Felagund",
       "clase": "priest",
-      "raider": true,
+      "raider": false,
       "nivel": 260,
       "max": 300,
       "pct": 33
@@ -62,7 +62,7 @@
     {
       "personaje": "Manelhon Gargon",
       "clase": "shaman",
-      "raider": true,
+      "raider": false,
       "nivel": 225,
       "max": 225,
       "pct": 33
@@ -78,7 +78,7 @@
     {
       "personaje": "Palmira Natblida",
       "clase": "rogue",
-      "raider": true,
+      "raider": false,
       "nivel": 225,
       "max": 300,
       "pct": 33
@@ -86,7 +86,7 @@
     {
       "personaje": "Tanki Llo",
       "clase": "warlock",
-      "raider": true,
+      "raider": false,
       "nivel": 210,
       "max": 225,
       "pct": 0
@@ -110,7 +110,7 @@
     {
       "personaje": "Llamas Xx",
       "clase": "warrior",
-      "raider": true,
+      "raider": false,
       "nivel": 186,
       "max": 225,
       "pct": 33
@@ -126,7 +126,7 @@
     {
       "personaje": "Layrela Rondanit",
       "clase": "druid",
-      "raider": true,
+      "raider": false,
       "nivel": 173,
       "max": 225,
       "pct": 33
@@ -134,7 +134,7 @@
     {
       "personaje": "Samael Thallanor",
       "clase": "hunter",
-      "raider": true,
+      "raider": false,
       "nivel": 164,
       "max": 225,
       "pct": 33
@@ -142,7 +142,7 @@
     {
       "personaje": "Edoras Duskranger",
       "clase": "hunter",
-      "raider": true,
+      "raider": false,
       "nivel": 162,
       "max": 225,
       "pct": 33
@@ -158,7 +158,7 @@
     {
       "personaje": "Diina Luminis",
       "clase": "paladin",
-      "raider": true,
+      "raider": false,
       "nivel": 156,
       "max": 225,
       "pct": 33
@@ -174,7 +174,7 @@
     {
       "personaje": "Dio Hotmetal",
       "clase": "hunter",
-      "raider": true,
+      "raider": false,
       "nivel": 139,
       "max": 150,
       "pct": 33
@@ -190,7 +190,7 @@
     {
       "personaje": "Nimassus Pater",
       "clase": "priest",
-      "raider": true,
+      "raider": false,
       "nivel": 138,
       "max": 150,
       "pct": 33
@@ -214,7 +214,7 @@
     {
       "personaje": "Cuzcu Aker",
       "clase": "paladin",
-      "raider": true,
+      "raider": false,
       "nivel": 131,
       "max": 225,
       "pct": 33
@@ -310,7 +310,7 @@
     {
       "personaje": "Ildaren Belisar",
       "clase": "rogue",
-      "raider": true,
+      "raider": false,
       "nivel": 30,
       "max": 75,
       "pct": 33
@@ -374,7 +374,7 @@
     {
       "personaje": "Blind Minds",
       "clase": "priest",
-      "raider": true,
+      "raider": false,
       "nivel": 13,
       "max": 75,
       "pct": 0
@@ -470,7 +470,7 @@
     {
       "personaje": "Joaquin Bollos",
       "clase": "warlock",
-      "raider": true,
+      "raider": false,
       "nivel": 1,
       "max": 75,
       "pct": 0
@@ -478,7 +478,7 @@
     {
       "personaje": "Señor Ollivander",
       "clase": "mage",
-      "raider": true,
+      "raider": false,
       "nivel": 1,
       "max": 75,
       "pct": 0

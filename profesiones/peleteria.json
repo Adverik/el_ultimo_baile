@@ -6,7 +6,7 @@
     {
       "personaje": "Edoras Duskranger",
       "clase": "hunter",
-      "raider": true,
+      "raider": false,
       "nivel": 300,
       "max": 300,
       "pct": 20
@@ -14,7 +14,7 @@
     {
       "personaje": "Manelhon Gargon",
       "clase": "shaman",
-      "raider": true,
+      "raider": false,
       "nivel": 300,
       "max": 300,
       "pct": 23
@@ -30,7 +30,7 @@
     {
       "personaje": "Ildaren Belisar",
       "clase": "rogue",
-      "raider": true,
+      "raider": false,
       "nivel": 286,
       "max": 300,
       "pct": 15
@@ -46,7 +46,7 @@
     {
       "personaje": "Aurelio Amador",
       "clase": "rogue",
-      "raider": true,
+      "raider": false,
       "nivel": 251,
       "max": 300,
       "pct": 9
@@ -54,7 +54,7 @@
     {
       "personaje": "Palmira Natblida",
       "clase": "rogue",
-      "raider": true,
+      "raider": false,
       "nivel": 238,
       "max": 300,
       "pct": 19

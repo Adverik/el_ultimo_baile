@@ -30,7 +30,7 @@
     {
       "personaje": "Diina Luminis",
       "clase": "paladin",
-      "raider": true,
+      "raider": false,
       "nivel": 300,
       "max": 300,
       "pct": 94
@@ -46,7 +46,7 @@
     {
       "personaje": "Khyoraku Shunsui",
       "clase": "warrior",
-      "raider": true,
+      "raider": false,
       "nivel": 300,
       "max": 300,
       "pct": 76
@@ -62,7 +62,7 @@
     {
       "personaje": "Llamas Xx",
       "clase": "warrior",
-      "raider": true,
+      "raider": false,
       "nivel": 300,
       "max": 300,
       "pct": 65
@@ -86,7 +86,7 @@
     {
       "personaje": "Tanki Llo",
       "clase": "warlock",
-      "raider": true,
+      "raider": false,
       "nivel": 300,
       "max": 300,
       "pct": 76
@@ -110,8 +110,8 @@
     {
       "personaje": "Samael Thallanor",
       "clase": "hunter",
-      "raider": true,
-      "nivel": 241,
+      "raider": false,
+      "nivel": 243,
       "max": 300,
       "pct": 53
     },

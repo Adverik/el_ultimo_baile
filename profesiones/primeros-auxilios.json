@@ -6,7 +6,7 @@
     {
       "personaje": "Aurelio Amador",
       "clase": "rogue",
-      "raider": true,
+      "raider": false,
       "nivel": 300,
       "max": 300,
       "pct": 50
@@ -22,7 +22,7 @@
     {
       "personaje": "Diina Luminis",
       "clase": "paladin",
-      "raider": true,
+      "raider": false,
       "nivel": 300,
       "max": 300,
       "pct": 59
@@ -30,7 +30,7 @@
     {
       "personaje": "Dum Bo",
       "clase": "mage",
-      "raider": true,
+      "raider": false,
       "nivel": 300,
       "max": 300,
       "pct": 94
@@ -38,7 +38,7 @@
     {
       "personaje": "Edoras Duskranger",
       "clase": "hunter",
-      "raider": true,
+      "raider": false,
       "nivel": 300,
       "max": 300,
       "pct": 59
@@ -62,7 +62,7 @@
     {
       "personaje": "Ildaren Belisar",
       "clase": "rogue",
-      "raider": true,
+      "raider": false,
       "nivel": 300,
       "max": 300,
       "pct": 66
@@ -70,7 +70,7 @@
     {
       "personaje": "Khyoraku Shunsui",
       "clase": "warrior",
-      "raider": true,
+      "raider": false,
       "nivel": 300,
       "max": 300,
       "pct": 62
@@ -86,7 +86,7 @@
     {
       "personaje": "Layrela Rondanit",
       "clase": "druid",
-      "raider": true,
+      "raider": false,
       "nivel": 300,
       "max": 300,
       "pct": 72
@@ -94,7 +94,7 @@
     {
       "personaje": "Llamas Xx",
       "clase": "warrior",
-      "raider": true,
+      "raider": false,
       "nivel": 300,
       "max": 300,
       "pct": 56
@@ -110,7 +110,7 @@
     {
       "personaje": "Palmira Natblida",
       "clase": "rogue",
-      "raider": true,
+      "raider": false,
       "nivel": 300,
       "max": 300,
       "pct": 59
@@ -134,7 +134,7 @@
     {
       "personaje": "Fitipaldi Sendaumbria",
       "clase": "rogue",
-      "raider": true,
+      "raider": false,
       "nivel": 288,
       "max": 300,
       "pct": 34
@@ -142,7 +142,7 @@
     {
       "personaje": "Manelhon Gargon",
       "clase": "shaman",
-      "raider": true,
+      "raider": false,
       "nivel": 271,
       "max": 300,
       "pct": 53
@@ -246,7 +246,7 @@
     {
       "personaje": "Cuzcu Aker",
       "clase": "paladin",
-      "raider": true,
+      "raider": false,
       "nivel": 193,
       "max": 225,
       "pct": 44
@@ -255,7 +255,15 @@
       "personaje": "Rosaleda Malaguista",
       "clase": "hunter",
       "raider": false,
-      "nivel": 183,
+      "nivel": 187,
+      "max": 225,
+      "pct": 38
+    },
+    {
+      "personaje": "Samael Thallanor",
+      "clase": "hunter",
+      "raider": false,
+      "nivel": 160,
       "max": 225,
       "pct": 38
     },
@@ -300,17 +308,9 @@
       "pct": 38
     },
     {
-      "personaje": "Samael Thallanor",
-      "clase": "hunter",
-      "raider": true,
-      "nivel": 150,
-      "max": 225,
-      "pct": 38
-    },
-    {
       "personaje": "Señor Ollivander",
       "clase": "mage",
-      "raider": true,
+      "raider": false,
       "nivel": 150,
       "max": 150,
       "pct": 28
@@ -318,7 +318,7 @@
     {
       "personaje": "Dio Hotmetal",
       "clase": "hunter",
-      "raider": true,
+      "raider": false,
       "nivel": 141,
       "max": 150,
       "pct": 22
@@ -334,7 +334,7 @@
     {
       "personaje": "Fran Furion",
       "clase": "druid",
-      "raider": true,
+      "raider": false,
       "nivel": 94,
       "max": 150,
       "pct": 16
@@ -454,7 +454,7 @@
     {
       "personaje": "Blind Minds",
       "clase": "priest",
-      "raider": true,
+      "raider": false,
       "nivel": 1,
       "max": 75,
       "pct": 3
@@ -854,8 +854,8 @@
             30,
             31,
             32,
-            34,
-            36,
+            33,
+            35,
             37
           ]
         },
@@ -1236,7 +1236,7 @@
             31,
             32,
             33,
-            35,
+            34,
             36,
             37,
             38,
@@ -1666,7 +1666,7 @@
             30,
             31,
             32,
-            35,
+            33,
             36,
             37,
             38,
@@ -2033,7 +2033,7 @@
             31,
             32,
             33,
-            35,
+            34,
             36,
             37,
             38,
@@ -2113,7 +2113,7 @@
             30,
             31,
             32,
-            35,
+            33,
             36,
             37,
             38

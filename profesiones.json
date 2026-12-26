@@ -181,7 +181,7 @@
     {
       "personaje": "Aurelio Amador",
       "clase": "rogue",
-      "raider": true,
+      "raider": false,
       "profesiones": [
         {
           "nombre": "Peletería",
@@ -311,7 +311,7 @@
     {
       "personaje": "Blind Minds",
       "clase": "priest",
-      "raider": true,
+      "raider": false,
       "profesiones": [
         {
           "nombre": "Sastrería",
@@ -503,7 +503,7 @@
     {
       "personaje": "Cuzcu Aker",
       "clase": "paladin",
-      "raider": true,
+      "raider": false,
       "profesiones": [
         {
           "nombre": "Encantamiento",
@@ -535,7 +535,7 @@
     {
       "personaje": "Diina Luminis",
       "clase": "paladin",
-      "raider": true,
+      "raider": false,
       "profesiones": [
         {
           "nombre": "Minería",
@@ -567,7 +567,7 @@
     {
       "personaje": "Dio Hotmetal",
       "clase": "hunter",
-      "raider": true,
+      "raider": false,
       "profesiones": [
         {
           "nombre": "Alquimia",
@@ -621,7 +621,7 @@
     {
       "personaje": "Dum Bo",
       "clase": "mage",
-      "raider": true,
+      "raider": false,
       "profesiones": [
         {
           "nombre": "Sastrería",
@@ -653,7 +653,7 @@
     {
       "personaje": "Edoras Duskranger",
       "clase": "hunter",
-      "raider": true,
+      "raider": false,
       "profesiones": [
         {
           "nombre": "Peletería",
@@ -830,7 +830,7 @@
     {
       "personaje": "Finn Felagund",
       "clase": "priest",
-      "raider": true,
+      "raider": false,
       "profesiones": [
         {
           "nombre": "Sastrería",
@@ -857,7 +857,7 @@
     {
       "personaje": "Fitipaldi Sendaumbria",
       "clase": "rogue",
-      "raider": true,
+      "raider": false,
       "profesiones": [
         {
           "nombre": "Desuello",
@@ -916,7 +916,7 @@
     {
       "personaje": "Fran Furion",
       "clase": "druid",
-      "raider": true,
+      "raider": false,
       "profesiones": [
         {
           "nombre": "Alquimia",
@@ -958,7 +958,7 @@
         {
           "nombre": "Cocina",
           "nivel": 52,
-          "max": 75
+          "max": 150
         },
         {
           "nombre": "Pesca",
@@ -1043,12 +1043,12 @@
       "profesiones": [
         {
           "nombre": "Alquimia",
-          "nivel": 267,
+          "nivel": 276,
           "max": 300
         },
         {
           "nombre": "Herboristería",
-          "nivel": 259,
+          "nivel": 278,
           "max": 300
         },
         {
@@ -1066,7 +1066,7 @@
     {
       "personaje": "Ildaren Belisar",
       "clase": "rogue",
-      "raider": true,
+      "raider": false,
       "profesiones": [
         {
           "nombre": "Peletería",
@@ -1098,7 +1098,7 @@
     {
       "personaje": "Joaquin Bollos",
       "clase": "warlock",
-      "raider": true,
+      "raider": false,
       "profesiones": [
         {
           "nombre": "Sastrería",
@@ -1179,7 +1179,7 @@
     {
       "personaje": "Khyoraku Shunsui",
       "clase": "warrior",
-      "raider": true,
+      "raider": false,
       "profesiones": [
         {
           "nombre": "Minería",
@@ -1334,7 +1334,7 @@
     {
       "personaje": "Layrela Rondanit",
       "clase": "druid",
-      "raider": true,
+      "raider": false,
       "profesiones": [
         {
           "nombre": "Alquimia",
@@ -1366,7 +1366,7 @@
     {
       "personaje": "Llamas Xx",
       "clase": "warrior",
-      "raider": true,
+      "raider": false,
       "profesiones": [
         {
           "nombre": "Minería",
@@ -1430,7 +1430,7 @@
     {
       "personaje": "Manelhon Gargon",
       "clase": "shaman",
-      "raider": true,
+      "raider": false,
       "profesiones": [
         {
           "nombre": "Peletería",
@@ -1570,7 +1570,7 @@
     {
       "personaje": "Nimassus Pater",
       "clase": "priest",
-      "raider": true,
+      "raider": false,
       "profesiones": [
         {
           "nombre": "Sastrería",
@@ -1629,7 +1629,7 @@
     {
       "personaje": "Palmira Natblida",
       "clase": "rogue",
-      "raider": true,
+      "raider": false,
       "profesiones": [
         {
           "nombre": "Peletería",
@@ -1734,7 +1734,7 @@
         },
         {
           "nombre": "Primeros auxilios",
-          "nivel": 183,
+          "nivel": 187,
           "max": 225
         }
       ]
@@ -1806,21 +1806,21 @@
     {
       "personaje": "Samael Thallanor",
       "clase": "hunter",
-      "raider": true,
+      "raider": false,
       "profesiones": [
         {
           "nombre": "Desuello",
-          "nivel": 296,
+          "nivel": 297,
           "max": 300
         },
         {
           "nombre": "Minería",
-          "nivel": 241,
+          "nivel": 243,
           "max": 300
         },
         {
           "nombre": "Cocina",
-          "nivel": 178,
+          "nivel": 198,
           "max": 225
         },
         {
@@ -1830,7 +1830,7 @@
         },
         {
           "nombre": "Primeros auxilios",
-          "nivel": 150,
+          "nivel": 160,
           "max": 225
         }
       ]
@@ -1838,7 +1838,7 @@
     {
       "personaje": "Señor Ollivander",
       "clase": "mage",
-      "raider": true,
+      "raider": false,
       "profesiones": [
         {
           "nombre": "Sastrería",
@@ -2015,7 +2015,7 @@
     {
       "personaje": "Tanki Llo",
       "clase": "warlock",
-      "raider": true,
+      "raider": false,
       "profesiones": [
         {
           "nombre": "Minería",
@@ -3693,6 +3693,7 @@
         "Betadine Pervinox",
         "Dio Hotmetal",
         "Fran Furion",
+        "Ibu Profenus",
         "Layrela Rondanit",
         "Sugar Papy"
       ]
@@ -3737,6 +3738,7 @@
       "personajes": [
         "Betadine Pervinox",
         "Dio Hotmetal",
+        "Ibu Profenus",
         "Sugar Papy"
       ]
     },
@@ -4039,6 +4041,7 @@
         "Finn Felagund",
         "Flexita Shadowsoul",
         "Fran Furion",
+        "Genethika Brisaveloz",
         "Grimmjow Jaegerjakez",
         "Hugo Forjaluz",
         "Ibu Profenus",
@@ -4393,6 +4396,7 @@
         "Finn Felagund",
         "Flexita Shadowsoul",
         "Fran Furion",
+        "Genethika Brisaveloz",
         "Grimmjow Jaegerjakez",
         "Hugo Forjaluz",
         "Ibu Profenus",
@@ -8921,7 +8925,8 @@
       "personajes": [
         "Althez Sendagris",
         "Armando Buya",
-        "Españoleitor Españoleitor"
+        "Españoleitor Españoleitor",
+        "Tharindel Magnaluz"
       ]
     },
     {

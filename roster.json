@@ -1,106 +1,106 @@
 [
   {
-    "name": "Aurelio",
+    "name": "Aurelio Amador",
     "class": "Rogue",
     "role": "Melee"
   },
   {
-    "name": "Blind",
+    "name": "Blind Minds",
     "class": "Priest",
     "role": "Heal"
   },
   {
-    "name": "Cuzcu",
+    "name": "Cuzcu Aker",
     "class": "Paladin",
     "role": "Heal"
   },
   {
-    "name": "Diina",
+    "name": "Diina Luminis",
     "class": "Paladin",
     "role": "Tank"
   },
   {
-    "name": "Dio",
+    "name": "Dio Hotmetal",
     "class": "Hunter",
     "role": "Ranged"
   },
   {
-    "name": "Dum",
+    "name": "Dum Bo",
     "class": "Mage",
     "role": "Ranged"
   },
   {
-    "name": "Edoras",
+    "name": "Edoras Duskranger",
     "class": "Hunter",
     "role": "Ranged"
   },
   {
-    "name": "Finn",
+    "name": "Finn Felagund",
     "class": "Priest",
     "role": "Heal"
   },
   {
-    "name": "Fitipaldi",
+    "name": "Fitipaldi Sendaumbria",
     "class": "Rogue",
     "role": "Melee"
   },
   {
-    "name": "Fran",
+    "name": "Fran Furion",
     "class": "Druid",
     "role": "Heal"
   },
   {
-    "name": "Ildaren",
+    "name": "Ildaren Belisar",
     "class": "Rogue",
     "role": "Melee"
   },
   {
-    "name": "Joaquin",
+    "name": "Joaquin Bollos",
     "class": "Warlock",
     "role": "Ranged"
   },
   {
-    "name": "Khyoraku",
+    "name": "Khyoraku Shunsui",
     "class": "Warrior",
     "role": "Melee"
   },
   {
-    "name": "Layrela",
+    "name": "Layrela Rondanit",
     "class": "Druid",
     "role": "Heal"
   },
   {
-    "name": "Llamas",
+    "name": "Llamas Xx",
     "class": "Warrior",
     "role": "Melee"
   },
   {
-    "name": "Manelhon",
+    "name": "Manelhon Gargon",
     "class": "Shaman",
     "role": "Heal"
   },
   {
-    "name": "Nimassus",
+    "name": "Nimassus Pater",
     "class": "Priest",
     "role": "Heal"
   },
   {
-    "name": "Palmira",
+    "name": "Palmira Natblida",
     "class": "Rogue",
     "role": "Melee"
   },
   {
-    "name": "Samael",
+    "name": "Samael Thallanor",
     "class": "Hunter",
     "role": "Ranged"
   },
   {
-    "name": "Señor",
+    "name": "Señor Ollivander",
     "class": "Mage",
     "role": "Ranged"
   },
   {
-    "name": "Tanki",
+    "name": "Tanki Llo",
     "class": "Warlock",
     "role": "Ranged"
   }

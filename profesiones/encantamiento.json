@@ -6,7 +6,7 @@
     {
       "personaje": "Dum Bo",
       "clase": "mage",
-      "raider": true,
+      "raider": false,
       "nivel": 300,
       "max": 300,
       "pct": 44
@@ -14,7 +14,7 @@
     {
       "personaje": "Finn Felagund",
       "clase": "priest",
-      "raider": true,
+      "raider": false,
       "nivel": 300,
       "max": 300,
       "pct": 40
@@ -30,7 +30,7 @@
     {
       "personaje": "Nimassus Pater",
       "clase": "priest",
-      "raider": true,
+      "raider": false,
       "nivel": 292,
       "max": 300,
       "pct": 28
@@ -102,7 +102,7 @@
     {
       "personaje": "Joaquin Bollos",
       "clase": "warlock",
-      "raider": true,
+      "raider": false,
       "nivel": 81,
       "max": 150,
       "pct": 6
@@ -118,7 +118,7 @@
     {
       "personaje": "Cuzcu Aker",
       "clase": "paladin",
-      "raider": true,
+      "raider": false,
       "nivel": 36,
       "max": 75,
       "pct": 2

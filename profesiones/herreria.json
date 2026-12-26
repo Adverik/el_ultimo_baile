@@ -6,7 +6,7 @@
     {
       "personaje": "Khyoraku Shunsui",
       "clase": "warrior",
-      "raider": true,
+      "raider": false,
       "nivel": 274,
       "max": 300,
       "pct": 21
@@ -14,7 +14,7 @@
     {
       "personaje": "Diina Luminis",
       "clase": "paladin",
-      "raider": true,
+      "raider": false,
       "nivel": 258,
       "max": 300,
       "pct": 20
@@ -38,7 +38,7 @@
     {
       "personaje": "Llamas Xx",
       "clase": "warrior",
-      "raider": true,
+      "raider": false,
       "nivel": 250,
       "max": 300,
       "pct": 17
@@ -9199,6 +9199,7 @@
           "quien": [
             3,
             6,
+            10,
             12
           ]
         },
