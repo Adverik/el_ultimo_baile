@@ -153,12 +153,12 @@
       "profesiones": [
         {
           "nombre": "Minería",
-          "nivel": 207,
+          "nivel": 209,
           "max": 225
         },
         {
           "nombre": "Herrería",
-          "nivel": 181,
+          "nivel": 182,
           "max": 225
         },
         {
@@ -1247,7 +1247,7 @@
       "profesiones": [
         {
           "nombre": "Peletería",
-          "nivel": 275,
+          "nivel": 278,
           "max": 300
         },
         {
@@ -2298,6 +2298,7 @@
       "calidad": "common",
       "personajes": [
         "Dio Hotmetal",
+        "Fran Furion",
         "Layrela Rondanit"
       ]
     },
@@ -4711,6 +4712,7 @@
       "calidad": "common",
       "personajes": [
         "Aelah Ventocaso",
+        "Arthas Yevon",
         "Betadine Pervinox",
         "Dum Bo",
         "Edoras Duskranger",

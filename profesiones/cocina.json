@@ -225,7 +225,7 @@
       "raider": false,
       "nivel": 216,
       "max": 225,
-      "pct": 25
+      "pct": 26
     },
     {
       "personaje": "Bartolo Tololo",
@@ -4184,7 +4184,8 @@
             21,
             23,
             25,
-            26
+            26,
+            27
           ]
         },
         {
