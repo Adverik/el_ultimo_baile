@@ -332,6 +332,14 @@
       "pct": 33
     },
     {
+      "personaje": "Yalaar Mastes",
+      "clase": "druid",
+      "raider": false,
+      "nivel": 24,
+      "max": 75,
+      "pct": 0
+    },
+    {
       "personaje": "Vaporeta Pizpireta",
       "clase": "mage",
       "raider": false,
@@ -374,14 +382,6 @@
     {
       "personaje": "Reaper Dead",
       "clase": "paladin",
-      "raider": false,
-      "nivel": 13,
-      "max": 75,
-      "pct": 0
-    },
-    {
-      "personaje": "Yalaar Mastes",
-      "clase": "druid",
       "raider": false,
       "nivel": 13,
       "max": 75,
@@ -579,9 +579,9 @@
             38,
             39,
             40,
-            41,
             42,
-            43
+            43,
+            44
           ]
         },
         {

@@ -1,5 +1,5 @@
 {
-  "actualizado": "2026-12-25",
+  "actualizado": "2026-12-26",
   "artesanos": [
     {
       "personaje": "Aelah Ventocaso",
@@ -721,7 +721,7 @@
       "profesiones": [
         {
           "nombre": "Minería",
-          "nivel": 237,
+          "nivel": 250,
           "max": 300
         },
         {
@@ -952,7 +952,7 @@
         },
         {
           "nombre": "Herboristería",
-          "nivel": 284,
+          "nivel": 300,
           "max": 300
         },
         {
@@ -1247,7 +1247,7 @@
       "profesiones": [
         {
           "nombre": "Peletería",
-          "nivel": 267,
+          "nivel": 270,
           "max": 300
         },
         {
@@ -1503,12 +1503,12 @@
         },
         {
           "nombre": "Herboristería",
-          "nivel": 188,
+          "nivel": 189,
           "max": 225
         },
         {
           "nombre": "Cocina",
-          "nivel": 179,
+          "nivel": 184,
           "max": 225
         },
         {
@@ -1579,7 +1579,7 @@
         },
         {
           "nombre": "Encantamiento",
-          "nivel": 286,
+          "nivel": 292,
           "max": 300
         },
         {
@@ -2142,7 +2142,7 @@
       "profesiones": [
         {
           "nombre": "Minería",
-          "nivel": 225,
+          "nivel": 227,
           "max": 300
         },
         {
@@ -2265,12 +2265,12 @@
       "profesiones": [
         {
           "nombre": "Minería",
-          "nivel": 18,
+          "nivel": 19,
           "max": 75
         },
         {
           "nombre": "Herboristería",
-          "nivel": 82,
+          "nivel": 85,
           "max": 150
         },
         {
@@ -2280,7 +2280,7 @@
         },
         {
           "nombre": "Pesca",
-          "nivel": 13,
+          "nivel": 24,
           "max": 75
         },
         {
@@ -5112,6 +5112,7 @@
         "La Pety",
         "Miakkes Shadowbow",
         "Miestic Diley",
+        "Palmira Natblida",
         "Rosaleda Malaguista",
         "Tharindel Magnaluz",
         "Vamagu Xysy",
@@ -6164,6 +6165,7 @@
         "Layrela Rondanit",
         "Manelhon Gargon",
         "Miakkes Shadowbow",
+        "Miestic Diley",
         "Mosu Warryn",
         "Palmira Natblida",
         "Reaper Dead",
@@ -6566,6 +6568,14 @@
       ]
     },
     {
+      "nombre": "Enchant 2H Weapon - Strength",
+      "profesion": "Encantamiento",
+      "calidad": "common",
+      "personajes": [
+        "Nimassus Pater"
+      ]
+    },
+    {
       "nombre": "Enchant 2H Weapon - Superior Impact",
       "profesion": "Encantamiento",
       "calidad": "common",
@@ -6881,7 +6891,8 @@
       "calidad": "common",
       "personajes": [
         "Dum Bo",
-        "Finn Felagund"
+        "Finn Felagund",
+        "Nimassus Pater"
       ]
     },
     {
@@ -12140,6 +12151,7 @@
         "Cuzcu Aker",
         "Diina Luminis",
         "Espartaco Gladiador",
+        "Españoleitor Españoleitor",
         "Flexita Shadowsoul",
         "Khyoraku Shunsui",
         "La Pety",
@@ -15693,6 +15705,7 @@
         "Dum Bo",
         "Ildaren Belisar",
         "Layrela Rondanit",
+        "Palmira Natblida",
         "Runa Ruina"
       ]
     },

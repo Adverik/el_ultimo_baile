@@ -28,6 +28,14 @@
       "pct": 33
     },
     {
+      "personaje": "Genethika Brisaveloz",
+      "clase": "hunter",
+      "raider": false,
+      "nivel": 300,
+      "max": 300,
+      "pct": 33
+    },
+    {
       "personaje": "Layrela Rondanit",
       "clase": "druid",
       "raider": true,
@@ -52,14 +60,6 @@
       "pct": 33
     },
     {
-      "personaje": "Genethika Brisaveloz",
-      "clase": "hunter",
-      "raider": false,
-      "nivel": 284,
-      "max": 300,
-      "pct": 33
-    },
-    {
       "personaje": "Ibu Profenus",
       "clase": "shaman",
       "raider": false,
@@ -79,7 +79,7 @@
       "personaje": "Miestic Diley",
       "clase": "druid",
       "raider": false,
-      "nivel": 188,
+      "nivel": 189,
       "max": 225,
       "pct": 33
     },
@@ -108,16 +108,16 @@
       "pct": 33
     },
     {
-      "personaje": "Takkaao Valengri",
-      "clase": "warlock",
+      "personaje": "Yalaar Mastes",
+      "clase": "druid",
       "raider": false,
-      "nivel": 82,
+      "nivel": 85,
       "max": 150,
       "pct": 33
     },
     {
-      "personaje": "Yalaar Mastes",
-      "clase": "druid",
+      "personaje": "Takkaao Valengri",
+      "clase": "warlock",
       "raider": false,
       "nivel": 82,
       "max": 150,
@@ -276,7 +276,7 @@
             "sub": "Otros"
           },
           "quien": [
-            4
+            5
           ]
         }
       ]

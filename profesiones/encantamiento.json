@@ -31,9 +31,9 @@
       "personaje": "Nimassus Pater",
       "clase": "priest",
       "raider": true,
-      "nivel": 286,
+      "nivel": 292,
       "max": 300,
-      "pct": 27
+      "pct": 28
     },
     {
       "personaje": "Kadeharz Apsus",
@@ -672,7 +672,8 @@
           "desc": "Encanta permanentemente unos brazales para que restauren 4 de maná cada 5 s.",
           "quien": [
             0,
-            1
+            1,
+            3
           ]
         },
         {
@@ -3090,7 +3091,9 @@
             ]
           ],
           "desc": "Encanta de forma permanente un arma cuerpo a cuerpo de dos manos para otorgar +25 p. de fuerza.",
-          "quien": []
+          "quien": [
+            3
+          ]
         }
       ]
     },
