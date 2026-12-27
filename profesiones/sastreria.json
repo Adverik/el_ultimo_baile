@@ -63,7 +63,7 @@
       "personaje": "Bartolo Tololo",
       "clase": "priest",
       "raider": false,
-      "nivel": 223,
+      "nivel": 224,
       "max": 300,
       "pct": 23
     },
@@ -18237,7 +18237,8 @@
             1,
             2,
             5,
-            6
+            6,
+            7
           ]
         },
         {

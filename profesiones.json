@@ -1,5 +1,5 @@
 {
-  "actualizado": "2026-12-26",
+  "actualizado": "2026-12-27",
   "artesanos": [
     {
       "personaje": "Aelah Ventocaso",
@@ -239,7 +239,7 @@
       "profesiones": [
         {
           "nombre": "Sastrería",
-          "nivel": 223,
+          "nivel": 224,
           "max": 300
         },
         {
@@ -352,7 +352,7 @@
         },
         {
           "nombre": "Desuello",
-          "nivel": 260,
+          "nivel": 262,
           "max": 300
         },
         {
@@ -507,7 +507,7 @@
       "profesiones": [
         {
           "nombre": "Encantamiento",
-          "nivel": 36,
+          "nivel": 39,
           "max": 75
         },
         {
@@ -721,7 +721,7 @@
       "profesiones": [
         {
           "nombre": "Minería",
-          "nivel": 256,
+          "nivel": 257,
           "max": 300
         },
         {
@@ -1043,12 +1043,12 @@
       "profesiones": [
         {
           "nombre": "Alquimia",
-          "nivel": 276,
+          "nivel": 277,
           "max": 300
         },
         {
           "nombre": "Herboristería",
-          "nivel": 278,
+          "nivel": 300,
           "max": 300
         },
         {
@@ -1444,13 +1444,13 @@
         },
         {
           "nombre": "Cocina",
-          "nivel": 288,
+          "nivel": 298,
           "max": 300
         },
         {
           "nombre": "Pesca",
-          "nivel": 225,
-          "max": 225
+          "nivel": 253,
+          "max": 300
         },
         {
           "nombre": "Primeros auxilios",
@@ -1579,7 +1579,7 @@
         },
         {
           "nombre": "Encantamiento",
-          "nivel": 292,
+          "nivel": 300,
           "max": 300
         },
         {
@@ -1633,7 +1633,7 @@
       "profesiones": [
         {
           "nombre": "Peletería",
-          "nivel": 238,
+          "nivel": 251,
           "max": 300
         },
         {
@@ -2142,7 +2142,7 @@
       "profesiones": [
         {
           "nombre": "Minería",
-          "nivel": 227,
+          "nivel": 237,
           "max": 300
         },
         {
@@ -3256,6 +3256,8 @@
       "profesion": "Alquimia",
       "calidad": "common",
       "personajes": [
+        "Fran Furion",
+        "Layrela Rondanit",
         "Sugar Papy"
       ]
     },
@@ -3760,6 +3762,8 @@
       "profesion": "Alquimia",
       "calidad": "uncommon",
       "personajes": [
+        "Fran Furion",
+        "Layrela Rondanit",
         "Sugar Papy"
       ]
     },
@@ -6799,7 +6803,8 @@
       "calidad": "common",
       "personajes": [
         "Dum Bo",
-        "Finn Felagund"
+        "Finn Felagund",
+        "Nimassus Pater"
       ]
     },
     {
@@ -7099,6 +7104,7 @@
         "Aeloria Shadowsoul",
         "Bartolo Tololo",
         "Brujito Doteador",
+        "Cuzcu Aker",
         "Dum Bo",
         "Finn Felagund",
         "Joaquin Bollos",
@@ -7903,6 +7909,7 @@
         "Aeloria Shadowsoul",
         "Bartolo Tololo",
         "Brujito Doteador",
+        "Cuzcu Aker",
         "Dum Bo",
         "Finn Felagund",
         "Joaquin Bollos",
@@ -7972,6 +7979,7 @@
         "Aeloria Shadowsoul",
         "Bartolo Tololo",
         "Brujito Doteador",
+        "Cuzcu Aker",
         "Dum Bo",
         "Finn Felagund",
         "Joaquin Bollos",
@@ -8104,7 +8112,8 @@
       "calidad": "common",
       "personajes": [
         "Dum Bo",
-        "Finn Felagund"
+        "Finn Felagund",
+        "Nimassus Pater"
       ]
     },
     {
@@ -14309,6 +14318,7 @@
       "profesion": "Peletería",
       "calidad": "rare",
       "personajes": [
+        "Kroketa Torreja",
         "Manelhon Gargon"
       ]
     },
@@ -14767,7 +14777,8 @@
       "personajes": [
         "Aurelio Amador",
         "Kroketa Torreja",
-        "Manelhon Gargon"
+        "Manelhon Gargon",
+        "Palmira Natblida"
       ]
     },
     {
@@ -14810,6 +14821,7 @@
       "calidad": "uncommon",
       "personajes": [
         "Ildaren Belisar",
+        "Palmira Natblida",
         "Runa Ruina"
       ]
     },
@@ -15016,6 +15028,7 @@
         "Dum Bo",
         "Finn Felagund",
         "Khyoraku Shunsui",
+        "Manelhon Gargon",
         "Mosu Warryn",
         "Palmira Natblida",
         "Shiru Vangelist"
@@ -15091,7 +15104,6 @@
         "Jonaver Legends",
         "Layrela Rondanit",
         "Llamas Xx",
-        "Manelhon Gargon",
         "Samael Thallanor",
         "Sugar Papy",
         "Tankesito Khrih",
@@ -18242,6 +18254,7 @@
       "calidad": "common",
       "personajes": [
         "Archi Amnesia",
+        "Bartolo Tololo",
         "Dum Bo",
         "Finn Felagund",
         "Rhyomen Sukuna",

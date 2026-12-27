@@ -1,5 +1,5 @@
 {
-  "actualizado": "2026-12-26",
+  "actualizado": "2026-12-27",
   "recetas": [
     {
       "id": 55077,
@@ -4882,6 +4882,10 @@
         {
           "n": "Aurelio Amador",
           "clase": "rogue"
+        },
+        {
+          "n": "Palmira Natblida",
+          "clase": "rogue"
         }
       ]
     },
@@ -5240,6 +5244,10 @@
         {
           "n": "Manelhon Gargon",
           "clase": "shaman"
+        },
+        {
+          "n": "Kroketa Torreja",
+          "clase": "druid"
         }
       ]
     },

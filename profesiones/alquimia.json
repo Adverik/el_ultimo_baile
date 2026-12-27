@@ -17,7 +17,7 @@
       "raider": false,
       "nivel": 300,
       "max": 300,
-      "pct": 37
+      "pct": 38
     },
     {
       "personaje": "Layrela Rondanit",
@@ -25,7 +25,7 @@
       "raider": false,
       "nivel": 300,
       "max": 300,
-      "pct": 40
+      "pct": 41
     },
     {
       "personaje": "Sugar Papy",
@@ -47,7 +47,7 @@
       "personaje": "Ibu Profenus",
       "clase": "shaman",
       "raider": false,
-      "nivel": 276,
+      "nivel": 277,
       "max": 300,
       "pct": 26
     },
@@ -3074,6 +3074,8 @@
             ]
           },
           "quien": [
+            1,
+            2,
             3
           ]
         },
@@ -6664,6 +6666,8 @@
             ]
           },
           "quien": [
+            1,
+            2,
             3
           ]
         },

@@ -36,6 +36,14 @@
       "pct": 33
     },
     {
+      "personaje": "Ibu Profenus",
+      "clase": "shaman",
+      "raider": false,
+      "nivel": 300,
+      "max": 300,
+      "pct": 33
+    },
+    {
       "personaje": "Layrela Rondanit",
       "clase": "druid",
       "raider": false,
@@ -56,14 +64,6 @@
       "clase": "druid",
       "raider": false,
       "nivel": 300,
-      "max": 300,
-      "pct": 33
-    },
-    {
-      "personaje": "Ibu Profenus",
-      "clase": "shaman",
-      "raider": false,
-      "nivel": 278,
       "max": 300,
       "pct": 33
     },
@@ -276,7 +276,7 @@
             "sub": "Otros"
           },
           "quien": [
-            5
+            6
           ]
         }
       ]

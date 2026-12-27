@@ -36,6 +36,14 @@
       "pct": 33
     },
     {
+      "personaje": "Manelhon Gargon",
+      "clase": "shaman",
+      "raider": false,
+      "nivel": 253,
+      "max": 300,
+      "pct": 33
+    },
+    {
       "personaje": "Coloso Tempestad",
       "clase": "warrior",
       "raider": false,
@@ -58,14 +66,6 @@
       "nivel": 225,
       "max": 225,
       "pct": 67
-    },
-    {
-      "personaje": "Manelhon Gargon",
-      "clase": "shaman",
-      "raider": false,
-      "nivel": 225,
-      "max": 225,
-      "pct": 33
     },
     {
       "personaje": "Mosu Warryn",
@@ -616,7 +616,7 @@
           },
           "quien": [
             0,
-            6
+            7
           ]
         },
         {

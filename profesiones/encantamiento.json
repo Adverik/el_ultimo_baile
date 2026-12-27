@@ -31,9 +31,9 @@
       "personaje": "Nimassus Pater",
       "clase": "priest",
       "raider": false,
-      "nivel": 292,
+      "nivel": 300,
       "max": 300,
-      "pct": 28
+      "pct": 29
     },
     {
       "personaje": "Kadeharz Apsus",
@@ -119,9 +119,9 @@
       "personaje": "Cuzcu Aker",
       "clase": "paladin",
       "raider": false,
-      "nivel": 36,
+      "nivel": 39,
       "max": 75,
-      "pct": 2
+      "pct": 3
     },
     {
       "personaje": "Tio Richard",
@@ -712,7 +712,8 @@
           "desc": "Encanta de forma permanente unos brazales para aumentar hasta 24 p. los efectos de tus hechizos de sanación y hasta 8 p. los efectos de tus hechizos de daño.",
           "quien": [
             0,
-            1
+            1,
+            3
           ]
         },
         {
@@ -917,6 +918,7 @@
             11,
             12,
             13,
+            14,
             15
           ]
         },
@@ -1613,7 +1615,8 @@
           },
           "quien": [
             0,
-            1
+            1,
+            3
           ]
         }
       ]
@@ -4279,6 +4282,7 @@
             11,
             12,
             13,
+            14,
             15,
             16
           ]
@@ -6492,6 +6496,7 @@
             11,
             12,
             13,
+            14,
             15
           ]
         },

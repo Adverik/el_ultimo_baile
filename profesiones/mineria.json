@@ -103,7 +103,7 @@
       "personaje": "Españoleitor Españoleitor",
       "clase": "warrior",
       "raider": false,
-      "nivel": 256,
+      "nivel": 257,
       "max": 300,
       "pct": 65
     },
@@ -119,7 +119,7 @@
       "personaje": "Tommy Durum",
       "clase": "druid",
       "raider": false,
-      "nivel": 227,
+      "nivel": 237,
       "max": 300,
       "pct": 18
     },
