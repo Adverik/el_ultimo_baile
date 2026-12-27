@@ -87,9 +87,9 @@
       "personaje": "Rosaleda Malaguista",
       "clase": "hunter",
       "raider": false,
-      "nivel": 155,
+      "nivel": 156,
       "max": 225,
-      "pct": 8
+      "pct": 9
     },
     {
       "personaje": "Breezy Reaver",
@@ -2574,7 +2574,8 @@
           "quien": [
             4,
             7,
-            9
+            9,
+            10
           ]
         },
         {
@@ -5259,7 +5260,8 @@
             6,
             7,
             8,
-            9
+            9,
+            10
           ]
         },
         {

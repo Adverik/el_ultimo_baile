@@ -1449,12 +1449,12 @@
         },
         {
           "nombre": "Pesca",
-          "nivel": 253,
+          "nivel": 258,
           "max": 300
         },
         {
           "nombre": "Primeros auxilios",
-          "nivel": 271,
+          "nivel": 300,
           "max": 300
         }
       ]
@@ -1714,12 +1714,12 @@
       "profesiones": [
         {
           "nombre": "Peletería",
-          "nivel": 155,
+          "nivel": 156,
           "max": 225
         },
         {
           "nombre": "Desuello",
-          "nivel": 222,
+          "nivel": 223,
           "max": 300
         },
         {
@@ -1729,7 +1729,7 @@
         },
         {
           "nombre": "Pesca",
-          "nivel": 131,
+          "nivel": 136,
           "max": 150
         },
         {
@@ -1911,7 +1911,7 @@
         },
         {
           "nombre": "Minería",
-          "nivel": 15,
+          "nivel": 17,
           "max": 75
         },
         {
@@ -2169,12 +2169,12 @@
       "profesiones": [
         {
           "nombre": "Alquimia",
-          "nivel": 211,
+          "nivel": 225,
           "max": 225
         },
         {
           "nombre": "Herboristería",
-          "nivel": 181,
+          "nivel": 182,
           "max": 225
         },
         {
@@ -4312,6 +4312,7 @@
         "Betadine Pervinox",
         "Dum Bo",
         "Kroketa Torreja",
+        "Manelhon Gargon",
         "Mosu Warryn",
         "Rosaleda Malaguista",
         "Runa Ruina",
@@ -5247,6 +5248,7 @@
         "Ibu Profenus",
         "Ildaren Belisar",
         "Layrela Rondanit",
+        "Manelhon Gargon",
         "Miakkes Shadowbow",
         "Miestic Diley",
         "Mosu Warryn",
@@ -5661,6 +5663,7 @@
         "Khyoraku Shunsui",
         "Layrela Rondanit",
         "Llamas Xx",
+        "Manelhon Gargon",
         "Miakkes Shadowbow",
         "Miestic Diley",
         "Mosu Warryn",
@@ -5977,6 +5980,14 @@
         "Runa Ruina",
         "Shiru Vangelist",
         "Vichyssoise Velon"
+      ]
+    },
+    {
+      "nombre": "Spiced Chili Crab",
+      "profesion": "Cocina",
+      "calidad": "common",
+      "personajes": [
+        "Manelhon Gargon"
       ]
     },
     {
@@ -9542,6 +9553,14 @@
       ]
     },
     {
+      "nombre": "Justicar's Gloves",
+      "profesion": "Herrería",
+      "calidad": "rare",
+      "personajes": [
+        "Khyoraku Shunsui"
+      ]
+    },
+    {
       "nombre": "Massive Iron Axe",
       "profesion": "Herrería",
       "calidad": "uncommon",
@@ -13037,7 +13056,8 @@
       "personajes": [
         "Aelah Ventocaso",
         "Correncueros Pepelchorra",
-        "Kroketa Torreja"
+        "Kroketa Torreja",
+        "Rosaleda Malaguista"
       ]
     },
     {
@@ -13581,6 +13601,7 @@
         "Kroketa Torreja",
         "Manelhon Gargon",
         "Palmira Natblida",
+        "Rosaleda Malaguista",
         "Runa Ruina",
         "Tankesito Khrih"
       ]
@@ -15399,12 +15420,14 @@
         "Dum Bo",
         "Edoras Duskranger",
         "Españoleitor Españoleitor",
+        "Fitipaldi Sendaumbria",
         "Flexita Shadowsoul",
         "Ildaren Belisar",
         "Khyoraku Shunsui",
         "La Pety",
         "Layrela Rondanit",
         "Llamas Xx",
+        "Manelhon Gargon",
         "Mosu Warryn",
         "Palmira Natblida",
         "Runa Ruina"
@@ -15805,12 +15828,14 @@
         "Dum Bo",
         "Edoras Duskranger",
         "Españoleitor Españoleitor",
+        "Fitipaldi Sendaumbria",
         "Flexita Shadowsoul",
         "Ildaren Belisar",
         "Khyoraku Shunsui",
         "La Pety",
         "Layrela Rondanit",
         "Llamas Xx",
+        "Manelhon Gargon",
         "Mosu Warryn",
         "Palmira Natblida",
         "Runa Ruina",

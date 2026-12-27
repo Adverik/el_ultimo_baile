@@ -39,7 +39,7 @@
       "personaje": "Manelhon Gargon",
       "clase": "shaman",
       "raider": false,
-      "nivel": 253,
+      "nivel": 258,
       "max": 300,
       "pct": 33
     },
@@ -204,6 +204,14 @@
       "pct": 33
     },
     {
+      "personaje": "Rosaleda Malaguista",
+      "clase": "hunter",
+      "raider": false,
+      "nivel": 136,
+      "max": 150,
+      "pct": 33
+    },
+    {
       "personaje": "Flexita Shadowsoul",
       "clase": "hunter",
       "raider": false,
@@ -217,14 +225,6 @@
       "raider": false,
       "nivel": 131,
       "max": 225,
-      "pct": 33
-    },
-    {
-      "personaje": "Rosaleda Malaguista",
-      "clase": "hunter",
-      "raider": false,
-      "nivel": 131,
-      "max": 150,
       "pct": 33
     },
     {
