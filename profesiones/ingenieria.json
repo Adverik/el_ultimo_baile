@@ -33,7 +33,7 @@
       "raider": false,
       "nivel": 300,
       "max": 300,
-      "pct": 31
+      "pct": 32
     },
     {
       "personaje": "Jonaver Legends",
@@ -7390,7 +7390,8 @@
           },
           "quien": [
             0,
-            1
+            1,
+            3
           ]
         },
         {

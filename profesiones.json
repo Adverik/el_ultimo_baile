@@ -153,7 +153,7 @@
       "profesiones": [
         {
           "nombre": "Minería",
-          "nivel": 209,
+          "nivel": 212,
           "max": 225
         },
         {
@@ -876,7 +876,7 @@
         },
         {
           "nombre": "Primeros auxilios",
-          "nivel": 288,
+          "nivel": 290,
           "max": 300
         }
       ]
@@ -1161,7 +1161,7 @@
       "profesiones": [
         {
           "nombre": "Sastrería",
-          "nivel": 251,
+          "nivel": 253,
           "max": 300
         },
         {
@@ -4215,6 +4215,7 @@
       "profesion": "Cocina",
       "calidad": "common",
       "personajes": [
+        "Bartolo Tololo",
         "Edoras Duskranger",
         "Manelhon Gargon"
       ]
@@ -5041,6 +5042,7 @@
       "profesion": "Cocina",
       "calidad": "common",
       "personajes": [
+        "Bartolo Tololo",
         "Edoras Duskranger",
         "Manelhon Gargon",
         "Reaper Dead"
@@ -5098,6 +5100,7 @@
       "profesion": "Cocina",
       "calidad": "common",
       "personajes": [
+        "Bartolo Tololo",
         "Dum Bo",
         "Edoras Duskranger",
         "Espartaco Gladiador",
@@ -5137,6 +5140,7 @@
       "calidad": "common",
       "personajes": [
         "Aelah Ventocaso",
+        "Bartolo Tololo",
         "Coloso Tempestad",
         "Edoras Duskranger",
         "Espartaco Gladiador",
@@ -10996,7 +11000,8 @@
       "calidad": "common",
       "personajes": [
         "Cuzcu Aker",
-        "Flexita Shadowsoul"
+        "Flexita Shadowsoul",
+        "Tanki Llo"
       ]
     },
     {
@@ -16553,7 +16558,8 @@
       "calidad": "uncommon",
       "personajes": [
         "Dum Bo",
-        "Finn Felagund"
+        "Finn Felagund",
+        "Kadeharz Apsus"
       ]
     },
     {
@@ -18100,6 +18106,7 @@
       "profesion": "Sastrería",
       "calidad": "uncommon",
       "personajes": [
+        "Bartolo Tololo",
         "Dum Bo",
         "Finn Felagund",
         "Nimassus Pater",
@@ -18130,6 +18137,7 @@
       "profesion": "Sastrería",
       "calidad": "uncommon",
       "personajes": [
+        "Bartolo Tololo",
         "Dum Bo",
         "Señor Ollivander"
       ]
