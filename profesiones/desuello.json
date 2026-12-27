@@ -132,6 +132,14 @@
       "pct": 33
     },
     {
+      "personaje": "Srta Demente",
+      "clase": "rogue",
+      "raider": false,
+      "nivel": 125,
+      "max": 150,
+      "pct": 33
+    },
+    {
       "personaje": "Fifi Fififran",
       "clase": "hunter",
       "raider": false,
@@ -144,14 +152,6 @@
       "clase": "hunter",
       "raider": false,
       "nivel": 100,
-      "max": 150,
-      "pct": 33
-    },
-    {
-      "personaje": "Srta Demente",
-      "clase": "rogue",
-      "raider": false,
-      "nivel": 99,
       "max": 150,
       "pct": 33
     },
@@ -211,7 +211,7 @@
             13,
             14,
             15,
-            17,
+            16,
             18,
             19
           ]

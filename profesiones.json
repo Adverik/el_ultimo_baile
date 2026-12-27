@@ -153,12 +153,12 @@
       "profesiones": [
         {
           "nombre": "Minería",
-          "nivel": 212,
-          "max": 225
+          "nivel": 218,
+          "max": 300
         },
         {
           "nombre": "Herrería",
-          "nivel": 182,
+          "nivel": 211,
           "max": 225
         },
         {
@@ -1815,7 +1815,7 @@
         },
         {
           "nombre": "Minería",
-          "nivel": 243,
+          "nivel": 245,
           "max": 300
         },
         {
@@ -1842,7 +1842,7 @@
       "profesiones": [
         {
           "nombre": "Sastrería",
-          "nivel": 248,
+          "nivel": 249,
           "max": 300
         },
         {
@@ -1906,12 +1906,12 @@
       "profesiones": [
         {
           "nombre": "Desuello",
-          "nivel": 99,
+          "nivel": 125,
           "max": 150
         },
         {
           "nombre": "Minería",
-          "nivel": 17,
+          "nivel": 19,
           "max": 75
         },
         {
@@ -9343,6 +9343,7 @@
       "profesion": "Herrería",
       "calidad": "uncommon",
       "personajes": [
+        "Arthas Yevon",
         "Coloso Tempestad",
         "Diina Luminis",
         "Espartaco Gladiador",
@@ -9378,6 +9379,7 @@
       "profesion": "Herrería",
       "calidad": "uncommon",
       "personajes": [
+        "Arthas Yevon",
         "Coloso Tempestad",
         "Diina Luminis",
         "Espartaco Gladiador",
@@ -10633,6 +10635,14 @@
       "personajes": [
         "Khyoraku Shunsui",
         "Llamas Xx"
+      ]
+    },
+    {
+      "nombre": "Warder's Pauldrons",
+      "profesion": "Herrería",
+      "calidad": "rare",
+      "personajes": [
+        "Arthas Yevon"
       ]
     },
     {
@@ -11932,6 +11942,7 @@
       "calidad": "common",
       "personajes": [
         "Althez Sendagris",
+        "Arthas Yevon",
         "Chaca Choochoo",
         "Coloso Tempestad",
         "Diina Luminis",
@@ -11954,7 +11965,6 @@
       "calidad": "common",
       "personajes": [
         "Armando Buya",
-        "Arthas Yevon",
         "Hugo Forjaluz",
         "Jonaver Legends",
         "Tharindel Magnaluz"
@@ -12139,6 +12149,7 @@
       "calidad": "common",
       "personajes": [
         "Althez Sendagris",
+        "Arthas Yevon",
         "Coloso Tempestad",
         "Diina Luminis",
         "Espartaco Gladiador",

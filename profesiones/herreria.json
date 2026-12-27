@@ -71,9 +71,9 @@
       "personaje": "Arthas Yevon",
       "clase": "paladin",
       "raider": false,
-      "nivel": 182,
+      "nivel": 211,
       "max": 225,
-      "pct": 5
+      "pct": 6
     },
     {
       "personaje": "Hugo Forjaluz",
@@ -12801,7 +12801,8 @@
             3,
             4,
             5,
-            7
+            7,
+            8
           ]
         },
         {
@@ -13265,7 +13266,9 @@
               "64"
             ]
           },
-          "quien": []
+          "quien": [
+            8
+          ]
         },
         {
           "id": 54791,
@@ -13590,7 +13593,8 @@
             3,
             4,
             5,
-            7
+            7,
+            8
           ]
         },
         {

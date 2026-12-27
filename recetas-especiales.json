@@ -1798,6 +1798,66 @@
       ]
     },
     {
+      "id": 54790,
+      "n": "Espaldares de guardián",
+      "q": "rare",
+      "ico": "135034",
+      "reac": [
+        [
+          "Lingote de mitril",
+          20
+        ],
+        [
+          "Piedra de pulir sólida",
+          2
+        ],
+        [
+          "Papel de lija",
+          6
+        ],
+        [
+          "Ácido sulfúrico",
+          4
+        ],
+        [
+          "Perla negra",
+          8
+        ],
+        [
+          "Fragmento resplandeciente grande",
+          1
+        ]
+      ],
+      "obj": {
+        "arm": "375 armadura",
+        "id": 250578,
+        "ilvl": 47,
+        "lig": "Se liga al recogerlo",
+        "n": "Espaldares de guardián",
+        "q": "rare",
+        "ranura": "Hombro",
+        "req": 42,
+        "stats": [
+          "+13 aguante",
+          "+10 Defensa",
+          "+9 poder con hechizos"
+        ],
+        "sub": "Placas",
+        "venta": [
+          "1",
+          "23",
+          "64"
+        ]
+      },
+      "profesion": "Herrería",
+      "personajes": [
+        {
+          "n": "Arthas Yevon",
+          "clase": "paladin"
+        }
+      ]
+    },
+    {
       "id": 54779,
       "n": "Guanteletes de centinela",
       "q": "rare",
