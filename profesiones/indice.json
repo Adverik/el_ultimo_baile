@@ -17,7 +17,7 @@
     "slug": "desuello",
     "nombre": "Desuello",
     "ico": "134366",
-    "artesanos": 20,
+    "artesanos": 19,
     "total": 3
   },
   {
@@ -45,7 +45,7 @@
     "slug": "ingenieria",
     "nombre": "Ingeniería",
     "ico": "136243",
-    "artesanos": 6,
+    "artesanos": 7,
     "total": 275
   },
   {
@@ -73,7 +73,7 @@
     "slug": "primeros-auxilios",
     "nombre": "Primeros auxilios",
     "ico": "135966",
-    "artesanos": 62,
+    "artesanos": 63,
     "total": 32
   },
   {

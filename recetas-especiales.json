@@ -566,12 +566,12 @@
       "profesion": "Herrería",
       "personajes": [
         {
-          "n": "Khyoraku Shunsui",
-          "clase": "warrior"
-        },
-        {
           "n": "Dharkan Santos",
           "clase": "paladin"
+        },
+        {
+          "n": "Khyoraku Shunsui",
+          "clase": "warrior"
         },
         {
           "n": "Diina Luminis",
@@ -661,12 +661,12 @@
       "profesion": "Herrería",
       "personajes": [
         {
-          "n": "Khyoraku Shunsui",
-          "clase": "warrior"
-        },
-        {
           "n": "Dharkan Santos",
           "clase": "paladin"
+        },
+        {
+          "n": "Khyoraku Shunsui",
+          "clase": "warrior"
         },
         {
           "n": "Coloso Tempestad",
@@ -745,12 +745,12 @@
       "profesion": "Herrería",
       "personajes": [
         {
-          "n": "Khyoraku Shunsui",
-          "clase": "warrior"
-        },
-        {
           "n": "Dharkan Santos",
           "clase": "paladin"
+        },
+        {
+          "n": "Khyoraku Shunsui",
+          "clase": "warrior"
         },
         {
           "n": "Diina Luminis",
@@ -1255,12 +1255,12 @@
       "profesion": "Herrería",
       "personajes": [
         {
-          "n": "Khyoraku Shunsui",
-          "clase": "warrior"
-        },
-        {
           "n": "Dharkan Santos",
           "clase": "paladin"
+        },
+        {
+          "n": "Khyoraku Shunsui",
+          "clase": "warrior"
         },
         {
           "n": "Diina Luminis",
@@ -1571,12 +1571,12 @@
       "profesion": "Herrería",
       "personajes": [
         {
-          "n": "Khyoraku Shunsui",
-          "clase": "warrior"
-        },
-        {
           "n": "Dharkan Santos",
           "clase": "paladin"
+        },
+        {
+          "n": "Khyoraku Shunsui",
+          "clase": "warrior"
         },
         {
           "n": "Coloso Tempestad",
@@ -1962,6 +1962,62 @@
       ]
     },
     {
+      "id": 54780,
+      "n": "Guanteletes de guardián",
+      "q": "rare",
+      "ico": "132973",
+      "reac": [
+        [
+          "Lingote de acero",
+          10
+        ],
+        [
+          "Piedra de pulir pesada",
+          4
+        ],
+        [
+          "Papel de lija",
+          4
+        ],
+        [
+          "Ácido sulfúrico",
+          2
+        ],
+        [
+          "Perla negra",
+          4
+        ]
+      ],
+      "obj": {
+        "arm": "159 armadura",
+        "id": 250568,
+        "ilvl": 40,
+        "lig": "Se liga al recogerlo",
+        "n": "Guanteletes de guardián",
+        "q": "rare",
+        "ranura": "Manos",
+        "req": 35,
+        "stats": [
+          "+10 aguante",
+          "+7 Defensa",
+          "+11 poder con hechizos"
+        ],
+        "sub": "Mallas",
+        "venta": [
+          "0",
+          "38",
+          "78"
+        ]
+      },
+      "profesion": "Herrería",
+      "personajes": [
+        {
+          "n": "Arthas Yevon",
+          "clase": "paladin"
+        }
+      ]
+    },
+    {
       "id": 5326,
       "n": "Guanteletes de veraplata",
       "q": "rare",
@@ -2071,12 +2127,12 @@
       "profesion": "Herrería",
       "personajes": [
         {
-          "n": "Khyoraku Shunsui",
-          "clase": "warrior"
-        },
-        {
           "n": "Dharkan Santos",
           "clase": "paladin"
+        },
+        {
+          "n": "Khyoraku Shunsui",
+          "clase": "warrior"
         }
       ]
     },
@@ -2611,12 +2667,12 @@
       "profesion": "Herrería",
       "personajes": [
         {
-          "n": "Khyoraku Shunsui",
-          "clase": "warrior"
-        },
-        {
           "n": "Dharkan Santos",
           "clase": "paladin"
+        },
+        {
+          "n": "Khyoraku Shunsui",
+          "clase": "warrior"
         },
         {
           "n": "Diina Luminis",
@@ -3154,6 +3210,10 @@
         {
           "n": "Cuzcu Aker",
           "clase": "paladin"
+        },
+        {
+          "n": "Tanki Llo",
+          "clase": "warlock"
         }
       ]
     },
@@ -3947,6 +4007,10 @@
       },
       "profesion": "Peletería",
       "personajes": [
+        {
+          "n": "Manelhon Gargon",
+          "clase": "shaman"
+        },
         {
           "n": "Runa Ruina",
           "clase": "shaman"
@@ -4791,6 +4855,10 @@
         {
           "n": "Correncueros Pepelchorra",
           "clase": "shaman"
+        },
+        {
+          "n": "Rosaleda Malaguista",
+          "clase": "hunter"
         }
       ]
     },
@@ -5252,6 +5320,10 @@
       },
       "profesion": "Peletería",
       "personajes": [
+        {
+          "n": "Manelhon Gargon",
+          "clase": "shaman"
+        },
         {
           "n": "Ildaren Belisar",
           "clase": "rogue"
@@ -6139,6 +6211,58 @@
         {
           "n": "Correncueros Pepelchorra",
           "clase": "shaman"
+        }
+      ]
+    },
+    {
+      "id": 10798,
+      "n": "Leotardos de devilsaurio",
+      "q": "rare",
+      "ico": "134706",
+      "reac": [
+        [
+          "Cuero basto",
+          30
+        ],
+        [
+          "Cuero de demosaurio",
+          14
+        ],
+        [
+          "Pellejo basto curado",
+          1
+        ],
+        [
+          "Hilo rúnico",
+          1
+        ]
+      ],
+      "obj": {
+        "arm": "148 armadura",
+        "id": 15062,
+        "ilvl": 60,
+        "lig": "Se liga al equiparlo",
+        "n": "Leotardos de demosaurio",
+        "q": "rare",
+        "ranura": "Piernas",
+        "req": 55,
+        "stats": [
+          "+12 aguante",
+          "+14 golpe crítico",
+          "+46 Poder de ataque"
+        ],
+        "sub": "Cuero",
+        "venta": [
+          "2",
+          "57",
+          "9"
+        ]
+      },
+      "profesion": "Peletería",
+      "personajes": [
+        {
+          "n": "Ildaren Belisar",
+          "clase": "rogue"
         }
       ]
     },
@@ -7110,6 +7234,66 @@
         {
           "n": "Correncueros Pepelchorra",
           "clase": "shaman"
+        }
+      ]
+    },
+    {
+      "id": 55347,
+      "n": "Yelmo del Gran Jefe",
+      "q": "rare",
+      "ico": "133126",
+      "reac": [
+        [
+          "Cuero basto",
+          40
+        ],
+        [
+          "Cuero encantado",
+          4
+        ],
+        [
+          "Pluma negro azabache",
+          60
+        ],
+        [
+          "Ópalo grande",
+          6
+        ],
+        [
+          "Esmeralda enorme",
+          2
+        ],
+        [
+          "Hilo rúnico",
+          1
+        ]
+      ],
+      "obj": {
+        "arm": "292 armadura",
+        "id": 12636,
+        "ilvl": 61,
+        "lig": "Se liga al equiparlo",
+        "n": "Yelmo del Gran jefe",
+        "q": "rare",
+        "ranura": "Cabeza",
+        "req": 56,
+        "stats": [
+          "+15 Daño con hechizos",
+          "+30 Sanación con hechizos",
+          "+12 espíritu"
+        ],
+        "sub": "Mallas",
+        "venta": [
+          "2",
+          "42",
+          "85"
+        ]
+      },
+      "profesion": "Peletería",
+      "personajes": [
+        {
+          "n": "Ildaren Belisar",
+          "clase": "rogue"
         }
       ]
     },

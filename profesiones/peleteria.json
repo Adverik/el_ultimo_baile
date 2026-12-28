@@ -17,7 +17,7 @@
       "raider": false,
       "nivel": 300,
       "max": 300,
-      "pct": 23
+      "pct": 24
     },
     {
       "personaje": "Runa Ruina",
@@ -31,15 +31,15 @@
       "personaje": "Ildaren Belisar",
       "clase": "rogue",
       "raider": false,
-      "nivel": 286,
+      "nivel": 296,
       "max": 300,
-      "pct": 15
+      "pct": 16
     },
     {
       "personaje": "Kroketa Torreja",
       "clase": "druid",
       "raider": false,
-      "nivel": 278,
+      "nivel": 283,
       "max": 300,
       "pct": 21
     },
@@ -87,7 +87,7 @@
       "personaje": "Rosaleda Malaguista",
       "clase": "hunter",
       "raider": false,
-      "nivel": 156,
+      "nivel": 158,
       "max": 225,
       "pct": 9
     },
@@ -3351,7 +3351,9 @@
               "9"
             ]
           },
-          "quien": []
+          "quien": [
+            3
+          ]
         },
         {
           "id": 10801,
@@ -7201,7 +7203,9 @@
               "35"
             ]
           },
-          "quien": []
+          "quien": [
+            3
+          ]
         },
         {
           "id": 12819,
@@ -9804,6 +9808,7 @@
             ]
           },
           "quien": [
+            1,
             3,
             4
           ]
@@ -13026,7 +13031,8 @@
             6,
             7,
             8,
-            9
+            9,
+            10
           ]
         },
         {
@@ -20759,7 +20765,9 @@
               "85"
             ]
           },
-          "quien": []
+          "quien": [
+            3
+          ]
         }
       ]
     },
@@ -21340,6 +21348,7 @@
             ]
           },
           "quien": [
+            1,
             2
           ]
         },

@@ -127,7 +127,7 @@
       "personaje": "Tommy Durum",
       "clase": "druid",
       "raider": false,
-      "nivel": 237,
+      "nivel": 241,
       "max": 300,
       "pct": 18
     },
@@ -135,7 +135,7 @@
       "personaje": "Arthas Yevon",
       "clase": "paladin",
       "raider": false,
-      "nivel": 218,
+      "nivel": 220,
       "max": 300,
       "pct": 53
     },
@@ -175,7 +175,7 @@
       "personaje": "Grimmjow Jaegerjakez",
       "clase": "druid",
       "raider": false,
-      "nivel": 119,
+      "nivel": 123,
       "max": 150,
       "pct": 29
     },
@@ -207,9 +207,9 @@
       "personaje": "Srta Demente",
       "clase": "rogue",
       "raider": false,
-      "nivel": 21,
-      "max": 75,
-      "pct": 6
+      "nivel": 66,
+      "max": 150,
+      "pct": 12
     },
     {
       "personaje": "Yalaar Mastes",
@@ -882,7 +882,8 @@
             21,
             22,
             23,
-            24
+            24,
+            25
           ]
         },
         {

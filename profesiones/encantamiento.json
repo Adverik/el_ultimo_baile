@@ -33,7 +33,7 @@
       "raider": false,
       "nivel": 300,
       "max": 300,
-      "pct": 29
+      "pct": 30
     },
     {
       "personaje": "Kadeharz Apsus",
@@ -838,6 +838,7 @@
           ],
           "desc": "Encanta de forma permanente unos brazales para que proporcionen +9 p. de agilidad.",
           "quien": [
+            0,
             1
           ]
         },
@@ -4402,6 +4403,7 @@
             0,
             1,
             2,
+            3,
             4,
             5,
             6,

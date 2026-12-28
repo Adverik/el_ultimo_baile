@@ -108,27 +108,19 @@
       "pct": 33
     },
     {
+      "personaje": "Rosaleda Malaguista",
+      "clase": "hunter",
+      "raider": false,
+      "nivel": 231,
+      "max": 300,
+      "pct": 33
+    },
+    {
       "personaje": "Fitipaldi Sendaumbria",
       "clase": "rogue",
       "raider": false,
       "nivel": 225,
       "max": 300,
-      "pct": 33
-    },
-    {
-      "personaje": "Rosaleda Malaguista",
-      "clase": "hunter",
-      "raider": false,
-      "nivel": 223,
-      "max": 300,
-      "pct": 33
-    },
-    {
-      "personaje": "Srta Demente",
-      "clase": "rogue",
-      "raider": false,
-      "nivel": 150,
-      "max": 150,
       "pct": 33
     },
     {
@@ -211,9 +203,8 @@
             13,
             14,
             15,
-            16,
-            18,
-            19
+            17,
+            18
           ]
         },
         {

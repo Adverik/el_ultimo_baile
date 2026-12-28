@@ -20,6 +20,14 @@
       "pct": 33
     },
     {
+      "personaje": "Manelhon Gargon",
+      "clase": "shaman",
+      "raider": false,
+      "nivel": 300,
+      "max": 300,
+      "pct": 33
+    },
+    {
       "personaje": "Shiru Vangelist",
       "clase": "priest",
       "raider": false,
@@ -32,14 +40,6 @@
       "clase": "priest",
       "raider": false,
       "nivel": 260,
-      "max": 300,
-      "pct": 33
-    },
-    {
-      "personaje": "Manelhon Gargon",
-      "clase": "shaman",
-      "raider": false,
-      "nivel": 258,
       "max": 300,
       "pct": 33
     },
