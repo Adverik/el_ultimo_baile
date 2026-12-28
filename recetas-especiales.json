@@ -463,6 +463,10 @@
       "profesion": "Encantamiento",
       "personajes": [
         {
+          "n": "Dum Bo",
+          "clase": "mage"
+        },
+        {
           "n": "Finn Felagund",
           "clase": "priest"
         }
@@ -566,6 +570,10 @@
           "clase": "warrior"
         },
         {
+          "n": "Dharkan Santos",
+          "clase": "paladin"
+        },
+        {
           "n": "Diina Luminis",
           "clase": "paladin"
         },
@@ -657,6 +665,10 @@
           "clase": "warrior"
         },
         {
+          "n": "Dharkan Santos",
+          "clase": "paladin"
+        },
+        {
           "n": "Coloso Tempestad",
           "clase": "warrior"
         },
@@ -735,6 +747,10 @@
         {
           "n": "Khyoraku Shunsui",
           "clase": "warrior"
+        },
+        {
+          "n": "Dharkan Santos",
+          "clase": "paladin"
         },
         {
           "n": "Diina Luminis",
@@ -865,6 +881,10 @@
       "profesion": "Herrería",
       "personajes": [
         {
+          "n": "Dharkan Santos",
+          "clase": "paladin"
+        },
+        {
           "n": "Españoleitor Españoleitor",
           "clase": "warrior"
         }
@@ -913,6 +933,10 @@
       },
       "profesion": "Herrería",
       "personajes": [
+        {
+          "n": "Dharkan Santos",
+          "clase": "paladin"
+        },
         {
           "n": "Coloso Tempestad",
           "clase": "warrior"
@@ -1235,6 +1259,10 @@
           "clase": "warrior"
         },
         {
+          "n": "Dharkan Santos",
+          "clase": "paladin"
+        },
+        {
           "n": "Diina Luminis",
           "clase": "paladin"
         },
@@ -1347,6 +1375,10 @@
       "profesion": "Herrería",
       "personajes": [
         {
+          "n": "Dharkan Santos",
+          "clase": "paladin"
+        },
+        {
           "n": "Diina Luminis",
           "clase": "paladin"
         },
@@ -1415,6 +1447,10 @@
       "profesion": "Herrería",
       "personajes": [
         {
+          "n": "Dharkan Santos",
+          "clase": "paladin"
+        },
+        {
           "n": "Coloso Tempestad",
           "clase": "warrior"
         },
@@ -1475,6 +1511,10 @@
       "profesion": "Herrería",
       "personajes": [
         {
+          "n": "Dharkan Santos",
+          "clase": "paladin"
+        },
+        {
           "n": "Coloso Tempestad",
           "clase": "warrior"
         },
@@ -1533,6 +1573,10 @@
         {
           "n": "Khyoraku Shunsui",
           "clase": "warrior"
+        },
+        {
+          "n": "Dharkan Santos",
+          "clase": "paladin"
         },
         {
           "n": "Coloso Tempestad",
@@ -1599,6 +1643,10 @@
       },
       "profesion": "Herrería",
       "personajes": [
+        {
+          "n": "Dharkan Santos",
+          "clase": "paladin"
+        },
         {
           "n": "Coloso Tempestad",
           "clase": "warrior"
@@ -1967,6 +2015,10 @@
       "profesion": "Herrería",
       "personajes": [
         {
+          "n": "Dharkan Santos",
+          "clase": "paladin"
+        },
+        {
           "n": "Coloso Tempestad",
           "clase": "warrior"
         },
@@ -2021,6 +2073,10 @@
         {
           "n": "Khyoraku Shunsui",
           "clase": "warrior"
+        },
+        {
+          "n": "Dharkan Santos",
+          "clase": "paladin"
         }
       ]
     },
@@ -2559,6 +2615,10 @@
           "clase": "warrior"
         },
         {
+          "n": "Dharkan Santos",
+          "clase": "paladin"
+        },
+        {
           "n": "Diina Luminis",
           "clase": "paladin"
         },
@@ -2639,6 +2699,10 @@
       },
       "profesion": "Herrería",
       "personajes": [
+        {
+          "n": "Dharkan Santos",
+          "clase": "paladin"
+        },
         {
           "n": "Coloso Tempestad",
           "clase": "warrior"

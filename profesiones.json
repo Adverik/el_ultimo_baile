@@ -533,6 +533,33 @@
       ]
     },
     {
+      "personaje": "Dharkan Santos",
+      "clase": "paladin",
+      "raider": false,
+      "profesiones": [
+        {
+          "nombre": "Minería",
+          "nivel": 300,
+          "max": 300
+        },
+        {
+          "nombre": "Herrería",
+          "nivel": 269,
+          "max": 300
+        },
+        {
+          "nombre": "Cocina",
+          "nivel": 64,
+          "max": 75
+        },
+        {
+          "nombre": "Primeros auxilios",
+          "nivel": 300,
+          "max": 300
+        }
+      ]
+    },
+    {
       "personaje": "Diina Luminis",
       "clase": "paladin",
       "raider": false,
@@ -3893,6 +3920,7 @@
         "Coloso Tempestad",
         "Correncueros Pepelchorra",
         "Cuzcu Aker",
+        "Dharkan Santos",
         "Diina Luminis",
         "Dio Hotmetal",
         "Don Josechu",
@@ -4282,6 +4310,7 @@
         "Coloso Tempestad",
         "Correncueros Pepelchorra",
         "Cuzcu Aker",
+        "Dharkan Santos",
         "Diina Luminis",
         "Dio Hotmetal",
         "Don Josechu",
@@ -4935,6 +4964,7 @@
         "Breezy Reaver",
         "Coloso Tempestad",
         "Correncueros Pepelchorra",
+        "Dharkan Santos",
         "Diina Luminis",
         "Dum Bo",
         "Edoras Duskranger",
@@ -5020,6 +5050,7 @@
         "Coloso Tempestad",
         "Correncueros Pepelchorra",
         "Cuzcu Aker",
+        "Dharkan Santos",
         "Diina Luminis",
         "Dio Hotmetal",
         "Don Josechu",
@@ -5627,6 +5658,7 @@
         "Coloso Tempestad",
         "Correncueros Pepelchorra",
         "Cuzcu Aker",
+        "Dharkan Santos",
         "Diina Luminis",
         "Dio Hotmetal",
         "Don Josechu",
@@ -6054,6 +6086,7 @@
         "Coloso Tempestad",
         "Correncueros Pepelchorra",
         "Cuzcu Aker",
+        "Dharkan Santos",
         "Diina Luminis",
         "Dio Hotmetal",
         "Dum Bo",
@@ -8146,6 +8179,7 @@
       "profesion": "Encantamiento",
       "calidad": "rare",
       "personajes": [
+        "Dum Bo",
         "Finn Felagund"
       ]
     },
@@ -8483,6 +8517,7 @@
       "calidad": "uncommon",
       "personajes": [
         "Coloso Tempestad",
+        "Dharkan Santos",
         "Diina Luminis",
         "Españoleitor Españoleitor",
         "Khyoraku Shunsui",
@@ -8496,6 +8531,7 @@
       "personajes": [
         "Armando Buya",
         "Coloso Tempestad",
+        "Dharkan Santos",
         "Españoleitor Españoleitor",
         "Farhan Ironbeard",
         "Hugo Forjaluz",
@@ -8538,6 +8574,7 @@
       "personajes": [
         "Althez Sendagris",
         "Coloso Tempestad",
+        "Dharkan Santos",
         "Españoleitor Españoleitor",
         "Farhan Ironbeard",
         "Hugo Forjaluz",
@@ -8552,6 +8589,7 @@
       "calidad": "uncommon",
       "personajes": [
         "Coloso Tempestad",
+        "Dharkan Santos",
         "Españoleitor Españoleitor",
         "Hugo Forjaluz",
         "Khyoraku Shunsui",
@@ -8565,6 +8603,7 @@
       "calidad": "uncommon",
       "personajes": [
         "Coloso Tempestad",
+        "Dharkan Santos",
         "Españoleitor Españoleitor",
         "Hugo Forjaluz",
         "Khyoraku Shunsui",
@@ -8578,6 +8617,7 @@
       "calidad": "uncommon",
       "personajes": [
         "Coloso Tempestad",
+        "Dharkan Santos",
         "Diina Luminis",
         "Españoleitor Españoleitor",
         "Farhan Ironbeard",
@@ -8593,6 +8633,7 @@
       "calidad": "uncommon",
       "personajes": [
         "Coloso Tempestad",
+        "Dharkan Santos",
         "Diina Luminis",
         "Españoleitor Españoleitor",
         "Farhan Ironbeard",
@@ -8610,6 +8651,7 @@
         "Althez Sendagris",
         "Arthas Yevon",
         "Coloso Tempestad",
+        "Dharkan Santos",
         "Diina Luminis",
         "Españoleitor Españoleitor",
         "Farhan Ironbeard",
@@ -8629,6 +8671,7 @@
         "Armando Buya",
         "Arthas Yevon",
         "Coloso Tempestad",
+        "Dharkan Santos",
         "Diina Luminis",
         "Espartaco Gladiador",
         "Españoleitor Españoleitor",
@@ -8647,6 +8690,7 @@
       "personajes": [
         "Armando Buya",
         "Coloso Tempestad",
+        "Dharkan Santos",
         "Diina Luminis",
         "Espartaco Gladiador",
         "Españoleitor Españoleitor",
@@ -8667,6 +8711,7 @@
         "Althez Sendagris",
         "Armando Buya",
         "Coloso Tempestad",
+        "Dharkan Santos",
         "Diina Luminis",
         "Espartaco Gladiador",
         "Españoleitor Españoleitor",
@@ -8686,6 +8731,7 @@
         "Althez Sendagris",
         "Armando Buya",
         "Coloso Tempestad",
+        "Dharkan Santos",
         "Diina Luminis",
         "Espartaco Gladiador",
         "Españoleitor Españoleitor",
@@ -8704,6 +8750,7 @@
       "personajes": [
         "Armando Buya",
         "Coloso Tempestad",
+        "Dharkan Santos",
         "Españoleitor Españoleitor",
         "Farhan Ironbeard",
         "Hugo Forjaluz",
@@ -8722,6 +8769,7 @@
         "Armando Buya",
         "Arthas Yevon",
         "Coloso Tempestad",
+        "Dharkan Santos",
         "Diina Luminis",
         "Espartaco Gladiador",
         "Españoleitor Españoleitor",
@@ -8743,6 +8791,7 @@
         "Armando Buya",
         "Arthas Yevon",
         "Coloso Tempestad",
+        "Dharkan Santos",
         "Diina Luminis",
         "Espartaco Gladiador",
         "Españoleitor Españoleitor",
@@ -8762,6 +8811,7 @@
       "personajes": [
         "Armando Buya",
         "Coloso Tempestad",
+        "Dharkan Santos",
         "Diina Luminis",
         "Espartaco Gladiador",
         "Españoleitor Españoleitor",
@@ -8782,6 +8832,7 @@
         "Althez Sendagris",
         "Armando Buya",
         "Coloso Tempestad",
+        "Dharkan Santos",
         "Diina Luminis",
         "Espartaco Gladiador",
         "Españoleitor Españoleitor",
@@ -8816,6 +8867,7 @@
       "personajes": [
         "Armando Buya",
         "Coloso Tempestad",
+        "Dharkan Santos",
         "Diina Luminis",
         "Espartaco Gladiador",
         "Españoleitor Españoleitor",
@@ -8834,6 +8886,7 @@
       "personajes": [
         "Armando Buya",
         "Coloso Tempestad",
+        "Dharkan Santos",
         "Espartaco Gladiador",
         "Españoleitor Españoleitor",
         "Farhan Ironbeard",
@@ -8852,6 +8905,7 @@
         "Althez Sendagris",
         "Armando Buya",
         "Coloso Tempestad",
+        "Dharkan Santos",
         "Diina Luminis",
         "Espartaco Gladiador",
         "Españoleitor Españoleitor",
@@ -8872,6 +8926,7 @@
         "Armando Buya",
         "Arthas Yevon",
         "Coloso Tempestad",
+        "Dharkan Santos",
         "Diina Luminis",
         "Espartaco Gladiador",
         "Españoleitor Españoleitor",
@@ -8891,6 +8946,7 @@
       "personajes": [
         "Armando Buya",
         "Coloso Tempestad",
+        "Dharkan Santos",
         "Diina Luminis",
         "Espartaco Gladiador",
         "Españoleitor Españoleitor",
@@ -8946,6 +9002,7 @@
       "personajes": [
         "Althez Sendagris",
         "Coloso Tempestad",
+        "Dharkan Santos",
         "Diina Luminis",
         "Españoleitor Españoleitor",
         "Khyoraku Shunsui",
@@ -8960,6 +9017,7 @@
       "personajes": [
         "Althez Sendagris",
         "Coloso Tempestad",
+        "Dharkan Santos",
         "Diina Luminis",
         "Españoleitor Españoleitor",
         "Khyoraku Shunsui",
@@ -8973,11 +9031,20 @@
       "calidad": "common",
       "personajes": [
         "Coloso Tempestad",
+        "Dharkan Santos",
         "Diina Luminis",
         "Españoleitor Españoleitor",
         "Khyoraku Shunsui",
         "Llamas Xx",
         "Miakkes Shadowbow"
+      ]
+    },
+    {
+      "nombre": "Ebon Shiv",
+      "profesion": "Herrería",
+      "calidad": "uncommon",
+      "personajes": [
+        "Dharkan Santos"
       ]
     },
     {
@@ -8996,6 +9063,7 @@
         "Althez Sendagris",
         "Armando Buya",
         "Coloso Tempestad",
+        "Dharkan Santos",
         "Diina Luminis",
         "Espartaco Gladiador",
         "Españoleitor Españoleitor",
@@ -9024,6 +9092,7 @@
       "calidad": "uncommon",
       "personajes": [
         "Coloso Tempestad",
+        "Dharkan Santos",
         "Españoleitor Españoleitor",
         "Khyoraku Shunsui",
         "Llamas Xx"
@@ -9036,6 +9105,7 @@
       "personajes": [
         "Armando Buya",
         "Coloso Tempestad",
+        "Dharkan Santos",
         "Diina Luminis",
         "Españoleitor Españoleitor",
         "Farhan Ironbeard",
@@ -9060,6 +9130,7 @@
       "calidad": "common",
       "personajes": [
         "Coloso Tempestad",
+        "Dharkan Santos",
         "Diina Luminis",
         "Espartaco Gladiador",
         "Españoleitor Españoleitor",
@@ -9078,6 +9149,7 @@
         "Althez Sendagris",
         "Arthas Yevon",
         "Coloso Tempestad",
+        "Dharkan Santos",
         "Diina Luminis",
         "Espartaco Gladiador",
         "Españoleitor Españoleitor",
@@ -9125,6 +9197,7 @@
       "calidad": "uncommon",
       "personajes": [
         "Coloso Tempestad",
+        "Dharkan Santos",
         "Diina Luminis",
         "Espartaco Gladiador",
         "Españoleitor Españoleitor",
@@ -9143,6 +9216,7 @@
         "Althez Sendagris",
         "Arthas Yevon",
         "Coloso Tempestad",
+        "Dharkan Santos",
         "Diina Luminis",
         "Espartaco Gladiador",
         "Españoleitor Españoleitor",
@@ -9167,6 +9241,7 @@
       "calidad": "rare",
       "personajes": [
         "Coloso Tempestad",
+        "Dharkan Santos",
         "Diina Luminis",
         "Espartaco Gladiador",
         "Españoleitor Españoleitor",
@@ -9181,6 +9256,7 @@
         "Althez Sendagris",
         "Arthas Yevon",
         "Coloso Tempestad",
+        "Dharkan Santos",
         "Espartaco Gladiador",
         "Españoleitor Españoleitor",
         "Khyoraku Shunsui",
@@ -9195,6 +9271,7 @@
         "Althez Sendagris",
         "Arthas Yevon",
         "Coloso Tempestad",
+        "Dharkan Santos",
         "Espartaco Gladiador",
         "Españoleitor Españoleitor",
         "Hugo Forjaluz",
@@ -9304,6 +9381,7 @@
       "calidad": "uncommon",
       "personajes": [
         "Coloso Tempestad",
+        "Dharkan Santos",
         "Españoleitor Españoleitor",
         "Hugo Forjaluz",
         "Khyoraku Shunsui",
@@ -9318,6 +9396,7 @@
       "personajes": [
         "Armando Buya",
         "Coloso Tempestad",
+        "Dharkan Santos",
         "Españoleitor Españoleitor",
         "Farhan Ironbeard",
         "Hugo Forjaluz",
@@ -9333,6 +9412,7 @@
         "Althez Sendagris",
         "Armando Buya",
         "Coloso Tempestad",
+        "Dharkan Santos",
         "Diina Luminis",
         "Espartaco Gladiador",
         "Españoleitor Españoleitor",
@@ -9352,6 +9432,7 @@
         "Althez Sendagris",
         "Arthas Yevon",
         "Coloso Tempestad",
+        "Dharkan Santos",
         "Diina Luminis",
         "Espartaco Gladiador",
         "Españoleitor Españoleitor",
@@ -9370,6 +9451,7 @@
       "personajes": [
         "Althez Sendagris",
         "Coloso Tempestad",
+        "Dharkan Santos",
         "Diina Luminis",
         "Españoleitor Españoleitor",
         "Khyoraku Shunsui",
@@ -9382,6 +9464,7 @@
       "calidad": "uncommon",
       "personajes": [
         "Coloso Tempestad",
+        "Dharkan Santos",
         "Diina Luminis",
         "Espartaco Gladiador",
         "Españoleitor Españoleitor",
@@ -9396,6 +9479,7 @@
       "personajes": [
         "Althez Sendagris",
         "Coloso Tempestad",
+        "Dharkan Santos",
         "Diina Luminis",
         "Espartaco Gladiador",
         "Españoleitor Españoleitor",
@@ -9410,6 +9494,7 @@
       "personajes": [
         "Arthas Yevon",
         "Coloso Tempestad",
+        "Dharkan Santos",
         "Diina Luminis",
         "Espartaco Gladiador",
         "Españoleitor Españoleitor",
@@ -9446,6 +9531,7 @@
       "personajes": [
         "Arthas Yevon",
         "Coloso Tempestad",
+        "Dharkan Santos",
         "Diina Luminis",
         "Espartaco Gladiador",
         "Españoleitor Españoleitor",
@@ -9461,6 +9547,7 @@
       "personajes": [
         "Althez Sendagris",
         "Coloso Tempestad",
+        "Dharkan Santos",
         "Diina Luminis",
         "Espartaco Gladiador",
         "Españoleitor Españoleitor",
@@ -9479,6 +9566,7 @@
       "personajes": [
         "Althez Sendagris",
         "Coloso Tempestad",
+        "Dharkan Santos",
         "Diina Luminis",
         "Espartaco Gladiador",
         "Españoleitor Españoleitor",
@@ -9488,6 +9576,14 @@
         "Llamas Xx",
         "Miakkes Shadowbow",
         "Tharindel Magnaluz"
+      ]
+    },
+    {
+      "nombre": "Huge Thorium Battleaxe",
+      "profesion": "Herrería",
+      "calidad": "uncommon",
+      "personajes": [
+        "Dharkan Santos"
       ]
     },
     {
@@ -9513,6 +9609,7 @@
       "calidad": "uncommon",
       "personajes": [
         "Coloso Tempestad",
+        "Dharkan Santos",
         "Khyoraku Shunsui"
       ]
     },
@@ -9551,6 +9648,7 @@
         "Althez Sendagris",
         "Arthas Yevon",
         "Coloso Tempestad",
+        "Dharkan Santos",
         "Diina Luminis",
         "Espartaco Gladiador",
         "Españoleitor Españoleitor",
@@ -9616,6 +9714,7 @@
       "personajes": [
         "Arthas Yevon",
         "Coloso Tempestad",
+        "Dharkan Santos",
         "Españoleitor Españoleitor"
       ]
     },
@@ -9660,6 +9759,7 @@
       "calidad": "uncommon",
       "personajes": [
         "Coloso Tempestad",
+        "Dharkan Santos",
         "Diina Luminis",
         "Espartaco Gladiador",
         "Españoleitor Españoleitor",
@@ -9684,6 +9784,7 @@
       "personajes": [
         "Althez Sendagris",
         "Coloso Tempestad",
+        "Dharkan Santos",
         "Diina Luminis",
         "Espartaco Gladiador",
         "Españoleitor Españoleitor",
@@ -9728,6 +9829,7 @@
         "Althez Sendagris",
         "Arthas Yevon",
         "Coloso Tempestad",
+        "Dharkan Santos",
         "Españoleitor Españoleitor",
         "Khyoraku Shunsui",
         "Llamas Xx"
@@ -9738,6 +9840,7 @@
       "profesion": "Herrería",
       "calidad": "rare",
       "personajes": [
+        "Dharkan Santos",
         "Españoleitor Españoleitor"
       ]
     },
@@ -9811,12 +9914,21 @@
       ]
     },
     {
+      "nombre": "Ornate Thorium Handaxe",
+      "profesion": "Herrería",
+      "calidad": "uncommon",
+      "personajes": [
+        "Dharkan Santos"
+      ]
+    },
+    {
       "nombre": "Patterned Bronze Bracers",
       "profesion": "Herrería",
       "calidad": "uncommon",
       "personajes": [
         "Althez Sendagris",
         "Coloso Tempestad",
+        "Dharkan Santos",
         "Diina Luminis",
         "Espartaco Gladiador",
         "Españoleitor Españoleitor",
@@ -9834,6 +9946,7 @@
       "calidad": "uncommon",
       "personajes": [
         "Coloso Tempestad",
+        "Dharkan Santos",
         "Españoleitor Españoleitor",
         "Farhan Ironbeard",
         "Hugo Forjaluz",
@@ -9858,6 +9971,7 @@
       "personajes": [
         "Arthas Yevon",
         "Coloso Tempestad",
+        "Dharkan Santos",
         "Españoleitor Españoleitor"
       ]
     },
@@ -9867,6 +9981,7 @@
       "calidad": "rare",
       "personajes": [
         "Coloso Tempestad",
+        "Dharkan Santos",
         "Españoleitor Españoleitor"
       ]
     },
@@ -9931,6 +10046,7 @@
       "personajes": [
         "Armando Buya",
         "Coloso Tempestad",
+        "Dharkan Santos",
         "Espartaco Gladiador",
         "Españoleitor Españoleitor",
         "Farhan Ironbeard",
@@ -9947,6 +10063,7 @@
       "personajes": [
         "Armando Buya",
         "Coloso Tempestad",
+        "Dharkan Santos",
         "Espartaco Gladiador",
         "Españoleitor Españoleitor",
         "Farhan Ironbeard",
@@ -9965,6 +10082,7 @@
         "Armando Buya",
         "Arthas Yevon",
         "Coloso Tempestad",
+        "Dharkan Santos",
         "Diina Luminis",
         "Espartaco Gladiador",
         "Españoleitor Españoleitor",
@@ -9983,6 +10101,7 @@
       "personajes": [
         "Althez Sendagris",
         "Coloso Tempestad",
+        "Dharkan Santos",
         "Diina Luminis",
         "Espartaco Gladiador",
         "Españoleitor Españoleitor",
@@ -10014,6 +10133,7 @@
         "Armando Buya",
         "Arthas Yevon",
         "Coloso Tempestad",
+        "Dharkan Santos",
         "Diina Luminis",
         "Espartaco Gladiador",
         "Españoleitor Españoleitor",
@@ -10035,6 +10155,7 @@
         "Armando Buya",
         "Arthas Yevon",
         "Coloso Tempestad",
+        "Dharkan Santos",
         "Diina Luminis",
         "Espartaco Gladiador",
         "Españoleitor Españoleitor",
@@ -10056,6 +10177,7 @@
         "Armando Buya",
         "Arthas Yevon",
         "Coloso Tempestad",
+        "Dharkan Santos",
         "Diina Luminis",
         "Espartaco Gladiador",
         "Españoleitor Españoleitor",
@@ -10077,6 +10199,7 @@
         "Armando Buya",
         "Arthas Yevon",
         "Coloso Tempestad",
+        "Dharkan Santos",
         "Diina Luminis",
         "Espartaco Gladiador",
         "Españoleitor Españoleitor",
@@ -10098,6 +10221,7 @@
         "Armando Buya",
         "Arthas Yevon",
         "Coloso Tempestad",
+        "Dharkan Santos",
         "Diina Luminis",
         "Espartaco Gladiador",
         "Españoleitor Españoleitor",
@@ -10118,6 +10242,7 @@
         "Althez Sendagris",
         "Armando Buya",
         "Coloso Tempestad",
+        "Dharkan Santos",
         "Diina Luminis",
         "Espartaco Gladiador",
         "Españoleitor Españoleitor",
@@ -10147,6 +10272,7 @@
         "Althez Sendagris",
         "Armando Buya",
         "Coloso Tempestad",
+        "Dharkan Santos",
         "Diina Luminis",
         "Espartaco Gladiador",
         "Españoleitor Españoleitor",
@@ -10167,6 +10293,7 @@
         "Althez Sendagris",
         "Armando Buya",
         "Coloso Tempestad",
+        "Dharkan Santos",
         "Diina Luminis",
         "Espartaco Gladiador",
         "Españoleitor Españoleitor",
@@ -10185,6 +10312,7 @@
       "personajes": [
         "Arthas Yevon",
         "Coloso Tempestad",
+        "Dharkan Santos",
         "Diina Luminis",
         "Espartaco Gladiador",
         "Españoleitor Españoleitor",
@@ -10212,6 +10340,7 @@
       "profesion": "Herrería",
       "calidad": "rare",
       "personajes": [
+        "Dharkan Santos",
         "Khyoraku Shunsui"
       ]
     },
@@ -10256,6 +10385,7 @@
         "Armando Buya",
         "Arthas Yevon",
         "Coloso Tempestad",
+        "Dharkan Santos",
         "Diina Luminis",
         "Espartaco Gladiador",
         "Españoleitor Españoleitor",
@@ -10299,6 +10429,7 @@
       "personajes": [
         "Althez Sendagris",
         "Coloso Tempestad",
+        "Dharkan Santos",
         "Diina Luminis",
         "Españoleitor Españoleitor",
         "Hugo Forjaluz",
@@ -10314,6 +10445,7 @@
       "personajes": [
         "Armando Buya",
         "Coloso Tempestad",
+        "Dharkan Santos",
         "Diina Luminis",
         "Espartaco Gladiador",
         "Españoleitor Españoleitor",
@@ -10333,6 +10465,7 @@
         "Armando Buya",
         "Arthas Yevon",
         "Coloso Tempestad",
+        "Dharkan Santos",
         "Diina Luminis",
         "Espartaco Gladiador",
         "Españoleitor Españoleitor",
@@ -10351,6 +10484,7 @@
       "personajes": [
         "Althez Sendagris",
         "Coloso Tempestad",
+        "Dharkan Santos",
         "Espartaco Gladiador",
         "Españoleitor Españoleitor",
         "Hugo Forjaluz",
@@ -10375,6 +10509,7 @@
       "personajes": [
         "Althez Sendagris",
         "Coloso Tempestad",
+        "Dharkan Santos",
         "Diina Luminis",
         "Espartaco Gladiador",
         "Españoleitor Españoleitor",
@@ -10410,6 +10545,7 @@
         "Althez Sendagris",
         "Arthas Yevon",
         "Coloso Tempestad",
+        "Dharkan Santos",
         "Diina Luminis",
         "Espartaco Gladiador",
         "Españoleitor Españoleitor",
@@ -10436,6 +10572,7 @@
         "Althez Sendagris",
         "Arthas Yevon",
         "Coloso Tempestad",
+        "Dharkan Santos",
         "Diina Luminis",
         "Espartaco Gladiador",
         "Españoleitor Españoleitor",
@@ -10450,6 +10587,7 @@
       "calidad": "common",
       "personajes": [
         "Coloso Tempestad",
+        "Dharkan Santos",
         "Diina Luminis",
         "Espartaco Gladiador",
         "Españoleitor Españoleitor",
@@ -10464,6 +10602,7 @@
       "personajes": [
         "Arthas Yevon",
         "Coloso Tempestad",
+        "Dharkan Santos",
         "Diina Luminis",
         "Españoleitor Españoleitor",
         "Khyoraku Shunsui",
@@ -10477,6 +10616,7 @@
       "personajes": [
         "Althez Sendagris",
         "Coloso Tempestad",
+        "Dharkan Santos",
         "Diina Luminis",
         "Espartaco Gladiador",
         "Españoleitor Españoleitor",
@@ -10524,6 +10664,7 @@
       "personajes": [
         "Armando Buya",
         "Coloso Tempestad",
+        "Dharkan Santos",
         "Españoleitor Españoleitor",
         "Farhan Ironbeard",
         "Hugo Forjaluz",
@@ -10548,6 +10689,7 @@
       "personajes": [
         "Armando Buya",
         "Coloso Tempestad",
+        "Dharkan Santos",
         "Diina Luminis",
         "Espartaco Gladiador",
         "Españoleitor Españoleitor",
@@ -10598,6 +10740,7 @@
       "calidad": "rare",
       "personajes": [
         "Coloso Tempestad",
+        "Dharkan Santos",
         "Españoleitor Españoleitor"
       ]
     },
@@ -10607,6 +10750,7 @@
       "calidad": "rare",
       "personajes": [
         "Coloso Tempestad",
+        "Dharkan Santos",
         "Españoleitor Españoleitor"
       ]
     },
@@ -10616,6 +10760,7 @@
       "calidad": "common",
       "personajes": [
         "Coloso Tempestad",
+        "Dharkan Santos",
         "Diina Luminis",
         "Espartaco Gladiador",
         "Españoleitor Españoleitor",
@@ -10629,6 +10774,7 @@
       "calidad": "uncommon",
       "personajes": [
         "Coloso Tempestad",
+        "Dharkan Santos",
         "Diina Luminis",
         "Espartaco Gladiador",
         "Españoleitor Españoleitor",
@@ -10675,12 +10821,21 @@
       ]
     },
     {
+      "nombre": "Volcanic Hammer",
+      "profesion": "Herrería",
+      "calidad": "uncommon",
+      "personajes": [
+        "Dharkan Santos"
+      ]
+    },
+    {
       "nombre": "Warder's Belt",
       "profesion": "Herrería",
       "calidad": "rare",
       "personajes": [
         "Arthas Yevon",
         "Coloso Tempestad",
+        "Dharkan Santos",
         "Españoleitor Españoleitor",
         "Llamas Xx"
       ]
@@ -11949,6 +12104,7 @@
         "Arthas Yevon",
         "Chaca Choochoo",
         "Coloso Tempestad",
+        "Dharkan Santos",
         "Diina Luminis",
         "Espartaco Gladiador",
         "Españoleitor Españoleitor",
@@ -11980,6 +12136,7 @@
         "Arthas Yevon",
         "Chaca Choochoo",
         "Coloso Tempestad",
+        "Dharkan Santos",
         "Diina Luminis",
         "Espartaco Gladiador",
         "Españoleitor Españoleitor",
@@ -12010,6 +12167,7 @@
         "Arthas Yevon",
         "Chaca Choochoo",
         "Coloso Tempestad",
+        "Dharkan Santos",
         "Diina Luminis",
         "Espartaco Gladiador",
         "Españoleitor Españoleitor",
@@ -12068,6 +12226,7 @@
       "calidad": "uncommon",
       "personajes": [
         "Coloso Tempestad",
+        "Dharkan Santos",
         "Diina Luminis",
         "Flexita Shadowsoul",
         "Khyoraku Shunsui",
@@ -12087,6 +12246,7 @@
         "Arthas Yevon",
         "Chaca Choochoo",
         "Coloso Tempestad",
+        "Dharkan Santos",
         "Diina Luminis",
         "Espartaco Gladiador",
         "Españoleitor Españoleitor",
@@ -12116,6 +12276,7 @@
         "Arthas Yevon",
         "Chaca Choochoo",
         "Coloso Tempestad",
+        "Dharkan Santos",
         "Diina Luminis",
         "Espartaco Gladiador",
         "Españoleitor Españoleitor",
@@ -12155,6 +12316,7 @@
         "Althez Sendagris",
         "Arthas Yevon",
         "Coloso Tempestad",
+        "Dharkan Santos",
         "Diina Luminis",
         "Espartaco Gladiador",
         "Españoleitor Españoleitor",
@@ -12174,6 +12336,7 @@
       "profesion": "Minería",
       "calidad": "uncommon",
       "personajes": [
+        "Dharkan Santos",
         "Diina Luminis",
         "Flexita Shadowsoul",
         "Khyoraku Shunsui",
@@ -12192,6 +12355,7 @@
         "Arthas Yevon",
         "Chaca Choochoo",
         "Coloso Tempestad",
+        "Dharkan Santos",
         "Diina Luminis",
         "Espartaco Gladiador",
         "Españoleitor Españoleitor",
@@ -12216,6 +12380,7 @@
         "Althez Sendagris",
         "Arthas Yevon",
         "Coloso Tempestad",
+        "Dharkan Santos",
         "Diina Luminis",
         "Espartaco Gladiador",
         "Españoleitor Españoleitor",
@@ -12241,6 +12406,7 @@
         "Arthas Yevon",
         "Chaca Choochoo",
         "Coloso Tempestad",
+        "Dharkan Santos",
         "Diina Luminis",
         "Espartaco Gladiador",
         "Españoleitor Españoleitor",
@@ -12268,6 +12434,7 @@
         "Althez Sendagris",
         "Arthas Yevon",
         "Coloso Tempestad",
+        "Dharkan Santos",
         "Diina Luminis",
         "Espartaco Gladiador",
         "Españoleitor Españoleitor",
@@ -12289,6 +12456,7 @@
       "personajes": [
         "Althez Sendagris",
         "Coloso Tempestad",
+        "Dharkan Santos",
         "Diina Luminis",
         "Espartaco Gladiador",
         "Españoleitor Españoleitor",
@@ -12311,6 +12479,7 @@
         "Arthas Yevon",
         "Chaca Choochoo",
         "Coloso Tempestad",
+        "Dharkan Santos",
         "Diina Luminis",
         "Espartaco Gladiador",
         "Españoleitor Españoleitor",
@@ -12337,6 +12506,7 @@
       "personajes": [
         "Althez Sendagris",
         "Coloso Tempestad",
+        "Dharkan Santos",
         "Diina Luminis",
         "Espartaco Gladiador",
         "Españoleitor Españoleitor",
@@ -15260,6 +15430,7 @@
         "Chaca Choochoo",
         "Coloso Tempestad",
         "Cuzcu Aker",
+        "Dharkan Santos",
         "Diina Luminis",
         "Dum Bo",
         "Edoras Duskranger",
@@ -15316,6 +15487,7 @@
         "Coloso Tempestad",
         "Correncueros Pepelchorra",
         "Cuzcu Aker",
+        "Dharkan Santos",
         "Diina Luminis",
         "Dio Hotmetal",
         "Dum Bo",
@@ -15395,6 +15567,7 @@
         "Breezy Reaver",
         "Coloso Tempestad",
         "Cuzcu Aker",
+        "Dharkan Santos",
         "Diina Luminis",
         "Dum Bo",
         "Edoras Duskranger",
@@ -15439,6 +15612,7 @@
         "Coloso Tempestad",
         "Correncueros Pepelchorra",
         "Cuzcu Aker",
+        "Dharkan Santos",
         "Diina Luminis",
         "Dio Hotmetal",
         "Dum Bo",
@@ -15488,6 +15662,7 @@
         "Aelah Ventocaso",
         "Aurelio Amador",
         "Coloso Tempestad",
+        "Dharkan Santos",
         "Diina Luminis",
         "Dum Bo",
         "Edoras Duskranger",
@@ -15513,6 +15688,7 @@
       "personajes": [
         "Aurelio Amador",
         "Coloso Tempestad",
+        "Dharkan Santos",
         "Dum Bo",
         "Edoras Duskranger",
         "Españoleitor Españoleitor",
@@ -15540,6 +15716,7 @@
         "Bartolo Tololo",
         "Coloso Tempestad",
         "Cuzcu Aker",
+        "Dharkan Santos",
         "Diina Luminis",
         "Dum Bo",
         "Edoras Duskranger",
@@ -15581,6 +15758,7 @@
         "Coloso Tempestad",
         "Correncueros Pepelchorra",
         "Cuzcu Aker",
+        "Dharkan Santos",
         "Diina Luminis",
         "Dio Hotmetal",
         "Dum Bo",
@@ -15648,6 +15826,7 @@
         "Chaca Choochoo",
         "Coloso Tempestad",
         "Cuzcu Aker",
+        "Dharkan Santos",
         "Diina Luminis",
         "Dio Hotmetal",
         "Dum Bo",
@@ -15705,6 +15884,7 @@
         "Coloso Tempestad",
         "Correncueros Pepelchorra",
         "Cuzcu Aker",
+        "Dharkan Santos",
         "Diina Luminis",
         "Dio Hotmetal",
         "Dum Bo",
@@ -15765,6 +15945,7 @@
         "Aurelio Amador",
         "Bartolo Tololo",
         "Coloso Tempestad",
+        "Dharkan Santos",
         "Diina Luminis",
         "Dum Bo",
         "Edoras Duskranger",
@@ -15796,6 +15977,7 @@
       "profesion": "Primeros auxilios",
       "calidad": "common",
       "personajes": [
+        "Dharkan Santos",
         "Dum Bo",
         "Edoras Duskranger",
         "Flexita Shadowsoul",
@@ -15823,6 +16005,7 @@
         "Coloso Tempestad",
         "Correncueros Pepelchorra",
         "Cuzcu Aker",
+        "Dharkan Santos",
         "Diina Luminis",
         "Dio Hotmetal",
         "Dum Bo",
@@ -15921,6 +16104,7 @@
       "personajes": [
         "Aurelio Amador",
         "Coloso Tempestad",
+        "Dharkan Santos",
         "Diina Luminis",
         "Dum Bo",
         "Edoras Duskranger",
@@ -15953,6 +16137,7 @@
         "Coloso Tempestad",
         "Correncueros Pepelchorra",
         "Cuzcu Aker",
+        "Dharkan Santos",
         "Diina Luminis",
         "Dum Bo",
         "Edoras Duskranger",
@@ -15994,6 +16179,7 @@
         "Breezy Reaver",
         "Coloso Tempestad",
         "Cuzcu Aker",
+        "Dharkan Santos",
         "Diina Luminis",
         "Dum Bo",
         "Edoras Duskranger",
@@ -16056,6 +16242,7 @@
       "profesion": "Primeros auxilios",
       "calidad": "common",
       "personajes": [
+        "Dharkan Santos",
         "Diina Luminis",
         "Dum Bo",
         "Flexita Shadowsoul",
@@ -16098,6 +16285,7 @@
         "Coloso Tempestad",
         "Correncueros Pepelchorra",
         "Cuzcu Aker",
+        "Dharkan Santos",
         "Diina Luminis",
         "Dio Hotmetal",
         "Dum Bo",
@@ -16147,6 +16335,7 @@
         "Coloso Tempestad",
         "Correncueros Pepelchorra",
         "Cuzcu Aker",
+        "Dharkan Santos",
         "Diina Luminis",
         "Dum Bo",
         "Edoras Duskranger",
