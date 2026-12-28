@@ -324,6 +324,14 @@
       "pct": 33
     },
     {
+      "personaje": "Susanaoria Crimsonfury",
+      "clase": "mage",
+      "raider": false,
+      "nivel": 30,
+      "max": 75,
+      "pct": 33
+    },
+    {
       "personaje": "Archi Amnesia",
       "clase": "priest",
       "raider": false,
@@ -579,9 +587,10 @@
             38,
             39,
             40,
-            42,
+            41,
             43,
-            44
+            44,
+            45
           ]
         },
         {

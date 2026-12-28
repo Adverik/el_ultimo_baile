@@ -1,5 +1,5 @@
 {
-  "actualizado": "2026-12-27",
+  "actualizado": "2026-12-28",
   "artesanos": [
     {
       "personaje": "Aelah Ventocaso",
@@ -352,7 +352,7 @@
         },
         {
           "nombre": "Desuello",
-          "nivel": 262,
+          "nivel": 267,
           "max": 300
         },
         {
@@ -721,7 +721,7 @@
       "profesiones": [
         {
           "nombre": "Minería",
-          "nivel": 257,
+          "nivel": 263,
           "max": 300
         },
         {
@@ -1161,7 +1161,7 @@
       "profesiones": [
         {
           "nombre": "Sastrería",
-          "nivel": 253,
+          "nivel": 256,
           "max": 300
         },
         {
@@ -1171,7 +1171,7 @@
         },
         {
           "nombre": "Cocina",
-          "nivel": 92,
+          "nivel": 93,
           "max": 150
         }
       ]
@@ -1188,7 +1188,7 @@
         },
         {
           "nombre": "Herrería",
-          "nivel": 274,
+          "nivel": 275,
           "max": 300
         },
         {
@@ -1906,12 +1906,12 @@
       "profesiones": [
         {
           "nombre": "Desuello",
-          "nivel": 125,
+          "nivel": 150,
           "max": 150
         },
         {
           "nombre": "Minería",
-          "nivel": 19,
+          "nivel": 21,
           "max": 75
         },
         {
@@ -1950,6 +1950,38 @@
           "nombre": "Primeros auxilios",
           "nivel": 300,
           "max": 300
+        }
+      ]
+    },
+    {
+      "personaje": "Susanaoria Crimsonfury",
+      "clase": "mage",
+      "raider": false,
+      "profesiones": [
+        {
+          "nombre": "Sastrería",
+          "nivel": 62,
+          "max": 150
+        },
+        {
+          "nombre": "Encantamiento",
+          "nivel": 94,
+          "max": 150
+        },
+        {
+          "nombre": "Cocina",
+          "nivel": 68,
+          "max": 150
+        },
+        {
+          "nombre": "Pesca",
+          "nivel": 30,
+          "max": 75
+        },
+        {
+          "nombre": "Primeros auxilios",
+          "nivel": 62,
+          "max": 75
         }
       ]
     },
@@ -3908,6 +3940,7 @@
         "Shiru Vangelist",
         "Srta Demente",
         "Sugar Papy",
+        "Susanaoria Crimsonfury",
         "Takkaao Valengri",
         "Tankesito Khrih",
         "Tanki Llo",
@@ -3969,6 +4002,7 @@
         "Rosaleda Malaguista",
         "Runa Ruina",
         "Samael Thallanor",
+        "Susanaoria Crimsonfury",
         "Tharindel Magnaluz",
         "Vichyssoise Velon"
       ]
@@ -3979,6 +4013,7 @@
       "calidad": "common",
       "personajes": [
         "Aelah Ventocaso",
+        "Bartolo Tololo",
         "Coloso Tempestad",
         "Edoras Duskranger",
         "Espartaco Gladiador",
@@ -4016,6 +4051,7 @@
         "Mosu Warryn",
         "Runa Ruina",
         "Samael Thallanor",
+        "Susanaoria Crimsonfury",
         "Tharindel Magnaluz",
         "Vichyssoise Velon"
       ]
@@ -4069,6 +4105,7 @@
         "Samael Thallanor",
         "Shiru Vangelist",
         "Sugar Papy",
+        "Susanaoria Crimsonfury",
         "Tankesito Khrih",
         "Tanki Llo",
         "Tharindel Magnaluz",
@@ -4134,6 +4171,7 @@
         "Rosaleda Malaguista",
         "Shiru Vangelist",
         "Sugar Papy",
+        "Susanaoria Crimsonfury",
         "Tankesito Khrih",
         "Tharindel Magnaluz",
         "Vichyssoise Velon"
@@ -4183,6 +4221,7 @@
         "Archi Amnesia",
         "Arthas Yevon",
         "Betadine Pervinox",
+        "Breezy Reaver",
         "Coloso Tempestad",
         "Diina Luminis",
         "Dum Bo",
@@ -4290,6 +4329,7 @@
         "Shiru Vangelist",
         "Srta Demente",
         "Sugar Papy",
+        "Susanaoria Crimsonfury",
         "Takkaao Valengri",
         "Tankesito Khrih",
         "Tanki Llo",
@@ -4772,6 +4812,7 @@
         "Runa Ruina",
         "Shiru Vangelist",
         "Sugar Papy",
+        "Susanaoria Crimsonfury",
         "Tankesito Khrih",
         "Tanki Llo",
         "Tio Richard"
@@ -4912,6 +4953,7 @@
         "Reaper Dead",
         "Runa Ruina",
         "Samael Thallanor",
+        "Susanaoria Crimsonfury",
         "Tharindel Magnaluz",
         "Vichyssoise Velon"
       ]
@@ -5025,6 +5067,7 @@
         "Shiru Vangelist",
         "Srta Demente",
         "Sugar Papy",
+        "Susanaoria Crimsonfury",
         "Takkaao Valengri",
         "Tankesito Khrih",
         "Tanki Llo",
@@ -5161,6 +5204,7 @@
       "profesion": "Cocina",
       "calidad": "common",
       "personajes": [
+        "Bartolo Tololo",
         "Edoras Duskranger",
         "Kroketa Torreja"
       ]
@@ -5630,6 +5674,7 @@
         "Shiru Vangelist",
         "Srta Demente",
         "Sugar Papy",
+        "Susanaoria Crimsonfury",
         "Takkaao Valengri",
         "Tankesito Khrih",
         "Tanki Llo",
@@ -5877,6 +5922,7 @@
         "Runa Ruina",
         "Samael Thallanor",
         "Shiru Vangelist",
+        "Susanaoria Crimsonfury",
         "Tharindel Magnaluz",
         "Vamagu Xysy",
         "Vichyssoise Velon"
@@ -6455,6 +6501,7 @@
         "Rhyomen Sukuna",
         "Saint Peligroxa",
         "Shiru Vangelist",
+        "Susanaoria Crimsonfury",
         "Thundrik Volgrim",
         "Tio Richard",
         "Vaporeta Pizpireta",
@@ -6489,6 +6536,7 @@
         "Rhyomen Sukuna",
         "Saint Peligroxa",
         "Shiru Vangelist",
+        "Susanaoria Crimsonfury",
         "Thundrik Volgrim",
         "Tio Richard",
         "Vaporeta Pizpireta",
@@ -6635,7 +6683,8 @@
       "personajes": [
         "Dum Bo",
         "Finn Felagund",
-        "Mosu Warryn"
+        "Mosu Warryn",
+        "Nimassus Pater"
       ]
     },
     {
@@ -6841,6 +6890,7 @@
         "Rhyomen Sukuna",
         "Saint Peligroxa",
         "Shiru Vangelist",
+        "Susanaoria Crimsonfury",
         "Thundrik Volgrim",
         "Tio Richard",
         "Vaporeta Pizpireta",
@@ -6968,6 +7018,7 @@
         "Rhyomen Sukuna",
         "Saint Peligroxa",
         "Shiru Vangelist",
+        "Susanaoria Crimsonfury",
         "Thundrik Volgrim",
         "Tio Richard",
         "Vaporeta Pizpireta",
@@ -6980,7 +7031,8 @@
       "calidad": "common",
       "personajes": [
         "Dum Bo",
-        "Rhyomen Sukuna"
+        "Rhyomen Sukuna",
+        "Susanaoria Crimsonfury"
       ]
     },
     {
@@ -6998,6 +7050,7 @@
         "Nimassus Pater",
         "Rhyomen Sukuna",
         "Shiru Vangelist",
+        "Susanaoria Crimsonfury",
         "Vaporeta Pizpireta",
         "Vichyssoise Velon"
       ]
@@ -7129,6 +7182,7 @@
         "Rhyomen Sukuna",
         "Saint Peligroxa",
         "Shiru Vangelist",
+        "Susanaoria Crimsonfury",
         "Tio Richard",
         "Vaporeta Pizpireta",
         "Vichyssoise Velon"
@@ -7180,6 +7234,7 @@
         "Rhyomen Sukuna",
         "Saint Peligroxa",
         "Shiru Vangelist",
+        "Susanaoria Crimsonfury",
         "Vichyssoise Velon"
       ]
     },
@@ -7223,6 +7278,7 @@
         "Rhyomen Sukuna",
         "Saint Peligroxa",
         "Shiru Vangelist",
+        "Susanaoria Crimsonfury",
         "Vaporeta Pizpireta",
         "Vichyssoise Velon"
       ]
@@ -7243,6 +7299,7 @@
         "Rhyomen Sukuna",
         "Saint Peligroxa",
         "Shiru Vangelist",
+        "Susanaoria Crimsonfury",
         "Tio Richard",
         "Vaporeta Pizpireta",
         "Vichyssoise Velon"
@@ -7439,6 +7496,7 @@
         "Nimassus Pater",
         "Rhyomen Sukuna",
         "Shiru Vangelist",
+        "Susanaoria Crimsonfury",
         "Vichyssoise Velon"
       ]
     },
@@ -7934,6 +7992,7 @@
         "Rhyomen Sukuna",
         "Saint Peligroxa",
         "Shiru Vangelist",
+        "Susanaoria Crimsonfury",
         "Tio Richard",
         "Vaporeta Pizpireta",
         "Vichyssoise Velon"
@@ -7969,6 +8028,7 @@
         "Rhyomen Sukuna",
         "Saint Peligroxa",
         "Shiru Vangelist",
+        "Susanaoria Crimsonfury",
         "Vichyssoise Velon"
       ]
     },
@@ -8004,6 +8064,7 @@
         "Rhyomen Sukuna",
         "Saint Peligroxa",
         "Shiru Vangelist",
+        "Susanaoria Crimsonfury",
         "Thundrik Volgrim",
         "Tio Richard",
         "Vaporeta Pizpireta",
@@ -8115,6 +8176,7 @@
         "Rhyomen Sukuna",
         "Saint Peligroxa",
         "Shiru Vangelist",
+        "Susanaoria Crimsonfury",
         "Thundrik Volgrim",
         "Tio Richard",
         "Vaporeta Pizpireta",
@@ -8150,6 +8212,7 @@
         "Rhyomen Sukuna",
         "Saint Peligroxa",
         "Shiru Vangelist",
+        "Susanaoria Crimsonfury",
         "Thundrik Volgrim",
         "Tio Richard",
         "Vaporeta Pizpireta",
@@ -8385,7 +8448,8 @@
       "profesion": "Herrería",
       "calidad": "common",
       "personajes": [
-        "Españoleitor Españoleitor"
+        "Españoleitor Españoleitor",
+        "Khyoraku Shunsui"
       ]
     },
     {
@@ -8393,7 +8457,8 @@
       "profesion": "Herrería",
       "calidad": "uncommon",
       "personajes": [
-        "Españoleitor Españoleitor"
+        "Españoleitor Españoleitor",
+        "Khyoraku Shunsui"
       ]
     },
     {
@@ -14407,6 +14472,14 @@
       ]
     },
     {
+      "nombre": "Stalker's Mail Gauntlets",
+      "profesion": "Peletería",
+      "calidad": "rare",
+      "personajes": [
+        "Manelhon Gargon"
+      ]
+    },
+    {
       "nombre": "Stormrider's Leather Helm",
       "profesion": "Peletería",
       "calidad": "rare",
@@ -14853,6 +14926,14 @@
       ]
     },
     {
+      "nombre": "Wicked Leather Belt",
+      "profesion": "Peletería",
+      "calidad": "uncommon",
+      "personajes": [
+        "Ildaren Belisar"
+      ]
+    },
+    {
       "nombre": "Wicked Leather Bracers",
       "profesion": "Peletería",
       "calidad": "uncommon",
@@ -15049,6 +15130,7 @@
         "Samael Thallanor",
         "Shiru Vangelist",
         "Sugar Papy",
+        "Susanaoria Crimsonfury",
         "Tankesito Khrih",
         "Tharindel Magnaluz",
         "Vamagu Xysy",
@@ -15118,6 +15200,7 @@
         "Runa Ruina",
         "Saint Peligroxa",
         "Señor Ollivander",
+        "Susanaoria Crimsonfury",
         "Thundrik Volgrim",
         "Tio Richard",
         "Tommy Durum",
@@ -15269,6 +15352,7 @@
         "Señor Ollivander",
         "Shiru Vangelist",
         "Sugar Papy",
+        "Susanaoria Crimsonfury",
         "Takkaao Valengri",
         "Tankesito Khrih",
         "Tharindel Magnaluz",
@@ -15389,6 +15473,7 @@
         "Señor Ollivander",
         "Shiru Vangelist",
         "Sugar Papy",
+        "Susanaoria Crimsonfury",
         "Tankesito Khrih",
         "Tharindel Magnaluz",
         "Tio Richard",
@@ -15658,6 +15743,7 @@
         "Señor Ollivander",
         "Shiru Vangelist",
         "Sugar Papy",
+        "Susanaoria Crimsonfury",
         "Takkaao Valengri",
         "Tankesito Khrih",
         "Tharindel Magnaluz",
@@ -16481,6 +16567,7 @@
         "Saint Peligroxa",
         "Señor Ollivander",
         "Shiru Vangelist",
+        "Susanaoria Crimsonfury",
         "Thundrik Volgrim",
         "Vaporeta Pizpireta",
         "Vichyssoise Velon"
@@ -16667,6 +16754,7 @@
         "Saint Peligroxa",
         "Señor Ollivander",
         "Shiru Vangelist",
+        "Susanaoria Crimsonfury",
         "Thundrik Volgrim",
         "Vaporeta Pizpireta",
         "Vichyssoise Velon"
@@ -16764,6 +16852,7 @@
       "profesion": "Sastrería",
       "calidad": "uncommon",
       "personajes": [
+        "Bartolo Tololo",
         "Dum Bo",
         "Finn Felagund",
         "Shiru Vangelist",
@@ -17042,6 +17131,7 @@
       "profesion": "Sastrería",
       "calidad": "uncommon",
       "personajes": [
+        "Bartolo Tololo",
         "Dum Bo",
         "Finn Felagund",
         "Shiru Vangelist",
@@ -17066,6 +17156,7 @@
         "Saint Peligroxa",
         "Señor Ollivander",
         "Shiru Vangelist",
+        "Susanaoria Crimsonfury",
         "Vaporeta Pizpireta",
         "Vichyssoise Velon"
       ]
@@ -17716,6 +17807,7 @@
         "Saint Peligroxa",
         "Señor Ollivander",
         "Shiru Vangelist",
+        "Susanaoria Crimsonfury",
         "Thundrik Volgrim",
         "Vaporeta Pizpireta",
         "Vichyssoise Velon"
@@ -17783,6 +17875,7 @@
         "Saint Peligroxa",
         "Señor Ollivander",
         "Shiru Vangelist",
+        "Susanaoria Crimsonfury",
         "Thundrik Volgrim",
         "Vaporeta Pizpireta",
         "Vichyssoise Velon"
@@ -18200,7 +18293,8 @@
       "profesion": "Sastrería",
       "calidad": "common",
       "personajes": [
-        "Dum Bo"
+        "Dum Bo",
+        "Kadeharz Apsus"
       ]
     },
     {
@@ -18245,6 +18339,7 @@
         "Saint Peligroxa",
         "Señor Ollivander",
         "Shiru Vangelist",
+        "Susanaoria Crimsonfury",
         "Thundrik Volgrim",
         "Vaporeta Pizpireta",
         "Vichyssoise Velon"
@@ -18564,6 +18659,7 @@
         "Saint Peligroxa",
         "Señor Ollivander",
         "Shiru Vangelist",
+        "Susanaoria Crimsonfury",
         "Vaporeta Pizpireta",
         "Vichyssoise Velon"
       ]
@@ -18607,6 +18703,7 @@
         "Saint Peligroxa",
         "Señor Ollivander",
         "Shiru Vangelist",
+        "Susanaoria Crimsonfury",
         "Thundrik Volgrim",
         "Vaporeta Pizpireta",
         "Vichyssoise Velon"
@@ -18869,6 +18966,7 @@
         "Saint Peligroxa",
         "Señor Ollivander",
         "Shiru Vangelist",
+        "Susanaoria Crimsonfury",
         "Vaporeta Pizpireta",
         "Vichyssoise Velon"
       ]

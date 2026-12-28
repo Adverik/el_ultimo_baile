@@ -7,9 +7,9 @@
       "personaje": "Khyoraku Shunsui",
       "clase": "warrior",
       "raider": false,
-      "nivel": 274,
+      "nivel": 275,
       "max": 300,
-      "pct": 21
+      "pct": 22
     },
     {
       "personaje": "Diina Luminis",
@@ -12561,6 +12561,7 @@
             ]
           },
           "quien": [
+            0,
             3
           ]
         }
@@ -12713,6 +12714,7 @@
             ]
           },
           "quien": [
+            0,
             3
           ]
         },

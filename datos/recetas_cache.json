@@ -3123,6 +3123,10 @@
     "calidad": "uncommon",
     "objeto": true
   },
+  "10802": {
+    "calidad": "uncommon",
+    "objeto": true
+  },
   "10805": {
     "calidad": "uncommon",
     "objeto": true
@@ -4196,6 +4200,10 @@
     "objeto": true
   },
   "55049": {
+    "calidad": "rare",
+    "objeto": true
+  },
+  "55050": {
     "calidad": "rare",
     "objeto": true
   },

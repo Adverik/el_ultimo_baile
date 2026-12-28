@@ -92,18 +92,18 @@
       "pct": 33
     },
     {
-      "personaje": "Correncueros Pepelchorra",
+      "personaje": "Breezy Reaver",
       "clase": "shaman",
       "raider": false,
-      "nivel": 264,
+      "nivel": 267,
       "max": 300,
       "pct": 33
     },
     {
-      "personaje": "Breezy Reaver",
+      "personaje": "Correncueros Pepelchorra",
       "clase": "shaman",
       "raider": false,
-      "nivel": 262,
+      "nivel": 264,
       "max": 300,
       "pct": 33
     },
@@ -124,18 +124,18 @@
       "pct": 33
     },
     {
-      "personaje": "Nindalf Pizpireta",
+      "personaje": "Srta Demente",
       "clase": "rogue",
       "raider": false,
-      "nivel": 138,
+      "nivel": 150,
       "max": 150,
       "pct": 33
     },
     {
-      "personaje": "Srta Demente",
+      "personaje": "Nindalf Pizpireta",
       "clase": "rogue",
       "raider": false,
-      "nivel": 125,
+      "nivel": 138,
       "max": 150,
       "pct": 33
     },
