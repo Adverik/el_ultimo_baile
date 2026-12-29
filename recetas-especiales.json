@@ -1,5 +1,5 @@
 {
-  "actualizado": "2026-12-28",
+  "actualizado": "2026-12-29",
   "recetas": [
     {
       "id": 55077,
@@ -469,6 +469,64 @@
         {
           "n": "Finn Felagund",
           "clase": "priest"
+        }
+      ]
+    },
+    {
+      "id": 54827,
+      "n": "Arma de asta de torio",
+      "q": "rare",
+      "ico": "135128",
+      "reac": [
+        [
+          "Lingote de torio",
+          20
+        ],
+        [
+          "Barra de torio pesado",
+          6
+        ],
+        [
+          "Barra de azerothium",
+          10
+        ],
+        [
+          "Esencia viva",
+          4
+        ],
+        [
+          "Cuero basto",
+          4
+        ]
+      ],
+      "obj": {
+        "dano": "133 - 200 Daño",
+        "dps": "(49,0 daño por segundo)",
+        "id": 250615,
+        "ilvl": 57,
+        "lig": "Se liga al equiparlo",
+        "n": "Arma de asta de torio",
+        "q": "rare",
+        "ranura": "Dos manos",
+        "req": 52,
+        "stats": [
+          "+25 agilidad",
+          "+13 fuerza",
+          "+10 aguante"
+        ],
+        "sub": "Arma de asta",
+        "vel": "Velocidad 3,40",
+        "venta": [
+          "5",
+          "47",
+          "52"
+        ]
+      },
+      "profesion": "Herrería",
+      "personajes": [
+        {
+          "n": "Khyoraku Shunsui",
+          "clase": "warrior"
         }
       ]
     },
@@ -3905,6 +3963,10 @@
       "profesion": "Peletería",
       "personajes": [
         {
+          "n": "Manelhon Gargon",
+          "clase": "shaman"
+        },
+        {
           "n": "Kroketa Torreja",
           "clase": "druid"
         }
@@ -6319,6 +6381,10 @@
         {
           "n": "Manelhon Gargon",
           "clase": "shaman"
+        },
+        {
+          "n": "Runa Ruina",
+          "clase": "shaman"
         }
       ]
     },
@@ -8680,6 +8746,57 @@
       ]
     },
     {
+      "id": 55469,
+      "n": "Diadema sedosa de filigrana",
+      "q": "rare",
+      "ico": "132767",
+      "reac": [
+        [
+          "Madeja de paño de seda",
+          8
+        ],
+        [
+          "Hilo refinado",
+          4
+        ],
+        [
+          "Tinte cerúleo",
+          2
+        ],
+        [
+          "Seda de araña",
+          6
+        ]
+      ],
+      "obj": {
+        "arm": "38 armadura",
+        "id": 253977,
+        "ilvl": 30,
+        "lig": "Se liga al recogerlo",
+        "n": "Diadema sedosa de filigrana",
+        "q": "rare",
+        "ranura": "Cabeza",
+        "req": 25,
+        "stats": [
+          "+12 aguante",
+          "+14 Daño de Escarcha"
+        ],
+        "sub": "Tela",
+        "venta": [
+          "0",
+          "16",
+          "16"
+        ]
+      },
+      "profesion": "Sastrería",
+      "personajes": [
+        {
+          "n": "Dum Bo",
+          "clase": "mage"
+        }
+      ]
+    },
+    {
       "id": 55423,
       "n": "Fajín de arcanista novicio",
       "q": "rare",
@@ -9970,6 +10087,59 @@
         {
           "n": "Brujito Doteador",
           "clase": "warlock"
+        }
+      ]
+    },
+    {
+      "id": 55451,
+      "n": "Leotardos de llamas de filigrana",
+      "q": "rare",
+      "ico": "134586",
+      "reac": [
+        [
+          "Madeja de paño de seda",
+          8
+        ],
+        [
+          "Hilo refinado",
+          4
+        ],
+        [
+          "Tinte cerúleo",
+          2
+        ],
+        [
+          "Aceite de fuego",
+          4
+        ]
+      ],
+      "obj": {
+        "arm": "37 armadura",
+        "id": 253941,
+        "ilvl": 25,
+        "lig": "Se liga al recogerlo",
+        "n": "Leotardos de llamas de filigrana",
+        "q": "rare",
+        "ranura": "Piernas",
+        "req": 20,
+        "stats": [
+          "+6 intelecto",
+          "+5 aguante",
+          "+4 espíritu",
+          "+11 Daño de Fuego"
+        ],
+        "sub": "Tela",
+        "venta": [
+          "0",
+          "13",
+          "22"
+        ]
+      },
+      "profesion": "Sastrería",
+      "personajes": [
+        {
+          "n": "Dum Bo",
+          "clase": "mage"
         }
       ]
     },

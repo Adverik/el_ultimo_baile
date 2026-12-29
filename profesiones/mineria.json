@@ -119,7 +119,7 @@
       "personaje": "Samael Thallanor",
       "clase": "hunter",
       "raider": false,
-      "nivel": 245,
+      "nivel": 246,
       "max": 300,
       "pct": 53
     },
@@ -127,7 +127,7 @@
       "personaje": "Tommy Durum",
       "clase": "druid",
       "raider": false,
-      "nivel": 241,
+      "nivel": 244,
       "max": 300,
       "pct": 18
     },
@@ -207,7 +207,7 @@
       "personaje": "Srta Demente",
       "clase": "rogue",
       "raider": false,
-      "nivel": 66,
+      "nivel": 72,
       "max": 150,
       "pct": 12
     },

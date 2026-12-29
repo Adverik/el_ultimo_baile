@@ -7,7 +7,7 @@
       "personaje": "Dharkan Santos",
       "clase": "paladin",
       "raider": false,
-      "nivel": 287,
+      "nivel": 289,
       "max": 300,
       "pct": 19
     },
@@ -15,7 +15,7 @@
       "personaje": "Khyoraku Shunsui",
       "clase": "warrior",
       "raider": false,
-      "nivel": 275,
+      "nivel": 276,
       "max": 300,
       "pct": 22
     },
@@ -18444,7 +18444,9 @@
               "52"
             ]
           },
-          "quien": []
+          "quien": [
+            1
+          ]
         },
         {
           "id": 54831,

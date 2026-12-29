@@ -23,9 +23,9 @@
       "personaje": "Kadeharz Apsus",
       "clase": "mage",
       "raider": false,
-      "nivel": 256,
+      "nivel": 257,
       "max": 300,
-      "pct": 25
+      "pct": 26
     },
     {
       "personaje": "Vichyssoise Velon",
@@ -33,7 +33,7 @@
       "raider": false,
       "nivel": 252,
       "max": 300,
-      "pct": 27
+      "pct": 28
     },
     {
       "personaje": "Señor Ollivander",
@@ -5140,7 +5140,9 @@
               "12"
             ]
           },
-          "quien": []
+          "quien": [
+            3
+          ]
         },
         {
           "id": 10957,
@@ -11634,7 +11636,9 @@
               "55"
             ]
           },
-          "quien": []
+          "quien": [
+            0
+          ]
         },
         {
           "id": 10426,
@@ -12058,7 +12062,9 @@
               "22"
             ]
           },
-          "quien": []
+          "quien": [
+            0
+          ]
         },
         {
           "id": 55452,
@@ -15422,7 +15428,9 @@
               "16"
             ]
           },
-          "quien": []
+          "quien": [
+            0
+          ]
         },
         {
           "id": 55470,
@@ -18310,7 +18318,8 @@
           },
           "quien": [
             0,
-            1
+            1,
+            2
           ]
         },
         {

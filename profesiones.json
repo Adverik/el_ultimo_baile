@@ -1,5 +1,5 @@
 {
-  "actualizado": "2026-12-28",
+  "actualizado": "2026-12-29",
   "artesanos": [
     {
       "personaje": "Aelah Ventocaso",
@@ -544,7 +544,7 @@
         },
         {
           "nombre": "Herrería",
-          "nivel": 287,
+          "nivel": 289,
           "max": 300
         },
         {
@@ -1011,7 +1011,7 @@
         },
         {
           "nombre": "Herboristería",
-          "nivel": 131,
+          "nivel": 133,
           "max": 150
         },
         {
@@ -1070,7 +1070,7 @@
       "profesiones": [
         {
           "nombre": "Alquimia",
-          "nivel": 278,
+          "nivel": 279,
           "max": 300
         },
         {
@@ -1097,7 +1097,7 @@
       "profesiones": [
         {
           "nombre": "Peletería",
-          "nivel": 296,
+          "nivel": 297,
           "max": 300
         },
         {
@@ -1107,7 +1107,7 @@
         },
         {
           "nombre": "Cocina",
-          "nivel": 295,
+          "nivel": 298,
           "max": 300
         },
         {
@@ -1188,7 +1188,7 @@
       "profesiones": [
         {
           "nombre": "Sastrería",
-          "nivel": 256,
+          "nivel": 257,
           "max": 300
         },
         {
@@ -1215,7 +1215,7 @@
         },
         {
           "nombre": "Herrería",
-          "nivel": 275,
+          "nivel": 276,
           "max": 300
         },
         {
@@ -1274,7 +1274,7 @@
       "profesiones": [
         {
           "nombre": "Peletería",
-          "nivel": 283,
+          "nivel": 286,
           "max": 300
         },
         {
@@ -1289,7 +1289,7 @@
         },
         {
           "nombre": "Pesca",
-          "nivel": 129,
+          "nivel": 130,
           "max": 150
         },
         {
@@ -1842,7 +1842,7 @@
         },
         {
           "nombre": "Minería",
-          "nivel": 245,
+          "nivel": 246,
           "max": 300
         },
         {
@@ -1933,7 +1933,7 @@
       "profesiones": [
         {
           "nombre": "Minería",
-          "nivel": 66,
+          "nivel": 72,
           "max": 150
         },
         {
@@ -2206,7 +2206,7 @@
       "profesiones": [
         {
           "nombre": "Minería",
-          "nivel": 241,
+          "nivel": 244,
           "max": 300
         },
         {
@@ -2302,8 +2302,8 @@
         },
         {
           "nombre": "Encantamiento",
-          "nivel": 225,
-          "max": 225
+          "nivel": 280,
+          "max": 300
         },
         {
           "nombre": "Cocina",
@@ -2622,7 +2622,8 @@
       "profesion": "Alquimia",
       "calidad": "common",
       "personajes": [
-        "Fran Furion"
+        "Fran Furion",
+        "Layrela Rondanit"
       ]
     },
     {
@@ -4838,6 +4839,7 @@
         "Kadeharz Apsus",
         "Krasher Enanodeastro",
         "Kroketa Torreja",
+        "Layrela Rondanit",
         "Manelhon Gargon",
         "Miakkes Shadowbow",
         "Miestic Diley",
@@ -5860,7 +5862,8 @@
       "profesion": "Cocina",
       "calidad": "common",
       "personajes": [
-        "Diina Luminis"
+        "Diina Luminis",
+        "Dum Bo"
       ]
     },
     {
@@ -6799,7 +6802,8 @@
         "Kadeharz Apsus",
         "Mosu Warryn",
         "Nimassus Pater",
-        "Shiru Vangelist"
+        "Shiru Vangelist",
+        "Vichyssoise Velon"
       ]
     },
     {
@@ -6848,7 +6852,8 @@
         "Kadeharz Apsus",
         "Mosu Warryn",
         "Nimassus Pater",
-        "Shiru Vangelist"
+        "Shiru Vangelist",
+        "Vichyssoise Velon"
       ]
     },
     {
@@ -6885,7 +6890,8 @@
       "personajes": [
         "Dum Bo",
         "Mosu Warryn",
-        "Nimassus Pater"
+        "Nimassus Pater",
+        "Vichyssoise Velon"
       ]
     },
     {
@@ -6948,7 +6954,8 @@
         "Kadeharz Apsus",
         "Mosu Warryn",
         "Nimassus Pater",
-        "Shiru Vangelist"
+        "Shiru Vangelist",
+        "Vichyssoise Velon"
       ]
     },
     {
@@ -7415,7 +7422,8 @@
         "Kadeharz Apsus",
         "Mosu Warryn",
         "Nimassus Pater",
-        "Shiru Vangelist"
+        "Shiru Vangelist",
+        "Vichyssoise Velon"
       ]
     },
     {
@@ -7456,7 +7464,8 @@
         "Finn Felagund",
         "Kadeharz Apsus",
         "Mosu Warryn",
-        "Shiru Vangelist"
+        "Shiru Vangelist",
+        "Vichyssoise Velon"
       ]
     },
     {
@@ -7571,7 +7580,8 @@
         "Finn Felagund",
         "Kadeharz Apsus",
         "Mosu Warryn",
-        "Shiru Vangelist"
+        "Shiru Vangelist",
+        "Vichyssoise Velon"
       ]
     },
     {
@@ -7621,7 +7631,8 @@
         "Kadeharz Apsus",
         "Mosu Warryn",
         "Nimassus Pater",
-        "Shiru Vangelist"
+        "Shiru Vangelist",
+        "Vichyssoise Velon"
       ]
     },
     {
@@ -7701,7 +7712,8 @@
         "Kadeharz Apsus",
         "Mosu Warryn",
         "Nimassus Pater",
-        "Shiru Vangelist"
+        "Shiru Vangelist",
+        "Vichyssoise Velon"
       ]
     },
     {
@@ -7719,6 +7731,14 @@
       "personajes": [
         "Finn Felagund",
         "Vichyssoise Velon"
+      ]
+    },
+    {
+      "nombre": "Enchant Necklace - Spell Power",
+      "profesion": "Encantamiento",
+      "calidad": "common",
+      "personajes": [
+        "Dum Bo"
       ]
     },
     {
@@ -7864,7 +7884,8 @@
       "personajes": [
         "Bartolo Tololo",
         "Dum Bo",
-        "Kadeharz Apsus"
+        "Kadeharz Apsus",
+        "Vichyssoise Velon"
       ]
     },
     {
@@ -8053,6 +8074,14 @@
       ]
     },
     {
+      "nombre": "Greater Eternal Wand",
+      "profesion": "Encantamiento",
+      "calidad": "uncommon",
+      "personajes": [
+        "Vichyssoise Velon"
+      ]
+    },
+    {
       "nombre": "Greater Magic Wand",
       "profesion": "Encantamiento",
       "calidad": "uncommon",
@@ -8084,6 +8113,14 @@
         "Kadeharz Apsus",
         "Mosu Warryn",
         "Shiru Vangelist",
+        "Vichyssoise Velon"
+      ]
+    },
+    {
+      "nombre": "Lesser Eternal Wand",
+      "profesion": "Encantamiento",
+      "calidad": "uncommon",
+      "personajes": [
         "Vichyssoise Velon"
       ]
     },
@@ -10766,6 +10803,14 @@
       "calidad": "uncommon",
       "personajes": [
         "Dharkan Santos"
+      ]
+    },
+    {
+      "nombre": "Thorium Poleaxe",
+      "profesion": "Herrería",
+      "calidad": "rare",
+      "personajes": [
+        "Khyoraku Shunsui"
       ]
     },
     {
@@ -13523,7 +13568,8 @@
       "profesion": "Peletería",
       "calidad": "rare",
       "personajes": [
-        "Manelhon Gargon"
+        "Manelhon Gargon",
+        "Runa Ruina"
       ]
     },
     {
@@ -14586,6 +14632,7 @@
       "calidad": "uncommon",
       "personajes": [
         "Ildaren Belisar",
+        "Kroketa Torreja",
         "Manelhon Gargon"
       ]
     },
@@ -14691,7 +14738,8 @@
       "profesion": "Peletería",
       "calidad": "rare",
       "personajes": [
-        "Kroketa Torreja"
+        "Kroketa Torreja",
+        "Manelhon Gargon"
       ]
     },
     {
@@ -17491,6 +17539,14 @@
       ]
     },
     {
+      "nombre": "Felcloth Boots",
+      "profesion": "Sastrería",
+      "calidad": "uncommon",
+      "personajes": [
+        "Vichyssoise Velon"
+      ]
+    },
+    {
       "nombre": "Felcloth Hood",
       "profesion": "Sastrería",
       "calidad": "uncommon",
@@ -17568,6 +17624,14 @@
       ]
     },
     {
+      "nombre": "Filigreed Flame Leggings",
+      "profesion": "Sastrería",
+      "calidad": "rare",
+      "personajes": [
+        "Dum Bo"
+      ]
+    },
+    {
       "nombre": "Filigreed Pearly Circlet",
       "profesion": "Sastrería",
       "calidad": "rare",
@@ -17613,6 +17677,14 @@
     },
     {
       "nombre": "Filigreed Shining Leggings",
+      "profesion": "Sastrería",
+      "calidad": "rare",
+      "personajes": [
+        "Dum Bo"
+      ]
+    },
+    {
+      "nombre": "Filigreed Silky Circlet",
       "profesion": "Sastrería",
       "calidad": "rare",
       "personajes": [
@@ -18296,7 +18368,8 @@
       "calidad": "uncommon",
       "personajes": [
         "Dum Bo",
-        "Finn Felagund"
+        "Finn Felagund",
+        "Kadeharz Apsus"
       ]
     },
     {
@@ -18782,6 +18855,14 @@
       "personajes": [
         "Dum Bo",
         "Finn Felagund"
+      ]
+    },
+    {
+      "nombre": "Runecloth Pants",
+      "profesion": "Sastrería",
+      "calidad": "uncommon",
+      "personajes": [
+        "Dum Bo"
       ]
     },
     {
