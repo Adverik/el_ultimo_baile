@@ -544,7 +544,7 @@
         },
         {
           "nombre": "Herrería",
-          "nivel": 289,
+          "nivel": 294,
           "max": 300
         },
         {
@@ -12927,6 +12927,14 @@
       ]
     },
     {
+      "nombre": "Centaur Hoofwarmers",
+      "profesion": "Peletería",
+      "calidad": "uncommon",
+      "personajes": [
+        "Kroketa Torreja"
+      ]
+    },
+    {
       "nombre": "Cured Heavy Hide",
       "profesion": "Peletería",
       "calidad": "common",
@@ -14390,6 +14398,14 @@
       "calidad": "uncommon",
       "personajes": [
         "Runa Ruina"
+      ]
+    },
+    {
+      "nombre": "Mystic Thick Armor Kit",
+      "profesion": "Peletería",
+      "calidad": "uncommon",
+      "personajes": [
+        "Kroketa Torreja"
       ]
     },
     {
