@@ -640,11 +640,11 @@
           "clase": "warrior"
         },
         {
-          "n": "Españoleitor Españoleitor",
+          "n": "Llamas Xx",
           "clase": "warrior"
         },
         {
-          "n": "Llamas Xx",
+          "n": "Españoleitor Españoleitor",
           "clase": "warrior"
         },
         {
@@ -731,11 +731,11 @@
           "clase": "warrior"
         },
         {
-          "n": "Españoleitor Españoleitor",
+          "n": "Llamas Xx",
           "clase": "warrior"
         },
         {
-          "n": "Llamas Xx",
+          "n": "Españoleitor Españoleitor",
           "clase": "warrior"
         },
         {
@@ -819,11 +819,11 @@
           "clase": "warrior"
         },
         {
-          "n": "Españoleitor Españoleitor",
+          "n": "Llamas Xx",
           "clase": "warrior"
         },
         {
-          "n": "Llamas Xx",
+          "n": "Españoleitor Españoleitor",
           "clase": "warrior"
         },
         {
@@ -1445,11 +1445,11 @@
           "clase": "warrior"
         },
         {
-          "n": "Españoleitor Españoleitor",
+          "n": "Llamas Xx",
           "clase": "warrior"
         },
         {
-          "n": "Llamas Xx",
+          "n": "Españoleitor Españoleitor",
           "clase": "warrior"
         },
         {
@@ -1513,11 +1513,11 @@
           "clase": "warrior"
         },
         {
-          "n": "Españoleitor Españoleitor",
+          "n": "Llamas Xx",
           "clase": "warrior"
         },
         {
-          "n": "Llamas Xx",
+          "n": "Españoleitor Españoleitor",
           "clase": "warrior"
         },
         {
@@ -1641,11 +1641,11 @@
           "clase": "warrior"
         },
         {
-          "n": "Españoleitor Españoleitor",
+          "n": "Llamas Xx",
           "clase": "warrior"
         },
         {
-          "n": "Llamas Xx",
+          "n": "Españoleitor Españoleitor",
           "clase": "warrior"
         },
         {
@@ -2460,6 +2460,49 @@
       ]
     },
     {
+      "id": 8219,
+      "n": "Hendedor Hierro Negro",
+      "q": "rare",
+      "reac": [
+        [
+          "Lingote Hierro Negro",
+          26
+        ],
+        [
+          "Corazón de fuego",
+          4
+        ]
+      ],
+      "obj": {
+        "dano": "101 - 153 Daño",
+        "dps": "(48,8 daño por segundo)",
+        "efectos": [
+          "Probabilidad de acertar: Reduce la armadura de un objetivo 300 p. durante 20 s."
+        ],
+        "id": 11607,
+        "ilvl": 57,
+        "lig": "Se liga al equiparlo",
+        "n": "Taladora Hierro Negro",
+        "q": "rare",
+        "ranura": "Dos manos",
+        "req": 52,
+        "sub": "Hacha",
+        "vel": "Velocidad 2,60",
+        "venta": [
+          "5",
+          "12",
+          "25"
+        ]
+      },
+      "profesion": "Herrería",
+      "personajes": [
+        {
+          "n": "Llamas Xx",
+          "clase": "warrior"
+        }
+      ]
+    },
+    {
       "id": 54736,
       "n": "Leotardos de anillas bañados en plata de guardia",
       "q": "rare",
@@ -2741,11 +2784,11 @@
           "clase": "warrior"
         },
         {
-          "n": "Españoleitor Españoleitor",
+          "n": "Llamas Xx",
           "clase": "warrior"
         },
         {
-          "n": "Llamas Xx",
+          "n": "Españoleitor Españoleitor",
           "clase": "warrior"
         },
         {
@@ -7300,6 +7343,10 @@
         {
           "n": "Correncueros Pepelchorra",
           "clase": "shaman"
+        },
+        {
+          "n": "Rosaleda Malaguista",
+          "clase": "hunter"
         }
       ]
     },

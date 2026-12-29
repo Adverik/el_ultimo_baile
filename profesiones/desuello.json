@@ -63,7 +63,7 @@
       "personaje": "Samael Thallanor",
       "clase": "hunter",
       "raider": false,
-      "nivel": 297,
+      "nivel": 300,
       "max": 300,
       "pct": 33
     },
@@ -111,7 +111,7 @@
       "personaje": "Rosaleda Malaguista",
       "clase": "hunter",
       "raider": false,
-      "nivel": 231,
+      "nivel": 239,
       "max": 300,
       "pct": 33
     },

@@ -2703,6 +2703,10 @@
     "calidad": "common",
     "objeto": true
   },
+  "8219": {
+    "calidad": "rare",
+    "objeto": true
+  },
   "8440": {
     "calidad": "common",
     "objeto": true
@@ -4208,6 +4212,10 @@
     "objeto": true
   },
   "54799": {
+    "calidad": "uncommon",
+    "objeto": true
+  },
+  "54800": {
     "calidad": "uncommon",
     "objeto": true
   },

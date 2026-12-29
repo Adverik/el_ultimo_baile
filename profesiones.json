@@ -1220,7 +1220,7 @@
         },
         {
           "nombre": "Cocina",
-          "nivel": 290,
+          "nivel": 300,
           "max": 300
         },
         {
@@ -1402,7 +1402,7 @@
         },
         {
           "nombre": "Herrería",
-          "nivel": 250,
+          "nivel": 252,
           "max": 300
         },
         {
@@ -1741,17 +1741,17 @@
       "profesiones": [
         {
           "nombre": "Peletería",
-          "nivel": 158,
+          "nivel": 162,
           "max": 225
         },
         {
           "nombre": "Desuello",
-          "nivel": 231,
+          "nivel": 239,
           "max": 300
         },
         {
           "nombre": "Cocina",
-          "nivel": 185,
+          "nivel": 189,
           "max": 225
         },
         {
@@ -1837,12 +1837,12 @@
       "profesiones": [
         {
           "nombre": "Desuello",
-          "nivel": 297,
+          "nivel": 300,
           "max": 300
         },
         {
           "nombre": "Minería",
-          "nivel": 246,
+          "nivel": 250,
           "max": 300
         },
         {
@@ -2238,7 +2238,7 @@
         },
         {
           "nombre": "Herboristería",
-          "nivel": 185,
+          "nivel": 194,
           "max": 225
         },
         {
@@ -2248,12 +2248,12 @@
         },
         {
           "nombre": "Pesca",
-          "nivel": 110,
+          "nivel": 111,
           "max": 150
         },
         {
           "nombre": "Primeros auxilios",
-          "nivel": 20,
+          "nivel": 62,
           "max": 75
         }
       ]
@@ -5007,6 +5007,7 @@
         "Dum Bo",
         "Edoras Duskranger",
         "Finn Felagund",
+        "Khyoraku Shunsui",
         "Layrela Rondanit",
         "Sugar Papy"
       ]
@@ -5443,6 +5444,7 @@
         "Diina Luminis",
         "Edoras Duskranger",
         "Finn Felagund",
+        "Khyoraku Shunsui",
         "Mosu Warryn",
         "Sugar Papy"
       ]
@@ -5509,6 +5511,7 @@
         "Dum Bo",
         "Edoras Duskranger",
         "Finn Felagund",
+        "Khyoraku Shunsui",
         "Llamas Xx",
         "Mosu Warryn",
         "Sugar Papy"
@@ -6186,6 +6189,7 @@
         "Edoras Duskranger",
         "Espartaco Gladiador",
         "Finn Felagund",
+        "Khyoraku Shunsui",
         "Layrela Rondanit",
         "Llamas Xx",
         "Manelhon Gargon",
@@ -8182,6 +8186,7 @@
         "Dum Bo",
         "Finn Felagund",
         "Mosu Warryn",
+        "Nimassus Pater",
         "Shiru Vangelist",
         "Vichyssoise Velon"
       ]
@@ -8594,6 +8599,14 @@
         "Diina Luminis",
         "Españoleitor Españoleitor",
         "Miakkes Shadowbow"
+      ]
+    },
+    {
+      "nombre": "Blessed Plate Gauntlet",
+      "profesion": "Herrería",
+      "calidad": "uncommon",
+      "personajes": [
+        "Llamas Xx"
       ]
     },
     {
@@ -9029,6 +9042,14 @@
         "Diina Luminis",
         "Espartaco Gladiador",
         "Khyoraku Shunsui"
+      ]
+    },
+    {
+      "nombre": "Dark Iron Sunderer",
+      "profesion": "Herrería",
+      "calidad": "rare",
+      "personajes": [
+        "Llamas Xx"
       ]
     },
     {
@@ -10802,7 +10823,8 @@
       "profesion": "Herrería",
       "calidad": "uncommon",
       "personajes": [
-        "Dharkan Santos"
+        "Dharkan Santos",
+        "Khyoraku Shunsui"
       ]
     },
     {
@@ -14985,6 +15007,7 @@
       "calidad": "rare",
       "personajes": [
         "Correncueros Pepelchorra",
+        "Rosaleda Malaguista",
         "Tankesito Khrih"
       ]
     },

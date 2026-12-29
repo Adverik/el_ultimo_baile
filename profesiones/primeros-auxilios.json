@@ -412,6 +412,14 @@
       "pct": 9
     },
     {
+      "personaje": "Vamagu Xysy",
+      "clase": "druid",
+      "raider": false,
+      "nivel": 62,
+      "max": 75,
+      "pct": 9
+    },
+    {
       "personaje": "Takkaao Valengri",
       "clase": "warlock",
       "raider": false,
@@ -448,14 +456,6 @@
       "clase": "druid",
       "raider": false,
       "nivel": 21,
-      "max": 75,
-      "pct": 9
-    },
-    {
-      "personaje": "Vamagu Xysy",
-      "clase": "druid",
-      "raider": false,
-      "nivel": 20,
       "max": 75,
       "pct": 9
     },
@@ -682,7 +682,7 @@
             48,
             49,
             50,
-            52
+            53
           ]
         },
         {
@@ -2023,7 +2023,7 @@
             49,
             51,
             52,
-            55,
+            53,
             56,
             57,
             58,

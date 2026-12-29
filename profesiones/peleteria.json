@@ -87,7 +87,7 @@
       "personaje": "Rosaleda Malaguista",
       "clase": "hunter",
       "raider": false,
-      "nivel": 158,
+      "nivel": 162,
       "max": 225,
       "pct": 9
     },
@@ -17242,7 +17242,8 @@
           },
           "quien": [
             8,
-            9
+            9,
+            10
           ]
         },
         {
