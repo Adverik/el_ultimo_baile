@@ -748,7 +748,7 @@
       "profesiones": [
         {
           "nombre": "Minería",
-          "nivel": 264,
+          "nivel": 265,
           "max": 300
         },
         {
@@ -974,7 +974,7 @@
       "profesiones": [
         {
           "nombre": "Alquimia",
-          "nivel": 181,
+          "nivel": 208,
           "max": 225
         },
         {
@@ -1070,7 +1070,7 @@
       "profesiones": [
         {
           "nombre": "Alquimia",
-          "nivel": 279,
+          "nivel": 280,
           "max": 300
         },
         {
@@ -1842,7 +1842,7 @@
         },
         {
           "nombre": "Minería",
-          "nivel": 269,
+          "nivel": 270,
           "max": 300
         },
         {
@@ -2405,6 +2405,7 @@
         "Dio Hotmetal",
         "Don Josechu",
         "Fran Furion",
+        "Genethika Brisaveloz",
         "Ibu Profenus",
         "Layrela Rondanit",
         "Señor Ollivander",
@@ -2561,6 +2562,7 @@
         "Dio Hotmetal",
         "Don Josechu",
         "Fran Furion",
+        "Genethika Brisaveloz",
         "Ibu Profenus",
         "Layrela Rondanit",
         "Señor Ollivander",
@@ -2585,6 +2587,7 @@
         "Dio Hotmetal",
         "Don Josechu",
         "Fran Furion",
+        "Genethika Brisaveloz",
         "Ibu Profenus",
         "Layrela Rondanit",
         "Señor Ollivander",
@@ -3106,6 +3109,7 @@
         "Betadine Pervinox",
         "Dio Hotmetal",
         "Fran Furion",
+        "Genethika Brisaveloz",
         "Ibu Profenus",
         "Layrela Rondanit",
         "Señor Ollivander",
@@ -3554,6 +3558,7 @@
         "Betadine Pervinox",
         "Dio Hotmetal",
         "Fran Furion",
+        "Genethika Brisaveloz",
         "Ibu Profenus",
         "Layrela Rondanit",
         "Señor Ollivander",
@@ -6677,6 +6682,14 @@
       ]
     },
     {
+      "nombre": "Enchant 2H Weapon - Mighty Healing Power",
+      "profesion": "Encantamiento",
+      "calidad": "common",
+      "personajes": [
+        "Nimassus Pater"
+      ]
+    },
+    {
       "nombre": "Enchant 2H Weapon - Minor Impact",
       "profesion": "Encantamiento",
       "calidad": "common",
@@ -9075,6 +9088,14 @@
         "Diina Luminis",
         "Espartaco Gladiador",
         "Khyoraku Shunsui"
+      ]
+    },
+    {
+      "nombre": "Demon Forged Breastplate",
+      "profesion": "Herrería",
+      "calidad": "common",
+      "personajes": [
+        "Dharkan Santos"
       ]
     },
     {

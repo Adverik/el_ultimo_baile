@@ -33,7 +33,7 @@
       "raider": false,
       "nivel": 300,
       "max": 300,
-      "pct": 30
+      "pct": 31
     },
     {
       "personaje": "Vichyssoise Velon",
@@ -3104,7 +3104,9 @@
             ]
           ],
           "desc": "Encanta de forma permanente un arma de combate cuerpo a cuerpo de dos manos para aumentar hasta 100 p. la sanación y hasta 34 p. el daño.",
-          "quien": []
+          "quien": [
+            3
+          ]
         },
         {
           "id": 59138,
