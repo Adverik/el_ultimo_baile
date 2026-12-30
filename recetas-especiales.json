@@ -1,6 +1,70 @@
 {
-  "actualizado": "2026-12-29",
+  "actualizado": "2026-12-30",
   "recetas": [
+    {
+      "id": 55076,
+      "n": "Armadura del Alba",
+      "q": "epic",
+      "ico": "132723",
+      "reac": [
+        [
+          "Cuero encantado",
+          6
+        ],
+        [
+          "Piedra guardián",
+          10
+        ],
+        [
+          "Esencia de agua",
+          20
+        ],
+        [
+          "Escama prístina",
+          10
+        ],
+        [
+          "Pellejo basto curado",
+          4
+        ],
+        [
+          "Hilo rúnico",
+          10
+        ],
+        [
+          "Cuero vil",
+          20
+        ]
+      ],
+      "obj": {
+        "arm": "187 armadura",
+        "id": 252483,
+        "ilvl": 61,
+        "lig": "Se liga al equiparlo",
+        "n": "Armadura del Alba",
+        "q": "epic",
+        "ranura": "Pecho",
+        "req": 56,
+        "stats": [
+          "+37 agilidad",
+          "+10 golpe",
+          "+14 golpe crítico"
+        ],
+        "sub": "Cuero",
+        "venta": [
+          "3",
+          "32",
+          "56"
+        ]
+      },
+      "profesion": "Peletería",
+      "personajes": [
+        {
+          "n": "Ildaren Belisar",
+          "clase": "rogue"
+        }
+      ]
+    },
     {
       "id": 55077,
       "n": "Corona viva",
@@ -3368,16 +3432,16 @@
       "profesion": "Peletería",
       "personajes": [
         {
+          "n": "Ildaren Belisar",
+          "clase": "rogue"
+        },
+        {
           "n": "Manelhon Gargon",
           "clase": "shaman"
         },
         {
           "n": "Runa Ruina",
           "clase": "shaman"
-        },
-        {
-          "n": "Ildaren Belisar",
-          "clase": "rogue"
         }
       ]
     },
@@ -3860,16 +3924,16 @@
           "clase": "hunter"
         },
         {
+          "n": "Ildaren Belisar",
+          "clase": "rogue"
+        },
+        {
           "n": "Manelhon Gargon",
           "clase": "shaman"
         },
         {
           "n": "Runa Ruina",
           "clase": "shaman"
-        },
-        {
-          "n": "Ildaren Belisar",
-          "clase": "rogue"
         },
         {
           "n": "Kroketa Torreja",
@@ -4168,16 +4232,16 @@
           "clase": "hunter"
         },
         {
+          "n": "Ildaren Belisar",
+          "clase": "rogue"
+        },
+        {
           "n": "Manelhon Gargon",
           "clase": "shaman"
         },
         {
           "n": "Runa Ruina",
           "clase": "shaman"
-        },
-        {
-          "n": "Ildaren Belisar",
-          "clase": "rogue"
         },
         {
           "n": "Kroketa Torreja",
@@ -4496,12 +4560,12 @@
           "clase": "hunter"
         },
         {
-          "n": "Manelhon Gargon",
-          "clase": "shaman"
-        },
-        {
           "n": "Ildaren Belisar",
           "clase": "rogue"
+        },
+        {
+          "n": "Manelhon Gargon",
+          "clase": "shaman"
         },
         {
           "n": "Kroketa Torreja",
@@ -4637,12 +4701,12 @@
           "clase": "hunter"
         },
         {
-          "n": "Manelhon Gargon",
-          "clase": "shaman"
-        },
-        {
           "n": "Ildaren Belisar",
           "clase": "rogue"
+        },
+        {
+          "n": "Manelhon Gargon",
+          "clase": "shaman"
         },
         {
           "n": "Kroketa Torreja",
@@ -5015,12 +5079,12 @@
           "clase": "hunter"
         },
         {
-          "n": "Manelhon Gargon",
-          "clase": "shaman"
-        },
-        {
           "n": "Ildaren Belisar",
           "clase": "rogue"
+        },
+        {
+          "n": "Manelhon Gargon",
+          "clase": "shaman"
         },
         {
           "n": "Kroketa Torreja",
@@ -5426,12 +5490,12 @@
       "profesion": "Peletería",
       "personajes": [
         {
-          "n": "Manelhon Gargon",
-          "clase": "shaman"
-        },
-        {
           "n": "Ildaren Belisar",
           "clase": "rogue"
+        },
+        {
+          "n": "Manelhon Gargon",
+          "clase": "shaman"
         },
         {
           "n": "Kroketa Torreja",
@@ -7457,16 +7521,16 @@
           "clase": "hunter"
         },
         {
+          "n": "Ildaren Belisar",
+          "clase": "rogue"
+        },
+        {
           "n": "Manelhon Gargon",
           "clase": "shaman"
         },
         {
           "n": "Runa Ruina",
           "clase": "shaman"
-        },
-        {
-          "n": "Ildaren Belisar",
-          "clase": "rogue"
         },
         {
           "n": "Kroketa Torreja",
@@ -7757,16 +7821,16 @@
           "clase": "hunter"
         },
         {
+          "n": "Ildaren Belisar",
+          "clase": "rogue"
+        },
+        {
           "n": "Manelhon Gargon",
           "clase": "shaman"
         },
         {
           "n": "Runa Ruina",
           "clase": "shaman"
-        },
-        {
-          "n": "Ildaren Belisar",
-          "clase": "rogue"
         },
         {
           "n": "Kroketa Torreja",

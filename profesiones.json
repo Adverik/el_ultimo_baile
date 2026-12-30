@@ -1,5 +1,5 @@
 {
-  "actualizado": "2026-12-29",
+  "actualizado": "2026-12-30",
   "artesanos": [
     {
       "personaje": "Aelah Ventocaso",
@@ -352,7 +352,7 @@
         },
         {
           "nombre": "Desuello",
-          "nivel": 267,
+          "nivel": 268,
           "max": 300
         },
         {
@@ -1097,7 +1097,7 @@
       "profesiones": [
         {
           "nombre": "Peletería",
-          "nivel": 297,
+          "nivel": 300,
           "max": 300
         },
         {
@@ -1107,7 +1107,7 @@
         },
         {
           "nombre": "Cocina",
-          "nivel": 298,
+          "nivel": 300,
           "max": 300
         },
         {
@@ -1215,7 +1215,7 @@
         },
         {
           "nombre": "Herrería",
-          "nivel": 276,
+          "nivel": 277,
           "max": 300
         },
         {
@@ -1842,7 +1842,7 @@
         },
         {
           "nombre": "Minería",
-          "nivel": 250,
+          "nivel": 255,
           "max": 300
         },
         {
@@ -5489,7 +5489,8 @@
         "Dum Bo",
         "Jonaver Legends",
         "Layrela Rondanit",
-        "Miakkes Shadowbow"
+        "Miakkes Shadowbow",
+        "Samael Thallanor"
       ]
     },
     {
@@ -13135,6 +13136,14 @@
         "Ildaren Belisar",
         "Kroketa Torreja",
         "Palmira Natblida"
+      ]
+    },
+    {
+      "nombre": "Dawn Armor",
+      "profesion": "Peletería",
+      "calidad": "epic",
+      "personajes": [
+        "Ildaren Belisar"
       ]
     },
     {
