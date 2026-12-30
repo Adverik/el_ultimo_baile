@@ -153,7 +153,7 @@
       "profesiones": [
         {
           "nombre": "Minería",
-          "nivel": 220,
+          "nivel": 222,
           "max": 300
         },
         {
@@ -544,7 +544,7 @@
         },
         {
           "nombre": "Herrería",
-          "nivel": 294,
+          "nivel": 300,
           "max": 300
         },
         {
@@ -748,7 +748,7 @@
       "profesiones": [
         {
           "nombre": "Minería",
-          "nivel": 263,
+          "nivel": 264,
           "max": 300
         },
         {
@@ -2297,7 +2297,7 @@
       "profesiones": [
         {
           "nombre": "Sastrería",
-          "nivel": 252,
+          "nivel": 260,
           "max": 300
         },
         {
@@ -2312,7 +2312,7 @@
         },
         {
           "nombre": "Pesca",
-          "nivel": 109,
+          "nivel": 113,
           "max": 150
         },
         {
@@ -9892,6 +9892,7 @@
       "profesion": "Herrería",
       "calidad": "uncommon",
       "personajes": [
+        "Arthas Yevon",
         "Coloso Tempestad",
         "Khyoraku Shunsui",
         "Llamas Xx",
@@ -17477,7 +17478,8 @@
       "calidad": "uncommon",
       "personajes": [
         "Dum Bo",
-        "Finn Felagund"
+        "Finn Felagund",
+        "Vichyssoise Velon"
       ]
     },
     {
@@ -17485,7 +17487,8 @@
       "profesion": "Sastrería",
       "calidad": "uncommon",
       "personajes": [
-        "Finn Felagund"
+        "Finn Felagund",
+        "Vichyssoise Velon"
       ]
     },
     {
@@ -17615,7 +17618,8 @@
       "profesion": "Sastrería",
       "calidad": "uncommon",
       "personajes": [
-        "Finn Felagund"
+        "Finn Felagund",
+        "Vichyssoise Velon"
       ]
     },
     {
@@ -18941,7 +18945,8 @@
       "calidad": "uncommon",
       "personajes": [
         "Dum Bo",
-        "Finn Felagund"
+        "Finn Felagund",
+        "Vichyssoise Velon"
       ]
     },
     {

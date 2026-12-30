@@ -252,18 +252,18 @@
       "pct": 33
     },
     {
-      "personaje": "Vamagu Xysy",
-      "clase": "druid",
+      "personaje": "Vichyssoise Velon",
+      "clase": "priest",
       "raider": false,
-      "nivel": 111,
+      "nivel": 113,
       "max": 150,
       "pct": 33
     },
     {
-      "personaje": "Vichyssoise Velon",
-      "clase": "priest",
+      "personaje": "Vamagu Xysy",
+      "clase": "druid",
       "raider": false,
-      "nivel": 109,
+      "nivel": 111,
       "max": 150,
       "pct": 33
     },

@@ -111,7 +111,7 @@
       "personaje": "Españoleitor Españoleitor",
       "clase": "warrior",
       "raider": false,
-      "nivel": 263,
+      "nivel": 264,
       "max": 300,
       "pct": 65
     },
@@ -135,7 +135,7 @@
       "personaje": "Arthas Yevon",
       "clase": "paladin",
       "raider": false,
-      "nivel": 220,
+      "nivel": 222,
       "max": 300,
       "pct": 53
     },
