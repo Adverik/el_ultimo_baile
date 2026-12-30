@@ -108,20 +108,20 @@
       "pct": 71
     },
     {
+      "personaje": "Samael Thallanor",
+      "clase": "hunter",
+      "raider": false,
+      "nivel": 269,
+      "max": 300,
+      "pct": 65
+    },
+    {
       "personaje": "Españoleitor Españoleitor",
       "clase": "warrior",
       "raider": false,
       "nivel": 264,
       "max": 300,
       "pct": 65
-    },
-    {
-      "personaje": "Samael Thallanor",
-      "clase": "hunter",
-      "raider": false,
-      "nivel": 255,
-      "max": 300,
-      "pct": 53
     },
     {
       "personaje": "Tommy Durum",
@@ -606,7 +606,8 @@
             10,
             11,
             12,
-            13
+            13,
+            14
           ]
         },
         {
@@ -718,7 +719,8 @@
             10,
             11,
             12,
-            13
+            13,
+            14
           ]
         },
         {

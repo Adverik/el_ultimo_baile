@@ -1842,7 +1842,7 @@
         },
         {
           "nombre": "Minería",
-          "nivel": 255,
+          "nivel": 269,
           "max": 300
         },
         {
@@ -4036,6 +4036,7 @@
         "Rosaleda Malaguista",
         "Runa Ruina",
         "Samael Thallanor",
+        "Sugar Papy",
         "Susanaoria Crimsonfury",
         "Tharindel Magnaluz",
         "Vichyssoise Velon"
@@ -4085,6 +4086,7 @@
         "Mosu Warryn",
         "Runa Ruina",
         "Samael Thallanor",
+        "Sugar Papy",
         "Susanaoria Crimsonfury",
         "Tharindel Magnaluz",
         "Vichyssoise Velon"
@@ -4620,6 +4622,7 @@
         "Kroketa Torreja",
         "Manelhon Gargon",
         "Samael Thallanor",
+        "Sugar Papy",
         "Tankesito Khrih",
         "Tharindel Magnaluz",
         "Vichyssoise Velon"
@@ -5271,6 +5274,7 @@
         "Dum Bo",
         "Edoras Duskranger",
         "Kroketa Torreja",
+        "Sugar Papy",
         "Tharindel Magnaluz"
       ]
     },
@@ -5301,6 +5305,7 @@
         "Rosaleda Malaguista",
         "Runa Ruina",
         "Shiru Vangelist",
+        "Sugar Papy",
         "Tankesito Khrih",
         "Tharindel Magnaluz",
         "Vichyssoise Velon"
@@ -12617,6 +12622,7 @@
         "Llamas Xx",
         "Miakkes Shadowbow",
         "Mosu Warryn",
+        "Samael Thallanor",
         "Tanki Llo"
       ]
     },
@@ -12667,6 +12673,7 @@
         "Llamas Xx",
         "Miakkes Shadowbow",
         "Mosu Warryn",
+        "Samael Thallanor",
         "Tanki Llo"
       ]
     },
