@@ -45,7 +45,7 @@
         },
         {
           "nombre": "Encantamiento",
-          "nivel": 93,
+          "nivel": 94,
           "max": 150
         },
         {
@@ -239,7 +239,7 @@
       "profesiones": [
         {
           "nombre": "Sastrería",
-          "nivel": 224,
+          "nivel": 230,
           "max": 300
         },
         {
@@ -507,7 +507,7 @@
       "profesiones": [
         {
           "nombre": "Encantamiento",
-          "nivel": 39,
+          "nivel": 46,
           "max": 75
         },
         {
@@ -1215,7 +1215,7 @@
         },
         {
           "nombre": "Herrería",
-          "nivel": 278,
+          "nivel": 280,
           "max": 300
         },
         {
@@ -1601,7 +1601,7 @@
       "profesiones": [
         {
           "nombre": "Sastrería",
-          "nivel": 234,
+          "nivel": 238,
           "max": 300
         },
         {
@@ -1842,7 +1842,7 @@
         },
         {
           "nombre": "Minería",
-          "nivel": 280,
+          "nivel": 282,
           "max": 300
         },
         {
@@ -2959,6 +2959,14 @@
       ]
     },
     {
+      "nombre": "Flask of Chromatic Resistance",
+      "profesion": "Alquimia",
+      "calidad": "common",
+      "personajes": [
+        "Fran Furion"
+      ]
+    },
+    {
       "nombre": "Flask of Distilled Wisdom",
       "profesion": "Alquimia",
       "calidad": "common",
@@ -3420,6 +3428,7 @@
       "calidad": "common",
       "personajes": [
         "Dio Hotmetal",
+        "Larä Craft",
         "Layrela Rondanit",
         "Señor Ollivander",
         "Sugar Papy"
@@ -6695,7 +6704,16 @@
       "profesion": "Encantamiento",
       "calidad": "common",
       "personajes": [
+        "Dum Bo",
         "Nimassus Pater"
+      ]
+    },
+    {
+      "nombre": "Enchant 2H Weapon - Mighty Spell Power",
+      "profesion": "Encantamiento",
+      "calidad": "common",
+      "personajes": [
+        "Dum Bo"
       ]
     },
     {
@@ -6860,6 +6878,7 @@
       "profesion": "Encantamiento",
       "calidad": "common",
       "personajes": [
+        "Dum Bo",
         "Finn Felagund"
       ]
     },
@@ -7198,6 +7217,14 @@
       ]
     },
     {
+      "nombre": "Enchant Bracer - Superior Intellect",
+      "profesion": "Encantamiento",
+      "calidad": "common",
+      "personajes": [
+        "Dum Bo"
+      ]
+    },
+    {
       "nombre": "Enchant Bracer - Superior Spirit",
       "profesion": "Encantamiento",
       "calidad": "common",
@@ -7213,6 +7240,14 @@
       "personajes": [
         "Dum Bo",
         "Finn Felagund"
+      ]
+    },
+    {
+      "nombre": "Enchant Chest - Absorption",
+      "profesion": "Encantamiento",
+      "calidad": "common",
+      "personajes": [
+        "Dum Bo"
       ]
     },
     {
@@ -7457,6 +7492,14 @@
         "Nimassus Pater",
         "Shiru Vangelist",
         "Vichyssoise Velon"
+      ]
+    },
+    {
+      "nombre": "Enchant Cloak - Agility",
+      "profesion": "Encantamiento",
+      "calidad": "common",
+      "personajes": [
+        "Dum Bo"
       ]
     },
     {
@@ -7754,7 +7797,24 @@
       "profesion": "Encantamiento",
       "calidad": "common",
       "personajes": [
+        "Dum Bo",
         "Finn Felagund"
+      ]
+    },
+    {
+      "nombre": "Enchant Necklace - Agility",
+      "profesion": "Encantamiento",
+      "calidad": "common",
+      "personajes": [
+        "Dum Bo"
+      ]
+    },
+    {
+      "nombre": "Enchant Necklace - Deflection",
+      "profesion": "Encantamiento",
+      "calidad": "common",
+      "personajes": [
+        "Dum Bo"
       ]
     },
     {
@@ -7762,6 +7822,7 @@
       "profesion": "Encantamiento",
       "calidad": "common",
       "personajes": [
+        "Dum Bo",
         "Finn Felagund",
         "Vichyssoise Velon"
       ]
@@ -7775,10 +7836,19 @@
       ]
     },
     {
+      "nombre": "Enchant Necklace - Strength",
+      "profesion": "Encantamiento",
+      "calidad": "common",
+      "personajes": [
+        "Dum Bo"
+      ]
+    },
+    {
       "nombre": "Enchant Off-Hand - Wisdom",
       "profesion": "Encantamiento",
       "calidad": "common",
       "personajes": [
+        "Dum Bo",
         "Finn Felagund"
       ]
     },
@@ -7929,7 +7999,8 @@
       "personajes": [
         "Dum Bo",
         "Finn Felagund",
-        "Nimassus Pater"
+        "Nimassus Pater",
+        "Vichyssoise Velon"
       ]
     },
     {
@@ -7958,6 +8029,7 @@
       "profesion": "Encantamiento",
       "calidad": "common",
       "personajes": [
+        "Dum Bo",
         "Finn Felagund",
         "Nimassus Pater",
         "Vichyssoise Velon"
@@ -8022,6 +8094,14 @@
         "Saint Peligroxa",
         "Shiru Vangelist",
         "Vichyssoise Velon"
+      ]
+    },
+    {
+      "nombre": "Enchant Weapon - Recovery",
+      "profesion": "Encantamiento",
+      "calidad": "common",
+      "personajes": [
+        "Dum Bo"
       ]
     },
     {
@@ -10167,7 +10247,8 @@
       "profesion": "Herrería",
       "calidad": "uncommon",
       "personajes": [
-        "Dharkan Santos"
+        "Dharkan Santos",
+        "Khyoraku Shunsui"
       ]
     },
     {
@@ -16366,6 +16447,7 @@
         "Flexita Shadowsoul",
         "Khyoraku Shunsui",
         "Layrela Rondanit",
+        "Manelhon Gargon",
         "Runa Ruina",
         "Sugar Papy"
       ]
@@ -17292,6 +17374,7 @@
       "calidad": "rare",
       "personajes": [
         "Dum Bo",
+        "Nimassus Pater",
         "Señor Ollivander"
       ]
     },
@@ -18472,6 +18555,7 @@
         "Dum Bo",
         "Finn Felagund",
         "Kadeharz Apsus",
+        "Nimassus Pater",
         "Señor Ollivander",
         "Vichyssoise Velon"
       ]
@@ -18961,6 +19045,7 @@
         "Dum Bo",
         "Finn Felagund",
         "Kadeharz Apsus",
+        "Nimassus Pater",
         "Vichyssoise Velon"
       ]
     },

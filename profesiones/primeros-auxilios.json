@@ -113,7 +113,7 @@
       "raider": false,
       "nivel": 300,
       "max": 300,
-      "pct": 59
+      "pct": 62
     },
     {
       "personaje": "Mosu Warryn",
@@ -1567,6 +1567,7 @@
             7,
             9,
             11,
+            13,
             16,
             17
           ]

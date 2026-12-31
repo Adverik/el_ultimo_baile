@@ -1,5 +1,10 @@
 [
   {
+    "name": "Archi Amnesia",
+    "class": "Priest",
+    "role": "Heal"
+  },
+  {
     "name": "Aurelio Amador",
     "class": "Rogue",
     "role": "Melee"
@@ -90,6 +95,11 @@
     "role": "Melee"
   },
   {
+    "name": "Runa Ruina",
+    "class": "Shaman",
+    "role": "Heal"
+  },
+  {
     "name": "Samael Thallanor",
     "class": "Hunter",
     "role": "Ranged"
@@ -102,11 +112,16 @@
   {
     "name": "Sugar Papy",
     "class": "Druid",
-    "role": "Heal"
+    "role": "Melee"
   },
   {
     "name": "Tanki Llo",
     "class": "Warlock",
     "role": "Ranged"
+  },
+  {
+    "name": "Tommy Durum",
+    "class": "Druid",
+    "role": "Heal"
   }
 ]
