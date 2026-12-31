@@ -1,5 +1,5 @@
 {
-  "actualizado": "2026-12-30",
+  "actualizado": "2026-12-31",
   "recetas": [
     {
       "id": 55076,
@@ -5762,6 +5762,10 @@
           "clase": "shaman"
         },
         {
+          "n": "Runa Ruina",
+          "clase": "shaman"
+        },
+        {
           "n": "Aurelio Amador",
           "clase": "rogue"
         }
@@ -7941,6 +7945,10 @@
           "clase": "mage"
         },
         {
+          "n": "Nimassus Pater",
+          "clase": "priest"
+        },
+        {
           "n": "Archi Amnesia",
           "clase": "priest"
         },
@@ -7950,10 +7958,6 @@
         },
         {
           "n": "Shiru Vangelist",
-          "clase": "priest"
-        },
-        {
-          "n": "Nimassus Pater",
           "clase": "priest"
         }
       ]
@@ -8177,6 +8181,10 @@
           "clase": "mage"
         },
         {
+          "n": "Nimassus Pater",
+          "clase": "priest"
+        },
+        {
           "n": "Archi Amnesia",
           "clase": "priest"
         },
@@ -8190,10 +8198,6 @@
         },
         {
           "n": "Shiru Vangelist",
-          "clase": "priest"
-        },
-        {
-          "n": "Nimassus Pater",
           "clase": "priest"
         },
         {
@@ -9075,6 +9079,10 @@
           "clase": "mage"
         },
         {
+          "n": "Nimassus Pater",
+          "clase": "priest"
+        },
+        {
           "n": "Archi Amnesia",
           "clase": "priest"
         },
@@ -9088,10 +9096,6 @@
         },
         {
           "n": "Shiru Vangelist",
-          "clase": "priest"
-        },
-        {
-          "n": "Nimassus Pater",
           "clase": "priest"
         },
         {
@@ -10303,12 +10307,12 @@
       "profesion": "Sastrería",
       "personajes": [
         {
-          "n": "Rhyomen Sukuna",
-          "clase": "warlock"
-        },
-        {
           "n": "Nimassus Pater",
           "clase": "priest"
+        },
+        {
+          "n": "Rhyomen Sukuna",
+          "clase": "warlock"
         }
       ]
     },
@@ -10440,6 +10444,10 @@
           "clase": "mage"
         },
         {
+          "n": "Nimassus Pater",
+          "clase": "priest"
+        },
+        {
           "n": "Archi Amnesia",
           "clase": "priest"
         },
@@ -10449,10 +10457,6 @@
         },
         {
           "n": "Shiru Vangelist",
-          "clase": "priest"
-        },
-        {
-          "n": "Nimassus Pater",
           "clase": "priest"
         }
       ]
@@ -10614,6 +10618,10 @@
           "clase": "mage"
         },
         {
+          "n": "Nimassus Pater",
+          "clase": "priest"
+        },
+        {
           "n": "Archi Amnesia",
           "clase": "priest"
         },
@@ -10627,10 +10635,6 @@
         },
         {
           "n": "Shiru Vangelist",
-          "clase": "priest"
-        },
-        {
-          "n": "Nimassus Pater",
           "clase": "priest"
         },
         {
@@ -10886,6 +10890,10 @@
           "clase": "mage"
         },
         {
+          "n": "Nimassus Pater",
+          "clase": "priest"
+        },
+        {
           "n": "Archi Amnesia",
           "clase": "priest"
         },
@@ -10895,10 +10903,6 @@
         },
         {
           "n": "Shiru Vangelist",
-          "clase": "priest"
-        },
-        {
-          "n": "Nimassus Pater",
           "clase": "priest"
         },
         {

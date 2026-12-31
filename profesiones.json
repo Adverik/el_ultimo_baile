@@ -1,5 +1,5 @@
 {
-  "actualizado": "2026-12-30",
+  "actualizado": "2026-12-31",
   "artesanos": [
     {
       "personaje": "Aelah Ventocaso",
@@ -13,7 +13,7 @@
         },
         {
           "nombre": "Desuello",
-          "nivel": 284,
+          "nivel": 285,
           "max": 300
         },
         {
@@ -352,7 +352,7 @@
         },
         {
           "nombre": "Desuello",
-          "nivel": 268,
+          "nivel": 269,
           "max": 300
         },
         {
@@ -748,7 +748,7 @@
       "profesiones": [
         {
           "nombre": "Minería",
-          "nivel": 265,
+          "nivel": 266,
           "max": 300
         },
         {
@@ -1188,7 +1188,7 @@
       "profesiones": [
         {
           "nombre": "Sastrería",
-          "nivel": 257,
+          "nivel": 259,
           "max": 300
         },
         {
@@ -1198,7 +1198,7 @@
         },
         {
           "nombre": "Cocina",
-          "nivel": 93,
+          "nivel": 94,
           "max": 150
         }
       ]
@@ -1215,7 +1215,7 @@
         },
         {
           "nombre": "Herrería",
-          "nivel": 277,
+          "nivel": 278,
           "max": 300
         },
         {
@@ -1601,7 +1601,7 @@
       "profesiones": [
         {
           "nombre": "Sastrería",
-          "nivel": 215,
+          "nivel": 234,
           "max": 300
         },
         {
@@ -1842,7 +1842,7 @@
         },
         {
           "nombre": "Minería",
-          "nivel": 270,
+          "nivel": 272,
           "max": 300
         },
         {
@@ -1852,12 +1852,12 @@
         },
         {
           "nombre": "Pesca",
-          "nivel": 164,
+          "nivel": 167,
           "max": 225
         },
         {
           "nombre": "Primeros auxilios",
-          "nivel": 160,
+          "nivel": 173,
           "max": 225
         }
       ]
@@ -1906,8 +1906,8 @@
         },
         {
           "nombre": "Encantamiento",
-          "nivel": 225,
-          "max": 225
+          "nivel": 231,
+          "max": 300
         },
         {
           "nombre": "Cocina",
@@ -3082,6 +3082,7 @@
       "profesion": "Alquimia",
       "calidad": "common",
       "personajes": [
+        "Fran Furion",
         "Sugar Papy"
       ]
     },
@@ -3099,6 +3100,14 @@
       "calidad": "common",
       "personajes": [
         "Sugar Papy"
+      ]
+    },
+    {
+      "nombre": "Greater Mageblood Elixir",
+      "profesion": "Alquimia",
+      "calidad": "common",
+      "personajes": [
+        "Fran Furion"
       ]
     },
     {
@@ -7431,7 +7440,8 @@
         "Finn Felagund",
         "Kadeharz Apsus",
         "Mosu Warryn",
-        "Nimassus Pater"
+        "Nimassus Pater",
+        "Shiru Vangelist"
       ]
     },
     {
@@ -7789,7 +7799,8 @@
         "Dum Bo",
         "Finn Felagund",
         "Kadeharz Apsus",
-        "Mosu Warryn"
+        "Mosu Warryn",
+        "Shiru Vangelist"
       ]
     },
     {
@@ -8608,6 +8619,14 @@
         "Khyoraku Shunsui",
         "Llamas Xx",
         "Tharindel Magnaluz"
+      ]
+    },
+    {
+      "nombre": "Blessed Plate Belt",
+      "profesion": "Herrería",
+      "calidad": "uncommon",
+      "personajes": [
+        "Khyoraku Shunsui"
       ]
     },
     {
@@ -13579,6 +13598,7 @@
       "personajes": [
         "Aelah Ventocaso",
         "Edoras Duskranger",
+        "Ildaren Belisar",
         "Manelhon Gargon",
         "Palmira Natblida",
         "Runa Ruina"
@@ -14009,6 +14029,7 @@
       "profesion": "Peletería",
       "calidad": "uncommon",
       "personajes": [
+        "Ildaren Belisar",
         "Manelhon Gargon"
       ]
     },
@@ -14330,7 +14351,8 @@
       "calidad": "rare",
       "personajes": [
         "Aurelio Amador",
-        "Manelhon Gargon"
+        "Manelhon Gargon",
+        "Runa Ruina"
       ]
     },
     {
@@ -17122,6 +17144,14 @@
       ]
     },
     {
+      "nombre": "Brightcloth Cloak",
+      "profesion": "Sastrería",
+      "calidad": "uncommon",
+      "personajes": [
+        "Nimassus Pater"
+      ]
+    },
+    {
       "nombre": "Brightcloth Pants",
       "profesion": "Sastrería",
       "calidad": "uncommon",
@@ -17813,7 +17843,8 @@
       "calidad": "uncommon",
       "personajes": [
         "Dum Bo",
-        "Kadeharz Apsus"
+        "Kadeharz Apsus",
+        "Shiru Vangelist"
       ]
     },
     {
@@ -18408,6 +18439,7 @@
         "Dum Bo",
         "Finn Felagund",
         "Kadeharz Apsus",
+        "Nimassus Pater",
         "Rhyomen Sukuna",
         "Señor Ollivander",
         "Shiru Vangelist",
@@ -18439,7 +18471,8 @@
         "Dum Bo",
         "Finn Felagund",
         "Kadeharz Apsus",
-        "Señor Ollivander"
+        "Señor Ollivander",
+        "Vichyssoise Velon"
       ]
     },
     {
@@ -18884,6 +18917,7 @@
         "Dum Bo",
         "Finn Felagund",
         "Kadeharz Apsus",
+        "Nimassus Pater",
         "Rhyomen Sukuna",
         "Señor Ollivander",
         "Shiru Vangelist",
@@ -18925,7 +18959,8 @@
       "personajes": [
         "Dum Bo",
         "Finn Felagund",
-        "Kadeharz Apsus"
+        "Kadeharz Apsus",
+        "Vichyssoise Velon"
       ]
     },
     {

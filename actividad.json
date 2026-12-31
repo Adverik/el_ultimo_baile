@@ -1,12 +1,19 @@
 {
   "proxima_raid": {
-    "fecha": "2026-12-30",
+    "fecha": "2026-12-31",
     "titulo": "Forever Season 1",
     "instancia": "Hyjal Summit",
     "dificultad": "Normal",
     "apuntados": 22
   },
   "ultimas_raids": [
+    {
+      "fecha": "2026-12-30",
+      "titulo": "Forever Season 1",
+      "instancia": "Hyjal Summit",
+      "dificultad": "Normal",
+      "apuntados": 22
+    },
     {
       "fecha": "2026-12-24",
       "titulo": "Forever Season 1",
@@ -20,13 +27,6 @@
       "instancia": "Hyjal Summit",
       "dificultad": "Normal",
       "apuntados": 21
-    },
-    {
-      "fecha": "2026-12-17",
-      "titulo": "Forever Season 1",
-      "instancia": "Hyjal Summit",
-      "dificultad": "Normal",
-      "apuntados": 20
     }
   ],
   "botin": []

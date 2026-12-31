@@ -63,9 +63,9 @@
       "personaje": "Shiru Vangelist",
       "clase": "priest",
       "raider": false,
-      "nivel": 225,
-      "max": 225,
-      "pct": 30
+      "nivel": 231,
+      "max": 300,
+      "pct": 31
     },
     {
       "personaje": "Rhyomen Sukuna",
@@ -1274,7 +1274,8 @@
             2,
             3,
             5,
-            6
+            6,
+            7
           ]
         },
         {
@@ -3612,7 +3613,8 @@
             1,
             2,
             5,
-            6
+            6,
+            7
           ]
         },
         {
