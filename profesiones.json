@@ -244,7 +244,7 @@
         },
         {
           "nombre": "Encantamiento",
-          "nivel": 254,
+          "nivel": 256,
           "max": 300
         },
         {
@@ -1842,7 +1842,7 @@
         },
         {
           "nombre": "Minería",
-          "nivel": 272,
+          "nivel": 280,
           "max": 300
         },
         {
@@ -15365,6 +15365,7 @@
       "calidad": "uncommon",
       "personajes": [
         "Ildaren Belisar",
+        "Kroketa Torreja",
         "Palmira Natblida",
         "Runa Ruina"
       ]

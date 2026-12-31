@@ -100,20 +100,20 @@
       "pct": 76
     },
     {
+      "personaje": "Samael Thallanor",
+      "clase": "hunter",
+      "raider": false,
+      "nivel": 280,
+      "max": 300,
+      "pct": 65
+    },
+    {
       "personaje": "Espartaco Gladiador",
       "clase": "warrior",
       "raider": false,
       "nivel": 276,
       "max": 300,
       "pct": 71
-    },
-    {
-      "personaje": "Samael Thallanor",
-      "clase": "hunter",
-      "raider": false,
-      "nivel": 272,
-      "max": 300,
-      "pct": 65
     },
     {
       "personaje": "Españoleitor Españoleitor",
@@ -920,7 +920,7 @@
           },
           "quien": [
             4,
-            12
+            13
           ]
         },
         {
