@@ -81,7 +81,7 @@
       "raider": false,
       "nivel": 300,
       "max": 300,
-      "pct": 62
+      "pct": 66
     },
     {
       "personaje": "La Pety",
@@ -1361,6 +1361,7 @@
           "quien": [
             4,
             8,
+            9,
             11,
             15,
             16

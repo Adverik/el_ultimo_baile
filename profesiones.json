@@ -45,12 +45,12 @@
         },
         {
           "nombre": "Encantamiento",
-          "nivel": 105,
+          "nivel": 115,
           "max": 150
         },
         {
           "nombre": "Cocina",
-          "nivel": 15,
+          "nivel": 30,
           "max": 75
         },
         {
@@ -1215,7 +1215,7 @@
         },
         {
           "nombre": "Herrería",
-          "nivel": 280,
+          "nivel": 281,
           "max": 300
         },
         {
@@ -1338,7 +1338,7 @@
       "profesiones": [
         {
           "nombre": "Alquimia",
-          "nivel": 60,
+          "nivel": 150,
           "max": 150
         },
         {
@@ -2115,7 +2115,7 @@
         },
         {
           "nombre": "Herrería",
-          "nivel": 136,
+          "nivel": 142,
           "max": 150
         },
         {
@@ -2389,6 +2389,7 @@
         "Fran Furion",
         "Genethika Brisaveloz",
         "Ibu Profenus",
+        "Larä Craft",
         "Layrela Rondanit",
         "Miestic Diley",
         "Señor Ollivander",
@@ -2525,6 +2526,7 @@
         "Fran Furion",
         "Genethika Brisaveloz",
         "Ibu Profenus",
+        "Larä Craft",
         "Layrela Rondanit",
         "Miestic Diley",
         "Señor Ollivander",
@@ -2605,6 +2607,7 @@
         "Fran Furion",
         "Genethika Brisaveloz",
         "Ibu Profenus",
+        "Larä Craft",
         "Layrela Rondanit",
         "Señor Ollivander",
         "Sugar Papy",
@@ -2713,6 +2716,7 @@
         "Fran Furion",
         "Genethika Brisaveloz",
         "Ibu Profenus",
+        "Larä Craft",
         "Layrela Rondanit",
         "Señor Ollivander",
         "Sugar Papy",
@@ -2880,6 +2884,7 @@
         "Fran Furion",
         "Genethika Brisaveloz",
         "Ibu Profenus",
+        "Larä Craft",
         "Layrela Rondanit",
         "Miestic Diley",
         "Señor Ollivander",
@@ -2942,6 +2947,7 @@
         "Fran Furion",
         "Genethika Brisaveloz",
         "Ibu Profenus",
+        "Larä Craft",
         "Layrela Rondanit",
         "Señor Ollivander",
         "Sugar Papy",
@@ -3232,6 +3238,7 @@
         "Fran Furion",
         "Genethika Brisaveloz",
         "Ibu Profenus",
+        "Larä Craft",
         "Layrela Rondanit",
         "Señor Ollivander",
         "Sugar Papy",
@@ -3275,6 +3282,7 @@
         "Fran Furion",
         "Genethika Brisaveloz",
         "Ibu Profenus",
+        "Larä Craft",
         "Layrela Rondanit",
         "Señor Ollivander",
         "Sugar Papy",
@@ -3302,6 +3310,7 @@
         "Fran Furion",
         "Genethika Brisaveloz",
         "Ibu Profenus",
+        "Larä Craft",
         "Layrela Rondanit",
         "Señor Ollivander",
         "Sugar Papy",
@@ -3759,6 +3768,7 @@
         "Fran Furion",
         "Genethika Brisaveloz",
         "Ibu Profenus",
+        "Larä Craft",
         "Layrela Rondanit",
         "Miestic Diley",
         "Señor Ollivander",
@@ -4033,6 +4043,14 @@
         "Miestic Diley",
         "Rosaleda Malaguista",
         "Samael Thallanor"
+      ]
+    },
+    {
+      "nombre": "Bear Bruscitti",
+      "profesion": "Cocina",
+      "calidad": "common",
+      "personajes": [
+        "Dum Bo"
       ]
     },
     {
@@ -4427,6 +4445,7 @@
       "personajes": [
         "Chaca Choochoo",
         "Coloso Tempestad",
+        "Dum Bo",
         "Kroketa Torreja",
         "Layrela Rondanit",
         "Miakkes Shadowbow",
@@ -5553,6 +5572,7 @@
       "calidad": "common",
       "personajes": [
         "Diina Luminis",
+        "Dum Bo",
         "Sugar Papy"
       ]
     },
@@ -5964,6 +5984,7 @@
         "Grimmjow Jaegerjakez",
         "Kadeharz Apsus",
         "Khyoraku Shunsui",
+        "Larä Craft",
         "Palmira Natblida"
       ]
     },
@@ -6811,6 +6832,7 @@
       "calidad": "common",
       "personajes": [
         "Bartolo Tololo",
+        "Dum Bo",
         "Kadeharz Apsus",
         "Nimassus Pater",
         "Shiru Vangelist",
@@ -7067,6 +7089,7 @@
       "calidad": "common",
       "personajes": [
         "Bartolo Tololo",
+        "Dum Bo",
         "Mosu Warryn",
         "Nimassus Pater"
       ]
@@ -7231,6 +7254,7 @@
       "profesion": "Encantamiento",
       "calidad": "common",
       "personajes": [
+        "Dum Bo",
         "Finn Felagund",
         "Nimassus Pater"
       ]
@@ -7551,6 +7575,7 @@
       "profesion": "Encantamiento",
       "calidad": "common",
       "personajes": [
+        "Dum Bo",
         "Finn Felagund",
         "Kadeharz Apsus",
         "Vichyssoise Velon"
@@ -8732,6 +8757,14 @@
       ]
     },
     {
+      "nombre": "Blessed Plate Chest",
+      "profesion": "Herrería",
+      "calidad": "uncommon",
+      "personajes": [
+        "Khyoraku Shunsui"
+      ]
+    },
+    {
       "nombre": "Blessed Plate Gauntlet",
       "profesion": "Herrería",
       "calidad": "uncommon",
@@ -9309,6 +9342,14 @@
         "Coloso Tempestad",
         "Españoleitor Españoleitor",
         "Tharindel Magnaluz"
+      ]
+    },
+    {
+      "nombre": "Girdle of the Dawn",
+      "profesion": "Herrería",
+      "calidad": "rare",
+      "personajes": [
+        "Khyoraku Shunsui"
       ]
     },
     {
@@ -14883,6 +14924,14 @@
       ]
     },
     {
+      "nombre": "Skirmisher's Mail Gauntlets",
+      "profesion": "Peletería",
+      "calidad": "rare",
+      "personajes": [
+        "Manelhon Gargon"
+      ]
+    },
+    {
       "nombre": "Skulker's Leather Belt",
       "profesion": "Peletería",
       "calidad": "rare",
@@ -16478,6 +16527,7 @@
       "personajes": [
         "Dum Bo",
         "Ildaren Belisar",
+        "Khyoraku Shunsui",
         "Layrela Rondanit",
         "Palmira Natblida",
         "Runa Ruina"
@@ -16928,6 +16978,7 @@
       "profesion": "Sastrería",
       "calidad": "rare",
       "personajes": [
+        "Dum Bo",
         "Kadeharz Apsus"
       ]
     },
@@ -16936,6 +16987,7 @@
       "profesion": "Sastrería",
       "calidad": "rare",
       "personajes": [
+        "Dum Bo",
         "Señor Ollivander",
         "Vichyssoise Velon"
       ]
@@ -17058,6 +17110,7 @@
       "profesion": "Sastrería",
       "calidad": "common",
       "personajes": [
+        "Dum Bo",
         "Finn Felagund",
         "Señor Ollivander"
       ]
@@ -17282,6 +17335,14 @@
       ]
     },
     {
+      "nombre": "Brightcloth Gloves",
+      "profesion": "Sastrería",
+      "calidad": "uncommon",
+      "personajes": [
+        "Dum Bo"
+      ]
+    },
+    {
       "nombre": "Brightcloth Pants",
       "profesion": "Sastrería",
       "calidad": "uncommon",
@@ -17401,6 +17462,14 @@
       ]
     },
     {
+      "nombre": "Cindercloth Gloves",
+      "profesion": "Sastrería",
+      "calidad": "uncommon",
+      "personajes": [
+        "Dum Bo"
+      ]
+    },
+    {
       "nombre": "Cindercloth Robe",
       "profesion": "Sastrería",
       "calidad": "uncommon",
@@ -17413,6 +17482,14 @@
         "Señor Ollivander",
         "Shiru Vangelist",
         "Vichyssoise Velon"
+      ]
+    },
+    {
+      "nombre": "Cindercloth Vest",
+      "profesion": "Sastrería",
+      "calidad": "uncommon",
+      "personajes": [
+        "Dum Bo"
       ]
     },
     {
@@ -17625,6 +17702,14 @@
       ]
     },
     {
+      "nombre": "Earthen Silk Cuffs",
+      "profesion": "Sastrería",
+      "calidad": "uncommon",
+      "personajes": [
+        "Dum Bo"
+      ]
+    },
+    {
       "nombre": "Earthen Silk Gloves",
       "profesion": "Sastrería",
       "calidad": "uncommon",
@@ -17694,6 +17779,7 @@
       "profesion": "Sastrería",
       "calidad": "uncommon",
       "personajes": [
+        "Dum Bo",
         "Vichyssoise Velon"
       ]
     },
@@ -17783,6 +17869,7 @@
       "profesion": "Sastrería",
       "calidad": "uncommon",
       "personajes": [
+        "Dum Bo",
         "Vichyssoise Velon"
       ]
     },
@@ -17807,6 +17894,7 @@
       "profesion": "Sastrería",
       "calidad": "uncommon",
       "personajes": [
+        "Dum Bo",
         "Finn Felagund",
         "Vichyssoise Velon"
       ]
@@ -17818,6 +17906,14 @@
       "personajes": [
         "Dum Bo",
         "Finn Felagund"
+      ]
+    },
+    {
+      "nombre": "Fiery Cord",
+      "profesion": "Sastrería",
+      "calidad": "rare",
+      "personajes": [
+        "Dum Bo"
       ]
     },
     {
@@ -17881,13 +17977,38 @@
       ]
     },
     {
+      "nombre": "Filigreed Pearly Gown",
+      "profesion": "Sastrería",
+      "calidad": "rare",
+      "personajes": [
+        "Dum Bo"
+      ]
+    },
+    {
+      "nombre": "Filigreed Pearly Leggings",
+      "profesion": "Sastrería",
+      "calidad": "rare",
+      "personajes": [
+        "Dum Bo"
+      ]
+    },
+    {
       "nombre": "Filigreed Pristine Circlet",
       "profesion": "Sastrería",
       "calidad": "rare",
       "personajes": [
         "Brujito Doteador",
+        "Dum Bo",
         "Nimassus Pater",
         "Vichyssoise Velon"
+      ]
+    },
+    {
+      "nombre": "Filigreed Pristine Gown",
+      "profesion": "Sastrería",
+      "calidad": "rare",
+      "personajes": [
+        "Dum Bo"
       ]
     },
     {
@@ -17895,6 +18016,7 @@
       "profesion": "Sastrería",
       "calidad": "rare",
       "personajes": [
+        "Dum Bo",
         "Nimassus Pater",
         "Rhyomen Sukuna"
       ]
@@ -17905,7 +18027,32 @@
       "calidad": "rare",
       "personajes": [
         "Brujito Doteador",
+        "Dum Bo",
         "Finn Felagund"
+      ]
+    },
+    {
+      "nombre": "Filigreed Shadow Gown",
+      "profesion": "Sastrería",
+      "calidad": "rare",
+      "personajes": [
+        "Dum Bo"
+      ]
+    },
+    {
+      "nombre": "Filigreed Shadow Leggings",
+      "profesion": "Sastrería",
+      "calidad": "rare",
+      "personajes": [
+        "Dum Bo"
+      ]
+    },
+    {
+      "nombre": "Filigreed Shining Circlet",
+      "profesion": "Sastrería",
+      "calidad": "rare",
+      "personajes": [
+        "Dum Bo"
       ]
     },
     {
@@ -17913,6 +18060,7 @@
       "profesion": "Sastrería",
       "calidad": "rare",
       "personajes": [
+        "Dum Bo",
         "Rhyomen Sukuna"
       ]
     },
@@ -17938,7 +18086,16 @@
       "calidad": "rare",
       "personajes": [
         "Brujito Doteador",
+        "Dum Bo",
         "Finn Felagund"
+      ]
+    },
+    {
+      "nombre": "Filigreed Silky Leggings",
+      "profesion": "Sastrería",
+      "calidad": "rare",
+      "personajes": [
+        "Dum Bo"
       ]
     },
     {
@@ -17969,6 +18126,14 @@
       ]
     },
     {
+      "nombre": "Frostweave Pants",
+      "profesion": "Sastrería",
+      "calidad": "uncommon",
+      "personajes": [
+        "Dum Bo"
+      ]
+    },
+    {
       "nombre": "Frostweave Robe",
       "profesion": "Sastrería",
       "calidad": "uncommon",
@@ -17993,6 +18158,7 @@
       "calidad": "rare",
       "personajes": [
         "Bartolo Tololo",
+        "Dum Bo",
         "Finn Felagund",
         "Señor Ollivander",
         "Shiru Vangelist"
@@ -18003,6 +18169,7 @@
       "profesion": "Sastrería",
       "calidad": "rare",
       "personajes": [
+        "Dum Bo",
         "Finn Felagund"
       ]
     },
@@ -18036,7 +18203,8 @@
       "profesion": "Sastrería",
       "calidad": "rare",
       "personajes": [
-        "Archi Amnesia"
+        "Archi Amnesia",
+        "Dum Bo"
       ]
     },
     {
@@ -18044,6 +18212,7 @@
       "profesion": "Sastrería",
       "calidad": "rare",
       "personajes": [
+        "Dum Bo",
         "Kadeharz Apsus",
         "Vichyssoise Velon"
       ]
@@ -18085,10 +18254,19 @@
       ]
     },
     {
+      "nombre": "Golden Cord",
+      "profesion": "Sastrería",
+      "calidad": "rare",
+      "personajes": [
+        "Dum Bo"
+      ]
+    },
+    {
       "nombre": "Golden Gloves",
       "profesion": "Sastrería",
       "calidad": "rare",
       "personajes": [
+        "Dum Bo",
         "Kadeharz Apsus"
       ]
     },
@@ -18745,6 +18923,7 @@
       "calidad": "common",
       "personajes": [
         "Bartolo Tololo",
+        "Dum Bo",
         "Shiru Vangelist",
         "Vichyssoise Velon"
       ]
@@ -18767,10 +18946,19 @@
       ]
     },
     {
+      "nombre": "Radiant Cord",
+      "profesion": "Sastrería",
+      "calidad": "rare",
+      "personajes": [
+        "Dum Bo"
+      ]
+    },
+    {
       "nombre": "Radiant Gloves",
       "profesion": "Sastrería",
       "calidad": "rare",
       "personajes": [
+        "Dum Bo",
         "Kadeharz Apsus",
         "Señor Ollivander"
       ]
@@ -19013,6 +19201,14 @@
     },
     {
       "nombre": "Robe of the Archmage",
+      "profesion": "Sastrería",
+      "calidad": "epic",
+      "personajes": [
+        "Dum Bo"
+      ]
+    },
+    {
+      "nombre": "Robe of the Void",
       "profesion": "Sastrería",
       "calidad": "epic",
       "personajes": [
@@ -19534,6 +19730,7 @@
       "profesion": "Sastrería",
       "calidad": "epic",
       "personajes": [
+        "Dum Bo",
         "Finn Felagund"
       ]
     },

@@ -15,7 +15,7 @@
       "personaje": "Khyoraku Shunsui",
       "clase": "warrior",
       "raider": false,
-      "nivel": 280,
+      "nivel": 281,
       "max": 300,
       "pct": 23
     },
@@ -95,7 +95,7 @@
       "personaje": "Tharindel Magnaluz",
       "clase": "paladin",
       "raider": false,
-      "nivel": 136,
+      "nivel": 142,
       "max": 150,
       "pct": 12
     },
@@ -16903,7 +16903,9 @@
               "47"
             ]
           },
-          "quien": []
+          "quien": [
+            1
+          ]
         },
         {
           "id": 54807,
@@ -18660,7 +18662,9 @@
               "65"
             ]
           },
-          "quien": []
+          "quien": [
+            1
+          ]
         },
         {
           "id": 13803,
