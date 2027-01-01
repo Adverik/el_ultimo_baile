@@ -348,20 +348,20 @@
       "pct": 28
     },
     {
+      "personaje": "Vichyssoise Velon",
+      "clase": "priest",
+      "raider": false,
+      "nivel": 106,
+      "max": 150,
+      "pct": 25
+    },
+    {
       "personaje": "Fran Furion",
       "clase": "druid",
       "raider": false,
       "nivel": 94,
       "max": 150,
       "pct": 16
-    },
-    {
-      "personaje": "Vichyssoise Velon",
-      "clase": "priest",
-      "raider": false,
-      "nivel": 92,
-      "max": 150,
-      "pct": 25
     },
     {
       "personaje": "Filps Pachamamamon",
@@ -460,18 +460,18 @@
       "pct": 9
     },
     {
+      "personaje": "Aeloria Shadowsoul",
+      "clase": "priest",
+      "raider": false,
+      "nivel": 20,
+      "max": 75,
+      "pct": 9
+    },
+    {
       "personaje": "Thundrik Volgrim",
       "clase": "priest",
       "raider": false,
       "nivel": 13,
-      "max": 75,
-      "pct": 6
-    },
-    {
-      "personaje": "Aeloria Shadowsoul",
-      "clase": "priest",
-      "raider": false,
-      "nivel": 1,
       "max": 75,
       "pct": 6
     },
@@ -755,7 +755,7 @@
             40,
             41,
             42,
-            44
+            43
           ]
         },
         {
@@ -1292,7 +1292,7 @@
             39,
             40,
             42,
-            44
+            43
           ]
         },
         {
@@ -1732,7 +1732,7 @@
             39,
             40,
             42,
-            44
+            43
           ]
         },
         {
@@ -1859,7 +1859,8 @@
             53,
             54,
             55,
-            56
+            56,
+            57
           ]
         },
         {

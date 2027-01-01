@@ -255,7 +255,7 @@
       "personaje": "Vichyssoise Velon",
       "clase": "priest",
       "raider": false,
-      "nivel": 113,
+      "nivel": 116,
       "max": 150,
       "pct": 33
     },
@@ -364,6 +364,14 @@
       "pct": 33
     },
     {
+      "personaje": "Aeloria Shadowsoul",
+      "clase": "priest",
+      "raider": false,
+      "nivel": 20,
+      "max": 75,
+      "pct": 33
+    },
+    {
       "personaje": "La Pety",
       "clase": "rogue",
       "raider": false,
@@ -416,14 +424,6 @@
       "clase": "shaman",
       "raider": false,
       "nivel": 2,
-      "max": 75,
-      "pct": 0
-    },
-    {
-      "personaje": "Aeloria Shadowsoul",
-      "clase": "priest",
-      "raider": false,
-      "nivel": 1,
       "max": 75,
       "pct": 0
     },
@@ -590,7 +590,8 @@
             41,
             43,
             44,
-            45
+            45,
+            46
           ]
         },
         {

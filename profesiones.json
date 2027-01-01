@@ -1,5 +1,5 @@
 {
-  "actualizado": "2026-12-31",
+  "actualizado": "2027-01-01",
   "artesanos": [
     {
       "personaje": "Aelah Ventocaso",
@@ -45,22 +45,22 @@
         },
         {
           "nombre": "Encantamiento",
-          "nivel": 94,
+          "nivel": 95,
           "max": 150
         },
         {
           "nombre": "Cocina",
-          "nivel": 1,
+          "nivel": 8,
           "max": 75
         },
         {
           "nombre": "Pesca",
-          "nivel": 1,
+          "nivel": 20,
           "max": 75
         },
         {
           "nombre": "Primeros auxilios",
-          "nivel": 1,
+          "nivel": 20,
           "max": 75
         }
       ]
@@ -239,7 +239,7 @@
       "profesiones": [
         {
           "nombre": "Sastrería",
-          "nivel": 230,
+          "nivel": 233,
           "max": 300
         },
         {
@@ -2297,7 +2297,7 @@
       "profesiones": [
         {
           "nombre": "Sastrería",
-          "nivel": 260,
+          "nivel": 261,
           "max": 300
         },
         {
@@ -2312,12 +2312,12 @@
         },
         {
           "nombre": "Pesca",
-          "nivel": 113,
+          "nivel": 116,
           "max": 150
         },
         {
           "nombre": "Primeros auxilios",
-          "nivel": 92,
+          "nivel": 106,
           "max": 150
         }
       ]
@@ -4427,6 +4427,7 @@
       "personajes": [
         "Chaca Choochoo",
         "Coloso Tempestad",
+        "Kroketa Torreja",
         "Layrela Rondanit",
         "Miakkes Shadowbow",
         "Vichyssoise Velon"
@@ -8639,6 +8640,14 @@
       ]
     },
     {
+      "nombre": "Anvil",
+      "profesion": "Herrería",
+      "calidad": "common",
+      "personajes": [
+        "Coloso Tempestad"
+      ]
+    },
+    {
       "nombre": "Arcanite Rod",
       "profesion": "Herrería",
       "calidad": "common",
@@ -9184,6 +9193,7 @@
       "profesion": "Herrería",
       "calidad": "uncommon",
       "personajes": [
+        "Coloso Tempestad",
         "Diina Luminis",
         "Espartaco Gladiador",
         "Khyoraku Shunsui"
@@ -9254,7 +9264,16 @@
       "profesion": "Herrería",
       "calidad": "uncommon",
       "personajes": [
+        "Coloso Tempestad",
         "Diina Luminis"
+      ]
+    },
+    {
+      "nombre": "Frost Tiger Blade",
+      "profesion": "Herrería",
+      "calidad": "uncommon",
+      "personajes": [
+        "Coloso Tempestad"
       ]
     },
     {
@@ -9284,6 +9303,7 @@
       "personajes": [
         "Althez Sendagris",
         "Armando Buya",
+        "Coloso Tempestad",
         "Españoleitor Españoleitor",
         "Tharindel Magnaluz"
       ]
@@ -9323,6 +9343,7 @@
       "profesion": "Herrería",
       "calidad": "uncommon",
       "personajes": [
+        "Coloso Tempestad",
         "Españoleitor Españoleitor"
       ]
     },
@@ -9411,6 +9432,14 @@
       ]
     },
     {
+      "nombre": "Green Iron Boots",
+      "profesion": "Herrería",
+      "calidad": "uncommon",
+      "personajes": [
+        "Coloso Tempestad"
+      ]
+    },
+    {
       "nombre": "Green Iron Bracers",
       "profesion": "Herrería",
       "calidad": "uncommon",
@@ -9433,6 +9462,7 @@
       "profesion": "Herrería",
       "calidad": "uncommon",
       "personajes": [
+        "Coloso Tempestad",
         "Españoleitor Españoleitor",
         "Tharindel Magnaluz"
       ]
@@ -9486,6 +9516,7 @@
       "profesion": "Herrería",
       "calidad": "uncommon",
       "personajes": [
+        "Coloso Tempestad",
         "Españoleitor Españoleitor"
       ]
     },
@@ -9710,6 +9741,7 @@
       "profesion": "Herrería",
       "calidad": "uncommon",
       "personajes": [
+        "Coloso Tempestad",
         "Españoleitor Españoleitor",
         "Khyoraku Shunsui"
       ]
@@ -9720,6 +9752,7 @@
       "calidad": "uncommon",
       "personajes": [
         "Althez Sendagris",
+        "Coloso Tempestad",
         "Diina Luminis",
         "Espartaco Gladiador",
         "Españoleitor Españoleitor",
@@ -9828,7 +9861,8 @@
       "profesion": "Herrería",
       "calidad": "common",
       "personajes": [
-        "Althez Sendagris"
+        "Althez Sendagris",
+        "Coloso Tempestad"
       ]
     },
     {
@@ -9867,6 +9901,7 @@
       "calidad": "common",
       "personajes": [
         "Althez Sendagris",
+        "Coloso Tempestad",
         "Khyoraku Shunsui",
         "Miakkes Shadowbow"
       ]
@@ -9884,6 +9919,7 @@
       "profesion": "Herrería",
       "calidad": "common",
       "personajes": [
+        "Coloso Tempestad",
         "Espartaco Gladiador",
         "Khyoraku Shunsui"
       ]
@@ -9905,6 +9941,7 @@
       "profesion": "Herrería",
       "calidad": "uncommon",
       "personajes": [
+        "Coloso Tempestad",
         "Españoleitor Españoleitor",
         "Khyoraku Shunsui"
       ]
@@ -10163,6 +10200,7 @@
       "profesion": "Herrería",
       "calidad": "uncommon",
       "personajes": [
+        "Coloso Tempestad",
         "Espartaco Gladiador",
         "Españoleitor Españoleitor"
       ]
@@ -10585,6 +10623,7 @@
       "profesion": "Herrería",
       "calidad": "uncommon",
       "personajes": [
+        "Coloso Tempestad",
         "Espartaco Gladiador"
       ]
     },
@@ -10736,6 +10775,7 @@
       "profesion": "Herrería",
       "calidad": "uncommon",
       "personajes": [
+        "Coloso Tempestad",
         "Españoleitor Españoleitor",
         "Miakkes Shadowbow"
       ]
@@ -10745,6 +10785,7 @@
       "profesion": "Herrería",
       "calidad": "uncommon",
       "personajes": [
+        "Coloso Tempestad",
         "Españoleitor Españoleitor",
         "Tharindel Magnaluz"
       ]
@@ -15601,6 +15642,7 @@
       "calidad": "common",
       "personajes": [
         "Aelah Ventocaso",
+        "Aeloria Shadowsoul",
         "Archi Amnesia",
         "Arthas Yevon",
         "Aynita Again",
@@ -15817,6 +15859,7 @@
       "calidad": "common",
       "personajes": [
         "Aelah Ventocaso",
+        "Aeloria Shadowsoul",
         "Archi Amnesia",
         "Arthas Yevon",
         "Aurelio Amador",
