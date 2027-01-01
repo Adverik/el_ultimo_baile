@@ -508,18 +508,18 @@
       "pct": 5
     },
     {
-      "personaje": "Vaporeta Pizpireta",
-      "clase": "mage",
+      "personaje": "Aeloria Shadowsoul",
+      "clase": "priest",
       "raider": false,
-      "nivel": 10,
+      "nivel": 15,
       "max": 75,
       "pct": 3
     },
     {
-      "personaje": "Aeloria Shadowsoul",
-      "clase": "priest",
+      "personaje": "Vaporeta Pizpireta",
+      "clase": "mage",
       "raider": false,
-      "nivel": 8,
+      "nivel": 10,
       "max": 75,
       "pct": 3
     },

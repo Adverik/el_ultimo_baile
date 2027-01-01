@@ -15,9 +15,9 @@
       "personaje": "Finn Felagund",
       "clase": "priest",
       "raider": false,
-      "nivel": 297,
+      "nivel": 300,
       "max": 300,
-      "pct": 29
+      "pct": 30
     },
     {
       "personaje": "Vichyssoise Velon",
@@ -19478,7 +19478,8 @@
             ]
           },
           "quien": [
-            0
+            0,
+            1
           ]
         },
         {
@@ -21006,7 +21007,8 @@
             "sub": "Otros"
           },
           "quien": [
-            0
+            0,
+            1
           ]
         }
       ]

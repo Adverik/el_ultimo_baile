@@ -45,12 +45,12 @@
         },
         {
           "nombre": "Encantamiento",
-          "nivel": 95,
+          "nivel": 105,
           "max": 150
         },
         {
           "nombre": "Cocina",
-          "nivel": 8,
+          "nivel": 15,
           "max": 75
         },
         {
@@ -861,7 +861,7 @@
       "profesiones": [
         {
           "nombre": "Sastrería",
-          "nivel": 297,
+          "nivel": 300,
           "max": 300
         },
         {
@@ -1193,7 +1193,7 @@
         },
         {
           "nombre": "Encantamiento",
-          "nivel": 261,
+          "nivel": 280,
           "max": 300
         },
         {
@@ -6722,6 +6722,7 @@
       "profesion": "Encantamiento",
       "calidad": "common",
       "personajes": [
+        "Aeloria Shadowsoul",
         "Bartolo Tololo",
         "Dum Bo",
         "Finn Felagund",
@@ -7928,6 +7929,7 @@
       "profesion": "Encantamiento",
       "calidad": "common",
       "personajes": [
+        "Aeloria Shadowsoul",
         "Bartolo Tololo",
         "Dum Bo",
         "Finn Felagund",
@@ -8435,6 +8437,7 @@
       "profesion": "Encantamiento",
       "calidad": "common",
       "personajes": [
+        "Aeloria Shadowsoul",
         "Bartolo Tololo",
         "Brujito Doteador",
         "Dum Bo",
@@ -17258,7 +17261,8 @@
       "profesion": "Sastrería",
       "calidad": "common",
       "personajes": [
-        "Dum Bo"
+        "Dum Bo",
+        "Finn Felagund"
       ]
     },
     {
@@ -18553,7 +18557,8 @@
       "profesion": "Sastrería",
       "calidad": "common",
       "personajes": [
-        "Dum Bo"
+        "Dum Bo",
+        "Finn Felagund"
       ]
     },
     {
