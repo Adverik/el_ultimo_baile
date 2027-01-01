@@ -68,14 +68,6 @@
       "pct": 33
     },
     {
-      "personaje": "Aelah Ventocaso",
-      "clase": "druid",
-      "raider": false,
-      "nivel": 285,
-      "max": 300,
-      "pct": 67
-    },
-    {
       "personaje": "Reaper Dead",
       "clase": "paladin",
       "raider": false,
@@ -202,9 +194,8 @@
             12,
             13,
             14,
-            15,
-            17,
-            18
+            16,
+            17
           ]
         },
         {
@@ -239,8 +230,7 @@
           },
           "quien": [
             1,
-            4,
-            8
+            4
           ]
         },
         {

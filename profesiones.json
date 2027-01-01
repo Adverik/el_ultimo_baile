@@ -2,38 +2,6 @@
   "actualizado": "2027-01-01",
   "artesanos": [
     {
-      "personaje": "Aelah Ventocaso",
-      "clase": "druid",
-      "raider": false,
-      "profesiones": [
-        {
-          "nombre": "Peletería",
-          "nivel": 237,
-          "max": 300
-        },
-        {
-          "nombre": "Desuello",
-          "nivel": 285,
-          "max": 300
-        },
-        {
-          "nombre": "Cocina",
-          "nivel": 250,
-          "max": 300
-        },
-        {
-          "nombre": "Pesca",
-          "nivel": 100,
-          "max": 150
-        },
-        {
-          "nombre": "Primeros auxilios",
-          "nivel": 240,
-          "max": 300
-        }
-      ]
-    },
-    {
       "personaje": "Aeloria Shadowsoul",
       "clase": "priest",
       "raider": false,
@@ -1601,7 +1569,7 @@
       "profesiones": [
         {
           "nombre": "Sastrería",
-          "nivel": 238,
+          "nivel": 252,
           "max": 300
         },
         {
@@ -1842,7 +1810,7 @@
         },
         {
           "nombre": "Minería",
-          "nivel": 282,
+          "nivel": 283,
           "max": 300
         },
         {
@@ -1891,38 +1859,6 @@
           "nombre": "Primeros auxilios",
           "nivel": 150,
           "max": 150
-        }
-      ]
-    },
-    {
-      "personaje": "Shiru Vangelist",
-      "clase": "priest",
-      "raider": false,
-      "profesiones": [
-        {
-          "nombre": "Sastrería",
-          "nivel": 223,
-          "max": 300
-        },
-        {
-          "nombre": "Encantamiento",
-          "nivel": 231,
-          "max": 300
-        },
-        {
-          "nombre": "Cocina",
-          "nivel": 250,
-          "max": 300
-        },
-        {
-          "nombre": "Pesca",
-          "nivel": 300,
-          "max": 300
-        },
-        {
-          "nombre": "Primeros auxilios",
-          "nivel": 232,
-          "max": 300
         }
       ]
     },
@@ -2002,7 +1938,7 @@
         },
         {
           "nombre": "Cocina",
-          "nivel": 68,
+          "nivel": 70,
           "max": 150
         },
         {
@@ -2334,7 +2270,7 @@
         },
         {
           "nombre": "Herboristería",
-          "nivel": 85,
+          "nivel": 86,
           "max": 150
         },
         {
@@ -3916,7 +3852,6 @@
       "profesion": "Cocina",
       "calidad": "common",
       "personajes": [
-        "Aelah Ventocaso",
         "Bartolo Tololo",
         "Chaca Choochoo",
         "Diina Luminis",
@@ -3931,7 +3866,6 @@
         "Miakkes Shadowbow",
         "Mosu Warryn",
         "Runa Ruina",
-        "Shiru Vangelist",
         "Sugar Papy",
         "Vichyssoise Velon"
       ]
@@ -3941,7 +3875,6 @@
       "profesion": "Cocina",
       "calidad": "common",
       "personajes": [
-        "Aelah Ventocaso",
         "Aeloria Shadowsoul",
         "Althez Sendagris",
         "Archi Amnesia",
@@ -4004,7 +3937,6 @@
         "Saint Peligroxa",
         "Samael Thallanor",
         "Señor Ollivander",
-        "Shiru Vangelist",
         "Srta Demente",
         "Sugar Papy",
         "Susanaoria Crimsonfury",
@@ -4058,7 +3990,6 @@
       "profesion": "Cocina",
       "calidad": "common",
       "personajes": [
-        "Aelah Ventocaso",
         "Arthas Yevon",
         "Breezy Reaver",
         "Brujito Doteador",
@@ -4088,7 +4019,6 @@
       "profesion": "Cocina",
       "calidad": "common",
       "personajes": [
-        "Aelah Ventocaso",
         "Bartolo Tololo",
         "Coloso Tempestad",
         "Edoras Duskranger",
@@ -4098,8 +4028,7 @@
         "Kroketa Torreja",
         "Miestic Diley",
         "Mosu Warryn",
-        "Samael Thallanor",
-        "Shiru Vangelist"
+        "Samael Thallanor"
       ]
     },
     {
@@ -4107,7 +4036,6 @@
       "profesion": "Cocina",
       "calidad": "common",
       "personajes": [
-        "Aelah Ventocaso",
         "Althez Sendagris",
         "Breezy Reaver",
         "Brujito Doteador",
@@ -4138,7 +4066,6 @@
       "profesion": "Cocina",
       "calidad": "common",
       "personajes": [
-        "Aelah Ventocaso",
         "Althez Sendagris",
         "Archi Amnesia",
         "Arthas Yevon",
@@ -4180,7 +4107,6 @@
         "Rosaleda Malaguista",
         "Runa Ruina",
         "Samael Thallanor",
-        "Shiru Vangelist",
         "Sugar Papy",
         "Susanaoria Crimsonfury",
         "Tankesito Khrih",
@@ -4216,7 +4142,6 @@
       "profesion": "Cocina",
       "calidad": "common",
       "personajes": [
-        "Aelah Ventocaso",
         "Arthas Yevon",
         "Betadine Pervinox",
         "Breezy Reaver",
@@ -4246,7 +4171,6 @@
         "Palmira Natblida",
         "Rhyomen Sukuna",
         "Rosaleda Malaguista",
-        "Shiru Vangelist",
         "Sugar Papy",
         "Susanaoria Crimsonfury",
         "Tankesito Khrih",
@@ -4259,7 +4183,6 @@
       "profesion": "Cocina",
       "calidad": "common",
       "personajes": [
-        "Aelah Ventocaso",
         "Althez Sendagris",
         "Archi Amnesia",
         "Arthas Yevon",
@@ -4284,7 +4207,6 @@
         "Mosu Warryn",
         "Palmira Natblida",
         "Runa Ruina",
-        "Shiru Vangelist",
         "Sugar Papy",
         "Vichyssoise Velon"
       ]
@@ -4294,7 +4216,6 @@
       "profesion": "Cocina",
       "calidad": "common",
       "personajes": [
-        "Aelah Ventocaso",
         "Archi Amnesia",
         "Arthas Yevon",
         "Betadine Pervinox",
@@ -4319,7 +4240,6 @@
         "Rhyomen Sukuna",
         "Rosaleda Malaguista",
         "Runa Ruina",
-        "Shiru Vangelist",
         "Sugar Papy",
         "Tankesito Khrih",
         "Tanki Llo",
@@ -4341,7 +4261,6 @@
       "profesion": "Cocina",
       "calidad": "common",
       "personajes": [
-        "Aelah Ventocaso",
         "Aeloria Shadowsoul",
         "Althez Sendagris",
         "Archi Amnesia",
@@ -4404,7 +4323,6 @@
         "Saint Peligroxa",
         "Samael Thallanor",
         "Señor Ollivander",
-        "Shiru Vangelist",
         "Srta Demente",
         "Sugar Papy",
         "Susanaoria Crimsonfury",
@@ -4457,7 +4375,6 @@
       "profesion": "Cocina",
       "calidad": "common",
       "personajes": [
-        "Aelah Ventocaso",
         "Althez Sendagris",
         "Chaca Choochoo",
         "Coloso Tempestad",
@@ -4481,7 +4398,6 @@
       "profesion": "Cocina",
       "calidad": "common",
       "personajes": [
-        "Aelah Ventocaso",
         "Dum Bo",
         "Edoras Duskranger",
         "Espartaco Gladiador",
@@ -4494,8 +4410,7 @@
       "calidad": "common",
       "personajes": [
         "Dum Bo",
-        "Manelhon Gargon",
-        "Shiru Vangelist"
+        "Manelhon Gargon"
       ]
     },
     {
@@ -4503,7 +4418,6 @@
       "profesion": "Cocina",
       "calidad": "common",
       "personajes": [
-        "Aelah Ventocaso",
         "Archi Amnesia",
         "Arthas Yevon",
         "Aurelio Amador",
@@ -4543,7 +4457,6 @@
         "Rosaleda Malaguista",
         "Runa Ruina",
         "Samael Thallanor",
-        "Shiru Vangelist",
         "Sugar Papy",
         "Tankesito Khrih",
         "Tanki Llo",
@@ -4556,7 +4469,6 @@
       "profesion": "Cocina",
       "calidad": "common",
       "personajes": [
-        "Aelah Ventocaso",
         "Archi Amnesia",
         "Arthas Yevon",
         "Bartolo Tololo",
@@ -4594,7 +4506,6 @@
         "Rosaleda Malaguista",
         "Runa Ruina",
         "Samael Thallanor",
-        "Shiru Vangelist",
         "Sugar Papy",
         "Tankesito Khrih",
         "Tanki Llo",
@@ -4615,7 +4526,6 @@
       "profesion": "Cocina",
       "calidad": "common",
       "personajes": [
-        "Aelah Ventocaso",
         "Althez Sendagris",
         "Archi Amnesia",
         "Arthas Yevon",
@@ -4644,7 +4554,6 @@
         "Rosaleda Malaguista",
         "Runa Ruina",
         "Samael Thallanor",
-        "Shiru Vangelist",
         "Sugar Papy",
         "Vichyssoise Velon"
       ]
@@ -4654,7 +4563,6 @@
       "profesion": "Cocina",
       "calidad": "common",
       "personajes": [
-        "Aelah Ventocaso",
         "Althez Sendagris",
         "Archi Amnesia",
         "Breezy Reaver",
@@ -4676,7 +4584,6 @@
       "profesion": "Cocina",
       "calidad": "common",
       "personajes": [
-        "Aelah Ventocaso",
         "Althez Sendagris",
         "Arthas Yevon",
         "Bartolo Tololo",
@@ -4700,7 +4607,6 @@
         "Rosaleda Malaguista",
         "Runa Ruina",
         "Samael Thallanor",
-        "Shiru Vangelist",
         "Sugar Papy",
         "Vichyssoise Velon"
       ]
@@ -4710,7 +4616,6 @@
       "profesion": "Cocina",
       "calidad": "common",
       "personajes": [
-        "Aelah Ventocaso",
         "Althez Sendagris",
         "Archi Amnesia",
         "Arthas Yevon",
@@ -4748,7 +4653,6 @@
         "Rosaleda Malaguista",
         "Runa Ruina",
         "Samael Thallanor",
-        "Shiru Vangelist",
         "Sugar Papy",
         "Tankesito Khrih",
         "Tanki Llo",
@@ -4761,7 +4665,6 @@
       "profesion": "Cocina",
       "calidad": "common",
       "personajes": [
-        "Aelah Ventocaso",
         "Archi Amnesia",
         "Bartolo Tololo",
         "Breezy Reaver",
@@ -4782,7 +4685,6 @@
         "Nimassus Pater",
         "Palmira Natblida",
         "Runa Ruina",
-        "Shiru Vangelist",
         "Sugar Papy",
         "Tankesito Khrih",
         "Tanki Llo"
@@ -4801,7 +4703,6 @@
       "profesion": "Cocina",
       "calidad": "common",
       "personajes": [
-        "Aelah Ventocaso",
         "Dum Bo",
         "Edoras Duskranger",
         "Layrela Rondanit",
@@ -4814,7 +4715,6 @@
       "profesion": "Cocina",
       "calidad": "common",
       "personajes": [
-        "Aelah Ventocaso",
         "Bartolo Tololo",
         "Betadine Pervinox",
         "Dio Hotmetal",
@@ -4825,7 +4725,6 @@
         "Mosu Warryn",
         "Runa Ruina",
         "Samael Thallanor",
-        "Shiru Vangelist",
         "Tharindel Magnaluz",
         "Vichyssoise Velon"
       ]
@@ -4843,7 +4742,6 @@
       "profesion": "Cocina",
       "calidad": "common",
       "personajes": [
-        "Aelah Ventocaso",
         "Arthas Yevon",
         "Betadine Pervinox",
         "Dum Bo",
@@ -4870,7 +4768,6 @@
       "profesion": "Cocina",
       "calidad": "common",
       "personajes": [
-        "Aelah Ventocaso",
         "Archi Amnesia",
         "Bartolo Tololo",
         "Breezy Reaver",
@@ -4893,7 +4790,6 @@
         "Palmira Natblida",
         "Rosaleda Malaguista",
         "Runa Ruina",
-        "Shiru Vangelist",
         "Sugar Papy",
         "Susanaoria Crimsonfury",
         "Tankesito Khrih",
@@ -4906,7 +4802,6 @@
       "profesion": "Cocina",
       "calidad": "common",
       "personajes": [
-        "Aelah Ventocaso",
         "Althez Sendagris",
         "Archi Amnesia",
         "Arthas Yevon",
@@ -4940,7 +4835,6 @@
         "Reaper Dead",
         "Rosaleda Malaguista",
         "Runa Ruina",
-        "Shiru Vangelist",
         "Sugar Papy",
         "Tankesito Khrih",
         "Tharindel Magnaluz",
@@ -4952,7 +4846,6 @@
       "profesion": "Cocina",
       "calidad": "common",
       "personajes": [
-        "Aelah Ventocaso",
         "Bartolo Tololo",
         "Cuzcu Aker",
         "Diina Luminis",
@@ -4964,7 +4857,6 @@
         "Layrela Rondanit",
         "Manelhon Gargon",
         "Runa Ruina",
-        "Shiru Vangelist",
         "Sugar Papy"
       ]
     },
@@ -4973,7 +4865,6 @@
       "profesion": "Cocina",
       "calidad": "common",
       "personajes": [
-        "Aelah Ventocaso",
         "Althez Sendagris",
         "Archi Amnesia",
         "Arthas Yevon",
@@ -5001,7 +4892,6 @@
         "Reaper Dead",
         "Rhyomen Sukuna",
         "Rosaleda Malaguista",
-        "Shiru Vangelist",
         "Sugar Papy",
         "Vichyssoise Velon"
       ]
@@ -5011,7 +4901,6 @@
       "profesion": "Cocina",
       "calidad": "common",
       "personajes": [
-        "Aelah Ventocaso",
         "Althez Sendagris",
         "Archi Amnesia",
         "Arthas Yevon",
@@ -5088,7 +4977,6 @@
       "profesion": "Cocina",
       "calidad": "common",
       "personajes": [
-        "Aelah Ventocaso",
         "Aeloria Shadowsoul",
         "Althez Sendagris",
         "Archi Amnesia",
@@ -5151,7 +5039,6 @@
         "Saint Peligroxa",
         "Samael Thallanor",
         "Señor Ollivander",
-        "Shiru Vangelist",
         "Srta Demente",
         "Sugar Papy",
         "Susanaoria Crimsonfury",
@@ -5240,8 +5127,7 @@
         "Layrela Rondanit",
         "Manelhon Gargon",
         "Miakkes Shadowbow",
-        "Rosaleda Malaguista",
-        "Shiru Vangelist"
+        "Rosaleda Malaguista"
       ]
     },
     {
@@ -5271,7 +5157,6 @@
       "profesion": "Cocina",
       "calidad": "common",
       "personajes": [
-        "Aelah Ventocaso",
         "Bartolo Tololo",
         "Coloso Tempestad",
         "Edoras Duskranger",
@@ -5283,8 +5168,7 @@
         "Miestic Diley",
         "Mosu Warryn",
         "Reaper Dead",
-        "Samael Thallanor",
-        "Shiru Vangelist"
+        "Samael Thallanor"
       ]
     },
     {
@@ -5326,7 +5210,6 @@
       "profesion": "Cocina",
       "calidad": "common",
       "personajes": [
-        "Aelah Ventocaso",
         "Arthas Yevon",
         "Breezy Reaver",
         "Coloso Tempestad",
@@ -5347,7 +5230,6 @@
         "Reaper Dead",
         "Rosaleda Malaguista",
         "Runa Ruina",
-        "Shiru Vangelist",
         "Sugar Papy",
         "Tankesito Khrih",
         "Tharindel Magnaluz",
@@ -5369,7 +5251,6 @@
       "profesion": "Cocina",
       "calidad": "common",
       "personajes": [
-        "Aelah Ventocaso",
         "Archi Amnesia",
         "Arthas Yevon",
         "Betadine Pervinox",
@@ -5413,7 +5294,6 @@
       "profesion": "Cocina",
       "calidad": "common",
       "personajes": [
-        "Aelah Ventocaso",
         "Miestic Diley"
       ]
     },
@@ -5422,7 +5302,6 @@
       "profesion": "Cocina",
       "calidad": "common",
       "personajes": [
-        "Aelah Ventocaso",
         "Althez Sendagris",
         "Archi Amnesia",
         "Arthas Yevon",
@@ -5455,7 +5334,6 @@
         "Reaper Dead",
         "Rhyomen Sukuna",
         "Samael Thallanor",
-        "Shiru Vangelist",
         "Sugar Papy",
         "Tankesito Khrih",
         "Vichyssoise Velon"
@@ -5479,7 +5357,6 @@
         "Miakkes Shadowbow",
         "Palmira Natblida",
         "Runa Ruina",
-        "Shiru Vangelist",
         "Vichyssoise Velon"
       ]
     },
@@ -5515,7 +5392,6 @@
       "profesion": "Cocina",
       "calidad": "common",
       "personajes": [
-        "Aelah Ventocaso",
         "Chaca Choochoo",
         "Dum Bo",
         "Edoras Duskranger",
@@ -5530,7 +5406,6 @@
       "profesion": "Cocina",
       "calidad": "common",
       "personajes": [
-        "Aelah Ventocaso",
         "Archi Amnesia",
         "Bartolo Tololo",
         "Diina Luminis",
@@ -5589,7 +5464,6 @@
       "profesion": "Cocina",
       "calidad": "common",
       "personajes": [
-        "Aelah Ventocaso",
         "Archi Amnesia",
         "Arthas Yevon",
         "Bartolo Tololo",
@@ -5621,7 +5495,6 @@
         "Rosaleda Malaguista",
         "Runa Ruina",
         "Samael Thallanor",
-        "Shiru Vangelist",
         "Sugar Papy",
         "Tanki Llo",
         "Tharindel Magnaluz",
@@ -5641,7 +5514,6 @@
       "profesion": "Cocina",
       "calidad": "common",
       "personajes": [
-        "Aelah Ventocaso",
         "Althez Sendagris",
         "Archi Amnesia",
         "Arthas Yevon",
@@ -5667,7 +5539,6 @@
         "Reaper Dead",
         "Rhyomen Sukuna",
         "Runa Ruina",
-        "Shiru Vangelist",
         "Sugar Papy",
         "Tankesito Khrih",
         "Vichyssoise Velon"
@@ -5695,7 +5566,6 @@
         "Mosu Warryn",
         "Palmira Natblida",
         "Rosaleda Malaguista",
-        "Shiru Vangelist",
         "Vichyssoise Velon"
       ]
     },
@@ -5704,7 +5574,6 @@
       "profesion": "Cocina",
       "calidad": "common",
       "personajes": [
-        "Aelah Ventocaso",
         "Aeloria Shadowsoul",
         "Althez Sendagris",
         "Archi Amnesia",
@@ -5767,7 +5636,6 @@
         "Saint Peligroxa",
         "Samael Thallanor",
         "Señor Ollivander",
-        "Shiru Vangelist",
         "Srta Demente",
         "Sugar Papy",
         "Susanaoria Crimsonfury",
@@ -5789,7 +5657,6 @@
       "profesion": "Cocina",
       "calidad": "common",
       "personajes": [
-        "Aelah Ventocaso",
         "Archi Amnesia",
         "Arthas Yevon",
         "Betadine Pervinox",
@@ -5817,7 +5684,6 @@
       "profesion": "Cocina",
       "calidad": "common",
       "personajes": [
-        "Aelah Ventocaso",
         "Althez Sendagris",
         "Bartolo Tololo",
         "Betadine Pervinox",
@@ -5837,7 +5703,6 @@
         "Palmira Natblida",
         "Reaper Dead",
         "Runa Ruina",
-        "Shiru Vangelist",
         "Vichyssoise Velon"
       ]
     },
@@ -5865,7 +5730,6 @@
       "profesion": "Cocina",
       "calidad": "common",
       "personajes": [
-        "Aelah Ventocaso",
         "Archi Amnesia",
         "Arthas Yevon",
         "Bartolo Tololo",
@@ -5889,7 +5753,6 @@
         "Palmira Natblida",
         "Rosaleda Malaguista",
         "Samael Thallanor",
-        "Shiru Vangelist",
         "Sugar Papy",
         "Vichyssoise Velon"
       ]
@@ -5934,7 +5797,6 @@
       "profesion": "Cocina",
       "calidad": "common",
       "personajes": [
-        "Aelah Ventocaso",
         "Althez Sendagris",
         "Archi Amnesia",
         "Arthas Yevon",
@@ -5965,7 +5827,6 @@
         "Rhyomen Sukuna",
         "Rosaleda Malaguista",
         "Samael Thallanor",
-        "Shiru Vangelist",
         "Sugar Papy",
         "Tankesito Khrih",
         "Vichyssoise Velon"
@@ -5976,7 +5837,6 @@
       "profesion": "Cocina",
       "calidad": "common",
       "personajes": [
-        "Aelah Ventocaso",
         "Chaca Choochoo",
         "Coloso Tempestad",
         "Dum Bo",
@@ -5993,7 +5853,6 @@
       "profesion": "Cocina",
       "calidad": "common",
       "personajes": [
-        "Aelah Ventocaso",
         "Bartolo Tololo",
         "Blind Minds",
         "Coloso Tempestad",
@@ -6019,7 +5878,6 @@
         "Rosaleda Malaguista",
         "Runa Ruina",
         "Samael Thallanor",
-        "Shiru Vangelist",
         "Susanaoria Crimsonfury",
         "Tharindel Magnaluz",
         "Vamagu Xysy",
@@ -6055,7 +5913,6 @@
       "profesion": "Cocina",
       "calidad": "common",
       "personajes": [
-        "Aelah Ventocaso",
         "Archi Amnesia",
         "Arthas Yevon",
         "Bartolo Tololo",
@@ -6085,7 +5942,6 @@
         "Rosaleda Malaguista",
         "Runa Ruina",
         "Samael Thallanor",
-        "Shiru Vangelist",
         "Sugar Papy",
         "Tanki Llo",
         "Tharindel Magnaluz",
@@ -6097,7 +5953,6 @@
       "profesion": "Cocina",
       "calidad": "common",
       "personajes": [
-        "Aelah Ventocaso",
         "Althez Sendagris",
         "Archi Amnesia",
         "Arthas Yevon",
@@ -6122,7 +5977,6 @@
         "Miestic Diley",
         "Mosu Warryn",
         "Runa Ruina",
-        "Shiru Vangelist",
         "Vichyssoise Velon"
       ]
     },
@@ -6139,7 +5993,6 @@
       "profesion": "Cocina",
       "calidad": "common",
       "personajes": [
-        "Aelah Ventocaso",
         "Archi Amnesia",
         "Arthas Yevon",
         "Aurelio Amador",
@@ -6187,7 +6040,6 @@
         "Rosaleda Malaguista",
         "Runa Ruina",
         "Samael Thallanor",
-        "Shiru Vangelist",
         "Sugar Papy",
         "Takkaao Valengri",
         "Tankesito Khrih",
@@ -6201,7 +6053,6 @@
       "profesion": "Cocina",
       "calidad": "common",
       "personajes": [
-        "Aelah Ventocaso",
         "Althez Sendagris",
         "Archi Amnesia",
         "Bartolo Tololo",
@@ -6223,7 +6074,6 @@
         "Miakkes Shadowbow",
         "Mosu Warryn",
         "Runa Ruina",
-        "Shiru Vangelist",
         "Sugar Papy",
         "Vichyssoise Velon"
       ]
@@ -6282,7 +6132,6 @@
       "profesion": "Cocina",
       "calidad": "common",
       "personajes": [
-        "Aelah Ventocaso",
         "Coloso Tempestad",
         "Cuzcu Aker",
         "Dum Bo",
@@ -6317,7 +6166,6 @@
       "profesion": "Cocina",
       "calidad": "common",
       "personajes": [
-        "Aelah Ventocaso",
         "Althez Sendagris",
         "Archi Amnesia",
         "Arthas Yevon",
@@ -6347,7 +6195,6 @@
         "Palmira Natblida",
         "Reaper Dead",
         "Runa Ruina",
-        "Shiru Vangelist",
         "Vichyssoise Velon"
       ]
     },
@@ -6385,7 +6232,6 @@
       "profesion": "Cocina",
       "calidad": "common",
       "personajes": [
-        "Aelah Ventocaso",
         "Althez Sendagris",
         "Archi Amnesia",
         "Chaca Choochoo",
@@ -6404,7 +6250,6 @@
         "Manelhon Gargon",
         "Miakkes Shadowbow",
         "Runa Ruina",
-        "Shiru Vangelist",
         "Sugar Papy",
         "Vichyssoise Velon"
       ]
@@ -6433,7 +6278,6 @@
       "profesion": "Cocina",
       "calidad": "common",
       "personajes": [
-        "Aelah Ventocaso",
         "Archi Amnesia",
         "Chaca Choochoo",
         "Coloso Tempestad",
@@ -6455,7 +6299,6 @@
       "profesion": "Cocina",
       "calidad": "common",
       "personajes": [
-        "Aelah Ventocaso",
         "Althez Sendagris",
         "Archi Amnesia",
         "Arthas Yevon",
@@ -6492,7 +6335,6 @@
       "profesion": "Desuello",
       "calidad": "common",
       "personajes": [
-        "Aelah Ventocaso",
         "Aurelio Amador",
         "Breezy Reaver",
         "Correncueros Pepelchorra",
@@ -6517,7 +6359,6 @@
       "profesion": "Desuello",
       "calidad": "common",
       "personajes": [
-        "Aelah Ventocaso",
         "Edoras Duskranger",
         "Manelhon Gargon"
       ]
@@ -6527,7 +6368,6 @@
       "profesion": "Desuello",
       "calidad": "common",
       "personajes": [
-        "Aelah Ventocaso",
         "Aurelio Amador",
         "Breezy Reaver",
         "Correncueros Pepelchorra",
@@ -6576,8 +6416,7 @@
       "profesion": "Encantamiento",
       "calidad": "common",
       "personajes": [
-        "Dum Bo",
-        "Shiru Vangelist"
+        "Dum Bo"
       ]
     },
     {
@@ -6598,7 +6437,6 @@
         "Nimassus Pater",
         "Rhyomen Sukuna",
         "Saint Peligroxa",
-        "Shiru Vangelist",
         "Susanaoria Crimsonfury",
         "Thundrik Volgrim",
         "Tio Richard",
@@ -6633,7 +6471,6 @@
         "Nimassus Pater",
         "Rhyomen Sukuna",
         "Saint Peligroxa",
-        "Shiru Vangelist",
         "Susanaoria Crimsonfury",
         "Thundrik Volgrim",
         "Tio Richard",
@@ -6671,7 +6508,6 @@
         "Finn Felagund",
         "Kadeharz Apsus",
         "Mosu Warryn",
-        "Shiru Vangelist",
         "Vichyssoise Velon"
       ]
     },
@@ -6685,7 +6521,6 @@
         "Finn Felagund",
         "Kadeharz Apsus",
         "Mosu Warryn",
-        "Shiru Vangelist",
         "Vichyssoise Velon"
       ]
     },
@@ -6696,7 +6531,6 @@
       "personajes": [
         "Dum Bo",
         "Nimassus Pater",
-        "Shiru Vangelist",
         "Vichyssoise Velon"
       ]
     },
@@ -6709,8 +6543,7 @@
         "Dum Bo",
         "Finn Felagund",
         "Kadeharz Apsus",
-        "Nimassus Pater",
-        "Shiru Vangelist"
+        "Nimassus Pater"
       ]
     },
     {
@@ -6752,7 +6585,6 @@
         "Nimassus Pater",
         "Rhyomen Sukuna",
         "Saint Peligroxa",
-        "Shiru Vangelist",
         "Vichyssoise Velon"
       ]
     },
@@ -6822,7 +6654,6 @@
         "Finn Felagund",
         "Kadeharz Apsus",
         "Mosu Warryn",
-        "Shiru Vangelist",
         "Vichyssoise Velon"
       ]
     },
@@ -6835,7 +6666,6 @@
         "Dum Bo",
         "Kadeharz Apsus",
         "Nimassus Pater",
-        "Shiru Vangelist",
         "Vichyssoise Velon"
       ]
     },
@@ -6849,7 +6679,6 @@
         "Finn Felagund",
         "Kadeharz Apsus",
         "Mosu Warryn",
-        "Shiru Vangelist",
         "Vichyssoise Velon"
       ]
     },
@@ -6861,7 +6690,6 @@
         "Dum Bo",
         "Finn Felagund",
         "Nimassus Pater",
-        "Shiru Vangelist",
         "Vichyssoise Velon"
       ]
     },
@@ -6876,7 +6704,6 @@
         "Kadeharz Apsus",
         "Mosu Warryn",
         "Nimassus Pater",
-        "Shiru Vangelist",
         "Vichyssoise Velon"
       ]
     },
@@ -6893,7 +6720,6 @@
         "Nimassus Pater",
         "Rhyomen Sukuna",
         "Saint Peligroxa",
-        "Shiru Vangelist",
         "Vichyssoise Velon"
       ]
     },
@@ -6927,7 +6753,6 @@
         "Kadeharz Apsus",
         "Mosu Warryn",
         "Nimassus Pater",
-        "Shiru Vangelist",
         "Vichyssoise Velon"
       ]
     },
@@ -6954,8 +6779,7 @@
       "personajes": [
         "Dum Bo",
         "Finn Felagund",
-        "Nimassus Pater",
-        "Shiru Vangelist"
+        "Nimassus Pater"
       ]
     },
     {
@@ -7010,7 +6834,6 @@
         "Nimassus Pater",
         "Rhyomen Sukuna",
         "Saint Peligroxa",
-        "Shiru Vangelist",
         "Susanaoria Crimsonfury",
         "Thundrik Volgrim",
         "Tio Richard",
@@ -7029,7 +6852,6 @@
         "Kadeharz Apsus",
         "Mosu Warryn",
         "Nimassus Pater",
-        "Shiru Vangelist",
         "Vichyssoise Velon"
       ]
     },
@@ -7038,7 +6860,6 @@
       "profesion": "Encantamiento",
       "calidad": "common",
       "personajes": [
-        "Shiru Vangelist",
         "Vichyssoise Velon"
       ]
     },
@@ -7053,7 +6874,6 @@
         "Kadeharz Apsus",
         "Mosu Warryn",
         "Nimassus Pater",
-        "Shiru Vangelist",
         "Vichyssoise Velon"
       ]
     },
@@ -7079,7 +6899,6 @@
         "Nimassus Pater",
         "Rhyomen Sukuna",
         "Saint Peligroxa",
-        "Shiru Vangelist",
         "Vichyssoise Velon"
       ]
     },
@@ -7118,7 +6937,6 @@
         "Mosu Warryn",
         "Nimassus Pater",
         "Rhyomen Sukuna",
-        "Shiru Vangelist",
         "Vichyssoise Velon"
       ]
     },
@@ -7140,7 +6958,6 @@
         "Nimassus Pater",
         "Rhyomen Sukuna",
         "Saint Peligroxa",
-        "Shiru Vangelist",
         "Susanaoria Crimsonfury",
         "Thundrik Volgrim",
         "Tio Richard",
@@ -7172,7 +6989,6 @@
         "Mosu Warryn",
         "Nimassus Pater",
         "Rhyomen Sukuna",
-        "Shiru Vangelist",
         "Susanaoria Crimsonfury",
         "Vaporeta Pizpireta",
         "Vichyssoise Velon"
@@ -7186,7 +7002,6 @@
         "Dum Bo",
         "Finn Felagund",
         "Kadeharz Apsus",
-        "Shiru Vangelist",
         "Vichyssoise Velon"
       ]
     },
@@ -7200,7 +7015,6 @@
         "Finn Felagund",
         "Kadeharz Apsus",
         "Mosu Warryn",
-        "Shiru Vangelist",
         "Vichyssoise Velon"
       ]
     },
@@ -7214,7 +7028,6 @@
         "Finn Felagund",
         "Kadeharz Apsus",
         "Mosu Warryn",
-        "Shiru Vangelist",
         "Vichyssoise Velon"
       ]
     },
@@ -7228,7 +7041,6 @@
         "Finn Felagund",
         "Kadeharz Apsus",
         "Mosu Warryn",
-        "Shiru Vangelist",
         "Vichyssoise Velon"
       ]
     },
@@ -7287,7 +7099,6 @@
         "Kadeharz Apsus",
         "Mosu Warryn",
         "Nimassus Pater",
-        "Shiru Vangelist",
         "Vichyssoise Velon"
       ]
     },
@@ -7301,7 +7112,6 @@
         "Finn Felagund",
         "Kadeharz Apsus",
         "Mosu Warryn",
-        "Shiru Vangelist",
         "Vichyssoise Velon"
       ]
     },
@@ -7322,7 +7132,6 @@
         "Nimassus Pater",
         "Rhyomen Sukuna",
         "Saint Peligroxa",
-        "Shiru Vangelist",
         "Susanaoria Crimsonfury",
         "Tio Richard",
         "Vaporeta Pizpireta",
@@ -7341,7 +7150,6 @@
         "Mosu Warryn",
         "Nimassus Pater",
         "Rhyomen Sukuna",
-        "Shiru Vangelist",
         "Vichyssoise Velon"
       ]
     },
@@ -7355,7 +7163,6 @@
         "Finn Felagund",
         "Kadeharz Apsus",
         "Mosu Warryn",
-        "Shiru Vangelist",
         "Vichyssoise Velon"
       ]
     },
@@ -7374,7 +7181,6 @@
         "Nimassus Pater",
         "Rhyomen Sukuna",
         "Saint Peligroxa",
-        "Shiru Vangelist",
         "Susanaoria Crimsonfury",
         "Vichyssoise Velon"
       ]
@@ -7389,7 +7195,6 @@
         "Finn Felagund",
         "Kadeharz Apsus",
         "Mosu Warryn",
-        "Shiru Vangelist",
         "Vichyssoise Velon"
       ]
     },
@@ -7418,7 +7223,6 @@
         "Nimassus Pater",
         "Rhyomen Sukuna",
         "Saint Peligroxa",
-        "Shiru Vangelist",
         "Susanaoria Crimsonfury",
         "Vaporeta Pizpireta",
         "Vichyssoise Velon"
@@ -7439,7 +7243,6 @@
         "Nimassus Pater",
         "Rhyomen Sukuna",
         "Saint Peligroxa",
-        "Shiru Vangelist",
         "Susanaoria Crimsonfury",
         "Tio Richard",
         "Vaporeta Pizpireta",
@@ -7457,7 +7260,6 @@
         "Kadeharz Apsus",
         "Mosu Warryn",
         "Nimassus Pater",
-        "Shiru Vangelist",
         "Vichyssoise Velon"
       ]
     },
@@ -7474,7 +7276,6 @@
         "Nimassus Pater",
         "Rhyomen Sukuna",
         "Saint Peligroxa",
-        "Shiru Vangelist",
         "Vichyssoise Velon"
       ]
     },
@@ -7501,8 +7302,7 @@
         "Finn Felagund",
         "Kadeharz Apsus",
         "Mosu Warryn",
-        "Nimassus Pater",
-        "Shiru Vangelist"
+        "Nimassus Pater"
       ]
     },
     {
@@ -7516,7 +7316,6 @@
         "Kadeharz Apsus",
         "Mosu Warryn",
         "Nimassus Pater",
-        "Shiru Vangelist",
         "Vichyssoise Velon"
       ]
     },
@@ -7538,7 +7337,6 @@
         "Finn Felagund",
         "Kadeharz Apsus",
         "Mosu Warryn",
-        "Shiru Vangelist",
         "Vichyssoise Velon"
       ]
     },
@@ -7552,7 +7350,6 @@
         "Finn Felagund",
         "Kadeharz Apsus",
         "Mosu Warryn",
-        "Shiru Vangelist",
         "Vichyssoise Velon"
       ]
     },
@@ -7566,7 +7363,6 @@
         "Finn Felagund",
         "Kadeharz Apsus",
         "Mosu Warryn",
-        "Shiru Vangelist",
         "Vichyssoise Velon"
       ]
     },
@@ -7593,7 +7389,6 @@
         "Mosu Warryn",
         "Nimassus Pater",
         "Rhyomen Sukuna",
-        "Shiru Vangelist",
         "Vichyssoise Velon"
       ]
     },
@@ -7602,6 +7397,7 @@
       "profesion": "Encantamiento",
       "calidad": "common",
       "personajes": [
+        "Aeloria Shadowsoul",
         "Bartolo Tololo",
         "Dum Bo",
         "Finn Felagund",
@@ -7610,7 +7406,6 @@
         "Nimassus Pater",
         "Rhyomen Sukuna",
         "Saint Peligroxa",
-        "Shiru Vangelist",
         "Vichyssoise Velon"
       ]
     },
@@ -7620,8 +7415,7 @@
       "calidad": "common",
       "personajes": [
         "Dum Bo",
-        "Nimassus Pater",
-        "Shiru Vangelist"
+        "Nimassus Pater"
       ]
     },
     {
@@ -7648,7 +7442,6 @@
         "Mosu Warryn",
         "Nimassus Pater",
         "Rhyomen Sukuna",
-        "Shiru Vangelist",
         "Susanaoria Crimsonfury",
         "Vichyssoise Velon"
       ]
@@ -7668,7 +7461,6 @@
         "Nimassus Pater",
         "Rhyomen Sukuna",
         "Saint Peligroxa",
-        "Shiru Vangelist",
         "Vaporeta Pizpireta",
         "Vichyssoise Velon"
       ]
@@ -7683,7 +7475,6 @@
         "Finn Felagund",
         "Kadeharz Apsus",
         "Mosu Warryn",
-        "Shiru Vangelist",
         "Vichyssoise Velon"
       ]
     },
@@ -7711,8 +7502,7 @@
       "calidad": "common",
       "personajes": [
         "Dum Bo",
-        "Finn Felagund",
-        "Shiru Vangelist"
+        "Finn Felagund"
       ]
     },
     {
@@ -7734,7 +7524,6 @@
         "Kadeharz Apsus",
         "Mosu Warryn",
         "Nimassus Pater",
-        "Shiru Vangelist",
         "Vichyssoise Velon"
       ]
     },
@@ -7748,7 +7537,6 @@
         "Finn Felagund",
         "Nimassus Pater",
         "Rhyomen Sukuna",
-        "Shiru Vangelist",
         "Vichyssoise Velon"
       ]
     },
@@ -7777,8 +7565,7 @@
         "Bartolo Tololo",
         "Dum Bo",
         "Finn Felagund",
-        "Kadeharz Apsus",
-        "Shiru Vangelist"
+        "Kadeharz Apsus"
       ]
     },
     {
@@ -7800,7 +7587,6 @@
       "calidad": "common",
       "personajes": [
         "Dum Bo",
-        "Shiru Vangelist",
         "Vichyssoise Velon"
       ]
     },
@@ -7815,7 +7601,6 @@
         "Kadeharz Apsus",
         "Mosu Warryn",
         "Nimassus Pater",
-        "Shiru Vangelist",
         "Vichyssoise Velon"
       ]
     },
@@ -7896,8 +7681,7 @@
         "Dum Bo",
         "Finn Felagund",
         "Kadeharz Apsus",
-        "Mosu Warryn",
-        "Shiru Vangelist"
+        "Mosu Warryn"
       ]
     },
     {
@@ -7915,8 +7699,7 @@
       "personajes": [
         "Dum Bo",
         "Finn Felagund",
-        "Nimassus Pater",
-        "Shiru Vangelist"
+        "Nimassus Pater"
       ]
     },
     {
@@ -7931,7 +7714,6 @@
         "Mosu Warryn",
         "Nimassus Pater",
         "Rhyomen Sukuna",
-        "Shiru Vangelist",
         "Vichyssoise Velon"
       ]
     },
@@ -7945,7 +7727,6 @@
         "Finn Felagund",
         "Kadeharz Apsus",
         "Mosu Warryn",
-        "Shiru Vangelist",
         "Vichyssoise Velon"
       ]
     },
@@ -7963,7 +7744,6 @@
         "Nimassus Pater",
         "Rhyomen Sukuna",
         "Saint Peligroxa",
-        "Shiru Vangelist",
         "Vichyssoise Velon"
       ]
     },
@@ -7977,7 +7757,6 @@
         "Finn Felagund",
         "Kadeharz Apsus",
         "Mosu Warryn",
-        "Shiru Vangelist",
         "Vichyssoise Velon"
       ]
     },
@@ -7989,8 +7768,7 @@
         "Bartolo Tololo",
         "Dum Bo",
         "Finn Felagund",
-        "Nimassus Pater",
-        "Shiru Vangelist"
+        "Nimassus Pater"
       ]
     },
     {
@@ -8091,7 +7869,6 @@
         "Finn Felagund",
         "Kadeharz Apsus",
         "Mosu Warryn",
-        "Shiru Vangelist",
         "Vichyssoise Velon"
       ]
     },
@@ -8120,7 +7897,6 @@
         "Nimassus Pater",
         "Rhyomen Sukuna",
         "Saint Peligroxa",
-        "Shiru Vangelist",
         "Vichyssoise Velon"
       ]
     },
@@ -8152,7 +7928,6 @@
         "Kadeharz Apsus",
         "Mosu Warryn",
         "Nimassus Pater",
-        "Shiru Vangelist",
         "Vichyssoise Velon"
       ]
     },
@@ -8161,8 +7936,7 @@
       "profesion": "Encantamiento",
       "calidad": "common",
       "personajes": [
-        "Bartolo Tololo",
-        "Shiru Vangelist"
+        "Bartolo Tololo"
       ]
     },
     {
@@ -8195,7 +7969,6 @@
         "Nimassus Pater",
         "Rhyomen Sukuna",
         "Saint Peligroxa",
-        "Shiru Vangelist",
         "Susanaoria Crimsonfury",
         "Tio Richard",
         "Vaporeta Pizpireta",
@@ -8239,7 +8012,6 @@
         "Nimassus Pater",
         "Rhyomen Sukuna",
         "Saint Peligroxa",
-        "Shiru Vangelist",
         "Susanaoria Crimsonfury",
         "Vichyssoise Velon"
       ]
@@ -8254,7 +8026,6 @@
         "Finn Felagund",
         "Kadeharz Apsus",
         "Mosu Warryn",
-        "Shiru Vangelist",
         "Vichyssoise Velon"
       ]
     },
@@ -8283,7 +8054,6 @@
         "Nimassus Pater",
         "Rhyomen Sukuna",
         "Saint Peligroxa",
-        "Shiru Vangelist",
         "Susanaoria Crimsonfury",
         "Thundrik Volgrim",
         "Tio Richard",
@@ -8312,7 +8082,6 @@
         "Kadeharz Apsus",
         "Mosu Warryn",
         "Nimassus Pater",
-        "Shiru Vangelist",
         "Vichyssoise Velon"
       ]
     },
@@ -8325,7 +8094,6 @@
         "Finn Felagund",
         "Mosu Warryn",
         "Nimassus Pater",
-        "Shiru Vangelist",
         "Vichyssoise Velon"
       ]
     },
@@ -8339,7 +8107,6 @@
         "Finn Felagund",
         "Mosu Warryn",
         "Nimassus Pater",
-        "Shiru Vangelist",
         "Vichyssoise Velon"
       ]
     },
@@ -8357,7 +8124,6 @@
         "Mosu Warryn",
         "Nimassus Pater",
         "Rhyomen Sukuna",
-        "Shiru Vangelist",
         "Thundrik Volgrim",
         "Tio Richard",
         "Vichyssoise Velon"
@@ -8370,14 +8136,6 @@
       "personajes": [
         "Dum Bo",
         "Finn Felagund"
-      ]
-    },
-    {
-      "nombre": "Mystic Mushroom",
-      "profesion": "Encantamiento",
-      "calidad": "rare",
-      "personajes": [
-        "Shiru Vangelist"
       ]
     },
     {
@@ -8398,7 +8156,6 @@
         "Nimassus Pater",
         "Rhyomen Sukuna",
         "Saint Peligroxa",
-        "Shiru Vangelist",
         "Susanaoria Crimsonfury",
         "Thundrik Volgrim",
         "Tio Richard",
@@ -8434,7 +8191,6 @@
         "Nimassus Pater",
         "Rhyomen Sukuna",
         "Saint Peligroxa",
-        "Shiru Vangelist",
         "Susanaoria Crimsonfury",
         "Thundrik Volgrim",
         "Tio Richard",
@@ -8453,7 +8209,6 @@
         "Kadeharz Apsus",
         "Mosu Warryn",
         "Nimassus Pater",
-        "Shiru Vangelist",
         "Vichyssoise Velon"
       ]
     },
@@ -8472,7 +8227,6 @@
         "Nimassus Pater",
         "Rhyomen Sukuna",
         "Saint Peligroxa",
-        "Shiru Vangelist",
         "Vichyssoise Velon"
       ]
     },
@@ -8487,7 +8241,6 @@
         "Kadeharz Apsus",
         "Mosu Warryn",
         "Nimassus Pater",
-        "Shiru Vangelist",
         "Vichyssoise Velon"
       ]
     },
@@ -8681,7 +8434,8 @@
       "calidad": "common",
       "personajes": [
         "Españoleitor Españoleitor",
-        "Khyoraku Shunsui"
+        "Khyoraku Shunsui",
+        "Llamas Xx"
       ]
     },
     {
@@ -8690,7 +8444,8 @@
       "calidad": "uncommon",
       "personajes": [
         "Españoleitor Españoleitor",
-        "Khyoraku Shunsui"
+        "Khyoraku Shunsui",
+        "Llamas Xx"
       ]
     },
     {
@@ -12905,7 +12660,6 @@
       "profesion": "Peletería",
       "calidad": "uncommon",
       "personajes": [
-        "Aelah Ventocaso",
         "Correncueros Pepelchorra",
         "Edoras Duskranger",
         "Kroketa Torreja",
@@ -12919,7 +12673,6 @@
       "profesion": "Peletería",
       "calidad": "uncommon",
       "personajes": [
-        "Aelah Ventocaso",
         "Edoras Duskranger",
         "Ildaren Belisar",
         "Kroketa Torreja",
@@ -12933,7 +12686,6 @@
       "profesion": "Peletería",
       "calidad": "uncommon",
       "personajes": [
-        "Aelah Ventocaso",
         "Aurelio Amador",
         "Correncueros Pepelchorra",
         "Edoras Duskranger",
@@ -12993,7 +12745,6 @@
       "profesion": "Peletería",
       "calidad": "uncommon",
       "personajes": [
-        "Aelah Ventocaso",
         "Correncueros Pepelchorra"
       ]
     },
@@ -13002,7 +12753,6 @@
       "profesion": "Peletería",
       "calidad": "rare",
       "personajes": [
-        "Aelah Ventocaso",
         "Breezy Reaver",
         "Correncueros Pepelchorra",
         "Edoras Duskranger",
@@ -13021,7 +12771,6 @@
       "profesion": "Peletería",
       "calidad": "uncommon",
       "personajes": [
-        "Aelah Ventocaso",
         "Kroketa Torreja",
         "Runa Ruina"
       ]
@@ -13065,7 +12814,6 @@
       "profesion": "Peletería",
       "calidad": "rare",
       "personajes": [
-        "Aelah Ventocaso",
         "Manelhon Gargon"
       ]
     },
@@ -13076,14 +12824,6 @@
       "personajes": [
         "Aurelio Amador",
         "Tankesito Khrih"
-      ]
-    },
-    {
-      "nombre": "Brawler's Leather Boots",
-      "profesion": "Peletería",
-      "calidad": "rare",
-      "personajes": [
-        "Aelah Ventocaso"
       ]
     },
     {
@@ -13114,30 +12854,13 @@
       ]
     },
     {
-      "nombre": "Brawler's Leather Legguards",
-      "profesion": "Peletería",
-      "calidad": "rare",
-      "personajes": [
-        "Aelah Ventocaso"
-      ]
-    },
-    {
       "nombre": "Brawler's Leather Pants",
       "profesion": "Peletería",
       "calidad": "rare",
       "personajes": [
-        "Aelah Ventocaso",
         "Correncueros Pepelchorra",
         "Edoras Duskranger",
         "Palmira Natblida"
-      ]
-    },
-    {
-      "nombre": "Brawler's Leather Tunic",
-      "profesion": "Peletería",
-      "calidad": "rare",
-      "personajes": [
-        "Aelah Ventocaso"
       ]
     },
     {
@@ -13145,7 +12868,6 @@
       "profesion": "Peletería",
       "calidad": "common",
       "personajes": [
-        "Aelah Ventocaso",
         "Aurelio Amador",
         "Breezy Reaver",
         "Correncueros Pepelchorra",
@@ -13176,7 +12898,6 @@
       "profesion": "Peletería",
       "calidad": "common",
       "personajes": [
-        "Aelah Ventocaso",
         "Aurelio Amador",
         "Correncueros Pepelchorra",
         "Edoras Duskranger",
@@ -13194,7 +12915,6 @@
       "profesion": "Peletería",
       "calidad": "common",
       "personajes": [
-        "Aelah Ventocaso",
         "Aurelio Amador",
         "Breezy Reaver",
         "Correncueros Pepelchorra",
@@ -13217,7 +12937,6 @@
       "profesion": "Peletería",
       "calidad": "common",
       "personajes": [
-        "Aelah Ventocaso",
         "Aurelio Amador",
         "Correncueros Pepelchorra",
         "Edoras Duskranger",
@@ -13235,7 +12954,6 @@
       "profesion": "Peletería",
       "calidad": "common",
       "personajes": [
-        "Aelah Ventocaso",
         "Aurelio Amador",
         "Edoras Duskranger",
         "Ildaren Belisar",
@@ -13249,7 +12967,6 @@
       "profesion": "Peletería",
       "calidad": "common",
       "personajes": [
-        "Aelah Ventocaso",
         "Aurelio Amador",
         "Correncueros Pepelchorra",
         "Edoras Duskranger",
@@ -13266,7 +12983,6 @@
       "profesion": "Peletería",
       "calidad": "uncommon",
       "personajes": [
-        "Aelah Ventocaso",
         "Aurelio Amador",
         "Correncueros Pepelchorra",
         "Edoras Duskranger",
@@ -13284,7 +13000,6 @@
       "profesion": "Peletería",
       "calidad": "rare",
       "personajes": [
-        "Aelah Ventocaso",
         "Aurelio Amador",
         "Breezy Reaver",
         "Correncueros Pepelchorra",
@@ -13304,7 +13019,6 @@
       "profesion": "Peletería",
       "calidad": "uncommon",
       "personajes": [
-        "Aelah Ventocaso",
         "Correncueros Pepelchorra",
         "Edoras Duskranger",
         "Kroketa Torreja",
@@ -13319,7 +13033,6 @@
       "profesion": "Peletería",
       "calidad": "uncommon",
       "personajes": [
-        "Aelah Ventocaso",
         "Edoras Duskranger",
         "Rosaleda Malaguista"
       ]
@@ -13329,7 +13042,6 @@
       "profesion": "Peletería",
       "calidad": "uncommon",
       "personajes": [
-        "Aelah Ventocaso",
         "Correncueros Pepelchorra",
         "Edoras Duskranger",
         "Ildaren Belisar",
@@ -13346,7 +13058,6 @@
       "profesion": "Peletería",
       "calidad": "uncommon",
       "personajes": [
-        "Aelah Ventocaso",
         "Ildaren Belisar",
         "Kroketa Torreja",
         "Palmira Natblida"
@@ -13379,14 +13090,6 @@
       ]
     },
     {
-      "nombre": "Defender's Leather Boots",
-      "profesion": "Peletería",
-      "calidad": "rare",
-      "personajes": [
-        "Aelah Ventocaso"
-      ]
-    },
-    {
       "nombre": "Defender's Leather Helm",
       "profesion": "Peletería",
       "calidad": "rare",
@@ -13395,28 +13098,11 @@
       ]
     },
     {
-      "nombre": "Defender's Leather Hood",
-      "profesion": "Peletería",
-      "calidad": "rare",
-      "personajes": [
-        "Aelah Ventocaso"
-      ]
-    },
-    {
       "nombre": "Defender's Leather Kilt",
       "profesion": "Peletería",
       "calidad": "rare",
       "personajes": [
-        "Aelah Ventocaso",
         "Tankesito Khrih"
-      ]
-    },
-    {
-      "nombre": "Defender's Leather Pants",
-      "profesion": "Peletería",
-      "calidad": "rare",
-      "personajes": [
-        "Aelah Ventocaso"
       ]
     },
     {
@@ -13424,7 +13110,6 @@
       "profesion": "Peletería",
       "calidad": "rare",
       "personajes": [
-        "Aelah Ventocaso",
         "Edoras Duskranger",
         "Kroketa Torreja",
         "Palmira Natblida",
@@ -13436,7 +13121,6 @@
       "profesion": "Peletería",
       "calidad": "uncommon",
       "personajes": [
-        "Aelah Ventocaso",
         "Kroketa Torreja",
         "Palmira Natblida"
       ]
@@ -13446,7 +13130,6 @@
       "profesion": "Peletería",
       "calidad": "uncommon",
       "personajes": [
-        "Aelah Ventocaso",
         "Kroketa Torreja",
         "Palmira Natblida"
       ]
@@ -13482,7 +13165,6 @@
       "profesion": "Peletería",
       "calidad": "uncommon",
       "personajes": [
-        "Aelah Ventocaso",
         "Correncueros Pepelchorra",
         "Edoras Duskranger",
         "Kroketa Torreja",
@@ -13496,7 +13178,6 @@
       "profesion": "Peletería",
       "calidad": "uncommon",
       "personajes": [
-        "Aelah Ventocaso",
         "Correncueros Pepelchorra",
         "Edoras Duskranger",
         "Kroketa Torreja",
@@ -13510,7 +13191,6 @@
       "profesion": "Peletería",
       "calidad": "uncommon",
       "personajes": [
-        "Aelah Ventocaso",
         "Correncueros Pepelchorra",
         "Edoras Duskranger",
         "Kroketa Torreja",
@@ -13524,7 +13204,6 @@
       "profesion": "Peletería",
       "calidad": "uncommon",
       "personajes": [
-        "Aelah Ventocaso",
         "Edoras Duskranger",
         "Ildaren Belisar",
         "Kroketa Torreja",
@@ -13538,7 +13217,6 @@
       "profesion": "Peletería",
       "calidad": "uncommon",
       "personajes": [
-        "Aelah Ventocaso",
         "Breezy Reaver",
         "Correncueros Pepelchorra",
         "Edoras Duskranger",
@@ -13556,7 +13234,6 @@
       "profesion": "Peletería",
       "calidad": "uncommon",
       "personajes": [
-        "Aelah Ventocaso",
         "Breezy Reaver",
         "Correncueros Pepelchorra",
         "Edoras Duskranger",
@@ -13576,7 +13253,6 @@
       "profesion": "Peletería",
       "calidad": "uncommon",
       "personajes": [
-        "Aelah Ventocaso",
         "Aurelio Amador",
         "Breezy Reaver",
         "Correncueros Pepelchorra",
@@ -13597,7 +13273,6 @@
       "profesion": "Peletería",
       "calidad": "uncommon",
       "personajes": [
-        "Aelah Ventocaso",
         "Breezy Reaver",
         "Correncueros Pepelchorra",
         "Edoras Duskranger",
@@ -13615,7 +13290,6 @@
       "profesion": "Peletería",
       "calidad": "uncommon",
       "personajes": [
-        "Aelah Ventocaso",
         "Breezy Reaver",
         "Correncueros Pepelchorra",
         "Edoras Duskranger",
@@ -13636,7 +13310,6 @@
       "profesion": "Peletería",
       "calidad": "uncommon",
       "personajes": [
-        "Aelah Ventocaso",
         "Aurelio Amador",
         "Correncueros Pepelchorra",
         "Edoras Duskranger",
@@ -13653,7 +13326,6 @@
       "profesion": "Peletería",
       "calidad": "uncommon",
       "personajes": [
-        "Aelah Ventocaso",
         "Manelhon Gargon"
       ]
     },
@@ -13662,7 +13334,6 @@
       "profesion": "Peletería",
       "calidad": "uncommon",
       "personajes": [
-        "Aelah Ventocaso",
         "Breezy Reaver",
         "Correncueros Pepelchorra",
         "Edoras Duskranger",
@@ -13679,7 +13350,6 @@
       "profesion": "Peletería",
       "calidad": "uncommon",
       "personajes": [
-        "Aelah Ventocaso",
         "Aurelio Amador"
       ]
     },
@@ -13688,7 +13358,6 @@
       "profesion": "Peletería",
       "calidad": "uncommon",
       "personajes": [
-        "Aelah Ventocaso",
         "Correncueros Pepelchorra",
         "Kroketa Torreja",
         "Rosaleda Malaguista"
@@ -13699,7 +13368,6 @@
       "profesion": "Peletería",
       "calidad": "uncommon",
       "personajes": [
-        "Aelah Ventocaso",
         "Correncueros Pepelchorra",
         "Edoras Duskranger",
         "Ildaren Belisar",
@@ -13715,7 +13383,6 @@
       "profesion": "Peletería",
       "calidad": "uncommon",
       "personajes": [
-        "Aelah Ventocaso",
         "Correncueros Pepelchorra",
         "Edoras Duskranger",
         "Kroketa Torreja",
@@ -13729,7 +13396,6 @@
       "profesion": "Peletería",
       "calidad": "uncommon",
       "personajes": [
-        "Aelah Ventocaso",
         "Correncueros Pepelchorra",
         "Edoras Duskranger",
         "Ildaren Belisar",
@@ -13745,7 +13411,6 @@
       "profesion": "Peletería",
       "calidad": "uncommon",
       "personajes": [
-        "Aelah Ventocaso",
         "Correncueros Pepelchorra",
         "Edoras Duskranger",
         "Ildaren Belisar",
@@ -13762,7 +13427,6 @@
       "profesion": "Peletería",
       "calidad": "uncommon",
       "personajes": [
-        "Aelah Ventocaso",
         "Edoras Duskranger",
         "Ildaren Belisar",
         "Manelhon Gargon",
@@ -13775,7 +13439,6 @@
       "profesion": "Peletería",
       "calidad": "uncommon",
       "personajes": [
-        "Aelah Ventocaso",
         "Ildaren Belisar"
       ]
     },
@@ -13784,7 +13447,6 @@
       "profesion": "Peletería",
       "calidad": "uncommon",
       "personajes": [
-        "Aelah Ventocaso",
         "Correncueros Pepelchorra",
         "Edoras Duskranger",
         "Kroketa Torreja",
@@ -13831,7 +13493,6 @@
       "profesion": "Peletería",
       "calidad": "uncommon",
       "personajes": [
-        "Aelah Ventocaso",
         "Correncueros Pepelchorra",
         "Edoras Duskranger",
         "Ildaren Belisar",
@@ -13872,7 +13533,6 @@
       "profesion": "Peletería",
       "calidad": "uncommon",
       "personajes": [
-        "Aelah Ventocaso",
         "Correncueros Pepelchorra",
         "Edoras Duskranger",
         "Kroketa Torreja",
@@ -13886,7 +13546,6 @@
       "profesion": "Peletería",
       "calidad": "uncommon",
       "personajes": [
-        "Aelah Ventocaso",
         "Correncueros Pepelchorra",
         "Edoras Duskranger",
         "Kroketa Torreja",
@@ -13900,7 +13559,6 @@
       "profesion": "Peletería",
       "calidad": "uncommon",
       "personajes": [
-        "Aelah Ventocaso",
         "Correncueros Pepelchorra"
       ]
     },
@@ -13909,7 +13567,6 @@
       "profesion": "Peletería",
       "calidad": "uncommon",
       "personajes": [
-        "Aelah Ventocaso",
         "Correncueros Pepelchorra",
         "Edoras Duskranger",
         "Ildaren Belisar",
@@ -13924,7 +13581,6 @@
       "profesion": "Peletería",
       "calidad": "uncommon",
       "personajes": [
-        "Aelah Ventocaso",
         "Correncueros Pepelchorra"
       ]
     },
@@ -13933,7 +13589,6 @@
       "profesion": "Peletería",
       "calidad": "uncommon",
       "personajes": [
-        "Aelah Ventocaso",
         "Kroketa Torreja"
       ]
     },
@@ -13942,7 +13597,6 @@
       "profesion": "Peletería",
       "calidad": "uncommon",
       "personajes": [
-        "Aelah Ventocaso",
         "Aurelio Amador",
         "Correncueros Pepelchorra",
         "Edoras Duskranger",
@@ -13959,7 +13613,6 @@
       "profesion": "Peletería",
       "calidad": "uncommon",
       "personajes": [
-        "Aelah Ventocaso",
         "Correncueros Pepelchorra",
         "Edoras Duskranger",
         "Kroketa Torreja",
@@ -13973,7 +13626,6 @@
       "profesion": "Peletería",
       "calidad": "uncommon",
       "personajes": [
-        "Aelah Ventocaso",
         "Breezy Reaver",
         "Correncueros Pepelchorra",
         "Edoras Duskranger",
@@ -13994,7 +13646,6 @@
       "profesion": "Peletería",
       "calidad": "common",
       "personajes": [
-        "Aelah Ventocaso",
         "Aurelio Amador",
         "Breezy Reaver",
         "Correncueros Pepelchorra",
@@ -14017,7 +13668,6 @@
       "profesion": "Peletería",
       "calidad": "common",
       "personajes": [
-        "Aelah Ventocaso",
         "Aurelio Amador",
         "Breezy Reaver",
         "Correncueros Pepelchorra",
@@ -14040,7 +13690,6 @@
       "profesion": "Peletería",
       "calidad": "common",
       "personajes": [
-        "Aelah Ventocaso",
         "Aurelio Amador",
         "Breezy Reaver",
         "Correncueros Pepelchorra",
@@ -14063,7 +13712,6 @@
       "profesion": "Peletería",
       "calidad": "uncommon",
       "personajes": [
-        "Aelah Ventocaso",
         "Aurelio Amador",
         "Breezy Reaver",
         "Correncueros Pepelchorra",
@@ -14086,7 +13734,6 @@
       "profesion": "Peletería",
       "calidad": "uncommon",
       "personajes": [
-        "Aelah Ventocaso",
         "Aurelio Amador",
         "Breezy Reaver",
         "Correncueros Pepelchorra",
@@ -14109,7 +13756,6 @@
       "profesion": "Peletería",
       "calidad": "common",
       "personajes": [
-        "Aelah Ventocaso",
         "Aurelio Amador",
         "Correncueros Pepelchorra",
         "Edoras Duskranger",
@@ -14123,19 +13769,10 @@
       ]
     },
     {
-      "nombre": "Heavy Earthen Gloves",
-      "profesion": "Peletería",
-      "calidad": "uncommon",
-      "personajes": [
-        "Aelah Ventocaso"
-      ]
-    },
-    {
       "nombre": "Heavy Leather",
       "profesion": "Peletería",
       "calidad": "common",
       "personajes": [
-        "Aelah Ventocaso",
         "Aurelio Amador",
         "Correncueros Pepelchorra",
         "Edoras Duskranger",
@@ -14153,7 +13790,6 @@
       "profesion": "Peletería",
       "calidad": "uncommon",
       "personajes": [
-        "Aelah Ventocaso",
         "Correncueros Pepelchorra",
         "Edoras Duskranger",
         "Kroketa Torreja",
@@ -14167,7 +13803,6 @@
       "profesion": "Peletería",
       "calidad": "common",
       "personajes": [
-        "Aelah Ventocaso",
         "Correncueros Pepelchorra",
         "Ildaren Belisar",
         "Kroketa Torreja",
@@ -14180,7 +13815,6 @@
       "profesion": "Peletería",
       "calidad": "uncommon",
       "personajes": [
-        "Aelah Ventocaso",
         "Correncueros Pepelchorra",
         "Edoras Duskranger",
         "Kroketa Torreja",
@@ -14237,7 +13871,6 @@
       "profesion": "Peletería",
       "calidad": "uncommon",
       "personajes": [
-        "Aelah Ventocaso",
         "Aurelio Amador",
         "Manelhon Gargon",
         "Palmira Natblida"
@@ -14248,7 +13881,6 @@
       "profesion": "Peletería",
       "calidad": "uncommon",
       "personajes": [
-        "Aelah Ventocaso",
         "Correncueros Pepelchorra",
         "Edoras Duskranger",
         "Kroketa Torreja",
@@ -14264,7 +13896,6 @@
       "profesion": "Peletería",
       "calidad": "uncommon",
       "personajes": [
-        "Aelah Ventocaso",
         "Aurelio Amador",
         "Correncueros Pepelchorra",
         "Edoras Duskranger",
@@ -14280,7 +13911,6 @@
       "profesion": "Peletería",
       "calidad": "uncommon",
       "personajes": [
-        "Aelah Ventocaso",
         "Palmira Natblida",
         "Rosaleda Malaguista"
       ]
@@ -14290,7 +13920,6 @@
       "profesion": "Peletería",
       "calidad": "uncommon",
       "personajes": [
-        "Aelah Ventocaso",
         "Aurelio Amador",
         "Correncueros Pepelchorra",
         "Edoras Duskranger",
@@ -14315,7 +13944,6 @@
       "profesion": "Peletería",
       "calidad": "common",
       "personajes": [
-        "Aelah Ventocaso",
         "Aurelio Amador",
         "Breezy Reaver",
         "Correncueros Pepelchorra",
@@ -14338,7 +13966,6 @@
       "profesion": "Peletería",
       "calidad": "common",
       "personajes": [
-        "Aelah Ventocaso",
         "Aurelio Amador",
         "Breezy Reaver",
         "Correncueros Pepelchorra",
@@ -14361,7 +13988,6 @@
       "profesion": "Peletería",
       "calidad": "uncommon",
       "personajes": [
-        "Aelah Ventocaso",
         "Breezy Reaver",
         "Correncueros Pepelchorra",
         "Edoras Duskranger",
@@ -14380,7 +14006,6 @@
       "profesion": "Peletería",
       "calidad": "uncommon",
       "personajes": [
-        "Aelah Ventocaso",
         "Aurelio Amador",
         "Correncueros Pepelchorra",
         "Edoras Duskranger",
@@ -14398,7 +14023,6 @@
       "profesion": "Peletería",
       "calidad": "common",
       "personajes": [
-        "Aelah Ventocaso",
         "Breezy Reaver",
         "Correncueros Pepelchorra",
         "Edoras Duskranger",
@@ -14419,7 +14043,6 @@
       "profesion": "Peletería",
       "calidad": "common",
       "personajes": [
-        "Aelah Ventocaso",
         "Edoras Duskranger",
         "Ildaren Belisar",
         "Kroketa Torreja",
@@ -14441,7 +14064,6 @@
       "profesion": "Peletería",
       "calidad": "common",
       "personajes": [
-        "Aelah Ventocaso",
         "Aurelio Amador",
         "Correncueros Pepelchorra",
         "Edoras Duskranger",
@@ -14458,7 +14080,6 @@
       "profesion": "Peletería",
       "calidad": "common",
       "personajes": [
-        "Aelah Ventocaso",
         "Aurelio Amador",
         "Correncueros Pepelchorra",
         "Edoras Duskranger",
@@ -14476,7 +14097,6 @@
       "profesion": "Peletería",
       "calidad": "rare",
       "personajes": [
-        "Aelah Ventocaso",
         "Correncueros Pepelchorra",
         "Edoras Duskranger",
         "Kroketa Torreja",
@@ -14526,7 +14146,6 @@
       "profesion": "Peletería",
       "calidad": "rare",
       "personajes": [
-        "Aelah Ventocaso",
         "Breezy Reaver",
         "Correncueros Pepelchorra",
         "Edoras Duskranger",
@@ -14545,7 +14164,6 @@
       "profesion": "Peletería",
       "calidad": "uncommon",
       "personajes": [
-        "Aelah Ventocaso",
         "Edoras Duskranger",
         "Kroketa Torreja",
         "Manelhon Gargon",
@@ -14557,7 +14175,6 @@
       "profesion": "Peletería",
       "calidad": "uncommon",
       "personajes": [
-        "Aelah Ventocaso",
         "Edoras Duskranger",
         "Ildaren Belisar",
         "Kroketa Torreja"
@@ -14580,7 +14197,6 @@
       "profesion": "Peletería",
       "calidad": "uncommon",
       "personajes": [
-        "Aelah Ventocaso",
         "Aurelio Amador",
         "Edoras Duskranger",
         "Ildaren Belisar",
@@ -14593,7 +14209,6 @@
       "profesion": "Peletería",
       "calidad": "rare",
       "personajes": [
-        "Aelah Ventocaso",
         "Breezy Reaver",
         "Correncueros Pepelchorra",
         "Edoras Duskranger",
@@ -14612,7 +14227,6 @@
       "profesion": "Peletería",
       "calidad": "uncommon",
       "personajes": [
-        "Aelah Ventocaso",
         "Correncueros Pepelchorra",
         "Edoras Duskranger",
         "Ildaren Belisar",
@@ -14628,7 +14242,6 @@
       "profesion": "Peletería",
       "calidad": "uncommon",
       "personajes": [
-        "Aelah Ventocaso",
         "Correncueros Pepelchorra",
         "Edoras Duskranger",
         "Ildaren Belisar",
@@ -14661,7 +14274,6 @@
       "profesion": "Peletería",
       "calidad": "uncommon",
       "personajes": [
-        "Aelah Ventocaso",
         "Aurelio Amador",
         "Edoras Duskranger",
         "Ildaren Belisar",
@@ -14684,7 +14296,6 @@
       "profesion": "Peletería",
       "calidad": "uncommon",
       "personajes": [
-        "Aelah Ventocaso",
         "Aurelio Amador",
         "Correncueros Pepelchorra",
         "Edoras Duskranger",
@@ -14701,7 +14312,6 @@
       "profesion": "Peletería",
       "calidad": "uncommon",
       "personajes": [
-        "Aelah Ventocaso",
         "Aurelio Amador",
         "Edoras Duskranger",
         "Ildaren Belisar",
@@ -14717,7 +14327,6 @@
       "profesion": "Peletería",
       "calidad": "uncommon",
       "personajes": [
-        "Aelah Ventocaso",
         "Edoras Duskranger",
         "Ildaren Belisar",
         "Kroketa Torreja",
@@ -14730,7 +14339,6 @@
       "profesion": "Peletería",
       "calidad": "uncommon",
       "personajes": [
-        "Aelah Ventocaso",
         "Aurelio Amador",
         "Correncueros Pepelchorra",
         "Edoras Duskranger",
@@ -14747,7 +14355,6 @@
       "profesion": "Peletería",
       "calidad": "uncommon",
       "personajes": [
-        "Aelah Ventocaso",
         "Correncueros Pepelchorra",
         "Edoras Duskranger",
         "Kroketa Torreja",
@@ -14769,7 +14376,6 @@
       "profesion": "Peletería",
       "calidad": "rare",
       "personajes": [
-        "Aelah Ventocaso",
         "Correncueros Pepelchorra",
         "Edoras Duskranger",
         "Kroketa Torreja",
@@ -14800,7 +14406,6 @@
       "profesion": "Peletería",
       "calidad": "uncommon",
       "personajes": [
-        "Aelah Ventocaso",
         "Correncueros Pepelchorra",
         "Edoras Duskranger",
         "Kroketa Torreja",
@@ -14823,7 +14428,6 @@
       "profesion": "Peletería",
       "calidad": "common",
       "personajes": [
-        "Aelah Ventocaso",
         "Aurelio Amador",
         "Edoras Duskranger",
         "Ildaren Belisar",
@@ -14837,7 +14441,6 @@
       "profesion": "Peletería",
       "calidad": "common",
       "personajes": [
-        "Aelah Ventocaso",
         "Aurelio Amador",
         "Edoras Duskranger",
         "Ildaren Belisar",
@@ -14851,7 +14454,6 @@
       "profesion": "Peletería",
       "calidad": "uncommon",
       "personajes": [
-        "Aelah Ventocaso",
         "Palmira Natblida"
       ]
     },
@@ -14905,7 +14507,6 @@
       "profesion": "Peletería",
       "calidad": "rare",
       "personajes": [
-        "Aelah Ventocaso",
         "Correncueros Pepelchorra",
         "Edoras Duskranger",
         "Kroketa Torreja",
@@ -14936,7 +14537,6 @@
       "profesion": "Peletería",
       "calidad": "rare",
       "personajes": [
-        "Aelah Ventocaso",
         "Aurelio Amador",
         "Correncueros Pepelchorra",
         "Edoras Duskranger",
@@ -14978,7 +14578,6 @@
       "profesion": "Peletería",
       "calidad": "rare",
       "personajes": [
-        "Aelah Ventocaso",
         "Correncueros Pepelchorra",
         "Edoras Duskranger",
         "Kroketa Torreja",
@@ -15000,7 +14599,6 @@
       "profesion": "Peletería",
       "calidad": "rare",
       "personajes": [
-        "Aelah Ventocaso",
         "Aurelio Amador",
         "Manelhon Gargon"
       ]
@@ -15028,7 +14626,6 @@
       "profesion": "Peletería",
       "calidad": "common",
       "personajes": [
-        "Aelah Ventocaso",
         "Breezy Reaver",
         "Correncueros Pepelchorra",
         "Edoras Duskranger",
@@ -15050,7 +14647,6 @@
       "profesion": "Peletería",
       "calidad": "rare",
       "personajes": [
-        "Aelah Ventocaso",
         "Correncueros Pepelchorra",
         "Edoras Duskranger",
         "Ildaren Belisar",
@@ -15083,19 +14679,10 @@
       "profesion": "Peletería",
       "calidad": "rare",
       "personajes": [
-        "Aelah Ventocaso",
         "Ildaren Belisar",
         "Palmira Natblida",
         "Rosaleda Malaguista",
         "Tankesito Khrih"
-      ]
-    },
-    {
-      "nombre": "Stormrider's Leather Pants",
-      "profesion": "Peletería",
-      "calidad": "rare",
-      "personajes": [
-        "Aelah Ventocaso"
       ]
     },
     {
@@ -15144,7 +14731,6 @@
       "profesion": "Peletería",
       "calidad": "common",
       "personajes": [
-        "Aelah Ventocaso",
         "Correncueros Pepelchorra"
       ]
     },
@@ -15153,7 +14739,6 @@
       "profesion": "Peletería",
       "calidad": "common",
       "personajes": [
-        "Aelah Ventocaso",
         "Aurelio Amador",
         "Correncueros Pepelchorra",
         "Edoras Duskranger",
@@ -15170,7 +14755,6 @@
       "profesion": "Peletería",
       "calidad": "common",
       "personajes": [
-        "Aelah Ventocaso",
         "Aurelio Amador",
         "Correncueros Pepelchorra",
         "Edoras Duskranger",
@@ -15187,7 +14771,6 @@
       "profesion": "Peletería",
       "calidad": "uncommon",
       "personajes": [
-        "Aelah Ventocaso",
         "Correncueros Pepelchorra",
         "Edoras Duskranger",
         "Kroketa Torreja",
@@ -15201,7 +14784,6 @@
       "profesion": "Peletería",
       "calidad": "uncommon",
       "personajes": [
-        "Aelah Ventocaso",
         "Correncueros Pepelchorra",
         "Ildaren Belisar",
         "Kroketa Torreja",
@@ -15250,7 +14832,6 @@
       "profesion": "Peletería",
       "calidad": "rare",
       "personajes": [
-        "Aelah Ventocaso",
         "Edoras Duskranger",
         "Rosaleda Malaguista"
       ]
@@ -15329,7 +14910,6 @@
       "profesion": "Peletería",
       "calidad": "uncommon",
       "personajes": [
-        "Aelah Ventocaso",
         "Correncueros Pepelchorra",
         "Edoras Duskranger",
         "Kroketa Torreja",
@@ -15344,7 +14924,6 @@
       "profesion": "Peletería",
       "calidad": "rare",
       "personajes": [
-        "Aelah Ventocaso",
         "Aurelio Amador",
         "Correncueros Pepelchorra",
         "Edoras Duskranger",
@@ -15359,7 +14938,6 @@
       "profesion": "Peletería",
       "calidad": "rare",
       "personajes": [
-        "Aelah Ventocaso",
         "Aurelio Amador"
       ]
     },
@@ -15368,16 +14946,7 @@
       "profesion": "Peletería",
       "calidad": "rare",
       "personajes": [
-        "Aelah Ventocaso",
         "Manelhon Gargon"
-      ]
-    },
-    {
-      "nombre": "Trapper's Leather Pants",
-      "profesion": "Peletería",
-      "calidad": "rare",
-      "personajes": [
-        "Aelah Ventocaso"
       ]
     },
     {
@@ -15385,7 +14954,6 @@
       "profesion": "Peletería",
       "calidad": "uncommon",
       "personajes": [
-        "Aelah Ventocaso",
         "Correncueros Pepelchorra",
         "Edoras Duskranger",
         "Kroketa Torreja",
@@ -15399,7 +14967,6 @@
       "profesion": "Peletería",
       "calidad": "uncommon",
       "personajes": [
-        "Aelah Ventocaso",
         "Correncueros Pepelchorra",
         "Edoras Duskranger",
         "Ildaren Belisar",
@@ -15428,7 +14995,6 @@
       "profesion": "Peletería",
       "calidad": "uncommon",
       "personajes": [
-        "Aelah Ventocaso",
         "Edoras Duskranger",
         "Kroketa Torreja",
         "Manelhon Gargon",
@@ -15441,7 +15007,6 @@
       "profesion": "Peletería",
       "calidad": "uncommon",
       "personajes": [
-        "Aelah Ventocaso",
         "Edoras Duskranger",
         "Kroketa Torreja",
         "Manelhon Gargon",
@@ -15454,7 +15019,6 @@
       "profesion": "Peletería",
       "calidad": "rare",
       "personajes": [
-        "Aelah Ventocaso",
         "Correncueros Pepelchorra",
         "Edoras Duskranger",
         "Ildaren Belisar",
@@ -15462,22 +15026,6 @@
         "Manelhon Gargon",
         "Palmira Natblida",
         "Tankesito Khrih"
-      ]
-    },
-    {
-      "nombre": "Warden's Leather Boots",
-      "profesion": "Peletería",
-      "calidad": "rare",
-      "personajes": [
-        "Aelah Ventocaso"
-      ]
-    },
-    {
-      "nombre": "Warden's Leather Bracers",
-      "profesion": "Peletería",
-      "calidad": "rare",
-      "personajes": [
-        "Aelah Ventocaso"
       ]
     },
     {
@@ -15492,28 +15040,11 @@
       ]
     },
     {
-      "nombre": "Warden's Leather Gloves",
-      "profesion": "Peletería",
-      "calidad": "rare",
-      "personajes": [
-        "Aelah Ventocaso"
-      ]
-    },
-    {
       "nombre": "Warden's Leather Shoes",
       "profesion": "Peletería",
       "calidad": "rare",
       "personajes": [
-        "Aelah Ventocaso",
         "Ildaren Belisar"
-      ]
-    },
-    {
-      "nombre": "Warden's Leather Shoulders",
-      "profesion": "Peletería",
-      "calidad": "rare",
-      "personajes": [
-        "Aelah Ventocaso"
       ]
     },
     {
@@ -15521,7 +15052,6 @@
       "profesion": "Peletería",
       "calidad": "uncommon",
       "personajes": [
-        "Aelah Ventocaso",
         "Kroketa Torreja"
       ]
     },
@@ -15549,7 +15079,6 @@
       "profesion": "Peletería",
       "calidad": "uncommon",
       "personajes": [
-        "Aelah Ventocaso",
         "Aurelio Amador",
         "Edoras Duskranger",
         "Ildaren Belisar",
@@ -15664,14 +15193,6 @@
       ]
     },
     {
-      "nombre": "Wisdom's Leather Helm",
-      "profesion": "Peletería",
-      "calidad": "rare",
-      "personajes": [
-        "Aelah Ventocaso"
-      ]
-    },
-    {
       "nombre": "Wisdom's Leather Hood",
       "profesion": "Peletería",
       "calidad": "rare",
@@ -15693,7 +15214,6 @@
       "profesion": "Pesca",
       "calidad": "common",
       "personajes": [
-        "Aelah Ventocaso",
         "Aeloria Shadowsoul",
         "Archi Amnesia",
         "Arthas Yevon",
@@ -15730,7 +15250,6 @@
         "Rosaleda Malaguista",
         "Saint Peligroxa",
         "Samael Thallanor",
-        "Shiru Vangelist",
         "Sugar Papy",
         "Susanaoria Crimsonfury",
         "Tankesito Khrih",
@@ -15751,8 +15270,7 @@
         "Khyoraku Shunsui",
         "Manelhon Gargon",
         "Mosu Warryn",
-        "Palmira Natblida",
-        "Shiru Vangelist"
+        "Palmira Natblida"
       ]
     },
     {
@@ -15760,7 +15278,6 @@
       "profesion": "Pesca",
       "calidad": "common",
       "personajes": [
-        "Aelah Ventocaso",
         "Breezy Reaver",
         "Brujito Doteador",
         "Dio Hotmetal",
@@ -15854,7 +15371,6 @@
       "profesion": "Primeros auxilios",
       "calidad": "common",
       "personajes": [
-        "Aelah Ventocaso",
         "Archi Amnesia",
         "Arthas Yevon",
         "Bartolo Tololo",
@@ -15885,7 +15401,6 @@
         "Runa Ruina",
         "Samael Thallanor",
         "Señor Ollivander",
-        "Shiru Vangelist",
         "Srta Demente",
         "Sugar Papy",
         "Tankesito Khrih",
@@ -15910,7 +15425,6 @@
       "profesion": "Primeros auxilios",
       "calidad": "common",
       "personajes": [
-        "Aelah Ventocaso",
         "Aeloria Shadowsoul",
         "Archi Amnesia",
         "Arthas Yevon",
@@ -15957,7 +15471,6 @@
         "Runa Ruina",
         "Samael Thallanor",
         "Señor Ollivander",
-        "Shiru Vangelist",
         "Srta Demente",
         "Sugar Papy",
         "Susanaoria Crimsonfury",
@@ -15996,7 +15509,6 @@
       "profesion": "Primeros auxilios",
       "calidad": "common",
       "personajes": [
-        "Aelah Ventocaso",
         "Archi Amnesia",
         "Arthas Yevon",
         "Aurelio Amador",
@@ -16027,7 +15539,6 @@
         "Runa Ruina",
         "Samael Thallanor",
         "Señor Ollivander",
-        "Shiru Vangelist",
         "Srta Demente",
         "Sugar Papy",
         "Tankesito Khrih",
@@ -16039,7 +15550,6 @@
       "profesion": "Primeros auxilios",
       "calidad": "common",
       "personajes": [
-        "Aelah Ventocaso",
         "Archi Amnesia",
         "Arthas Yevon",
         "Aurelio Amador",
@@ -16083,7 +15593,6 @@
         "Runa Ruina",
         "Samael Thallanor",
         "Señor Ollivander",
-        "Shiru Vangelist",
         "Srta Demente",
         "Sugar Papy",
         "Susanaoria Crimsonfury",
@@ -16098,7 +15607,6 @@
       "profesion": "Primeros auxilios",
       "calidad": "common",
       "personajes": [
-        "Aelah Ventocaso",
         "Aurelio Amador",
         "Coloso Tempestad",
         "Dharkan Santos",
@@ -16149,7 +15657,6 @@
       "profesion": "Primeros auxilios",
       "calidad": "common",
       "personajes": [
-        "Aelah Ventocaso",
         "Archi Amnesia",
         "Arthas Yevon",
         "Aurelio Amador",
@@ -16177,7 +15684,6 @@
         "Mosu Warryn",
         "Palmira Natblida",
         "Runa Ruina",
-        "Shiru Vangelist",
         "Srta Demente",
         "Sugar Papy",
         "Tankesito Khrih",
@@ -16189,7 +15695,6 @@
       "profesion": "Primeros auxilios",
       "calidad": "common",
       "personajes": [
-        "Aelah Ventocaso",
         "Archi Amnesia",
         "Arthas Yevon",
         "Aurelio Amador",
@@ -16225,7 +15730,6 @@
         "Rosaleda Malaguista",
         "Runa Ruina",
         "Samael Thallanor",
-        "Shiru Vangelist",
         "Srta Demente",
         "Sugar Papy",
         "Tankesito Khrih",
@@ -16260,7 +15764,6 @@
       "profesion": "Primeros auxilios",
       "calidad": "common",
       "personajes": [
-        "Aelah Ventocaso",
         "Archi Amnesia",
         "Arthas Yevon",
         "Aurelio Amador",
@@ -16301,7 +15804,6 @@
         "Runa Ruina",
         "Samael Thallanor",
         "Señor Ollivander",
-        "Shiru Vangelist",
         "Srta Demente",
         "Sugar Papy",
         "Tankesito Khrih",
@@ -16315,7 +15817,6 @@
       "profesion": "Primeros auxilios",
       "calidad": "common",
       "personajes": [
-        "Aelah Ventocaso",
         "Aeloria Shadowsoul",
         "Archi Amnesia",
         "Arthas Yevon",
@@ -16365,7 +15866,6 @@
         "Saint Peligroxa",
         "Samael Thallanor",
         "Señor Ollivander",
-        "Shiru Vangelist",
         "Srta Demente",
         "Sugar Papy",
         "Susanaoria Crimsonfury",
@@ -16385,7 +15885,6 @@
       "profesion": "Primeros auxilios",
       "calidad": "common",
       "personajes": [
-        "Aelah Ventocaso",
         "Archi Amnesia",
         "Arthas Yevon",
         "Aurelio Amador",
@@ -16412,7 +15911,6 @@
         "Mosu Warryn",
         "Palmira Natblida",
         "Runa Ruina",
-        "Shiru Vangelist",
         "Srta Demente",
         "Sugar Papy",
         "Tankesito Khrih",
@@ -16440,7 +15938,6 @@
       "profesion": "Primeros auxilios",
       "calidad": "common",
       "personajes": [
-        "Aelah Ventocaso",
         "Aeloria Shadowsoul",
         "Archi Amnesia",
         "Arthas Yevon",
@@ -16485,7 +15982,6 @@
         "Runa Ruina",
         "Samael Thallanor",
         "Señor Ollivander",
-        "Shiru Vangelist",
         "Srta Demente",
         "Sugar Papy",
         "Takkaao Valengri",
@@ -16579,7 +16075,6 @@
       "profesion": "Primeros auxilios",
       "calidad": "common",
       "personajes": [
-        "Aelah Ventocaso",
         "Archi Amnesia",
         "Arthas Yevon",
         "Aurelio Amador",
@@ -16612,7 +16107,6 @@
         "Rosaleda Malaguista",
         "Runa Ruina",
         "Samael Thallanor",
-        "Shiru Vangelist",
         "Srta Demente",
         "Sugar Papy",
         "Tankesito Khrih",
@@ -16624,7 +16118,6 @@
       "profesion": "Primeros auxilios",
       "calidad": "common",
       "personajes": [
-        "Aelah Ventocaso",
         "Archi Amnesia",
         "Arthas Yevon",
         "Bartolo Tololo",
@@ -16654,7 +16147,6 @@
         "Runa Ruina",
         "Samael Thallanor",
         "Señor Ollivander",
-        "Shiru Vangelist",
         "Srta Demente",
         "Sugar Papy",
         "Tankesito Khrih",
@@ -16722,8 +16214,7 @@
       "calidad": "common",
       "personajes": [
         "Dum Bo",
-        "Runa Ruina",
-        "Shiru Vangelist"
+        "Runa Ruina"
       ]
     },
     {
@@ -16731,7 +16222,6 @@
       "profesion": "Primeros auxilios",
       "calidad": "common",
       "personajes": [
-        "Aelah Ventocaso",
         "Archi Amnesia",
         "Arthas Yevon",
         "Aurelio Amador",
@@ -16768,7 +16258,6 @@
         "Runa Ruina",
         "Samael Thallanor",
         "Señor Ollivander",
-        "Shiru Vangelist",
         "Srta Demente",
         "Sugar Papy",
         "Tankesito Khrih",
@@ -16782,7 +16271,6 @@
       "profesion": "Primeros auxilios",
       "calidad": "common",
       "personajes": [
-        "Aelah Ventocaso",
         "Archi Amnesia",
         "Arthas Yevon",
         "Aurelio Amador",
@@ -16814,7 +16302,6 @@
         "Rosaleda Malaguista",
         "Runa Ruina",
         "Samael Thallanor",
-        "Shiru Vangelist",
         "Srta Demente",
         "Sugar Papy",
         "Tankesito Khrih",
@@ -16868,7 +16355,6 @@
         "Kadeharz Apsus",
         "Rhyomen Sukuna",
         "Señor Ollivander",
-        "Shiru Vangelist",
         "Vichyssoise Velon"
       ]
     },
@@ -16904,7 +16390,6 @@
         "Nimassus Pater",
         "Rhyomen Sukuna",
         "Señor Ollivander",
-        "Shiru Vangelist",
         "Vichyssoise Velon"
       ]
     },
@@ -16922,7 +16407,6 @@
         "Nimassus Pater",
         "Rhyomen Sukuna",
         "Señor Ollivander",
-        "Shiru Vangelist",
         "Vichyssoise Velon"
       ]
     },
@@ -16940,7 +16424,6 @@
         "Nimassus Pater",
         "Rhyomen Sukuna",
         "Señor Ollivander",
-        "Shiru Vangelist",
         "Vichyssoise Velon"
       ]
     },
@@ -16960,7 +16443,6 @@
         "Rhyomen Sukuna",
         "Saint Peligroxa",
         "Señor Ollivander",
-        "Shiru Vangelist",
         "Vaporeta Pizpireta",
         "Vichyssoise Velon"
       ]
@@ -17003,7 +16485,6 @@
         "Finn Felagund",
         "Kadeharz Apsus",
         "Señor Ollivander",
-        "Shiru Vangelist",
         "Vichyssoise Velon"
       ]
     },
@@ -17020,7 +16501,6 @@
         "Nimassus Pater",
         "Rhyomen Sukuna",
         "Señor Ollivander",
-        "Shiru Vangelist",
         "Vichyssoise Velon"
       ]
     },
@@ -17036,7 +16516,6 @@
         "Kadeharz Apsus",
         "Rhyomen Sukuna",
         "Señor Ollivander",
-        "Shiru Vangelist",
         "Vichyssoise Velon"
       ]
     },
@@ -17053,7 +16532,6 @@
         "Nimassus Pater",
         "Rhyomen Sukuna",
         "Señor Ollivander",
-        "Shiru Vangelist",
         "Vichyssoise Velon"
       ]
     },
@@ -17069,7 +16547,6 @@
         "Kadeharz Apsus",
         "Nimassus Pater",
         "Señor Ollivander",
-        "Shiru Vangelist",
         "Vichyssoise Velon"
       ]
     },
@@ -17084,7 +16561,6 @@
         "Finn Felagund",
         "Kadeharz Apsus",
         "Señor Ollivander",
-        "Shiru Vangelist",
         "Vichyssoise Velon"
       ]
     },
@@ -17101,7 +16577,6 @@
         "Nimassus Pater",
         "Rhyomen Sukuna",
         "Señor Ollivander",
-        "Shiru Vangelist",
         "Vichyssoise Velon"
       ]
     },
@@ -17129,7 +16604,6 @@
         "Nimassus Pater",
         "Rhyomen Sukuna",
         "Señor Ollivander",
-        "Shiru Vangelist",
         "Vichyssoise Velon"
       ]
     },
@@ -17138,7 +16612,6 @@
       "profesion": "Sastrería",
       "calidad": "common",
       "personajes": [
-        "Shiru Vangelist",
         "Vichyssoise Velon"
       ]
     },
@@ -17167,7 +16640,6 @@
         "Rhyomen Sukuna",
         "Saint Peligroxa",
         "Señor Ollivander",
-        "Shiru Vangelist",
         "Vaporeta Pizpireta",
         "Vichyssoise Velon"
       ]
@@ -17179,7 +16651,6 @@
       "personajes": [
         "Blind Minds",
         "Dum Bo",
-        "Shiru Vangelist",
         "Vichyssoise Velon"
       ]
     },
@@ -17193,7 +16664,6 @@
         "Dum Bo",
         "Finn Felagund",
         "Kadeharz Apsus",
-        "Shiru Vangelist",
         "Vichyssoise Velon"
       ]
     },
@@ -17216,7 +16686,6 @@
         "Rhyomen Sukuna",
         "Saint Peligroxa",
         "Señor Ollivander",
-        "Shiru Vangelist",
         "Susanaoria Crimsonfury",
         "Thundrik Volgrim",
         "Vaporeta Pizpireta",
@@ -17237,7 +16706,6 @@
         "Nimassus Pater",
         "Rhyomen Sukuna",
         "Señor Ollivander",
-        "Shiru Vangelist",
         "Vichyssoise Velon"
       ]
     },
@@ -17254,7 +16722,6 @@
         "Nimassus Pater",
         "Rhyomen Sukuna",
         "Señor Ollivander",
-        "Shiru Vangelist",
         "Vichyssoise Velon"
       ]
     },
@@ -17274,7 +16741,6 @@
         "Rhyomen Sukuna",
         "Saint Peligroxa",
         "Señor Ollivander",
-        "Shiru Vangelist",
         "Vichyssoise Velon"
       ]
     },
@@ -17294,7 +16760,6 @@
         "Rhyomen Sukuna",
         "Saint Peligroxa",
         "Señor Ollivander",
-        "Shiru Vangelist",
         "Vaporeta Pizpireta",
         "Vichyssoise Velon"
       ]
@@ -17305,8 +16770,7 @@
       "calidad": "uncommon",
       "personajes": [
         "Dum Bo",
-        "Señor Ollivander",
-        "Shiru Vangelist"
+        "Señor Ollivander"
       ]
     },
     {
@@ -17376,7 +16840,6 @@
         "Rhyomen Sukuna",
         "Saint Peligroxa",
         "Señor Ollivander",
-        "Shiru Vangelist",
         "Vaporeta Pizpireta",
         "Vichyssoise Velon"
       ]
@@ -17396,7 +16859,6 @@
         "Rhyomen Sukuna",
         "Saint Peligroxa",
         "Señor Ollivander",
-        "Shiru Vangelist",
         "Vaporeta Pizpireta",
         "Vichyssoise Velon"
       ]
@@ -17420,7 +16882,6 @@
         "Rhyomen Sukuna",
         "Saint Peligroxa",
         "Señor Ollivander",
-        "Shiru Vangelist",
         "Susanaoria Crimsonfury",
         "Thundrik Volgrim",
         "Vaporeta Pizpireta",
@@ -17441,7 +16902,6 @@
         "Rhyomen Sukuna",
         "Saint Peligroxa",
         "Señor Ollivander",
-        "Shiru Vangelist",
         "Vaporeta Pizpireta",
         "Vichyssoise Velon"
       ]
@@ -17457,7 +16917,6 @@
         "Finn Felagund",
         "Kadeharz Apsus",
         "Señor Ollivander",
-        "Shiru Vangelist",
         "Vichyssoise Velon"
       ]
     },
@@ -17480,7 +16939,6 @@
         "Finn Felagund",
         "Kadeharz Apsus",
         "Señor Ollivander",
-        "Shiru Vangelist",
         "Vichyssoise Velon"
       ]
     },
@@ -17527,7 +16985,6 @@
         "Kadeharz Apsus",
         "Rhyomen Sukuna",
         "Señor Ollivander",
-        "Shiru Vangelist",
         "Vichyssoise Velon"
       ]
     },
@@ -17539,7 +16996,6 @@
         "Bartolo Tololo",
         "Dum Bo",
         "Finn Felagund",
-        "Shiru Vangelist",
         "Vichyssoise Velon"
       ]
     },
@@ -17555,7 +17011,6 @@
         "Kadeharz Apsus",
         "Nimassus Pater",
         "Señor Ollivander",
-        "Shiru Vangelist",
         "Vichyssoise Velon"
       ]
     },
@@ -17572,7 +17027,6 @@
         "Nimassus Pater",
         "Rhyomen Sukuna",
         "Señor Ollivander",
-        "Shiru Vangelist",
         "Vichyssoise Velon"
       ]
     },
@@ -17586,7 +17040,6 @@
         "Dum Bo",
         "Finn Felagund",
         "Kadeharz Apsus",
-        "Shiru Vangelist",
         "Vichyssoise Velon"
       ]
     },
@@ -17596,8 +17049,7 @@
       "calidad": "uncommon",
       "personajes": [
         "Dum Bo",
-        "Nimassus Pater",
-        "Shiru Vangelist"
+        "Nimassus Pater"
       ]
     },
     {
@@ -17614,7 +17066,6 @@
         "Nimassus Pater",
         "Rhyomen Sukuna",
         "Señor Ollivander",
-        "Shiru Vangelist",
         "Vichyssoise Velon"
       ]
     },
@@ -17643,7 +17094,6 @@
         "Rhyomen Sukuna",
         "Saint Peligroxa",
         "Señor Ollivander",
-        "Shiru Vangelist",
         "Vichyssoise Velon"
       ]
     },
@@ -17659,7 +17109,6 @@
         "Kadeharz Apsus",
         "Nimassus Pater",
         "Señor Ollivander",
-        "Shiru Vangelist",
         "Vichyssoise Velon"
       ]
     },
@@ -17674,7 +17123,6 @@
         "Finn Felagund",
         "Kadeharz Apsus",
         "Señor Ollivander",
-        "Shiru Vangelist",
         "Vichyssoise Velon"
       ]
     },
@@ -17689,7 +17137,6 @@
         "Finn Felagund",
         "Kadeharz Apsus",
         "Señor Ollivander",
-        "Shiru Vangelist",
         "Vichyssoise Velon"
       ]
     },
@@ -17731,7 +17178,6 @@
         "Kadeharz Apsus",
         "Rhyomen Sukuna",
         "Señor Ollivander",
-        "Shiru Vangelist",
         "Vichyssoise Velon"
       ]
     },
@@ -17809,7 +17255,6 @@
         "Kadeharz Apsus",
         "Nimassus Pater",
         "Rhyomen Sukuna",
-        "Shiru Vangelist",
         "Vichyssoise Velon"
       ]
     },
@@ -17829,7 +17274,6 @@
         "Bartolo Tololo",
         "Dum Bo",
         "Finn Felagund",
-        "Shiru Vangelist",
         "Vichyssoise Velon"
       ]
     },
@@ -17850,7 +17294,6 @@
         "Rhyomen Sukuna",
         "Saint Peligroxa",
         "Señor Ollivander",
-        "Shiru Vangelist",
         "Susanaoria Crimsonfury",
         "Vaporeta Pizpireta",
         "Vichyssoise Velon"
@@ -17937,7 +17380,6 @@
         "Dum Bo",
         "Kadeharz Apsus",
         "Señor Ollivander",
-        "Shiru Vangelist",
         "Vichyssoise Velon"
       ]
     },
@@ -17947,8 +17389,7 @@
       "calidad": "rare",
       "personajes": [
         "Dum Bo",
-        "Kadeharz Apsus",
-        "Shiru Vangelist"
+        "Kadeharz Apsus"
       ]
     },
     {
@@ -18112,7 +17553,6 @@
         "Kadeharz Apsus",
         "Rhyomen Sukuna",
         "Señor Ollivander",
-        "Shiru Vangelist",
         "Vichyssoise Velon"
       ]
     },
@@ -18139,8 +17579,7 @@
       "calidad": "uncommon",
       "personajes": [
         "Dum Bo",
-        "Kadeharz Apsus",
-        "Shiru Vangelist"
+        "Kadeharz Apsus"
       ]
     },
     {
@@ -18160,8 +17599,7 @@
         "Bartolo Tololo",
         "Dum Bo",
         "Finn Felagund",
-        "Señor Ollivander",
-        "Shiru Vangelist"
+        "Señor Ollivander"
       ]
     },
     {
@@ -18184,7 +17622,6 @@
         "Dum Bo",
         "Kadeharz Apsus",
         "Señor Ollivander",
-        "Shiru Vangelist",
         "Vichyssoise Velon"
       ]
     },
@@ -18230,7 +17667,6 @@
         "Kadeharz Apsus",
         "Nimassus Pater",
         "Señor Ollivander",
-        "Shiru Vangelist",
         "Vichyssoise Velon"
       ]
     },
@@ -18249,7 +17685,6 @@
         "Rhyomen Sukuna",
         "Saint Peligroxa",
         "Señor Ollivander",
-        "Shiru Vangelist",
         "Vichyssoise Velon"
       ]
     },
@@ -18281,7 +17716,6 @@
         "Dum Bo",
         "Kadeharz Apsus",
         "Señor Ollivander",
-        "Shiru Vangelist",
         "Vichyssoise Velon"
       ]
     },
@@ -18309,7 +17743,6 @@
         "Rhyomen Sukuna",
         "Saint Peligroxa",
         "Señor Ollivander",
-        "Shiru Vangelist",
         "Vichyssoise Velon"
       ]
     },
@@ -18323,7 +17756,6 @@
         "Dum Bo",
         "Finn Felagund",
         "Kadeharz Apsus",
-        "Shiru Vangelist",
         "Vichyssoise Velon"
       ]
     },
@@ -18351,7 +17783,6 @@
         "Rhyomen Sukuna",
         "Saint Peligroxa",
         "Señor Ollivander",
-        "Shiru Vangelist",
         "Vaporeta Pizpireta",
         "Vichyssoise Velon"
       ]
@@ -18370,7 +17801,6 @@
         "Rhyomen Sukuna",
         "Saint Peligroxa",
         "Señor Ollivander",
-        "Shiru Vangelist",
         "Vaporeta Pizpireta",
         "Vichyssoise Velon"
       ]
@@ -18405,7 +17835,6 @@
         "Kadeharz Apsus",
         "Rhyomen Sukuna",
         "Señor Ollivander",
-        "Shiru Vangelist",
         "Vichyssoise Velon"
       ]
     },
@@ -18435,7 +17864,6 @@
         "Rhyomen Sukuna",
         "Saint Peligroxa",
         "Señor Ollivander",
-        "Shiru Vangelist",
         "Vichyssoise Velon"
       ]
     },
@@ -18464,7 +17892,6 @@
         "Rhyomen Sukuna",
         "Saint Peligroxa",
         "Señor Ollivander",
-        "Shiru Vangelist",
         "Vaporeta Pizpireta",
         "Vichyssoise Velon"
       ]
@@ -18485,7 +17912,6 @@
         "Rhyomen Sukuna",
         "Saint Peligroxa",
         "Señor Ollivander",
-        "Shiru Vangelist",
         "Thundrik Volgrim",
         "Vaporeta Pizpireta",
         "Vichyssoise Velon"
@@ -18516,7 +17942,6 @@
         "Rhyomen Sukuna",
         "Saint Peligroxa",
         "Señor Ollivander",
-        "Shiru Vangelist",
         "Vichyssoise Velon"
       ]
     },
@@ -18535,7 +17960,6 @@
         "Rhyomen Sukuna",
         "Saint Peligroxa",
         "Señor Ollivander",
-        "Shiru Vangelist",
         "Vichyssoise Velon"
       ]
     },
@@ -18554,8 +17978,7 @@
       "personajes": [
         "Dum Bo",
         "Finn Felagund",
-        "Señor Ollivander",
-        "Shiru Vangelist"
+        "Señor Ollivander"
       ]
     },
     {
@@ -18576,7 +17999,6 @@
       "personajes": [
         "Bartolo Tololo",
         "Dum Bo",
-        "Shiru Vangelist",
         "Vichyssoise Velon"
       ]
     },
@@ -18596,7 +18018,6 @@
         "Rhyomen Sukuna",
         "Saint Peligroxa",
         "Señor Ollivander",
-        "Shiru Vangelist",
         "Vichyssoise Velon"
       ]
     },
@@ -18619,7 +18040,6 @@
         "Rhyomen Sukuna",
         "Saint Peligroxa",
         "Señor Ollivander",
-        "Shiru Vangelist",
         "Susanaoria Crimsonfury",
         "Thundrik Volgrim",
         "Vaporeta Pizpireta",
@@ -18642,7 +18062,6 @@
         "Rhyomen Sukuna",
         "Saint Peligroxa",
         "Señor Ollivander",
-        "Shiru Vangelist",
         "Vaporeta Pizpireta",
         "Vichyssoise Velon"
       ]
@@ -18663,7 +18082,6 @@
         "Rhyomen Sukuna",
         "Saint Peligroxa",
         "Señor Ollivander",
-        "Shiru Vangelist",
         "Vaporeta Pizpireta",
         "Vichyssoise Velon"
       ]
@@ -18687,7 +18105,6 @@
         "Rhyomen Sukuna",
         "Saint Peligroxa",
         "Señor Ollivander",
-        "Shiru Vangelist",
         "Susanaoria Crimsonfury",
         "Thundrik Volgrim",
         "Vaporeta Pizpireta",
@@ -18709,7 +18126,6 @@
         "Kadeharz Apsus",
         "Nimassus Pater",
         "Rhyomen Sukuna",
-        "Shiru Vangelist",
         "Vichyssoise Velon"
       ]
     },
@@ -18726,7 +18142,6 @@
         "Kadeharz Apsus",
         "Rhyomen Sukuna",
         "Señor Ollivander",
-        "Shiru Vangelist",
         "Vichyssoise Velon"
       ]
     },
@@ -18752,7 +18167,6 @@
         "Nimassus Pater",
         "Rhyomen Sukuna",
         "Señor Ollivander",
-        "Shiru Vangelist",
         "Vichyssoise Velon"
       ]
     },
@@ -18820,7 +18234,6 @@
         "Rhyomen Sukuna",
         "Saint Peligroxa",
         "Señor Ollivander",
-        "Shiru Vangelist",
         "Thundrik Volgrim",
         "Vaporeta Pizpireta",
         "Vichyssoise Velon"
@@ -18841,7 +18254,6 @@
         "Rhyomen Sukuna",
         "Saint Peligroxa",
         "Señor Ollivander",
-        "Shiru Vangelist",
         "Thundrik Volgrim",
         "Vaporeta Pizpireta",
         "Vichyssoise Velon"
@@ -18859,7 +18271,6 @@
         "Kadeharz Apsus",
         "Nimassus Pater",
         "Señor Ollivander",
-        "Shiru Vangelist",
         "Vichyssoise Velon"
       ]
     },
@@ -18887,7 +18298,6 @@
         "Kadeharz Apsus",
         "Rhyomen Sukuna",
         "Señor Ollivander",
-        "Shiru Vangelist",
         "Vichyssoise Velon"
       ]
     },
@@ -18924,7 +18334,6 @@
       "personajes": [
         "Bartolo Tololo",
         "Dum Bo",
-        "Shiru Vangelist",
         "Vichyssoise Velon"
       ]
     },
@@ -18975,7 +18384,6 @@
         "Finn Felagund",
         "Kadeharz Apsus",
         "Señor Ollivander",
-        "Shiru Vangelist",
         "Vichyssoise Velon"
       ]
     },
@@ -18990,7 +18398,6 @@
         "Kadeharz Apsus",
         "Nimassus Pater",
         "Rhyomen Sukuna",
-        "Shiru Vangelist",
         "Vichyssoise Velon"
       ]
     },
@@ -19018,7 +18425,6 @@
         "Rhyomen Sukuna",
         "Saint Peligroxa",
         "Señor Ollivander",
-        "Shiru Vangelist",
         "Vaporeta Pizpireta",
         "Vichyssoise Velon"
       ]
@@ -19045,7 +18451,6 @@
         "Nimassus Pater",
         "Rhyomen Sukuna",
         "Señor Ollivander",
-        "Shiru Vangelist",
         "Vichyssoise Velon"
       ]
     },
@@ -19066,8 +18471,7 @@
         "Bartolo Tololo",
         "Dum Bo",
         "Finn Felagund",
-        "Nimassus Pater",
-        "Shiru Vangelist"
+        "Nimassus Pater"
       ]
     },
     {
@@ -19085,8 +18489,7 @@
       "calidad": "uncommon",
       "personajes": [
         "Bartolo Tololo",
-        "Dum Bo",
-        "Shiru Vangelist"
+        "Dum Bo"
       ]
     },
     {
@@ -19112,7 +18515,6 @@
         "Kadeharz Apsus",
         "Rhyomen Sukuna",
         "Señor Ollivander",
-        "Shiru Vangelist",
         "Vichyssoise Velon"
       ]
     },
@@ -19137,7 +18539,6 @@
         "Finn Felagund",
         "Kadeharz Apsus",
         "Nimassus Pater",
-        "Shiru Vangelist",
         "Vichyssoise Velon"
       ]
     },
@@ -19166,7 +18567,6 @@
         "Rhyomen Sukuna",
         "Saint Peligroxa",
         "Señor Ollivander",
-        "Shiru Vangelist",
         "Susanaoria Crimsonfury",
         "Thundrik Volgrim",
         "Vaporeta Pizpireta",
@@ -19195,7 +18595,6 @@
         "Kadeharz Apsus",
         "Nimassus Pater",
         "Señor Ollivander",
-        "Shiru Vangelist",
         "Vichyssoise Velon"
       ]
     },
@@ -19249,7 +18648,6 @@
         "Nimassus Pater",
         "Rhyomen Sukuna",
         "Señor Ollivander",
-        "Shiru Vangelist",
         "Vichyssoise Velon"
       ]
     },
@@ -19299,7 +18697,8 @@
       "calidad": "uncommon",
       "personajes": [
         "Dum Bo",
-        "Finn Felagund"
+        "Finn Felagund",
+        "Nimassus Pater"
       ]
     },
     {
@@ -19318,7 +18717,6 @@
         "Dum Bo",
         "Finn Felagund",
         "Kadeharz Apsus",
-        "Shiru Vangelist",
         "Vichyssoise Velon"
       ]
     },
@@ -19384,52 +18782,12 @@
       ]
     },
     {
-      "nombre": "Shadoweave Boots",
-      "profesion": "Sastrería",
-      "calidad": "uncommon",
-      "personajes": [
-        "Shiru Vangelist"
-      ]
-    },
-    {
-      "nombre": "Shadoweave Gloves",
-      "profesion": "Sastrería",
-      "calidad": "uncommon",
-      "personajes": [
-        "Shiru Vangelist"
-      ]
-    },
-    {
       "nombre": "Shadoweave Mask",
       "profesion": "Sastrería",
       "calidad": "uncommon",
       "personajes": [
         "Dum Bo",
         "Vichyssoise Velon"
-      ]
-    },
-    {
-      "nombre": "Shadoweave Pants",
-      "profesion": "Sastrería",
-      "calidad": "uncommon",
-      "personajes": [
-        "Shiru Vangelist"
-      ]
-    },
-    {
-      "nombre": "Shadoweave Robe",
-      "profesion": "Sastrería",
-      "calidad": "uncommon",
-      "personajes": [
-        "Shiru Vangelist"
-      ]
-    },
-    {
-      "nombre": "Shadoweave Shoulders",
-      "profesion": "Sastrería",
-      "calidad": "uncommon",
-      "personajes": [
-        "Shiru Vangelist"
       ]
     },
     {
@@ -19445,7 +18803,6 @@
         "Kadeharz Apsus",
         "Rhyomen Sukuna",
         "Señor Ollivander",
-        "Shiru Vangelist",
         "Vichyssoise Velon"
       ]
     },
@@ -19468,7 +18825,6 @@
         "Finn Felagund",
         "Kadeharz Apsus",
         "Señor Ollivander",
-        "Shiru Vangelist",
         "Vichyssoise Velon"
       ]
     },
@@ -19486,7 +18842,6 @@
         "Rhyomen Sukuna",
         "Saint Peligroxa",
         "Señor Ollivander",
-        "Shiru Vangelist",
         "Vaporeta Pizpireta",
         "Vichyssoise Velon"
       ]
@@ -19506,7 +18861,6 @@
         "Rhyomen Sukuna",
         "Saint Peligroxa",
         "Señor Ollivander",
-        "Shiru Vangelist",
         "Susanaoria Crimsonfury",
         "Vaporeta Pizpireta",
         "Vichyssoise Velon"
@@ -19526,7 +18880,6 @@
         "Rhyomen Sukuna",
         "Saint Peligroxa",
         "Señor Ollivander",
-        "Shiru Vangelist",
         "Vaporeta Pizpireta",
         "Vichyssoise Velon"
       ]
@@ -19550,7 +18903,6 @@
         "Rhyomen Sukuna",
         "Saint Peligroxa",
         "Señor Ollivander",
-        "Shiru Vangelist",
         "Susanaoria Crimsonfury",
         "Thundrik Volgrim",
         "Vaporeta Pizpireta",
@@ -19571,7 +18923,6 @@
         "Nimassus Pater",
         "Rhyomen Sukuna",
         "Señor Ollivander",
-        "Shiru Vangelist",
         "Vichyssoise Velon"
       ]
     },
@@ -19588,7 +18939,6 @@
         "Kadeharz Apsus",
         "Rhyomen Sukuna",
         "Señor Ollivander",
-        "Shiru Vangelist",
         "Vichyssoise Velon"
       ]
     },
@@ -19599,7 +18949,6 @@
       "personajes": [
         "Dum Bo",
         "Kadeharz Apsus",
-        "Shiru Vangelist",
         "Vichyssoise Velon"
       ]
     },
@@ -19617,8 +18966,7 @@
       "profesion": "Sastrería",
       "calidad": "uncommon",
       "personajes": [
-        "Dum Bo",
-        "Shiru Vangelist"
+        "Dum Bo"
       ]
     },
     {
@@ -19637,7 +18985,6 @@
         "Rhyomen Sukuna",
         "Saint Peligroxa",
         "Señor Ollivander",
-        "Shiru Vangelist",
         "Vichyssoise Velon"
       ]
     },
@@ -19711,7 +19058,6 @@
         "Kadeharz Apsus",
         "Rhyomen Sukuna",
         "Señor Ollivander",
-        "Shiru Vangelist",
         "Vichyssoise Velon"
       ]
     },
@@ -19742,7 +19088,6 @@
         "Archi Amnesia",
         "Bartolo Tololo",
         "Dum Bo",
-        "Shiru Vangelist",
         "Vichyssoise Velon"
       ]
     },
@@ -19755,7 +19100,6 @@
         "Bartolo Tololo",
         "Dum Bo",
         "Finn Felagund",
-        "Shiru Vangelist",
         "Vichyssoise Velon"
       ]
     },
@@ -19765,7 +19109,6 @@
       "calidad": "common",
       "personajes": [
         "Bartolo Tololo",
-        "Shiru Vangelist",
         "Vichyssoise Velon"
       ]
     },
@@ -19794,7 +19137,6 @@
         "Rhyomen Sukuna",
         "Saint Peligroxa",
         "Señor Ollivander",
-        "Shiru Vangelist",
         "Vaporeta Pizpireta",
         "Vichyssoise Velon"
       ]
@@ -19814,7 +19156,6 @@
         "Rhyomen Sukuna",
         "Saint Peligroxa",
         "Señor Ollivander",
-        "Shiru Vangelist",
         "Susanaoria Crimsonfury",
         "Vaporeta Pizpireta",
         "Vichyssoise Velon"
@@ -19833,7 +19174,6 @@
         "Kadeharz Apsus",
         "Rhyomen Sukuna",
         "Señor Ollivander",
-        "Shiru Vangelist",
         "Vichyssoise Velon"
       ]
     },
@@ -19846,7 +19186,6 @@
         "Dum Bo",
         "Finn Felagund",
         "Kadeharz Apsus",
-        "Shiru Vangelist",
         "Vichyssoise Velon"
       ]
     },
@@ -19864,7 +19203,6 @@
         "Rhyomen Sukuna",
         "Saint Peligroxa",
         "Señor Ollivander",
-        "Shiru Vangelist",
         "Vichyssoise Velon"
       ]
     },
@@ -19898,7 +19236,6 @@
         "Rhyomen Sukuna",
         "Saint Peligroxa",
         "Señor Ollivander",
-        "Shiru Vangelist",
         "Vichyssoise Velon"
       ]
     },
@@ -19917,7 +19254,6 @@
         "Rhyomen Sukuna",
         "Saint Peligroxa",
         "Señor Ollivander",
-        "Shiru Vangelist",
         "Vichyssoise Velon"
       ]
     },
@@ -19937,7 +19273,6 @@
         "Rhyomen Sukuna",
         "Saint Peligroxa",
         "Señor Ollivander",
-        "Shiru Vangelist",
         "Vaporeta Pizpireta",
         "Vichyssoise Velon"
       ]
@@ -19957,7 +19292,6 @@
         "Nimassus Pater",
         "Rhyomen Sukuna",
         "Saint Peligroxa",
-        "Shiru Vangelist",
         "Vichyssoise Velon"
       ]
     }

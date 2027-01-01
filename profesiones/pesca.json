@@ -28,14 +28,6 @@
       "pct": 33
     },
     {
-      "personaje": "Shiru Vangelist",
-      "clase": "priest",
-      "raider": false,
-      "nivel": 300,
-      "max": 300,
-      "pct": 33
-    },
-    {
       "personaje": "Finn Felagund",
       "clase": "priest",
       "raider": false,
@@ -264,14 +256,6 @@
       "clase": "druid",
       "raider": false,
       "nivel": 111,
-      "max": 150,
-      "pct": 33
-    },
-    {
-      "personaje": "Aelah Ventocaso",
-      "clase": "druid",
-      "raider": false,
-      "nivel": 100,
       "max": 150,
       "pct": 33
     },
@@ -556,7 +540,7 @@
             6,
             7,
             8,
-            9,
+            10,
             11,
             12,
             13,
@@ -586,12 +570,10 @@
             37,
             38,
             39,
-            40,
             41,
+            42,
             43,
-            44,
-            45,
-            46
+            44
           ]
         },
         {
@@ -626,7 +608,7 @@
           },
           "quien": [
             0,
-            7
+            6
           ]
         },
         {
