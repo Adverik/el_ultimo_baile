@@ -1,5 +1,5 @@
 {
-  "actualizado": "2027-01-01",
+  "actualizado": "2027-01-02",
   "artesanos": [
     {
       "personaje": "Aeloria Shadowsoul",
@@ -716,7 +716,7 @@
       "profesiones": [
         {
           "nombre": "Minería",
-          "nivel": 266,
+          "nivel": 269,
           "max": 300
         },
         {
@@ -1466,7 +1466,7 @@
         },
         {
           "nombre": "Herrería",
-          "nivel": 240,
+          "nivel": 242,
           "max": 300
         },
         {
@@ -1810,7 +1810,7 @@
         },
         {
           "nombre": "Minería",
-          "nivel": 283,
+          "nivel": 286,
           "max": 300
         },
         {
@@ -2248,12 +2248,12 @@
         },
         {
           "nombre": "Pesca",
-          "nivel": 116,
+          "nivel": 119,
           "max": 150
         },
         {
           "nombre": "Primeros auxilios",
-          "nivel": 106,
+          "nivel": 150,
           "max": 150
         }
       ]
@@ -6495,7 +6495,8 @@
         "Dum Bo",
         "Finn Felagund",
         "Kadeharz Apsus",
-        "Mosu Warryn"
+        "Mosu Warryn",
+        "Vichyssoise Velon"
       ]
     },
     {
@@ -6621,7 +6622,8 @@
         "Dum Bo",
         "Finn Felagund",
         "Kadeharz Apsus",
-        "Mosu Warryn"
+        "Mosu Warryn",
+        "Vichyssoise Velon"
       ]
     },
     {
@@ -6803,7 +6805,8 @@
         "Finn Felagund",
         "Kadeharz Apsus",
         "Mosu Warryn",
-        "Nimassus Pater"
+        "Nimassus Pater",
+        "Vichyssoise Velon"
       ]
     },
     {
@@ -7054,6 +7057,14 @@
       ]
     },
     {
+      "nombre": "Enchant Bracer - Superior Deflection",
+      "profesion": "Encantamiento",
+      "calidad": "common",
+      "personajes": [
+        "Dum Bo"
+      ]
+    },
+    {
       "nombre": "Enchant Bracer - Superior Intellect",
       "profesion": "Encantamiento",
       "calidad": "common",
@@ -7199,6 +7210,14 @@
       ]
     },
     {
+      "nombre": "Enchant Chest - Major Intellect",
+      "profesion": "Encantamiento",
+      "calidad": "common",
+      "personajes": [
+        "Dum Bo"
+      ]
+    },
+    {
       "nombre": "Enchant Chest - Major Stamina",
       "profesion": "Encantamiento",
       "calidad": "common",
@@ -7289,7 +7308,8 @@
         "Finn Felagund",
         "Kadeharz Apsus",
         "Mosu Warryn",
-        "Nimassus Pater"
+        "Nimassus Pater",
+        "Vichyssoise Velon"
       ]
     },
     {
@@ -7302,7 +7322,8 @@
         "Finn Felagund",
         "Kadeharz Apsus",
         "Mosu Warryn",
-        "Nimassus Pater"
+        "Nimassus Pater",
+        "Vichyssoise Velon"
       ]
     },
     {
@@ -7364,6 +7385,14 @@
         "Kadeharz Apsus",
         "Mosu Warryn",
         "Vichyssoise Velon"
+      ]
+    },
+    {
+      "nombre": "Enchant Cloak - Greater Resistance",
+      "profesion": "Encantamiento",
+      "calidad": "common",
+      "personajes": [
+        "Dum Bo"
       ]
     },
     {
@@ -7483,6 +7512,7 @@
       "profesion": "Encantamiento",
       "calidad": "common",
       "personajes": [
+        "Dum Bo",
         "Mosu Warryn"
       ]
     },
@@ -7525,6 +7555,14 @@
         "Mosu Warryn",
         "Nimassus Pater",
         "Vichyssoise Velon"
+      ]
+    },
+    {
+      "nombre": "Enchant Gloves - Arcane Power",
+      "profesion": "Encantamiento",
+      "calidad": "common",
+      "personajes": [
+        "Dum Bo"
       ]
     },
     {
@@ -7578,7 +7616,8 @@
         "Finn Felagund",
         "Kadeharz Apsus",
         "Mosu Warryn",
-        "Nimassus Pater"
+        "Nimassus Pater",
+        "Vichyssoise Velon"
       ]
     },
     {
@@ -7681,7 +7720,8 @@
         "Dum Bo",
         "Finn Felagund",
         "Kadeharz Apsus",
-        "Mosu Warryn"
+        "Mosu Warryn",
+        "Vichyssoise Velon"
       ]
     },
     {
@@ -7819,7 +7859,8 @@
         "Finn Felagund",
         "Kadeharz Apsus",
         "Mosu Warryn",
-        "Nimassus Pater"
+        "Nimassus Pater",
+        "Vichyssoise Velon"
       ]
     },
     {
@@ -7949,7 +7990,8 @@
         "Finn Felagund",
         "Kadeharz Apsus",
         "Mosu Warryn",
-        "Nimassus Pater"
+        "Nimassus Pater",
+        "Vichyssoise Velon"
       ]
     },
     {
@@ -7985,7 +8027,8 @@
         "Finn Felagund",
         "Kadeharz Apsus",
         "Mosu Warryn",
-        "Nimassus Pater"
+        "Nimassus Pater",
+        "Vichyssoise Velon"
       ]
     },
     {
@@ -10586,6 +10629,7 @@
       "personajes": [
         "Coloso Tempestad",
         "Españoleitor Españoleitor",
+        "Miakkes Shadowbow",
         "Tharindel Magnaluz"
       ]
     },
@@ -12350,6 +12394,7 @@
         "La Pety",
         "Miakkes Shadowbow",
         "Mosu Warryn",
+        "Samael Thallanor",
         "Tanki Llo"
       ]
     },
@@ -15542,7 +15587,8 @@
         "Srta Demente",
         "Sugar Papy",
         "Tankesito Khrih",
-        "Tio Richard"
+        "Tio Richard",
+        "Vichyssoise Velon"
       ]
     },
     {
@@ -15734,7 +15780,8 @@
         "Sugar Papy",
         "Tankesito Khrih",
         "Tharindel Magnaluz",
-        "Tio Richard"
+        "Tio Richard",
+        "Vichyssoise Velon"
       ]
     },
     {
@@ -16110,7 +16157,8 @@
         "Srta Demente",
         "Sugar Papy",
         "Tankesito Khrih",
-        "Tio Richard"
+        "Tio Richard",
+        "Vichyssoise Velon"
       ]
     },
     {
@@ -16305,7 +16353,8 @@
         "Srta Demente",
         "Sugar Papy",
         "Tankesito Khrih",
-        "Tio Richard"
+        "Tio Richard",
+        "Vichyssoise Velon"
       ]
     },
     {
@@ -16322,7 +16371,8 @@
       "calidad": "rare",
       "personajes": [
         "Dum Bo",
-        "Finn Felagund"
+        "Finn Felagund",
+        "Vichyssoise Velon"
       ]
     },
     {

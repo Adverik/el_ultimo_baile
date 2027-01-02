@@ -9,7 +9,7 @@
       "raider": false,
       "nivel": 300,
       "max": 300,
-      "pct": 52
+      "pct": 53
     },
     {
       "personaje": "Finn Felagund",
@@ -49,7 +49,7 @@
       "raider": false,
       "nivel": 280,
       "max": 300,
-      "pct": 29
+      "pct": 33
     },
     {
       "personaje": "Bartolo Tololo",
@@ -562,6 +562,7 @@
             2,
             3,
             4,
+            5,
             6
           ]
         },
@@ -853,7 +854,9 @@
             ]
           ],
           "desc": "Encanta de forma permanente unos brazales para otorgar +9 p. a la habilidad en defensa.",
-          "quien": []
+          "quien": [
+            0
+          ]
         },
         {
           "id": 54450,
@@ -1245,6 +1248,7 @@
             2,
             3,
             4,
+            5,
             6
           ]
         },
@@ -1274,6 +1278,7 @@
             2,
             3,
             4,
+            5,
             6
           ]
         },
@@ -1314,7 +1319,9 @@
             ]
           ],
           "desc": "Encanta de forma permanente una armadura de torso para que proporcione +10 p. de intelecto.",
-          "quien": []
+          "quien": [
+            0
+          ]
         },
         {
           "id": 11395,
@@ -1910,7 +1917,9 @@
             ]
           ],
           "desc": "Encanta de forma permanente una capa para que proporcione 5 p. de resistencia a todo.",
-          "quien": []
+          "quien": [
+            0
+          ]
         },
         {
           "id": 11383,
@@ -1925,6 +1934,7 @@
           ],
           "desc": "Permanently enchant a cloak to give 70 additional armor.",
           "quien": [
+            0,
             2
           ]
         },
@@ -2289,6 +2299,7 @@
             2,
             3,
             4,
+            5,
             6
           ]
         },
@@ -2837,6 +2848,7 @@
             1,
             2,
             4,
+            5,
             6
           ]
         },
@@ -3283,6 +3295,7 @@
             1,
             2,
             4,
+            5,
             6
           ]
         },
@@ -3566,6 +3579,7 @@
             1,
             2,
             4,
+            5,
             6
           ]
         },
@@ -3889,6 +3903,7 @@
             2,
             3,
             4,
+            5,
             6
           ]
         },
@@ -4111,7 +4126,9 @@
             ]
           ],
           "desc": "Encanta de forma permanente unos guantes para aumentar el daño Arcano hasta 20 p.",
-          "quien": []
+          "quien": [
+            0
+          ]
         },
         {
           "id": 54434,
@@ -4954,6 +4971,7 @@
             2,
             3,
             4,
+            5,
             6
           ]
         },
@@ -4990,6 +5008,7 @@
             2,
             3,
             4,
+            5,
             6
           ]
         },

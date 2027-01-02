@@ -55,7 +55,7 @@
       "personaje": "Miakkes Shadowbow",
       "clase": "hunter",
       "raider": false,
-      "nivel": 240,
+      "nivel": 242,
       "max": 300,
       "pct": 11
     },
@@ -10450,6 +10450,7 @@
           "quien": [
             3,
             5,
+            6,
             11
           ]
         },

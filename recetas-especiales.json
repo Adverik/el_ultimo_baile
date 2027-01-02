@@ -1,5 +1,5 @@
 {
-  "actualizado": "2027-01-01",
+  "actualizado": "2027-01-02",
   "recetas": [
     {
       "id": 55076,
@@ -7418,6 +7418,10 @@
         },
         {
           "n": "Finn Felagund",
+          "clase": "priest"
+        },
+        {
+          "n": "Vichyssoise Velon",
           "clase": "priest"
         }
       ]

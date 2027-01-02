@@ -316,6 +316,14 @@
       "pct": 28
     },
     {
+      "personaje": "Vichyssoise Velon",
+      "clase": "priest",
+      "raider": false,
+      "nivel": 150,
+      "max": 150,
+      "pct": 38
+    },
+    {
       "personaje": "Dio Hotmetal",
       "clase": "hunter",
       "raider": false,
@@ -330,14 +338,6 @@
       "nivel": 121,
       "max": 150,
       "pct": 28
-    },
-    {
-      "personaje": "Vichyssoise Velon",
-      "clase": "priest",
-      "raider": false,
-      "nivel": 106,
-      "max": 150,
-      "pct": 25
     },
     {
       "personaje": "Fran Furion",
@@ -802,7 +802,8 @@
             36,
             37,
             39,
-            40
+            40,
+            41
           ]
         },
         {
@@ -866,7 +867,8 @@
             32,
             33,
             35,
-            37
+            37,
+            39
           ]
         },
         {
@@ -1258,7 +1260,7 @@
             36,
             37,
             38,
-            40,
+            39,
             41
           ]
         },
@@ -1489,7 +1491,8 @@
             34,
             35,
             36,
-            37
+            37,
+            39
           ]
         },
         {
@@ -1695,7 +1698,7 @@
             36,
             37,
             38,
-            40,
+            39,
             41
           ]
         },
@@ -2143,7 +2146,8 @@
             33,
             36,
             37,
-            38
+            38,
+            39
           ]
         },
         {
